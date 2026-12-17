@@ -106,12 +106,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **La sequenza è ricognizione, poi agilità, poi migrazione.** Le linee guida dell'NCSC fissano una tappa di ricognizione definita nel 2028, la migrazione a massima priorità nel 2031 e il completamento entro il 2035. Un istituto che inizia a migrare prima di aver enumerato migrerà i sistemi che per caso conosce.
 > - **Il registro che avete non risponde alla domanda che avete davanti.** DORA Article 8 impone agli enti finanziari di identificare, classificare e documentare gli asset ICT e di mapparne le interdipendenze. Non richiede una sola proprietà crittografica: un registro conforme ad Article 8 può quindi essere completo e restare inutile per la pianificazione dell'agilità crittografica.
-> - **Lo standard esiste già.** Gli asset crittografici — algoritmi con dimensione della chiave, modalità e curva; chiavi; certificati; protocolli — sono rappresentabili in CycloneDX, pubblicato come ECMA-424. È una questione di schema, non di procurement.
+> - **Lo standard esiste già.** Gli asset crittografici: algoritmi con dimensione della chiave, modalità e curva; chiavi; certificati; protocolli: sono rappresentabili in CycloneDX, pubblicato come ECMA-424. È una questione di schema, non di procurement.
 > - **Il quarto più difficile non è vostro da scansionare.** Moduli di sicurezza hardware, appliance di pagamento, librerie incorporate dai fornitori e provider SaaS non si enumerano puntandoci contro uno scanner. Quella parte dell'inventario si costruisce con l'attestazione contrattuale, e la clausola deve esistere prima della roadmap.
 
 ## La scadenza che nessuno ha messo a budget
 
-Basta leggere con attenzione le tempistiche di migrazione pubblicate perché la sequenza risulti inequivocabile. La roadmap del National Cyber Security Centre colloca la **ricognizione — un quadro completo di quali sistemi e servizi dipendono dalla crittografia — al 2028**, il lavoro di migrazione a massima priorità al **2031** e il completamento su tutti i sistemi, servizi e prodotti al **2035**. Il rapporto di transizione del NIST, IR 8547, procede su un binario compatibile: gli algoritmi a chiave pubblica vulnerabili al quantistico, RSA ed ECC inclusi, sono deprecati dopo il **2030** e vietati dopo il **2035**.
+Basta leggere con attenzione le tempistiche di migrazione pubblicate perché la sequenza risulti inequivocabile. La roadmap del National Cyber Security Centre colloca la **ricognizione, un quadro completo di quali sistemi e servizi dipendono dalla crittografia, al 2028**, il lavoro di migrazione a massima priorità al **2031** e il completamento su tutti i sistemi, servizi e prodotti al **2035**. Il rapporto di transizione del NIST, IR 8547, procede su un binario compatibile: gli algoritmi a chiave pubblica vulnerabili al quantistico, RSA ed ECC inclusi, sono deprecati dopo il **2030** e vietati dopo il **2035**.
 
 La maggior parte dei programmi bancari ha interiorizzato il 2035 come la data. È l'estremo sbagliato del calendario da cui pianificare.
 
@@ -123,7 +123,7 @@ Da qui al 2028 mancano meno di trenta mesi. Sono uno, forse due cicli di budget 
 
 Ecco la parte che sorprende. La maggior parte delle grandi banche europee mantiene già un inventario dettagliato e rivisto con regolarità degli asset ICT, perché DORA le obbliga a farlo.
 
-Article 8 del Regulation (EU) 2022/2554 impone agli enti finanziari di identificare, classificare e documentare adeguatamente tutte le funzioni aziendali supportate da ICT, le informazioni e gli asset ICT che le sostengono, nonché i rispettivi ruoli e dipendenze rispetto al rischio ICT — e di mappare la configurazione di quegli asset e i collegamenti fra loro, tenendoli sotto revisione.
+Article 8 del Regulation (EU) 2022/2554 impone agli enti finanziari di identificare, classificare e documentare adeguatamente tutte le funzioni aziendali supportate da ICT, le informazioni e gli asset ICT che le sostengono, nonché i rispettivi ruoli e dipendenze rispetto al rischio ICT: e di mappare la configurazione di quegli asset e i collegamenti fra loro, tenendoli sotto revisione.
 
 È un inventario serio. Ed è anche della forma sbagliata per questo problema.
 
@@ -131,12 +131,12 @@ Article 8 del Regulation (EU) 2022/2554 impone agli enti finanziari di identific
 
 | Domanda | Registro degli asset ICT (DORA Article 8) | Inventario crittografico (CBOM) |
 | ---- | ---- | ---- |
-| Che cos'è questo asset e chi ne è il proprietario? | Sì — è il nucleo del registro | Non è il suo scopo |
-| Quanto è critico e da cosa dipende? | Sì — classificazione e mappatura delle interdipendenze | Ereditato dal registro degli asset |
-| Quali algoritmi usa, e dove? | **No** | Sì — per componente, con dimensione della chiave, modalità e curva |
+| Che cos'è questo asset e chi ne è il proprietario? | Sì: è il nucleo del registro | Non è il suo scopo |
+| Quanto è critico e da cosa dipende? | Sì: classificazione e mappatura delle interdipendenze | Ereditato dal registro degli asset |
+| Quali algoritmi usa, e dove? | **No** | Sì: per componente, con dimensione della chiave, modalità e curva |
 | Quale libreria li implementa, in quale versione? | In parte, tramite l'SBOM se esiste | Sì, come relazione esplicita |
 | Quali certificati presenta, con quale scadenza? | Raramente, e di solito in uno strumento PKI separato | Sì |
-| Dove risiedono le chiavi e come sono protette? | No | Sì — inclusa la presenza di un HSM nel percorso |
+| Dove risiedono le chiavi e come sono protette? | No | Sì: inclusa la presenza di un HSM nel percorso |
 | Questo asset è vulnerabile al quantistico? | Non è deducibile | **Risposta diretta** |
 
 L'ultima riga è tutto l'argomento. Un istituto può essere pienamente conforme ad Article 8, superare l'ispezione e restare incapace di rispondere a «quanti dei nostri sistemi si romperanno nel 2030» senza commissionare da zero un progetto di ricognizione.
@@ -145,7 +145,7 @@ Non è una critica a DORA. Article 8 è stato scritto per rispondere a domande d
 
 ## Che cosa contiene davvero un CBOM
 
-Un Cryptography Bill of Materials è un inventario formale degli asset crittografici di un sistema — algoritmi, chiavi, certificati e protocolli, con le loro relazioni verso i componenti software che li usano.
+Un Cryptography Bill of Materials è un inventario formale degli asset crittografici di un sistema: algoritmi, chiavi, certificati e protocolli, con le loro relazioni verso i componenti software che li usano.
 
 Il punto strutturale importante è che non si tratta di un nuovo formato di file. Il supporto agli asset crittografici è stato contribuito a **CycloneDX**, la specifica di bill of materials sostenuta da OWASP, pubblicata come standard Ecma International, **ECMA-424**. Un CBOM è quindi un documento CycloneDX con i campi crittografici popolati. Si valida con lo stesso schema, attraversa le stesse pipeline e finisce nello stesso registro di artefatti degli SBOM che un istituto già produce per la supply chain.
 
@@ -161,25 +161,25 @@ Conta più di quanto sembri. La differenza fra uno standard che entra in produzi
 | **Protocollo** | Protocollo e versione, con le suite di cifratura offerte | Che cosa viene realmente negoziato sul filo, rispetto a quanto dichiara il file di configurazione? |
 | **Componente correlato** | Libreria, versione e posizione nel codice che implementano quanto sopra | Se questa libreria viene sostituita, che cos'altro si muove con essa? |
 
-L'ultima riga è quella che trasforma un inventario in un piano. Un elenco di algoritmi vi dice la dimensione del problema. Un elenco di algoritmi **unito ai componenti che li implementano** vi dice la forma del lavoro — ed è da lì che si costruisce davvero una sequenza di migrazione.
+L'ultima riga è quella che trasforma un inventario in un piano. Un elenco di algoritmi vi dice la dimensione del problema. Un elenco di algoritmi **unito ai componenti che li implementano** vi dice la forma del lavoro: ed è da lì che si costruisce davvero una sequenza di migrazione.
 
 ## La ricognizione è quattro problemi, non uno
 
 Trattare la ricognizione come un unico flusso di lavoro è il modo più comune in cui questi programmi falliscono. Sono quattro problemi distinti, con quattro strumenti diversi, quattro proprietari diversi e livelli di confidenza molto diversi.
 
-**1. Codice sorgente — che cosa chiede il codice.** L'analisi statica sui vostri repository individua chiamate crittografiche, parametri cablati nel codice e librerie invocate. Il tooling aperto esiste: il progetto CBOMkit e il suo plugin SonarQube rilevano asset crittografici nel sorgente ed emettono CycloneDX. Confidenza massima, copertura minima — vede solo il codice che avete scritto e che ancora compilate.
+**1. Codice sorgente: che cosa chiede il codice.** L'analisi statica sui vostri repository individua chiamate crittografiche, parametri cablati nel codice e librerie invocate. Il tooling aperto esiste: il progetto CBOMkit e il suo plugin SonarQube rilevano asset crittografici nel sorgente ed emettono CycloneDX. Confidenza massima, copertura minima: vede solo il codice che avete scritto e che ancora compilate.
 
-**2. Binari e container — che cosa arriva davvero in produzione.** L'analisi del sorgente non vede nulla di ciò che entra come dipendenza compilata o è cotto dentro un'immagine di base. La scansione di container e filesystem colma parte di quella lacuna. Aspettatevi che le due viste non coincidano; il disaccordo è esso stesso un rilievo.
+**2. Binari e container: che cosa arriva davvero in produzione.** L'analisi del sorgente non vede nulla di ciò che entra come dipendenza compilata o è cotto dentro un'immagine di base. La scansione di container e filesystem colma parte di quella lacuna. Aspettatevi che le due viste non coincidano; il disaccordo è esso stesso un rilievo.
 
-**3. La rete — che cosa viene negoziato realmente.** La configurazione è un'intenzione, non un'osservazione. L'osservazione passiva della negoziazione TLS in tempo reale su tutto il parco è l'unico modo per scoprire che un servizio che documenta TLS 1.3 accetta ancora qualcosa di più vecchio con una controparte interna che non si è mai aggiornata. In un parco di pagamento, quella controparte è spesso quella che conta.
+**3. La rete: che cosa viene negoziato realmente.** La configurazione è un'intenzione, non un'osservazione. L'osservazione passiva della negoziazione TLS in tempo reale su tutto il parco è l'unico modo per scoprire che un servizio che documenta TLS 1.3 accetta ancora qualcosa di più vecchio con una controparte interna che non si è mai aggiornata. In un parco di pagamento, quella controparte è spesso quella che conta.
 
-**4. Il parco fornitori e hardware — ciò che non potete scansionare affatto.** Moduli di sicurezza hardware, terminali di pagamento, appliance di rete, sottosistemi mainframe e ogni provider SaaS della catena. Nessuno scanner li raggiunge. Questo quarto si enumera chiedendo, per contratto, ed è dove si concentra l'esposizione autentica del wholesale banking, perché i sistemi che compensano e regolano sono in misura sproporzionata forniti da terzi.
+**4. Il parco fornitori e hardware: ciò che non potete scansionare affatto.** Moduli di sicurezza hardware, terminali di pagamento, appliance di rete, sottosistemi mainframe e ogni provider SaaS della catena. Nessuno scanner li raggiunge. Questo quarto si enumera chiedendo, per contratto, ed è dove si concentra l'esposizione autentica del wholesale banking, perché i sistemi che compensano e regolano sono in misura sproporzionata forniti da terzi.
 
 Il quarto è quello da avviare subito, perché ha i tempi di preavviso più lunghi e non è un'attività ingegneristica. È un'attività di procurement: portare una clausola di disclosure crittografica e di agilità crittografica dentro il contratto e dentro il modello di rinnovo, così che entro il 2028 la risposta arrivi come obbligo del fornitore anziché come cortesia. Ogni trimestre in cui quella clausola manca dal modello è un trimestre di rinnovi che andranno riaperti più avanti.
 
 ## Farne un controllo anziché un progetto
 
-Il modo di fallire su cui scommetterei non è che le banche saltino l'inventario. È che lo commissionino una tantum, consegnino nel 2028 una fotografia difendibile e la lascino decadere — perché è stato finanziato come deliverable di un progetto post-quantistico anziché costruito come controllo mantenuto nel tempo.
+Il modo di fallire su cui scommetterei non è che le banche saltino l'inventario. È che lo commissionino una tantum, consegnino nel 2028 una fotografia difendibile e la lascino decadere: perché è stato finanziato come deliverable di un progetto post-quantistico anziché costruito come controllo mantenuto nel tempo.
 
 Un inventario crittografico decade più in fretta di un registro degli asset. I certificati ruotano. Le librerie vengono aggiornate dall'automazione delle dipendenze. Un'immagine di base cambia e un intero servizio acquisisce in silenzio uno stack TLS diverso. Una fotografia scattata nel 2028 sarà materialmente errata già nel 2029, esattamente quando il lavoro di prioritizzazione del 2031 dipenderà da essa.
 
@@ -187,7 +187,7 @@ Tre impegni lo evitano.
 
 **Generatelo nella pipeline, non con un'indagine.** Un CBOM va emesso dalla build, accanto all'SBOM, e conservato come artefatto versionato associato alla release. Un inventario assemblato inviando un questionario via e-mail ai responsabili applicativi è già obsoleto all'arrivo e non è confrontabile.
 
-**Confrontatelo e allertate sulla differenza.** Il segnale di valore non è l'inventario: è la variazione dell'inventario. Un servizio che ha acquisito una nuova dipendenza crittografica, un certificato che si è accorciato, un algoritmo comparso dove prima non c'era — questi sono gli eventi che meritano un controllo. È lo stesso ragionamento per cui confrontare gli SBOM è più utile che archiviarli.
+**Confrontatelo e allertate sulla differenza.** Il segnale di valore non è l'inventario: è la variazione dell'inventario. Un servizio che ha acquisito una nuova dipendenza crittografica, un certificato che si è accorciato, un algoritmo comparso dove prima non c'era: questi sono gli eventi che meritano un controllo. È lo stesso ragionamento per cui confrontare gli SBOM è più utile che archiviarli.
 
 **Unitelo al registro che già tenete.** Il CBOM risponde a «quale crittografia»; il registro Article 8 risponde a «quanto critico, di chi, e che cosa vi dipende sopra». Nessuno dei due è una prioritizzazione da solo. Uniti, producono l'unica graduatoria che conta: le operazioni vulnerabili al quantistico ordinate per criticità della funzione aziendale che vi poggia sopra. Quell'unione è il vero deliverable di un programma di ricognizione, e vale la pena chiamarla così nel piano.
 

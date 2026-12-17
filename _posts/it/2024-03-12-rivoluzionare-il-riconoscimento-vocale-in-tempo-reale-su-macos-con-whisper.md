@@ -16,10 +16,10 @@ keywords: "Whisper, OpenAI, macOS, MPS, Metal, riconoscimento vocale, tempo real
 >
 > **Punti chiave**
 >
-> - **Latenza sub-secondo** — pipeline ottimizzata per la trascrizione in streaming.
-> - **Accelerazione MPS** — Metal Performance Shaders sfrutta la GPU di Apple Silicon.
-> - **Privacy on-device** — nessun dato lascia la macchina dell'utente.
-> - **Casi d'uso bancari** — riunioni esecutive, customer service, compliance KYC senza dipendenze cloud.
+> - **Latenza sub-secondo**: pipeline ottimizzata per la trascrizione in streaming.
+> - **Accelerazione MPS**: Metal Performance Shaders sfrutta la GPU di Apple Silicon.
+> - **Privacy on-device**: nessun dato lascia la macchina dell'utente.
+> - **Casi d'uso bancari**: riunioni esecutive, customer service, compliance KYC senza dipendenze cloud.
 
 ---
 

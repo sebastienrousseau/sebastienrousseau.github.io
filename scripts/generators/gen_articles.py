@@ -17,7 +17,7 @@ eyebrow from the first three comma-separated tags.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -55,7 +55,7 @@ ARTICLES = [
         "Global Wholesale Payments in 2026: ISO 20022, RTGS Renewal, and the Economics of Interoperability",
         "https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp",
         "Global wholesale payments architecture map for 2026 showing ISO 20022, RTGS renewal, cross-border corridors, liquidity windows, and DLT settlement pilots",
-        "Wholesale payments in 2026 are part of macroeconomic resilience: ISO 20022 harmonisation, RTGS renewal and extended operating hours, non-bank access, interlinking, and DLT settlement pilots are converging around the cost of moving global liquidity — and the G20 cross-border targets are still off-track for 2027.",
+        "Wholesale payments in 2026 are part of macroeconomic resilience: ISO 20022 harmonisation, RTGS renewal and extended operating hours, non-bank access, interlinking, and DLT settlement pilots are converging around the cost of moving global liquidity, and the G20 cross-border targets are still off-track for 2027.",
         "/2026-05-19-global-wholesale-payments-economics-2026/index.html",
     ),
     (
@@ -65,7 +65,7 @@ ARTICLES = [
         "Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded",
         "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp",
         "Stacked US dollar coins under warm light, representing tokenised money-market fund yield",
-        "Stablecoins cannot pay yield under the GENIUS Act. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail.",
+        "Stablecoins cannot pay yield under the GENIUS Act. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail.",
         "/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf/index.html",
     ),
     (
@@ -74,7 +74,7 @@ ARTICLES = [
         "Post-Quantum · Treasury · Governance",
         "Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance",
         "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp",
-        "Open vault door framed by gold light — visual metaphor for cryptographic protection of financial records",
+        "Open vault door framed by gold light: visual metaphor for cryptographic protection of financial records",
         "Quantum risk has moved from research curiosity to active regulatory mandate. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate.",
         "/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/index.html",
     ),
@@ -615,7 +615,7 @@ def _refresh_banner_from_frontmatter(article: tuple) -> tuple:
     """Re-read the article's current ``banner:`` + ``banner_alt:`` from
     ``_posts/<slug>.md`` and patch them into the static ``ARTICLES``
     tuple. Without this step, the hard-coded image URL drifts whenever
-    a back-catalogue article gets a banner swap — the homepage card
+    a back-catalogue article gets a banner swap: the homepage card
     (hand-edited in ``_posts/index.md``) and the article-page hero (read
     from frontmatter) stay in sync, but the /articles/ grid card keeps
     serving the old URL until someone hand-edits this file.

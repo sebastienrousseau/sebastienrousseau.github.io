@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "owó tó ń ṣàn nípasẹ̀ ètò 2026, ìṣètò ètò owó, AI ètò owó, àwọn ìfowópamọ́ tókènì, owó àkókò gangan, stablecoins ètò owó, ìsanwó ọ̀nà-púpọ̀, àkáǹtì ojú-ìwòye, báńkì òwò, ìṣíkiri owó-ìdánilójú"
 language: "yo"
-excerpt: "Owó tó ń ṣàn nípasẹ̀ ètò ní 2026 so àsọtẹ́lẹ̀ AI, àwọn ìfowópamọ́ tókènì, àwọn ọ̀nà àkókò gangan, àkáǹtì ojú-ìwòye, stablecoins, àti TMS pọ̀ sí ìpele ìṣètò kan fún ọwọ́ ìṣiṣẹ́. Ìbéèrè ìmọ̀ràn fún àwọn báńkì ni ìbáwí àpẹrẹ: àwọn dátà, ọ̀nà, ìdarí, gbèsè, àti ìṣàn iṣẹ́ oníbàárà wo ló yẹ kí ó wà pọ̀ — àti bí a ṣe lè fi ẹ̀rí ìṣètò yìí hàn fún àwọn oníbàárà àti àwọn alábòójútó."
+excerpt: "Owó tó ń ṣàn nípasẹ̀ ètò ní 2026 so àsọtẹ́lẹ̀ AI, àwọn ìfowópamọ́ tókènì, àwọn ọ̀nà àkókò gangan, àkáǹtì ojú-ìwòye, stablecoins, àti TMS pọ̀ sí ìpele ìṣètò kan fún ọwọ́ ìṣiṣẹ́. Ìbéèrè ìmọ̀ràn fún àwọn báńkì ni ìbáwí àpẹrẹ: àwọn dátà, ọ̀nà, ìdarí, gbèsè, àti ìṣàn iṣẹ́ oníbàárà wo ló yẹ kí ó wà pọ̀, àti bí a ṣe lè fi ẹ̀rí ìṣètò yìí hàn fún àwọn oníbàárà àti àwọn alábòójútó."
 last_reviewed: "2026-05-25"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àpẹrẹ owó tó ń ṣàn nípasẹ̀ ètò 2026 — àsọtẹ́lẹ̀ AI, ètò owó àkókò gangan, ìṣíkiri owó ọ̀nà-púpọ̀, àwọn ìfowópamọ́ tókènì, stablecoins, àkáǹtì ojú-ìwòye, àti ìṣíkiri owó-ìdánilójú."
+item_description: "Àpẹrẹ owó tó ń ṣàn nípasẹ̀ ètò 2026: àsọtẹ́lẹ̀ AI, ètò owó àkókò gangan, ìṣíkiri owó ọ̀nà-púpọ̀, àwọn ìfowópamọ́ tókènì, stablecoins, àkáǹtì ojú-ìwòye, àti ìṣíkiri owó-ìdánilójú."
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àpẹrẹ owó tó ń ṣàn nípasẹ̀ ètò 2026 — àsọtẹ́lẹ̀ AI, ètò owó àkókò gangan, ìṣíkiri owó ọ̀nà-púpọ̀, àwọn ìfowópamọ́ tókènì, stablecoins, àkáǹtì ojú-ìwòye, àti ìṣíkiri owó-ìdánilójú."
+twitter_description: "Àpẹrẹ owó tó ń ṣàn nípasẹ̀ ètò 2026: àsọtẹ́lẹ̀ AI, ètò owó àkókò gangan, ìṣíkiri owó ọ̀nà-púpọ̀, àwọn ìfowópamọ́ tókènì, stablecoins, àkáǹtì ojú-ìwòye, àti ìṣíkiri owó-ìdánilójú."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Owó tó ń ṣàn nípasẹ̀ ètò ní 2026 so àsọtẹ́lẹ̀ AI, àwọn ìfowópamọ́ tókènì, àwọn ọ̀nà ìsanwó àkókò gangan, àkáǹtì ojú-ìwòye, stablecoins, àti treasury management systems pọ̀ sí ìpele ìṣètò kan fún ọwọ́ ìṣiṣẹ́ àwọn ilé-iṣẹ́. Ìbéèrè ìmọ̀ràn fún àwọn báńkì ti yí pa dà láti "ọjà wo ni a ó ṣe ìfilọ́lẹ̀" sí "ìgbékalẹ̀ wo ni a ó ṣètò" — tí ó so ètò, ọjà, dátà, yíyàn ọ̀nà, ìdarí ewu, àti ẹ̀rí pọ̀ sí àwòṣe iṣẹ́ kan tí àwọn alábòójútó lè yẹ̀wò àti CFO lè lò. Báńkì tí ó lè darí, ṣàkóso, ṣàṣe iye, fi ẹ̀rí hàn, àti ṣe àlàyé ìṣàn iṣẹ́ ètò owó kọ̀ọ̀kan yóò ré ju báńkì tí ó kàn gba irinṣẹ́ mìíràn lọ.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Owó tó ń ṣàn nípasẹ̀ ètò ní 2026 so àsọtẹ́lẹ̀ AI, àwọn ìfowópamọ́ tókènì, àwọn ọ̀nà ìsanwó àkókò gangan, àkáǹtì ojú-ìwòye, stablecoins, àti treasury management systems pọ̀ sí ìpele ìṣètò kan fún ọwọ́ ìṣiṣẹ́ àwọn ilé-iṣẹ́. Ìbéèrè ìmọ̀ràn fún àwọn báńkì ti yí pa dà láti "ọjà wo ni a ó ṣe ìfilọ́lẹ̀" sí "ìgbékalẹ̀ wo ni a ó ṣètò": tí ó so ètò, ọjà, dátà, yíyàn ọ̀nà, ìdarí ewu, àti ẹ̀rí pọ̀ sí àwòṣe iṣẹ́ kan tí àwọn alábòójútó lè yẹ̀wò àti CFO lè lò. Báńkì tí ó lè darí, ṣàkóso, ṣàṣe iye, fi ẹ̀rí hàn, àti ṣe àlàyé ìṣàn iṣẹ́ ètò owó kọ̀ọ̀kan yóò ré ju báńkì tí ó kàn gba irinṣẹ́ mìíràn lọ.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìṣètò ètò owó jẹ́ ìmọ̀ràn, kì í ṣe ìròyìn ọjà.</strong> Àwọn ìròyìn Standard Chartered + J.P. Morgan + Oliver Wyman 2026 péjọ sí àwòrán àwòṣe-iṣẹ́ kan ṣoṣo.</li>
   <li><strong>Ìpilẹ̀ṣẹ̀ àpẹrẹ ni owó tó ń ṣàn láì dúró.</strong> Owó tí ó dúró, ìdádúró ìpinnu owó, ìfò FX, àti àwọn àyíká ìparí-ọjọ́ ni ìjàmbá tí ìpele ìṣètò pète láti pa rẹ́.</li>
-  <li><strong>Àwòṣe ìdarí gbọ́dọ̀ jẹ́ àkókò gangan.</strong> Àwọn ìpinnu owó tó ń ṣàn, ìwà ẹ̀tàn, ìbámu, àti ewu iṣẹ́ gbọ́dọ̀ ṣiṣẹ́ ní ìyára ìṣàn iṣẹ́ — kì í ṣe lẹ́yìn-ìgbà-tí-ó-ṣẹlẹ̀ lórí àwọn fáìlì ẹgbẹ́-ẹgbẹ́.</li>
+  <li><strong>Àwòṣe ìdarí gbọ́dọ̀ jẹ́ àkókò gangan.</strong> Àwọn ìpinnu owó tó ń ṣàn, ìwà ẹ̀tàn, ìbámu, àti ewu iṣẹ́ gbọ́dọ̀ ṣiṣẹ́ ní ìyára ìṣàn iṣẹ́: kì í ṣe lẹ́yìn-ìgbà-tí-ó-ṣẹlẹ̀ lórí àwọn fáìlì ẹgbẹ́-ẹgbẹ́.</li>
   <li><strong>Ọjà-ìwà dátà di àǹfààní òwò.</strong> Dátà ISO 20022 tí a kọ́ ní ìlànà, àyíká ìṣòwò, àwọn àmì ìdánimọ̀, àti àwọn àkọsílẹ̀ ìbéèrè ni ìpilẹ̀ tí àwọn ilé-iṣẹ́ ń sanwó ìfikún fún.</li>
-  <li><strong>Pínpín ni ọ̀tá.</strong> Àwọn ìdánwò tí a pínyà fún ọ̀nà / tókènì / lílò AI kọ̀ọ̀kan ń kọ́ ewu iṣẹ́ fún ẹ̀wádún tó ń bọ̀ — ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀n nìkan ni ó ń ṣẹ́gun.</li>
+  <li><strong>Pínpín ni ọ̀tá.</strong> Àwọn ìdánwò tí a pínyà fún ọ̀nà / tókènì / lílò AI kọ̀ọ̀kan ń kọ́ ewu iṣẹ́ fún ẹ̀wádún tó ń bọ̀: ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀n nìkan ni ó ń ṣẹ́gun.</li>
 </ul>
 </aside>
 <!-- lead-end -->

@@ -1,5 +1,5 @@
 {
-  "_comment": "Filipino topic-cluster titles + ledes — DRAFT pending native review. Five topic clusters; identical EN slugs.",
+  "_comment": "Filipino topic-cluster titles + ledes: DRAFT pending native review. Five topic clusters; identical EN slugs.",
   "post-quantum-cryptography": {
     "title": "Post-quantum na kriptograpiya",
     "lede": "Lattice-based cryptography, mga NIST PQC standard, quantum-safe payments, at banta ng \"harvest now, decrypt later\". Mga research note, open-source library at migration playbook para sa mga security team sa financial services."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "Applied AI sa Banking",
-    "lede": "Generative AI, multimodal LLMs, at mga voice at speech model — at kung paano nito muling hinuhubog ang banking operations, customer service at product engineering sa mga Tier-1 na institusyon."
+    "lede": "Generative AI, multimodal LLMs, at mga voice at speech model: at kung paano nito muling hinuhubog ang banking operations, customer service at product engineering sa mga Tier-1 na institusyon."
   },
   "rust-open-source": {
     "title": "Open source at mga tool ng developer",

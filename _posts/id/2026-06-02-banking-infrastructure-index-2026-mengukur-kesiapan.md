@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Komposisi udara editorial oleh Miguel Sousa yang menggambarkan sistem yang saling terkait — register visual yang dipilih untuk tampilan dasbor tingkat dewan dari Banking Infrastructure Index 2026"
+banner_alt: "Komposisi udara editorial oleh Miguel Sousa yang menggambarkan sistem yang saling terkait: register visual yang dipilih untuk tampilan dasbor tingkat dewan dari Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Infrastruktur perbankan pada 2026 telah mencapai titik di mana ia membutuhkan indeks, bukan daftar tren lain. Kerangka bergaya Stanford AI Index untuk mengukur kesiapan bank pada agentic AI, keamanan kuantum, ketahanan cloud-native, dan pembayaran grosir — diukur sebagai satu model operasi."
+excerpt: "Infrastruktur perbankan pada 2026 telah mencapai titik di mana ia membutuhkan indeks, bukan daftar tren lain. Kerangka bergaya Stanford AI Index untuk mengukur kesiapan bank pada agentic AI, keamanan kuantum, ketahanan cloud-native, dan pembayaran grosir: diukur sebagai satu model operasi."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-  <p class="post-lead-tldr"><strong>Tentang artikel ini:</strong> Kerangka bergaya Stanford AI Index untuk mengukur kesiapan bank pada empat domain infrastruktur 2026 yang kini bergerak bersama — agentic AI, kriptografi pasca-kuantum, ketahanan cloud-native, dan pembayaran grosir — ditambah lima metrik tingkat dewan yang mengubah kerangka itu menjadi kapabilitas operasional.</p>
+  <p class="post-lead-tldr"><strong>Tentang artikel ini:</strong> Kerangka bergaya Stanford AI Index untuk mengukur kesiapan bank pada empat domain infrastruktur 2026 yang kini bergerak bersama (agentic AI, kriptografi pasca-kuantum, ketahanan cloud-native, dan pembayaran grosir) ditambah lima metrik tingkat dewan yang mengubah kerangka itu menjadi kapabilitas operasional.</p>
   <p class="post-lead-takeaways"><strong>Siapa yang sebaiknya membaca:</strong> CTO bank, Kepala Engineering, Chief Risk and Resilience Officer, Kepala Pembayaran, Kepala Cryptographic Engineering, anggota dewan direksi dengan pengawasan teknologi, serta regulator (PRA, ECB, FCA, OCC) yang mengawasi mereka.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Infrastruktur perbankan pada 2026 telah mencapai titik di mana ia membutuhkan in
 >
 ---
 
-![Dasbor tingkat dewan dari Banking Infrastructure Index 2026 yang menampilkan empat domain kesiapan — agentic AI, kriptografi pasca-kuantum, ketahanan cloud-native, dan pembayaran grosir — diukur berdampingan terhadap satu model operasi](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Dasbor tingkat dewan dari Banking Infrastructure Index 2026 yang menampilkan empat domain kesiapan (agentic AI, kriptografi pasca-kuantum, ketahanan cloud-native, dan pembayaran grosir) diukur berdampingan terhadap satu model operasi](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Mengapa 2026 Adalah Tahun di Mana Indeks Ini Berarti
 
@@ -144,7 +144,7 @@ Indeks harus memberi skor kepada bank pada empat domain. Agentic AI mengukur apa
 
 Ketahanan cloud-native adalah domain yang mengubah kewajiban DORA yang abstrak menjadi bukti operasional: portabilitas antar penyedia, observabilitas pada setiap fungsi kritis, artefak uji exit yang membuktikan bank benar-benar dapat berpindah, dan kendali konsentrasi yang bertahan terhadap pemadaman penyedia tunggal tanpa berlanjut ke pembayaran, treasury, atau kanal pelanggan.
 
-[Sisipkan Komponen Interaktif: Cloud Native Resilience Simulator — mendemonstrasikan kegagalan berantai dan mekanisme pemutus sirkuit]
+[Sisipkan Komponen Interaktif: Cloud Native Resilience Simulator, mendemonstrasikan kegagalan berantai dan mekanisme pemutus sirkuit]
 
 > **Wawasan kunci:** Ketahanan bukan lagi sekadar menghindari downtime; ia tentang membuktikan kepada regulator (di bawah DORA) bahwa kegagalan tertahan dan pemulihan dapat diprediksi.
 

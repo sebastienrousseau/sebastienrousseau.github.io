@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Desemnare, nu autoevaluare.</strong> Autoritățile competente stabilesc ce entități trebuie să efectueze TLPT, în funcție de importanța sistemică, dimensiune și profilul de risc TIC. Microîntreprinderile sunt excluse. Nu te înscrii singur și nu te poți retrage discret.</li>
   <li><strong>Piața furnizorilor este constrângerea.</strong> Article 27 impune cerințe de acreditare sau aderarea la coduri de conduită formale, un raport de asigurare independent și o asigurare de răspundere civilă profesională care acoperă inclusiv abaterea și neglijența. Bazinul este mic, iar fiecare entitate desemnată din Uniune este pe același ceas de trei ani.</li>
-  <li><strong>Echipele roșii interne nu pot duce programul.</strong> Sunt permise pentru cel mult două din trei teste, sub rezerva aprobării supraveghetorului și a controlului conflictelor de interese — iar informațiile despre amenințări trebuie oricum să vină din afara instituției.</li>
+  <li><strong>Echipele roșii interne nu pot duce programul.</strong> Sunt permise pentru cel mult două din trei teste, sub rezerva aprobării supraveghetorului și a controlului conflictelor de interese: iar informațiile despre amenințări trebuie oricum să vină din afara instituției.</li>
   <li><strong>Funcțiile tale critice externalizate intră în perimetrul testului.</strong> Când o funcție critică sau importantă depinde de un furnizor terț de servicii TIC, acel furnizor poate fi atras în test. Contractul trebuie să permită asta înainte de discuția de delimitare, nu după.</li>
 </ul>
 <p class="post-lead-related"><strong>Lecturi conexe:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Indicele rezilienței bancare în 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, Regulamentul european privind IA și suveranitatea datelor</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Sinteză pentru conducere**
 >
 > - **Regimul este acum specificat, nu schițat.** Commission Delegated Regulation (EU) 2025/1190, publicat în Jurnalul Oficial la 18 iunie 2025, completează Article 26 din DORA cu standarde tehnice de reglementare privind perimetrul testului, metodologia, rezultatele, folosirea furnizorilor interni de testare și cooperarea între supraveghetori, inclusiv recunoașterea reciprocă între statele membre.
-> - **TIBER-EU este substratul.** Regimul se construiește pe cadrul european de red-teaming etic bazat pe informații despre amenințări, așa că instituțiile cu experiență TIBER nu pleacă de la zero — dar participarea la TIBER era voluntară, iar aceasta nu este.
+> - **TIBER-EU este substratul.** Regimul se construiește pe cadrul european de red-teaming etic bazat pe informații despre amenințări, așa că instituțiile cu experiență TIBER nu pleacă de la zero: dar participarea la TIBER era voluntară, iar aceasta nu este.
 > - **Trei ani este pragul minim, nu planul.** Entitățile desemnate testează cel puțin o dată la trei ani funcțiile critice, iar o autoritate competentă poate crește sau reduce această frecvență în funcție de profilul de risc al entității.
-> - **Testarea este doar jumătate din livrabil.** Un TLPT produce probe pentru supraveghetor. Artefactele — motivarea perimetrului, informațiile despre amenințări, narațiunea atacului, remedierea și retestarea — sunt rezultatul care contează și trebuie construite în timpul exercițiului, nu asamblate după.
+> - **Testarea este doar jumătate din livrabil.** Un TLPT produce probe pentru supraveghetor. Artefactele (motivarea perimetrului, informațiile despre amenințări, narațiunea atacului, remedierea și retestarea) sunt rezultatul care contează și trebuie construite în timpul exercițiului, nu asamblate după.
 
 ## Ce se schimbă efectiv când un test devine TLPT
 
@@ -158,9 +158,9 @@ Instituțiile care tratează achiziția furnizorului de testare ca pe o procedur
 
 Băncile cu capabilitate ofensivă matură întreabă, pe bună dreptate, dacă echipa internă poate absorbi asta. Parțial.
 
-Furnizorii interni de testare sunt permiși, sub rezerva aprobării supraveghetorului, a resurselor adecvate și a gestionării conflictelor de interese — dar cu două limite dure. Furnizorii externi trebuie contractați la fiecare al treilea test, deci o echipă internă poate acoperi cel mult două cicluri din trei. Iar furnizorul de informații despre amenințări trebuie să fie extern instituției **la fiecare test**, inclusiv la cele executate de echipa internă.
+Furnizorii interni de testare sunt permiși, sub rezerva aprobării supraveghetorului, a resurselor adecvate și a gestionării conflictelor de interese: dar cu două limite dure. Furnizorii externi trebuie contractați la fiecare al treilea test, deci o echipă internă poate acoperi cel mult două cicluri din trei. Iar furnizorul de informații despre amenințări trebuie să fie extern instituției **la fiecare test**, inclusiv la cele executate de echipa internă.
 
-A doua regulă este cea mai interesantă, fiindcă nu ține de fapt de capabilitate. O funcție internă de informații știe ce concluzii ar fi incomode. Cerința ca informațiile să vină din exterior este o apărare structurală împotriva unei echipe roșii care testează discret exact ce organizația e deja confortabilă să vadă testat — modul de eșec care face un exercițiu liniștitor în loc de informativ.
+A doua regulă este cea mai interesantă, fiindcă nu ține de fapt de capabilitate. O funcție internă de informații știe ce concluzii ar fi incomode. Cerința ca informațiile să vină din exterior este o apărare structurală împotriva unei echipe roșii care testează discret exact ce organizația e deja confortabilă să vadă testat: modul de eșec care face un exercițiu liniștitor în loc de informativ.
 
 Consecința practică de planificare: construiește capabilitatea internă pentru ciclurile pe care le poate acoperi, dar tratează informațiile externe ca pe o linie bugetară permanentă, nu periodică.
 
@@ -172,7 +172,7 @@ Pentru o bancă wholesale, asta nu este o notă de subsol. Funcțiile critice di
 
 1. **Contractul permite asta?** Clauzele de drept de testare scrise pentru evaluări convenționale adesea nu iau în calcul o echipă roșie ghidată de informații care operează asupra producției fără ca personalul operațional al furnizorului să fie avertizat.
 2. **Cine poartă riscul dacă testul provoacă un incident?** Între bancă, furnizorul de testare și furnizorul de servicii, asta trebuie stabilit în scris înainte de delimitare, nu negociat sub presiunea timpului după rezervarea ferestrei de test.
-3. **Poate furnizorul să îi servească pe toți deodată?** Un furnizor concentrat, care deservește multe entități desemnate, se confruntă cu aceeași cerere sincronizată ca piața furnizorilor de testare — și nu are nicio obligație să te prioritizeze.
+3. **Poate furnizorul să îi servească pe toți deodată?** Un furnizor concentrat, care deservește multe entități desemnate, se confruntă cu aceeași cerere sincronizată ca piața furnizorilor de testare: și nu are nicio obligație să te prioritizeze.
 
 Munca pe clauze are un termen de execuție mai lung decât testul. Ea intră în șablonul de reînnoire acum, din același motiv și pe aceeași logică precum orice alt drept de acces al supraveghetorului.
 
@@ -191,7 +191,7 @@ Trei angajamente fac diferența între un exercițiu care produce probe și unul
 ## Manualul de operare
 
 1. **Stabilește dacă te aștepți la desemnare și planifică presupunând că da.** Termenul de achiziție este suficient de lung încât așteptarea notificării formale să fie opțiunea scumpă.
-2. **Pune achiziția furnizorului de testare într-un plan pe trei ani, nu într-un calendar de proiect.** Califică un panel față de condițiile Article 27 — acreditare sau aderare la un cod, raport de asigurare, acoperire de răspundere civilă — cu mult înainte de a avea nevoie de o fereastră.
+2. **Pune achiziția furnizorului de testare într-un plan pe trei ani, nu într-un calendar de proiect.** Califică un panel față de condițiile Article 27 (acreditare sau aderare la un cod, raport de asigurare, acoperire de răspundere civilă) cu mult înainte de a avea nevoie de o fereastră.
 3. **Contractează informațiile externe despre amenințări ca aranjament permanent.** Sunt obligatorii în fiecare ciclu, indiferent cine execută testul, deci nu sunt un cost variabil.
 4. **Repară clauzele cu terții în acest trimestru.** Drept de testare, obligații de participare, alocarea riscului de incident. Are cel mai lung termen de execuție dintre toate și nu este o sarcină de inginerie.
 5. **Ridică fidelitatea telemetriei de detecție înaintea primului exercițiu.** Pachetul de probe valorează exact cât s-a înregistrat în timp ce echipa roșie opera.
@@ -202,7 +202,7 @@ Instituțiile care vor duce asta confortabil nu sunt cele cu cea mai impresionan
 ## Întrebări frecvente
 
 **Fiecare entitate reglementată de DORA trebuie să efectueze TLPT?**  
-Nu. Autoritățile competente identifică entitățile obligate să îl efectueze, pe baza importanței sistemice, a dimensiunii și a profilului de risc TIC, iar microîntreprinderile sunt excluse. Entitățile nedesemnate rămân supuse cerințelor generale de testare a rezilienței operaționale digitale din DORA — așteptarea nu dispare, dispare doar regimul formal.
+Nu. Autoritățile competente identifică entitățile obligate să îl efectueze, pe baza importanței sistemice, a dimensiunii și a profilului de risc TIC, iar microîntreprinderile sunt excluse. Entitățile nedesemnate rămân supuse cerințelor generale de testare a rezilienței operaționale digitale din DORA: așteptarea nu dispare, dispare doar regimul formal.
 
 **Cât de des trebuie să testeze o entitate desemnată?**  
 Cel puțin o dată la trei ani, acoperind funcțiile critice sau importante. O autoritate competentă poate impune o frecvență mai mare sau mai mică, în funcție de profilul de risc al entității și de circumstanțele operaționale.
@@ -211,7 +211,7 @@ Cel puțin o dată la trei ani, acoperind funcțiile critice sau importante. O a
 Pentru cel mult două din trei teste, sub rezerva aprobării supraveghetorului, a resurselor adecvate și a gestionării conflictelor de interese; furnizori externi de testare trebuie contractați la fiecare al treilea test. Separat, și în fiecare ciclu, furnizorul de informații despre amenințări trebuie să fie extern instituției.
 
 **Furnizorii noștri externalizați trebuie să participe?**  
-Li se poate cere. Când o funcție critică sau importantă depinde de un furnizor terț de servicii TIC, sistemele acelui furnizor pot intra în perimetrul testului, iar furnizorului i se poate cere să participe — de aceea dreptul de testare și alocarea riscului de incident trebuie stabilite contractual din timp.
+Li se poate cere. Când o funcție critică sau importantă depinde de un furnizor terț de servicii TIC, sistemele acelui furnizor pot intra în perimetrul testului, iar furnizorului i se poate cere să participe: de aceea dreptul de testare și alocarea riscului de incident trebuie stabilite contractual din timp.
 
 **Rulăm deja exerciții TIBER-EU. Suntem conformi?**  
 Sunteți bine poziționați, fiindcă regimul se construiește pe același cadru, dar cele două nu sunt echivalente. Participarea la TIBER era voluntară; obligația din DORA este supravegheată, are o cadență impusă și vine cu condițiile specifice pentru furnizorii de testare și cu mecanismele de recunoaștere transfrontalieră stabilite în standardele tehnice de reglementare.

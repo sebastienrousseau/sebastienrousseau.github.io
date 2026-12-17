@@ -1,4 +1,4 @@
-# Wiring the Cloudflare bindings — ASSETS, AE, COALESCER
+# Wiring the Cloudflare bindings: ASSETS, AE, COALESCER
 
 The `workers/wrangler.toml` declares three bindings the
 `lang-router` Worker will consume at runtime:
@@ -30,12 +30,12 @@ this Worker. The good news: routes set in the dashboard
 (`sebastienrousseau.com/*`, `www.sebastienrousseau.com/*`) are NOT in
 `wrangler.toml` and survive the move.
 
-`AE` and `COALESCER` work either way — dashboard clicks or `wrangler
+`AE` and `COALESCER` work either way: dashboard clicks or `wrangler
 deploy`. Pick one and stick with it for consistency.
 
 ---
 
-## Path A — `wrangler deploy` (recommended)
+## Path A: `wrangler deploy` (recommended)
 
 Sets up all three bindings in one command using the existing
 `workers/wrangler.toml`.
@@ -82,12 +82,12 @@ curl -sI 'https://sebastienrousseau.com/?lang=fr' | head -3
 
 ---
 
-## Path B — Dashboard clicks (no wrangler)
+## Path B: Dashboard clicks (no wrangler)
 
 Skip the `ASSETS` binding (incompatible with paste-the-code flow); set
 up `AE` and `COALESCER` only.
 
-### B.1 Analytics Engine — `AE`
+### B.1 Analytics Engine: `AE`
 
 1. Dashboard → **Workers & Pages** → click **lang-router**
 2. Left sidebar → **Settings** → scroll to **Bindings**
@@ -96,11 +96,11 @@ up `AE` and `COALESCER` only.
    - Dataset: `sebastien_pageviews`
 4. **Save and deploy**
 
-The dataset is created on first write — no separate "create dataset"
+The dataset is created on first write: no separate "create dataset"
 step. Data points appear in the dashboard SQL console (Analytics →
 Workers Analytics → SQL) within ~60 s.
 
-### B.2 Durable Object — `COALESCER`
+### B.2 Durable Object: `COALESCER`
 
 A DO needs (i) the class exported by the Worker (already done in
 `lang-router.js`), (ii) a migration to register the class, (iii) the
@@ -119,11 +119,11 @@ Through the dashboard:
    - New SQLite class: `WriteCoalescer`
 4. **Save and deploy**
 
-After step 4 the binding is wired but unused — no caller exists in
+After step 4 the binding is wired but unused: no caller exists in
 `lang-router.js` yet. The WriteCoalescer comes online when the first
 feature opts in via `env.COALESCER.idFromName('global')`.
 
-### B.3 You skipped ASSETS — what does that cost?
+### B.3 You skipped ASSETS: what does that cost?
 
 Nothing today. `lang-router.js` calls `getActiveLangs(env)`, which
 tries `env.ASSETS.fetch('https://assets/lang-registry.json')` first
@@ -131,12 +131,12 @@ and falls back to the hard-coded `ACTIVE_LANGS_FALLBACK` set when
 the binding is missing. Both produce the same result for the 27
 current locales. The static-assets pattern starts paying off when
 you move slug maps, banner manifests, or any other deploy-time data
-off the in-Worker constants — at which point you'll want ASSETS,
+off the in-Worker constants: at which point you'll want ASSETS,
 and Path A becomes the path.
 
 ---
 
-## Path C — Hybrid (one-off upload through dashboard)
+## Path C: Hybrid (one-off upload through dashboard)
 
 If you want `ASSETS` without committing to `wrangler deploy`:
 
@@ -156,7 +156,7 @@ This is messier than Path A. Recommendation: do Path A.
 ## Post-setup checks (any path)
 
 ```sh
-# AE redirect counter — emits a data point on a redirect path
+# AE redirect counter: emits a data point on a redirect path
 curl -sI 'https://sebastienrousseau.com/?lang=fr' >/dev/null
 sleep 60
 
@@ -173,7 +173,7 @@ gh workflow run kv-burndown.yml
 gh run watch
 ```
 
-The burndown should report **`Peak day in trailing 7 d: <date> 0`** —
+The burndown should report **`Peak day in trailing 7 d: <date> 0`**,
 zero writes, full headroom.
 
 ---
@@ -190,5 +190,5 @@ If anything goes sideways:
   `deleted_classes = ["WriteCoalescer"]`. DO storage is wiped; no
   caller exists today so nothing breaks.
 
-The Worker source code itself never needs to roll back — every
+The Worker source code itself never needs to roll back: every
 new binding is defensive-checked at runtime.

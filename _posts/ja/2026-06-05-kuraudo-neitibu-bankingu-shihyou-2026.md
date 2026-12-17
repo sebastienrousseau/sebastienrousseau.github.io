@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "都市のスカイラインへと解像していく回路基板パターン — クラウドネイティブバンキングの視覚的レジスター。プラットフォームエンジニアリングのプリミティブが銀行の運用ファブリックに織り込まれていく様子。"
+banner_alt: "都市のスカイラインへと解像していく回路基板パターン：クラウドネイティブバンキングの視覚的レジスター。プラットフォームエンジニアリングのプリミティブが銀行の運用ファブリックに織り込まれていく様子。"
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "2026 年クラウドネイティブバンキング指標"
 short_name: "sebastienrousseau"
-subtitle: "DORA クラウドレジリエンスは監査フェーズに入りました。2024-2025 年に下したプラットフォームエンジニアリングの判断こそ、2026 年の監督サイクルが精査する対象です — Kubernetes のペイブドロード、Backstage ポータル、GitOps、アドミッションでの Open Policy Agent、エンドツーエンドの OpenTelemetry — 第 8 条レジスターのエビデンスを試験時ではなくデプロイ成果物として産出します。"
-excerpt: "DORA 監査フェーズにおけるクラウドネイティブバンキングのエンジニアリング設計図。プラットフォームエンジニアリングの 5 つのプリミティブ — Kubernetes ペイブドロード、Backstage ポータル、ArgoCD による GitOps、Open Policy Agent アドミッション、エンドツーエンドの OpenTelemetry — がパイプラインの速度で第 8 条レジスターのエビデンスを産出します。CTPP 依存の CIF について BIA 由来の RTO 目標に対する出口実行を年次でテスト。ソブリンクラウドの選択肢(AWS European Sovereign Cloud、Microsoft EU Data Boundary、Bleu、Thales / S3NS)はブランディングではなくエンジニアリングの判断として扱います。"
+subtitle: "DORA クラウドレジリエンスは監査フェーズに入りました。2024-2025 年に下したプラットフォームエンジニアリングの判断こそ、2026 年の監督サイクルが精査する対象です（Kubernetes のペイブドロード、Backstage ポータル、GitOps、アドミッションでの Open Policy Agent、エンドツーエンドの OpenTelemetry）第 8 条レジスターのエビデンスを試験時ではなくデプロイ成果物として産出します。"
+excerpt: "DORA 監査フェーズにおけるクラウドネイティブバンキングのエンジニアリング設計図。プラットフォームエンジニアリングの 5 つのプリミティブ（Kubernetes ペイブドロード、Backstage ポータル、ArgoCD による GitOps、Open Policy Agent アドミッション、エンドツーエンドの OpenTelemetry）がパイプラインの速度で第 8 条レジスターのエビデンスを産出します。CTPP 依存の CIF について BIA 由来の RTO 目標に対する出口実行を年次でテスト。ソブリンクラウドの選択肢(AWS European Sovereign Cloud、Microsoft EU Data Boundary、Bleu、Thales / S3NS)はブランディングではなくエンジニアリングの判断として扱います。"
 tags: "クラウドネイティブバンキング, DORA, プラットフォームエンジニアリング, クラウドレジリエンス, ソブリンクラウド, 運用レジリエンス, ISO 20022, ポスト量子暗号, AI, open source"
 theme-color: "0, 83, 191"
 title: "2026 年クラウドネイティブバンキング指標:DORA、プラットフォームエンジニアリング、ソブリンクラウド、運用レジリエンス"
@@ -88,20 +88,20 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>要点。</strong> 2026 年のクラウドネイティブバンキングは、準備フェーズではなく DORA 監査フェーズにあります。同制度は 2025 年 1 月 17 日に発効しており、第 28-44 条に基づく CTPP 指定制度は 2025-2026 年を通じて開始されています。AWS、Microsoft(Azure)、Google(GCP)、Salesforce はいずれも指定の境界内またはその近傍に位置します。ECB の[監督上の優先事項 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB 銀行監督の優先事項 2026-28")には、クラウド障害対応の準備と脅威主導型ペネトレーションテストの明示的なプログラムが含まれています。意味のあるエンジニアリング作業はプラットフォームエンジニアリングのプリミティブです — Kubernetes のペイブドロード、Backstage、OPA、OpenTelemetry — これらがデプロイパイプラインの速度で DORA 第 8 条レジスターのエビデンスを産出し、文書上の見せかけと信頼できる代替可能性を切り分けるテスト済みの出口実行エビデンスを伴います。</p>
+<p class="post-lead-tldr"><strong>要点。</strong> 2026 年のクラウドネイティブバンキングは、準備フェーズではなく DORA 監査フェーズにあります。同制度は 2025 年 1 月 17 日に発効しており、第 28-44 条に基づく CTPP 指定制度は 2025-2026 年を通じて開始されています。AWS、Microsoft(Azure)、Google(GCP)、Salesforce はいずれも指定の境界内またはその近傍に位置します。ECB の[監督上の優先事項 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB 銀行監督の優先事項 2026-28")には、クラウド障害対応の準備と脅威主導型ペネトレーションテストの明示的なプログラムが含まれています。意味のあるエンジニアリング作業はプラットフォームエンジニアリングのプリミティブです（Kubernetes のペイブドロード、Backstage、OPA、OpenTelemetry）これらがデプロイパイプラインの速度で DORA 第 8 条レジスターのエビデンスを産出し、文書上の見せかけと信頼できる代替可能性を切り分けるテスト済みの出口実行エビデンスを伴います。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>DORA クラウドレジリエンスは執行段階に入っています。</strong> 第 6 条(ICT リスク管理フレームワーク)、第 8 条(情報レジスター + ITS)、第 18 条(4 時間以内のインシデント報告)、第 26 条(TIBER-EU 準拠の TLPT)、第 28-44 条(CTPP 制度) — すべて 2025 年 1 月 17 日に発効。「DORA に備える」という枠組みは規制サイクルで 2 周遅れです。</li>
+  <li><strong>DORA クラウドレジリエンスは執行段階に入っています。</strong> 第 6 条(ICT リスク管理フレームワーク)、第 8 条(情報レジスター + ITS)、第 18 条(4 時間以内のインシデント報告)、第 26 条(TIBER-EU 準拠の TLPT)、第 28-44 条(CTPP 制度)：すべて 2025 年 1 月 17 日に発効。「DORA に備える」という枠組みは規制サイクルで 2 周遅れです。</li>
   <li><strong>CTPP 指定制度が開始されています。</strong> AWS、Microsoft(Azure)、Google(GCP)、Salesforce は指定境界内またはその近傍にあります。指定により欧州監督機関は直接の監督権限を獲得します:情報請求、立入検査、監督上の勧告。クラウドプロバイダーの集中度は規制対象の監督指標となりました。</li>
   <li><strong>プラットフォームエンジニアリングがオペレーティングモデル上の成果物です。</strong> 5 つのランタイムプリミティブ:Kubernetes ベースのペイブドロード、Backstage(または同等品)の開発者ポータル、ArgoCD または Flux による GitOps、アドミッションでの Open Policy Agent、エンドツーエンドの OpenTelemetry。試験時の文書一式よりも、パイプラインの速度のエビデンスが勝ります。</li>
   <li><strong>ソブリンクラウドはブランディングではなくエンジニアリングです。</strong> AWS European Sovereign Cloud、Microsoft EU Data Boundary、Google Cloud のソブリンパートナーシップ(Bleu、Thales / S3NS)、Oracle EU Sovereign Cloud、Gaia-X 準拠の選択肢はそれぞれ、Schrems II + DORA 第 28 条 + EBA/GL/2019/02 アウトソーシングの個別の側面に対応します。いずれもターンキーの回答ではありません。</li>
   <li><strong>テスト済みの出口エビデンスが差別化要因です。</strong> EBA/GL/2019/02 第 81 項および第 113-117 項は、出口計画 PDF ではなく、代替可能性評価と出口戦略の実行エビデンスを要求しています。四半期ごとの机上演習では不十分であり、監督当局は重要または重要性のある機能ごとに少なくとも年 1 回のエンドツーエンドの出口実行テストを期待しています。</li>
-  <li><strong>RTO と RPO の数値は CIF インベントリから導出され、エンジニアリングの都合からではありません。</strong> 各重要または重要性のある機能(CIF)はティアベースの RTO / RPO 目標を持ちます — 典型的には Tier 1 で 2h / 15min、Tier 2 で 4h / 1h、Tier 3 で 24h / 4h — プラットフォームチームが提供できる範囲ではなく、機関の事業影響分析から導かれます。</li>
+  <li><strong>RTO と RPO の数値は CIF インベントリから導出され、エンジニアリングの都合からではありません。</strong> 各重要または重要性のある機能(CIF)はティアベースの RTO / RPO 目標を持ちます（典型的には Tier 1 で 2h / 15min、Tier 2 で 4h / 1h、Tier 3 で 24h / 4h）プラットフォームチームが提供できる範囲ではなく、機関の事業影響分析から導かれます。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-2026 年のクラウドネイティブバンキングは DORA 監査フェーズにあります。[規則(EU)2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — デジタル運用レジリエンス法")は 2025 年 1 月 17 日に発効しています。第 28-44 条に基づく重要第三者プロバイダー(CTPP)指定制度は 2025-2026 年を通じて開始されており、AWS、Microsoft(Azure)、Google(GCP)、Salesforce が指定境界の内側または近傍に位置します。欧州監督機関(EBA、EIOPA、ESMA)は 2024 年に[情報レジスター ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "DORA に基づく情報レジスターの ESAs ITS")に関する最終 RTS および ITS を公表しました。ECB 銀行監督チームは[2026-28 年監督上の優先事項 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "監督上の優先事項 2026-28")の中で、クラウド障害への備えと脅威主導型ペネトレーションテストに関する明示的なプログラムを持っています。機関の問いは、クラウド戦略を DORA に整合させるか否か(これは決着済み)ではなく、機関のプラットフォームエンジニアリングのプリミティブが、試験前週に組み立てる PDF ではなく、デプロイパイプラインの速度でエビデンスを産出するかどうかです。
+2026 年のクラウドネイティブバンキングは DORA 監査フェーズにあります。[規則(EU)2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA：デジタル運用レジリエンス法")は 2025 年 1 月 17 日に発効しています。第 28-44 条に基づく重要第三者プロバイダー(CTPP)指定制度は 2025-2026 年を通じて開始されており、AWS、Microsoft(Azure)、Google(GCP)、Salesforce が指定境界の内側または近傍に位置します。欧州監督機関(EBA、EIOPA、ESMA)は 2024 年に[情報レジスター ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "DORA に基づく情報レジスターの ESAs ITS")に関する最終 RTS および ITS を公表しました。ECB 銀行監督チームは[2026-28 年監督上の優先事項 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "監督上の優先事項 2026-28")の中で、クラウド障害への備えと脅威主導型ペネトレーションテストに関する明示的なプログラムを持っています。機関の問いは、クラウド戦略を DORA に整合させるか否か(これは決着済み)ではなく、機関のプラットフォームエンジニアリングのプリミティブが、試験前週に組み立てる PDF ではなく、デプロイパイプラインの速度でエビデンスを産出するかどうかです。
 
 ---
 
@@ -110,7 +110,7 @@ site_software: "Static Site Generator, Rust"
 > - **DORA クラウドレジリエンスは 2025 年 1 月 17 日以降、執行段階にあります。** 第 6、8、18、26 条および第 28-44 条はすべて発効済み。第 1 波の試験における監督所見は 2025 年第 4 四半期に届きました。「準備」の枠組みはサイクルで 2 周遅れです。
 > - **CTPP 指定制度が開始中。** AWS、Microsoft、Google、Salesforce はいずれも内側または近傍。指定により ESAs は情報請求、立入検査、監督上の勧告を含む直接の監督権限を獲得します。
 > - **プラットフォームエンジニアリングが成果物。** Kubernetes ペイブドロード(EKS / AKS / GKE / OpenShift)、Backstage 型の開発者ポータル、GitOps(ArgoCD または Flux)、アドミッションでの Open Policy Agent、エンドツーエンドの OpenTelemetry。指定された 5 つのプリミティブ。欠けているものはすべて所見の対象です。
-> - **ソブリンクラウドはエンジニアリングであってブランディングではない。** AWS European Sovereign Cloud、Microsoft EU Data Boundary、Bleu(Capgemini + Orange + Microsoft)、Thales / S3NS、Oracle EU Sovereign Cloud — それぞれが Schrems II + DORA 第 28 条の個別の側面に対応します。いずれもターンキーの回答ではありません。
+> - **ソブリンクラウドはエンジニアリングであってブランディングではない。** AWS European Sovereign Cloud、Microsoft EU Data Boundary、Bleu(Capgemini + Orange + Microsoft)、Thales / S3NS、Oracle EU Sovereign Cloud：それぞれが Schrems II + DORA 第 28 条の個別の側面に対応します。いずれもターンキーの回答ではありません。
 > - **テスト済み出口エビデンスが必須。** EBA/GL/2019/02 第 81 項および第 113-117 項。四半期ごとの机上演習は不十分。監督当局はすべての重要または重要性のある機能について年次のエンドツーエンドの出口実行テストを期待します。
 > - **CIF インベントリ由来の RTO / RPO。** Tier 1:2h / 15min。Tier 2:4h / 1h。Tier 3:24h / 4h。事業影響分析から導出され、プラットフォームチームの能力からではありません。
 >
@@ -144,11 +144,11 @@ site_software: "Static Site Generator, Rust"
 | シグナル | 銀行にとっての意味 | 出典 |
 |---|---|---|
 | **2025 年 1 月 17 日以降 DORA が執行段階** | 第 1 波の監督所見は 2025 年第 4 四半期に到着。第 2 波の所見は 2026 年下半期を通じて見込まれる | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **CTPP 指定が 2025-2026 年を通じて開始** | AWS、Microsoft、Google、Salesforce が境界内または近傍。指定により ESAs は直接の監督権限を獲得 | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA 直接監督・監視") |
+| **CTPP 指定が 2025-2026 年を通じて開始** | AWS、Microsoft、Google、Salesforce が境界内または近傍。指定により ESAs は直接の監督権限を獲得 | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA：DORA 直接監督・監視") |
 | **ECB の 2026-28 年監督上の優先事項がクラウド障害を明示** | モデル化された監督シナリオが、持続的な指定 CTPP 停止を吸収する能力をテスト | [ECB 銀行監督 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "監督上の優先事項 2026-28") |
 | **TIBER-EU が DORA 第 26 条に整合** | TLPT スコープはクラウドホスティングサービスを含む重要 / 重要性のある機能をカバー | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **EBA アウトソーシングガイドライン(EBA/GL/2019/02)が DORA 第 28 条と連動** | 実質的存在(第 64 項)、代替可能性評価(第 81 項)、出口戦略(第 113-117 項) — 監督当局が実際にテストする項目 | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA アウトソーシングガイドライン") |
-| **EU クラウドサービススキーム(EUCS)ドラフトが進行中** | EU サイバーセキュリティ法に基づく将来のソブリンクラウド認証スキーム。ENISA がドラフトを公表 | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — クラウドサービス向けサイバーセキュリティスキーム") |
+| **EBA アウトソーシングガイドライン(EBA/GL/2019/02)が DORA 第 28 条と連動** | 実質的存在(第 64 項)、代替可能性評価(第 81 項)、出口戦略(第 113-117 項)：監督当局が実際にテストする項目 | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA アウトソーシングガイドライン") |
+| **EU クラウドサービススキーム(EUCS)ドラフトが進行中** | EU サイバーセキュリティ法に基づく将来のソブリンクラウド認証スキーム。ENISA がドラフトを公表 | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS：クラウドサービス向けサイバーセキュリティスキーム") |
 
 ## プラットフォームエンジニアリング:指定された 5 つのプリミティブ
 
@@ -156,11 +156,11 @@ site_software: "Static Site Generator, Rust"
 
 ### 1. Kubernetes ベースのペイブドロード
 
-すべての CIF はマネージドな Kubernetes プラットフォーム上で稼働します — 指定 CTPP 上の EKS、AKS、GKE、OpenShift、もしくはベンダー管理の代替品。プラットフォームチームは制御された逸脱を伴う単一ゴールデンクラスタパターンを運用します:文書化されたベースイメージからのノード、チーム単位のネームスペース分離、Pod Security Standards Restricted プロファイル、ネットワークポリシー、サービス間認証と可観測性のためのサービスメッシュ注入(Istio または Linkerd)。新規サービスは、第 8 条レジスターエントリをデプロイ成果物として産出するテンプレート化されたオンボーディングワークフローを通じてペイブドロードに参加します。
+すべての CIF はマネージドな Kubernetes プラットフォーム上で稼働します：指定 CTPP 上の EKS、AKS、GKE、OpenShift、もしくはベンダー管理の代替品。プラットフォームチームは制御された逸脱を伴う単一ゴールデンクラスタパターンを運用します:文書化されたベースイメージからのノード、チーム単位のネームスペース分離、Pod Security Standards Restricted プロファイル、ネットワークポリシー、サービス間認証と可観測性のためのサービスメッシュ注入(Istio または Linkerd)。新規サービスは、第 8 条レジスターエントリをデプロイ成果物として産出するテンプレート化されたオンボーディングワークフローを通じてペイブドロードに参加します。
 
 ### 2. Backstage 型の開発者ポータル
 
-中央の開発者ポータル — Spotify のオープンソース[Backstage ⧉](https://backstage.io/ "Backstage 開発者ポータル")がリファレンス実装で、各種エンタープライズ代替品があります — が、何がどこで稼働しているかの記録システムを提供します。カタログは全サービス、オーナー、依存関係、重要度分類、ランブック、オンコールローテーションを列挙します。ポータルは第 8 条レジスターと連動します:すべてのカタログエントリはレジスターエントリにマッピングされ、レジスター参照のないエントリは CI 失敗をトリガーし、カタログに存在しないレジスターエントリは監督当局より先回りするアラートをトリガーします。
+中央の開発者ポータル：Spotify のオープンソース[Backstage ⧉](https://backstage.io/ "Backstage 開発者ポータル")がリファレンス実装で、各種エンタープライズ代替品があります：が、何がどこで稼働しているかの記録システムを提供します。カタログは全サービス、オーナー、依存関係、重要度分類、ランブック、オンコールローテーションを列挙します。ポータルは第 8 条レジスターと連動します:すべてのカタログエントリはレジスターエントリにマッピングされ、レジスター参照のないエントリは CI 失敗をトリガーし、カタログに存在しないレジスターエントリは監督当局より先回りするアラートをトリガーします。
 
 ### 3. ArgoCD または Flux による GitOps デプロイ
 
@@ -223,11 +223,11 @@ CIF のエンドツーエンド出口テストの初回試行は、典型的に�
 
 ### グローバルなシステム上重要な銀行
 
-難題は事業ライン横断のスケールです:数千のサービス、数百の CIF、製品・法域・レジリエンスプロファイルを横断する複数の指定 CTPP エクスポージャ。投資先は中央のプラットフォームエンジニアリング能力 — Kubernetes ペイブドロード、Backstage ポータル、GitOps、OPA、OTel — であり、これが第 8 条レジスター照合、CTPP 集中マップ、CIF 単位の出口実行能力を事業ラインごとの個別構築なしに産出します。
+難題は事業ライン横断のスケールです:数千のサービス、数百の CIF、製品・法域・レジリエンスプロファイルを横断する複数の指定 CTPP エクスポージャ。投資先は中央のプラットフォームエンジニアリング能力（Kubernetes ペイブドロード、Backstage ポータル、GitOps、OPA、OTel）であり、これが第 8 条レジスター照合、CTPP 集中マップ、CIF 単位の出口実行能力を事業ラインごとの個別構築なしに産出します。
 
 ### ユニバーサルバンクおよび中規模銀行
 
-このティアでもプラットフォームエンジニアリングの投資は正当化されますが、スコープは限定的です:最も重要度の高い 2-3 個の CIF を選び、その周辺にペイブドロードパターンを構築し、レガシー資産は中期的に既存の統制で継続することを受け入れます。プラットフォームの広さよりも監督上のポジショニングが重要です — DORA 第 8 条レジスターの完全性とトップ 3 CIF のテスト済み出口をエビデンス化できれば、監督当局の主要な懸念をカバーできます。
+このティアでもプラットフォームエンジニアリングの投資は正当化されますが、スコープは限定的です:最も重要度の高い 2-3 個の CIF を選び、その周辺にペイブドロードパターンを構築し、レガシー資産は中期的に既存の統制で継続することを受け入れます。プラットフォームの広さよりも監督上のポジショニングが重要です：DORA 第 8 条レジスターの完全性とトップ 3 CIF のテスト済み出口をエビデンス化できれば、監督当局の主要な懸念をカバーできます。
 
 ### 地方銀行および小規模銀行
 
@@ -269,9 +269,9 @@ ESAs はウェブサイトで指定決定を公表しています。2026 年に�
 
 ## 参考文献
 
-- European Union, (2022). [規則(EU)2022/2554 — デジタル運用レジリエンス法(DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — アウトソーシング契約に関するガイドライン ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA アウトソーシングガイドライン").
-- European Banking Authority, (2026). [デジタル運用レジリエンス法 ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA 直接監督・監視").
+- European Union, (2022). [規則(EU)2022/2554：デジタル運用レジリエンス法(DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02：アウトソーシング契約に関するガイドライン ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA アウトソーシングガイドライン").
+- European Banking Authority, (2026). [デジタル運用レジリエンス法 ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA：DORA 直接監督・監視").
 - European Supervisory Authorities, (2024). [DORA に基づく情報レジスター ITS 最終報告書 ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [監督上の優先事項 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB 優先事項 2026-28").
 - European Central Bank, (2024). [TIBER-EU フレームワーク ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

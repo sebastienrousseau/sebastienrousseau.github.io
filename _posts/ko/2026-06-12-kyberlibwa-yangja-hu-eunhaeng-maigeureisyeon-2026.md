@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "황혼 무렵 런던시티의 항공 전경 — 은행이 NIST 표준에서 검사 가능한 암호 코드로 옮겨가야 하는 양자 후 마이그레이션을 상징"
+banner_alt: "황혼 무렵 런던시티의 항공 전경: 은행이 NIST 표준에서 검사 가능한 암호 코드로 옮겨가야 하는 양자 후 마이그레이션을 상징"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다 — FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
+description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다: FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
 format-detection: "telephone=no"
 hreflang: "ko"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다 — FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
+item_description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다: FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다 — FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
+twitter_description: "KyberLib는 양자 후 은행 마이그레이션을 검사 가능하고 메모리 안전한 Rust로 바꿉니다: FIPS 203 ML-KEM, 하이브리드 핸드셰이크, 암호 민첩성 경계."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib와 양자 후 은행 마이그레이션 2026"
 twitter_url: "https://sebastienrousseau.com/ko/2026-06-12-kyberlibwa-yangja-hu-eunhaeng-maigeureisyeon-2026"
-excerpt: "KyberLib는 양자 후 은행 마이그레이션을 정책 문서에서 검사 가능한 Rust로 옮깁니다 — FIPS 203 ML-KEM 키 캡슐화, 고전+양자 하이브리드 핸드셰이크, HSM용 no_std 컴파일, 암호 민첩성 추상화 경계, 그리고 이사회가 요구받는 DORA 제5조 거버넌스 증거."
+excerpt: "KyberLib는 양자 후 은행 마이그레이션을 정책 문서에서 검사 가능한 Rust로 옮깁니다: FIPS 203 ML-KEM 키 캡슐화, 고전+양자 하이브리드 핸드셰이크, HSM용 no_std 컴파일, 암호 민첩성 추상화 경계, 그리고 이사회가 요구받는 DORA 제5조 거버넌스 증거."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -138,7 +138,7 @@ KyberLib는 안정된 API 경계 뒤에 자리해, 은행의 핵심 거래 애�
 | **언어** | 메모리 안전 Rust 구현 | C/C++에 고질적인 메모리 손상 취약점(버퍼 오버플로, use-after-free) 제거 | 빌드 체인 무결성을 훼손하는 의존성 난립 |
 | **추상화** | 안정된 암호 민첩성 경계 | 표준이 진화해도 애플리케이션이 통합 인터페이스 뒤에서 알고리즘 교체 | 하드코딩된 프리미티브가 향후 모든 마이그레이션에서 수동 재작성을 강제 |
 | **배포** | 하이브리드 암호화 핸드셰이크 | 양자 후 KEM과 고전 알고리즘을 이중 래핑 봉투로 결합 | 레거시 상호운용성 상실 또는 조용한 구성 드리프트 |
-| **보증** | SLSA Level 3 출처 증명과 검사 가능한 테스트 | 코드 출처와 계보를 보장하고 예제를 한 줄씩 감사 가능 | 보안 연극 — 구현 오류가 프로덕션에서야 드러나는 블랙박스 라이브러리 |
+| **보증** | SLSA Level 3 출처 증명과 검사 가능한 테스트 | 코드 출처와 계보를 보장하고 예제를 한 줄씩 감사 가능 | 보안 연극: 구현 오류가 프로덕션에서야 드러나는 블랙박스 라이브러리 |
 
 ## 추적해야 할 운영 신호
 

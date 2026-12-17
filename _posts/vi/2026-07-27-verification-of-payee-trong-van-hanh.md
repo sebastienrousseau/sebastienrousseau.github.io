@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee trong vận hành thực tế: chín tháng khớp gần đúng, tệp hàng loạt và trách nhiệm chưa được định giá
 
-**Xác minh người thụ hưởng thôi là một sản phẩm kể từ ngày nó trở thành nghĩa vụ.** Từ ngày 9 tháng 10 năm 2025, mọi nhà cung cấp dịch vụ thanh toán tại một Quốc gia Thành viên khu vực đồng euro phải cung cấp Verification of Payee cho các giao dịch chuyển khoản có, miễn phí, theo Regulation (EU) 2024/886. Bản thân phép kiểm tra không khó: so tên được nhập với tên đang gắn với tài khoản rồi trả lời. Cái khó nằm ở tất cả những gì bao quanh nó — ngân sách phản hồi năm giây, một câu trả lời giữa chừng không phải có cũng không phải không, những tệp doanh nghiệp phải tháo rời trước khi kiểm tra được, và một ranh giới trách nhiệm mà cả quy định lẫn bộ quy tắc của scheme đều từ chối vạch ra.
+**Xác minh người thụ hưởng thôi là một sản phẩm kể từ ngày nó trở thành nghĩa vụ.** Từ ngày 9 tháng 10 năm 2025, mọi nhà cung cấp dịch vụ thanh toán tại một Quốc gia Thành viên khu vực đồng euro phải cung cấp Verification of Payee cho các giao dịch chuyển khoản có, miễn phí, theo Regulation (EU) 2024/886. Bản thân phép kiểm tra không khó: so tên được nhập với tên đang gắn với tài khoản rồi trả lời. Cái khó nằm ở tất cả những gì bao quanh nó: ngân sách phản hồi năm giây, một câu trả lời giữa chừng không phải có cũng không phải không, những tệp doanh nghiệp phải tháo rời trước khi kiểm tra được, và một ranh giới trách nhiệm mà cả quy định lẫn bộ quy tắc của scheme đều từ chối vạch ra.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Đây là hạ tầng, không phải tính năng.</strong> Article 5c của Regulation (EU) 2024/886 yêu cầu cung cấp dịch vụ miễn phí, và áp dụng cho toàn bộ chuyển khoản có SEPA thuộc phạm vi, không chỉ giao dịch tức thời. Không có gói cao cấp nào để bán.</li>
   <li><strong>Câu trả lời ở giữa mới là câu khó.</strong> Match và No Match đơn giản về mặt vận hành. "Khớp gần đúng" đẩy phán đoán sang người trả tiền, và thiết kế của đúng một màn hình đó quyết định chốt kiểm soát này còn tác dụng hay bị người dùng học cách phớt lờ.</li>
-  <li><strong>Tệp hàng loạt phá vỡ mô hình.</strong> Một tệp doanh nghiệp không phải là một khoản thanh toán. Nó phải được tách thành từng yêu cầu riêng, mỗi yêu cầu được trả lời trong trần năm giây của scheme — đó là lý do quy định cho phép đối tượng không phải người tiêu dùng từ chối dịch vụ, và lý do quyền từ chối đó giờ mới là chốt kiểm soát thực sự.</li>
+  <li><strong>Tệp hàng loạt phá vỡ mô hình.</strong> Một tệp doanh nghiệp không phải là một khoản thanh toán. Nó phải được tách thành từng yêu cầu riêng, mỗi yêu cầu được trả lời trong trần năm giây của scheme: đó là lý do quy định cho phép đối tượng không phải người tiêu dùng từ chối dịch vụ, và lý do quyền từ chối đó giờ mới là chốt kiểm soát thực sự.</li>
   <li><strong>Trách nhiệm đã dịch chuyển mà không được định giá lại.</strong> Bộ quy tắc định nghĩa phản hồi, không định nghĩa hệ quả. Một ngân hàng đã cảnh báo và một người trả tiền vẫn tiếp tục giờ đang tranh cãi về một ranh giới mà cả hợp đồng lẫn quy định đều không nêu chính xác.</li>
 </ul>
 <p class="post-lead-related"><strong>Đọc thêm:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Thanh toán bằng tác nhân trong ngân hàng: chấp thuận, trách nhiệm và trải nghiệm thanh toán mới</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Ngân hàng đa đường ray năm 2026</a>.</p>
@@ -118,26 +118,26 @@ Nó **miễn phí với người trả tiền**. Article 5c không chừa chỗ 
 
 Nó **không giới hạn ở thanh toán tức thời**. Dù công cụ này ra đời bên trong Instant Payments Regulation, nghĩa vụ xác minh gắn với chuyển khoản có thuộc phạm vi nói chung, bao gồm cả chuyển khoản có SEPA tiêu chuẩn. Các tổ chức khoanh phạm vi chương trình chỉ quanh SCT Inst đã phát hiện một bề mặt tích hợp lớn hơn kế hoạch rất nhiều.
 
-Nó **bị đóng khung thời gian**. Scheme của European Payments Council đặt trần năm giây để PSP yêu cầu nhận được phản hồi, với mục tiêu nhanh hơn hẳn trong vận hành bình thường. Con số đó không phải mục tiêu mức dịch vụ mà ngân hàng thương lượng nội bộ. Nó là điều khoản của scheme, và mọi thứ phía trước — UX khởi tạo thanh toán, thời gian chờ của kênh, chính sách thử lại, xử lý tệp — đều phải vừa bên trong nó.
+Nó **bị đóng khung thời gian**. Scheme của European Payments Council đặt trần năm giây để PSP yêu cầu nhận được phản hồi, với mục tiêu nhanh hơn hẳn trong vận hành bình thường. Con số đó không phải mục tiêu mức dịch vụ mà ngân hàng thương lượng nội bộ. Nó là điều khoản của scheme, và mọi thứ phía trước (UX khởi tạo thanh toán, thời gian chờ của kênh, chính sách thử lại, xử lý tệp) đều phải vừa bên trong nó.
 
 Hệ quả mang tính cấu trúc. Xác minh trở thành hạ tầng dùng chung với ngân sách độ trễ cố định và không có dòng doanh thu. Nó là chi phí để vận hành một tài khoản thanh toán.
 
 ## Bộ quy tắc thực sự yêu cầu những gì
 
-Scheme của EPC định nghĩa việc trao đổi thông điệp và, quan trọng hơn cả, định nghĩa từ vựng của câu trả lời. PSP yêu cầu hỏi; PSP phản hồi — bên giữ tài khoản đứng sau IBAN — trả lời bằng một phân loại chứ không phải bằng tên đầy đủ của chủ tài khoản.
+Scheme của EPC định nghĩa việc trao đổi thông điệp và, quan trọng hơn cả, định nghĩa từ vựng của câu trả lời. PSP yêu cầu hỏi; PSP phản hồi, bên giữ tài khoản đứng sau IBAN, trả lời bằng một phân loại chứ không phải bằng tên đầy đủ của chủ tài khoản.
 
 ### Bảng 1: Các loại phản hồi và nghĩa vụ đi kèm mỗi loại
 
 | Phản hồi | Ý nghĩa | Người trả tiền nhìn thấy gì | PSP phải chứng minh được gì |
 | ---- | ---- | ---- | ---- |
 | **Match** | Tên được cung cấp trùng khớp với tên đang gắn với tài khoản | Tiếp tục, không có ma sát | Rằng phép kiểm tra đã được thực hiện và phản hồi đã được ghi nhận |
-| **Khớp gần đúng** | Các tên tương ứng gần nhau nhưng không chính xác — viết tắt, tên thương mại, đảo thành phần | Một cảnh báo, và theo thiết kế của scheme là chính tên đang gắn với tài khoản, để người trả tiền tự phân định | Chuỗi ký tự chính xác đã hiển thị, dấu thời gian, và lựa chọn sau đó của người trả tiền |
+| **Khớp gần đúng** | Các tên tương ứng gần nhau nhưng không chính xác: viết tắt, tên thương mại, đảo thành phần | Một cảnh báo, và theo thiết kế của scheme là chính tên đang gắn với tài khoản, để người trả tiền tự phân định | Chuỗi ký tự chính xác đã hiển thị, dấu thời gian, và lựa chọn sau đó của người trả tiền |
 | **No match** | Tên không tương ứng với tài khoản | Một cảnh báo tường minh trước khi phê duyệt | Nội dung cảnh báo và hành vi bỏ qua cảnh báo, nếu có |
 | **Không thể xác minh** | Không có câu trả lời trong khung thời gian, hoặc bên phản hồi không phục vụ được yêu cầu | Một thông báo trung tính rằng phép kiểm tra không hoàn tất được | Lý do thất bại, và việc người trả tiền đã được thông báo |
 
-Hàng thứ tư là hàng mà phần lớn chương trình thiết kế thiếu tay. Hết thời gian chờ không phải lỗi nội bộ để nuốt vào trong. Nó là một kết quả của scheme kèm nghĩa vụ công bố, và nó sẽ xảy ra — trong sự cố phía PSP phản hồi, khi RVM suy giảm, hoặc chỉ đơn giản vì biến động mạng ở sát trần.
+Hàng thứ tư là hàng mà phần lớn chương trình thiết kế thiếu tay. Hết thời gian chờ không phải lỗi nội bộ để nuốt vào trong. Nó là một kết quả của scheme kèm nghĩa vụ công bố, và nó sẽ xảy ra: trong sự cố phía PSP phản hồi, khi RVM suy giảm, hoặc chỉ đơn giản vì biến động mạng ở sát trần.
 
-Khả năng liên thông được xử lý bằng **Routing and/or Verification Mechanisms**. Một PSP có thể kết nối tới đối tác qua một RVM thay vì tự xây khả năng tiếp cận song phương tới từng tổ chức trong SEPA, và các RVM phải hoàn tất quy trình phê chuẩn của EPC. Đây là lựa chọn kiến trúc đúng — phương án còn lại là một mạng lưới không thể xây nổi — nhưng nó đưa một bên thứ ba tập trung vào đường phê duyệt của một dịch vụ thanh toán được quản lý. Điều đó thuộc về sổ đăng ký thông tin theo DORA và phân tích rủi ro tập trung, không chỉ nằm trong hồ sơ nhà cung cấp.
+Khả năng liên thông được xử lý bằng **Routing and/or Verification Mechanisms**. Một PSP có thể kết nối tới đối tác qua một RVM thay vì tự xây khả năng tiếp cận song phương tới từng tổ chức trong SEPA, và các RVM phải hoàn tất quy trình phê chuẩn của EPC. Đây là lựa chọn kiến trúc đúng, phương án còn lại là một mạng lưới không thể xây nổi, nhưng nó đưa một bên thứ ba tập trung vào đường phê duyệt của một dịch vụ thanh toán được quản lý. Điều đó thuộc về sổ đăng ký thông tin theo DORA và phân tích rủi ro tập trung, không chỉ nằm trong hồ sơ nhà cung cấp.
 
 ## Khớp gần đúng mới là toàn bộ vấn đề
 
@@ -153,19 +153,19 @@ Hai cam kết thiết kế thay đổi kết quả một cách rõ rệt.
 
 **Biến việc bỏ qua cảnh báo thành hành vi có chủ đích và được ghi lại.** Quyết định của người trả tiền sau một cảnh báo là bằng chứng quan trọng nhất mà tương tác đó sinh ra. Nó quyết định ai gánh tổn thất. Đó phải là một hành vi tường minh, được ghi lại kèm chuỗi ký tự chính xác đã hiển thị, chứ không phải hệ quả ngầm của việc bấm đúng cái nút vẫn bấm mọi khi.
 
-**Rồi đo đúng thứ thực sự quan trọng.** Không phải số lượng cảnh báo phát ra, mà tỷ lệ bị bỏ qua — và trong số đó, bao nhiêu về sau bị khiếu nại. Tỷ lệ bỏ qua cao trên các khoản thanh toán chính danh nghĩa là quy tắc đối sánh quá chặt. Tỷ lệ khiếu nại cao trong số các lần bỏ qua nghĩa là cảnh báo không được đọc.
+**Rồi đo đúng thứ thực sự quan trọng.** Không phải số lượng cảnh báo phát ra, mà tỷ lệ bị bỏ qua: và trong số đó, bao nhiêu về sau bị khiếu nại. Tỷ lệ bỏ qua cao trên các khoản thanh toán chính danh nghĩa là quy tắc đối sánh quá chặt. Tỷ lệ khiếu nại cao trong số các lần bỏ qua nghĩa là cảnh báo không được đọc.
 
 ## Tệp hàng loạt phá vỡ mô hình, và quyền từ chối dịch vụ trở thành chốt kiểm soát
 
 Thanh toán lẻ đơn lẻ chưa bao giờ là ca khó. Tệp thanh toán doanh nghiệp mới là.
 
-Một khách hàng doanh nghiệp nộp tệp thanh toán — thường là `pain.001` — chứa hàng trăm hoặc hàng nghìn giao dịch chuyển khoản có. Xác minh không hoạt động trên tệp. Nó hoạt động trên người thụ hưởng. Vì vậy ngân hàng phải tách tệp, phát một yêu cầu cho mỗi dòng, rồi thu về câu trả lời, mỗi câu chịu cùng trần năm giây, trước khi tệp được giải phóng. Chính các làm rõ của scheme về việc cung cấp dịch vụ cho tệp hàng loạt tồn tại vì điều này không hiển nhiên từ văn bản quy định.
+Một khách hàng doanh nghiệp nộp tệp thanh toán: thường là `pain.001`: chứa hàng trăm hoặc hàng nghìn giao dịch chuyển khoản có. Xác minh không hoạt động trên tệp. Nó hoạt động trên người thụ hưởng. Vì vậy ngân hàng phải tách tệp, phát một yêu cầu cho mỗi dòng, rồi thu về câu trả lời, mỗi câu chịu cùng trần năm giây, trước khi tệp được giải phóng. Chính các làm rõ của scheme về việc cung cấp dịch vụ cho tệp hàng loạt tồn tại vì điều này không hiển nhiên từ văn bản quy định.
 
 Quy định đã lường trước áp lực. Người dùng dịch vụ thanh toán không phải người tiêu dùng có thể từ chối nhận dịch vụ xác minh khi nộp nhiều lệnh thanh toán theo gói, và có thể đăng ký nhận lại. Riêng điều khoản đó nay gánh một phần tải vận hành lớn quá mức, và nó xứng đáng được đối xử như một chốt kiểm soát chứ không phải một tiện ích.
 
 Hai hệ quả kéo theo cho các đội ngân hàng doanh nghiệp.
 
-Quyền từ chối dịch vụ là một **quyết định rủi ro ra một lần rồi được kế thừa hàng nghìn lần**. Một giám đốc ngân quỹ miễn xác minh cho việc nộp tệp hàng loạt đã gỡ một chốt chống gian lận khỏi mọi khoản thanh toán trong mọi tệp tương lai, cho tới khi quyết định đó được xem lại. Nó phải mang nhịp rà soát của một thay đổi uỷ quyền, có chủ sở hữu đích danh, có thời hạn hết hiệu lực và có tái xác nhận định kỳ — chứ không phải một ô tích chọn lúc mở tài khoản rồi không bao giờ nhìn lại.
+Quyền từ chối dịch vụ là một **quyết định rủi ro ra một lần rồi được kế thừa hàng nghìn lần**. Một giám đốc ngân quỹ miễn xác minh cho việc nộp tệp hàng loạt đã gỡ một chốt chống gian lận khỏi mọi khoản thanh toán trong mọi tệp tương lai, cho tới khi quyết định đó được xem lại. Nó phải mang nhịp rà soát của một thay đổi uỷ quyền, có chủ sở hữu đích danh, có thời hạn hết hiệu lực và có tái xác nhận định kỳ: chứ không phải một ô tích chọn lúc mở tài khoản rồi không bao giờ nhìn lại.
 
 **Câu trả lời tốt hơn nằm ở phía trước.** Xác minh tại thời điểm nộp tệp là sai điểm trong vòng đời: người thụ hưởng đã được thêm vào hệ thống ERP hoặc hệ thống ngân quỹ từ nhiều tuần trước, và đó mới là nơi một số tài khoản bị đánh tráo gây thiệt hại. Chạy xác minh khi thiết lập người thụ hưởng và khi có bất kỳ thay đổi thông tin ngân hàng nào sau đó sẽ dời chốt kiểm soát về đúng thời điểm thay đổi, gỡ hoàn toàn áp lực độ trễ khỏi phiên chạy thanh toán, và tạo ra khối lượng kiểm tra nhỏ hơn nhiều cho một quyết định có giá trị cao hơn nhiều. Các ngân hàng cung cấp xác minh ở cấp người thụ hưởng như một dịch vụ thường trực cho khách hàng doanh nghiệp đang giải quyết đúng bài toán; các ngân hàng chỉ xác minh lúc nộp tệp đang giải quyết cái hạn chót.
 
@@ -175,7 +175,7 @@ Scheme định nghĩa phản hồi. Nó không định nghĩa hệ quả. Khoả
 
 Hãy xét chuỗi sự kiện nay đã thành thường lệ. Ngân hàng phát cảnh báo khớp gần đúng. Người trả tiền vẫn tiếp tục. Tiền chảy vào tay kẻ lừa đảo. Ngân hàng đã thực hiện nghĩa vụ chính xác và chứng minh được điều đó. Người trả tiền nói cảnh báo mơ hồ và họ không được cho biết thực sự cái gì sai.
 
-Cả hai lập luận đều đứng vững, và đó chính là vấn đề. Quy định buộc phải cung cấp dịch vụ và, khi một PSP không cung cấp, có tính đến hệ quả cho tổn thất phát sinh. Nó không giải quyết trường hợp dịch vụ đã chạy đúng, cảnh báo đã hiển thị, và con người vẫn quyết định sai. Các văn bản chuyển hoá quốc gia, phán quyết của cơ quan hoà giải và — theo thời gian — án lệ sẽ giải quyết chuyện này không đồng đều giữa các Quốc gia Thành viên.
+Cả hai lập luận đều đứng vững, và đó chính là vấn đề. Quy định buộc phải cung cấp dịch vụ và, khi một PSP không cung cấp, có tính đến hệ quả cho tổn thất phát sinh. Nó không giải quyết trường hợp dịch vụ đã chạy đúng, cảnh báo đã hiển thị, và con người vẫn quyết định sai. Các văn bản chuyển hoá quốc gia, phán quyết của cơ quan hoà giải và, theo thời gian, án lệ sẽ giải quyết chuyện này không đồng đều giữa các Quốc gia Thành viên.
 
 Ba điều kéo theo cho những tổ chức muốn định hình kết cục đó thay vì chỉ nhận lấy nó.
 
@@ -196,7 +196,7 @@ Với các tổ chức đã lên vận hành, công việc bây giờ là củng
 5. **Tái xác nhận mọi quyền từ chối dịch vụ cho tệp hàng loạt.** Đặt thời hạn hết hiệu lực. Chỉ định chủ sở hữu. Biến việc gia hạn thành một quyết định thay vì sự vắng mặt của quyết định.
 6. **Chuẩn bị cho nhóm ngoài khu vực đồng euro.** Các nhà cung cấp bên ngoài khu vực đồng euro vào phạm vi theo lộ trình muộn hơn, kéo sang năm 2027. Tổ chức hoạt động ở cả hai bên nên xây một năng lực chung, không phải hai.
 
-Quy định đã lấy đi quyền lựa chọn có xác minh hay không. Cái còn lại hoàn toàn là câu hỏi làm tốt đến đâu — và khác biệt giữa một bản triển khai giảm được gian lận với một bản chỉ vừa đủ làm hài lòng kiểm toán viên hiện rõ ở ba chỗ: màn hình khớp gần đúng, sổ đăng ký từ chối dịch vụ cho tệp hàng loạt, và chuỗi bằng chứng đằng sau một lần bỏ qua cảnh báo.
+Quy định đã lấy đi quyền lựa chọn có xác minh hay không. Cái còn lại hoàn toàn là câu hỏi làm tốt đến đâu: và khác biệt giữa một bản triển khai giảm được gian lận với một bản chỉ vừa đủ làm hài lòng kiểm toán viên hiện rõ ở ba chỗ: màn hình khớp gần đúng, sổ đăng ký từ chối dịch vụ cho tệp hàng loạt, và chuỗi bằng chứng đằng sau một lần bỏ qua cảnh báo.
 
 ## Câu hỏi thường gặp
 
@@ -204,7 +204,7 @@ Quy định đã lấy đi quyền lựa chọn có xác minh hay không. Cái c
 Không. Dù yêu cầu này được đưa vào qua Instant Payments Regulation, nghĩa vụ xác minh gắn với chuyển khoản có thuộc phạm vi nói chung, bao gồm cả chuyển khoản có SEPA tiêu chuẩn, chứ không riêng SCT Inst. Các chương trình chỉ khoanh phạm vi quanh thanh toán tức thời đã đánh giá thấp bề mặt tích hợp.
 
 **Ngân hàng có được thu phí Verification of Payee không?**  
-Không được thu của người trả tiền cho dịch vụ mà Article 5c yêu cầu — quy định buộc phải miễn phí. Các dịch vụ liền kề vượt ra ngoài nghĩa vụ đó, chẳng hạn xác minh người thụ hưởng lúc thiết lập hoặc khi thay đổi thông tin ngân hàng cho khách hàng doanh nghiệp, nằm ngoài ràng buộc này và là nơi một đề xuất thương mại tồn tại hợp pháp.
+Không được thu của người trả tiền cho dịch vụ mà Article 5c yêu cầu: quy định buộc phải miễn phí. Các dịch vụ liền kề vượt ra ngoài nghĩa vụ đó, chẳng hạn xác minh người thụ hưởng lúc thiết lập hoặc khi thay đổi thông tin ngân hàng cho khách hàng doanh nghiệp, nằm ngoài ràng buộc này và là nơi một đề xuất thương mại tồn tại hợp pháp.
 
 **Điều gì xảy ra nếu tổ chức phản hồi không trả lời kịp?**  
 Scheme ấn định tối đa năm giây để PSP yêu cầu nhận được phản hồi. Hết thời gian chờ sinh ra kết quả "không thể xác minh", đây là một kết quả đã được định nghĩa và phải thông báo cho người trả tiền, không phải lỗi nội bộ để giấu đi. Mỗi tổ chức phải quyết định, theo từng kênh, rằng kết quả đó sẽ chặn, cảnh báo hay cho đi tiếp.
@@ -221,6 +221,6 @@ Không tự động, và không đồng nhất. Quy định buộc phải cung c
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Truy cập tại: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Truy cập tại: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Truy cập tại: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Truy cập tại: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Truy cập tại: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Truy cập tại: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Truy cập tại: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

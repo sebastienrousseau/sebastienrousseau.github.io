@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Aerial drone view of London — the City skyline where Sebastien Rousseau is based"
+banner_alt: "Aerial drone view of London: the City skyline where Sebastien Rousseau is based"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"

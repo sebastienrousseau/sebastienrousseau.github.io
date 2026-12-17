@@ -33,7 +33,7 @@ enrichers against the copy** (`--dir _posts_build`). Committed `_posts/` is the
 durable source of truth and is never mutated by a build.
 
 Enrichers that decorate post bodies (`post_enrich.py`, `topic_link.py`) **require
-an explicit `--dir`** — no default to `_posts`. An accidental bare invocation
+an explicit `--dir`**: no default to `_posts`. An accidental bare invocation
 errors instead of corrupting the working tree. Any intentional source write
 (e.g. `make regenerate`) must pass `--dir _posts` explicitly.
 

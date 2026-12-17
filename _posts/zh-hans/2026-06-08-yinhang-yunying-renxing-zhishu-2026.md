@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "抽象建筑摄影，作为 2026 银行运营韧性指数的视觉主图——将 AI 风险、云集中风险、抗量子安全、支付连续性与关键第三方依赖合并为单一运营韧性记分板"
+banner_alt: "抽象建筑摄影，作为 2026 银行运营韧性指数的视觉主图：将 AI 风险、云集中风险、抗量子安全、支付连续性与关键第三方依赖合并为单一运营韧性记分板"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "2026 银行运营韧性指数"
 short_name: "sebastienrousseau"
 subtitle: "运营韧性如今横跨 AI 系统、云平台、密码依赖、支付轨道与第三方提供商；银行需要一张合并的指数。"
 tags: "银行运营韧性, DORA, AI 风险, 云集中风险, 量子风险, 支付韧性"
-excerpt: "2026 银行运营韧性指数——把 AI 风险、云集中风险、抗量子迁移、支付连续性与关键第三方依赖合并为一张董事会与监管机构都能读懂的运营韧性记分板。"
+excerpt: "2026 银行运营韧性指数：把 AI 风险、云集中风险、抗量子迁移、支付连续性与关键第三方依赖合并为一张董事会与监管机构都能读懂的运营韧性记分板。"
 theme-color: "0, 83, 191"
 title: "2026 银行运营韧性指数：AI、云、量子、支付与第三方集中风险"
 url: "https://sebastienrousseau.com/zh-hans/2026-06-08-yinhang-yunying-renxing-zhishu-2026"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>2026 银行运营韧性指数——AI 风险、云集中风险、抗量子迁移、支付连续性与关键第三方依赖须合并衡量，而非作为五个相互割裂的合规孤岛。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>2026 银行运营韧性指数：AI 风险、云集中风险、抗量子迁移、支付连续性与关键第三方依赖须合并衡量，而非作为五个相互割裂的合规孤岛。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>韧性不再按域划分。</strong>AI、云、密码、支付与第三方构成一张相互依存的失效面——指数衡量的是系统，而不是部件。</li>
+  <li><strong>韧性不再按域划分。</strong>AI、云、密码、支付与第三方构成一张相互依存的失效面：指数衡量的是系统，而不是部件。</li>
   <li><strong>董事会需要一张记分板。</strong>RTO、RPO、恢复证据、退出测试新近度与集中度指标，汇总为审计委员会能在一次会议中读完的单一读数。</li>
-  <li><strong>DORA 是具有约束力的监管框架。</strong>ICT 登记册、退出计划、TLPT 与第三方集中度上限，定义了欧盟"就绪"的含义——监管机构如今要的是证据，不是叙事。</li>
+  <li><strong>DORA 是具有约束力的监管框架。</strong>ICT 登记册、退出计划、TLPT 与第三方集中度上限，定义了欧盟"就绪"的含义：监管机构如今要的是证据，不是叙事。</li>
   <li><strong>抗量子迁移是一项运营韧性指标，而非安全指标。</strong>今天暴露的长期数据，明天将通不过韧性测试。</li>
   <li><strong>第三方集中风险已成系统性问题。</strong>单一超大规模服务商、单一 PSP、单一 LLM 提供商的依赖，在韧性记分板上对应单点故障。</li>
 </ul>

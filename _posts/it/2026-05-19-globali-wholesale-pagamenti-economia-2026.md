@@ -3,7 +3,7 @@ title: "I pagamenti wholesale globali nel 2026: ISO 20022, rinnovo degli RTGS e 
 subtitle: "I pagamenti wholesale sono diventati una leva di politica economica: ISO 20022, orari operativi degli RTGS, accesso dei non-banche, interlinking, pilota di regolamento DLT e roadmap del G20 convergono attorno al costo della circolazione globale della liquidità."
 description: "I pagamenti wholesale globali nel 2026 sono ridisegnati dall'armonizzazione ISO 20022, dal rinnovo degli RTGS, dall'estensione delle finestre di regolamento, dall'accesso dei non-banche, dalla governance delle API, dai pilota DLT e dalla frammentazione dei pagamenti transfrontalieri. La questione economica è l'interoperabilità, non solo la messaggistica."
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Mappa dell'architettura dei pagamenti wholesale globali per il 2026 — ISO 20022, rinnovo degli RTGS, corridoi transfrontalieri, finestre di liquidità e pilota di regolamento DLT"
+banner_alt: "Mappa dell'architettura dei pagamenti wholesale globali per il 2026: ISO 20022, rinnovo degli RTGS, corridoi transfrontalieri, finestre di liquidità e pilota di regolamento DLT"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/it/2026-05-19-globali-wholesale-pagame
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "La storia dei pagamenti wholesale nel 2026 — armonizzazione ISO 20022, rinnovo degli RTGS, estensione degli orari operativi, interlinking ed economia della liquidità transfrontaliera."
+item_description: "La storia dei pagamenti wholesale nel 2026: armonizzazione ISO 20022, rinnovo degli RTGS, estensione degli orari operativi, interlinking ed economia della liquidità transfrontaliera."
 item_guid: "https://sebastienrousseau.com/it/2026-05-19-globali-wholesale-pagamenti-economia-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/it/2026-05-19-globali-wholesale-pagamenti-economia-2026/rss.xml"
 item_pub_date: "Tue, 19 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "La storia dei pagamenti wholesale nel 2026 — armonizzazione ISO 20022, rinnovo degli RTGS, estensione degli orari operativi, interlinking ed economia della liquidità transfrontaliera."
+twitter_description: "La storia dei pagamenti wholesale nel 2026: armonizzazione ISO 20022, rinnovo degli RTGS, estensione degli orari operativi, interlinking ed economia della liquidità transfrontaliera."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo di Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -95,7 +95,7 @@ I pagamenti wholesale nel 2026 non sono più semplice idraulica bancaria. Sono p
 > - **ISO 20022 è ora il linguaggio condiviso della modernizzazione dei pagamenti wholesale.** Il BIS CPMI afferma che lo standard affronta la messaggistica frammentata, il troncamento dei dati, la debolezza dello straight-through processing e le frizioni di conformità ([BIS CPMI](https://www.bis.org/cpmi/publ/brief11.htm "Il futuro della messaggistica finanziaria: navigare la migrazione a ISO 20022")).
 > - **La roadmap del G20 è ancora in ritardo sugli obiettivi.** L'aggiornamento dell'FSB di marzo 2026 indica che i progressi sono reali ma che i target del 2027 non sono ancora in linea ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Riformare i pagamenti transfrontalieri")).
 > - **Gli orari operativi e l'accesso degli RTGS sono leve economiche.** L'FSB osserva che più della metà delle giurisdizioni ha esteso gli orari RTGS o ha in programma estensioni, mentre l'accesso diretto per i prestatori non bancari è in crescita nei sistemi di pagamento ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Riformare i pagamenti transfrontalieri")).
-> - **Il servizio RTGS rinnovato della Bank of England rende esplicite resilienza e interoperabilità.** Il servizio rinnovato è progettato per sostenere la stabilità monetaria e finanziaria attraverso resilienza, accesso, interoperabilità e funzionalità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato — benefici chiave")).
+> - **Il servizio RTGS rinnovato della Bank of England rende esplicite resilienza e interoperabilità.** Il servizio rinnovato è progettato per sostenere la stabilità monetaria e finanziaria attraverso resilienza, accesso, interoperabilità e funzionalità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato: benefici chiave")).
 > - **La frammentazione è il rischio macro.** L'Atlantic Council avverte che la frammentazione dei sistemi di pagamento può aumentare i costi, rallentare il regolamento, ridurre la trasparenza e indebolire l'integrazione finanziaria globale ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "I sistemi di pagamento globali si frammentano")).
 > - **I pilota DLT sono ora esperimenti infrastrutturali, non teatro crypto.** I lavori collegati al BIS come Project Agorá e i pilota europei di regolamento wholesale stanno testando se la moneta di banca commerciale tokenizzata e la moneta di banca centrale possano migliorare il regolamento transfrontaliero di importo elevato ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "I sistemi di pagamento globali si frammentano")).
 > - **L'economia è operativa.** Un pagamento transfrontaliero fallisce economicamente quando i dati ricchi vanno persi, i controlli di conformità diventano manuali, la liquidità è intrappolata dai fusi orari e le indagini richiedono riparazione umana.
@@ -120,7 +120,7 @@ La difficoltà è che ISO 20022 può comunque frammentarsi se le giurisdizioni a
 
 La finestra di regolamento conta perché i pagamenti wholesale globali attraversano i fusi orari. Il discorso di Fabio Panetta al BIS del maggio 2026 inquadra l'infrastruttura nazionale dei pagamenti come una coordinata di riforma, che include finestre di regolamento più ampie e la piena adozione di ISO 20022 ([BIS](https://www.bis.org/cpmi/speeches/sp260505.pdf "Interconnettere per stabilizzare: i pagamenti transfrontalieri in un mondo che si frammenta")).
 
-Il servizio RTGS rinnovato della Bank of England va nella stessa direzione. Pone l'accento sulla resilienza, su un accesso più ampio, sull'interoperabilità e su un'interfaccia di regolamento sincronizzata in grado di interoperare con altri registri e di ridurre il rischio di regolamento e i costi di liquidità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato — benefici chiave")).
+Il servizio RTGS rinnovato della Bank of England va nella stessa direzione. Pone l'accento sulla resilienza, su un accesso più ampio, sull'interoperabilità e su un'interfaccia di regolamento sincronizzata in grado di interoperare con altri registri e di ridurre il rischio di regolamento e i costi di liquidità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato: benefici chiave")).
 
 ### 3. L'accesso dei non-banche modifica la struttura competitiva
 
@@ -201,7 +201,7 @@ L'FSB afferma che sono stati realizzati progressi, ma che i target del 2027 non 
 
 **Qual è il ruolo del rinnovo degli RTGS?**
 
-Il rinnovo degli RTGS migliora la resilienza, l'accesso, l'interoperabilità e la funzionalità del regolamento. La Bank of England pone inoltre l'accento sulle interfacce di regolamento sincronizzate e su ISO 20022 come meccanismi per ridurre il rischio di regolamento e i costi di liquidità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato — benefici chiave")).
+Il rinnovo degli RTGS migliora la resilienza, l'accesso, l'interoperabilità e la funzionalità del regolamento. La Bank of England pone inoltre l'accento sulle interfacce di regolamento sincronizzate e su ISO 20022 come meccanismi per ridurre il rischio di regolamento e i costi di liquidità ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Il servizio RTGS rinnovato: benefici chiave")).
 
 **Le stablecoin stanno sostituendo i pagamenti wholesale?**
 
@@ -210,7 +210,7 @@ No. Le stablecoin possono influenzare la progettazione dei pagamenti transfronta
 ## Riferimenti
 
 - BIS CPMI, (2026). [Il futuro della messaggistica finanziaria: navigare la migrazione a ISO 20022 ⧉](https://www.bis.org/cpmi/publ/brief11.htm "BIS CPMI Brief No 11").
-- FSB, (2026). [Riformare i pagamenti transfrontalieri — discorso introduttivo all'FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
+- FSB, (2026). [Riformare i pagamenti transfrontalieri: discorso introduttivo all'FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
 - BIS, (2026). [Interconnettere per stabilizzare: i pagamenti transfrontalieri in un mondo che si frammenta ⧉](https://www.bis.org/cpmi/speeches/sp260505.pdf "Discorso di Fabio Panetta").
-- Bank of England, (2026). [Il servizio RTGS rinnovato — benefici chiave ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
-- Atlantic Council, (2026). [I sistemi di pagamento globali si frammentano — ecco cosa può fare il G20 ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").
+- Bank of England, (2026). [Il servizio RTGS rinnovato: benefici chiave ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
+- Atlantic Council, (2026). [I sistemi di pagamento globali si frammentano: ecco cosa può fare il G20 ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").

@@ -6,7 +6,7 @@
 The ``_*_FM_RE`` field regexes in ``listing_common`` only strip a
 *double*-quote pair. The ``vi`` corpus writes SINGLE-quoted YAML values
 (``banner: 'https://…webp'``, ``title: 'Bitcoin…'``), so the captured
-value used to keep its surrounding apostrophes — rendering
+value used to keep its surrounding apostrophes: rendering
 ``<img src="'https://…webp'">`` (image 404) and literal ``&#x27;`` quote
 entities in card titles on ``public/vi/the/<tag>/index.html``.
 
@@ -99,7 +99,7 @@ def test_listing_common_extracts_single_quoted_cleanly(tmp_path: Path) -> None:
 
 def test_tag_landing_render_extracts_single_quoted_cleanly(tmp_path: Path) -> None:
     # This copy is the one build_tag_landings imports to localise per-tag
-    # landing cards — the direct source of the vi <img src="'…'"> defect.
+    # landing cards: the direct source of the vi <img src="'…'"> defect.
     path = _write_post(tmp_path, _SINGLE_QUOTED)
     _stem, title, excerpt, banner = tlr._locale_post_card_fields(path)
     assert banner == "https://cloudcdn.pro/stocks/images/x.webp"

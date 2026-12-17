@@ -12,7 +12,7 @@ Two behaviours matter more than the rest:
 
   * `validate` refuses to write model output that still carries the defects
     the run was meant to fix. Without it a translation run can launder an
-    untranslated stub into the tree with a fresh timestamp — the failure is
+    untranslated stub into the tree with a fresh timestamp: the failure is
     invisible because the file looks newly worked on.
   * the Gemini retry path honours the API's own `retryDelay` on a 429. Getting
     that wrong means either hammering a rate limit or sleeping for a default
@@ -206,7 +206,7 @@ def test_prompt_falls_back_to_the_code_for_an_unknown_locale() -> None:
 
 
 # ---------------------------------------------------------------------------
-# validate — the guard that stops a run laundering an untranslated stub
+# validate: the guard that stops a run laundering an untranslated stub
 # ---------------------------------------------------------------------------
 
 
@@ -454,7 +454,7 @@ def test_gemini_generate_returns_the_extracted_translation(
 #
 # Only the model call is stubbed. defect_paths, english_source_for, validate
 # and the file writes all run for real against a tmp tree, so what these
-# cover is the loop that decides which files to touch and what to write —
+# cover is the loop that decides which files to touch and what to write:
 # the part that can quietly translate the wrong file or write over a good
 # translation.
 # ---------------------------------------------------------------------------

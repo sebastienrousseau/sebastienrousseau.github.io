@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financ
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Plan cloud-native bankowości 2026 — Kubernetes, nadzór DORA, konwergencja VM/kontener, suwerenna chmura, odporność operacyjna i przenośność danych."
+item_description: "Plan cloud-native bankowości 2026: Kubernetes, nadzór DORA, konwergencja VM/kontener, suwerenna chmura, odporność operacyjna i przenośność danych."
 item_guid: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_pub_date: "Wed, 20 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Plan cloud-native bankowości 2026 — Kubernetes, nadzór DORA, konwergencja VM/kontener, suwerenna chmura, odporność operacyjna i przenośność danych."
+twitter_description: "Plan cloud-native bankowości 2026: Kubernetes, nadzór DORA, konwergencja VM/kontener, suwerenna chmura, odporność operacyjna i przenośność danych."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_software: "Static Site Generator, Rust"
 
 # Bankowość cloud native w 2026 roku: Kubernetes, DORA, suwerenność i koniec podziału na maszyny wirtualne i kontenery
 
-Bankowość cloud native w 2026 roku nie jest już dyskusją o tym, czy banki mogą korzystać z chmury. Jest to regulowana dyscyplina inżynierii platformy: jak prowadzić usługi krytyczne w kontenerach, maszynach wirtualnych, strukturach danych, obciążeniach AI i u różnych dostawców chmury, jednocześnie wykazując odporność operacyjną zgodnie z DORA i analogicznymi reżimami. IBM określa rok 2026 jako pierwszy prawdziwy test nadzorczy DORA — z przeglądami zależności chmurowych, kontrolami cyberbezpieczeństwa, testami penetracyjnymi opartymi na zagrożeniach (TLPT) i bezpośrednim nadzorem nad krytycznymi dostawcami zewnętrznymi ([IBM](https://www.ibm.com/think/perspectives/dora-application-one-year-in "Rok od rozpoczęcia stosowania DORA")).
+Bankowość cloud native w 2026 roku nie jest już dyskusją o tym, czy banki mogą korzystać z chmury. Jest to regulowana dyscyplina inżynierii platformy: jak prowadzić usługi krytyczne w kontenerach, maszynach wirtualnych, strukturach danych, obciążeniach AI i u różnych dostawców chmury, jednocześnie wykazując odporność operacyjną zgodnie z DORA i analogicznymi reżimami. IBM określa rok 2026 jako pierwszy prawdziwy test nadzorczy DORA: z przeglądami zależności chmurowych, kontrolami cyberbezpieczeństwa, testami penetracyjnymi opartymi na zagrożeniach (TLPT) i bezpośrednim nadzorem nad krytycznymi dostawcami zewnętrznymi ([IBM](https://www.ibm.com/think/perspectives/dora-application-one-year-in "Rok od rozpoczęcia stosowania DORA")).
 
 ---
 
@@ -111,7 +111,7 @@ To zmienia ciężar dowodu. Bank nie może już twierdzić, że awaria chmury to
 
 ### 1. Kubernetes jako warstwa operacyjna
 
-Kubernetes daje bankom automatyzację wdrożeń, elastyczność, egzekwowanie polityk, orkiestrację kontenerów oraz wspólną abstrakcję obejmującą chmurę prywatną, publiczną i suwerenną. Dla nowych obciążeń — zwłaszcza wykrywania oszustw napędzanego AI, personalizacji w czasie rzeczywistym, analityki płynności i sprawozdawczości regulacyjnej — stał się naturalną warstwą sterującą ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "Łączenie starszych maszyn wirtualnych z bankowością cloud native")).
+Kubernetes daje bankom automatyzację wdrożeń, elastyczność, egzekwowanie polityk, orkiestrację kontenerów oraz wspólną abstrakcję obejmującą chmurę prywatną, publiczną i suwerenną. Dla nowych obciążeń (zwłaszcza wykrywania oszustw napędzanego AI, personalizacji w czasie rzeczywistym, analityki płynności i sprawozdawczości regulacyjnej) stał się naturalną warstwą sterującą ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "Łączenie starszych maszyn wirtualnych z bankowością cloud native")).
 
 Błędem jest traktowanie Kubernetes jako celu. Dla banków jest to fundament, na którym opiera się zarządzana platforma deweloperska.
 

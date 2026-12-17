@@ -21,7 +21,7 @@ Safety:
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -33,7 +33,7 @@ POSTS = Path("_posts")
 
 # Curated entity -> canonical post stem. Anchor text uses the first variant;
 # the regex matches any variant. Each canonical stem maps to the post that
-# defines or owns the entity — we never self-link a post to itself.
+# defines or owns the entity: we never self-link a post to itself.
 ENTITY_MAP: list[tuple[list[str], str]] = [
     (["pain001"], "2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001"),
     (["ISO 20022"], "2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001"),
@@ -70,7 +70,7 @@ DATED_NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-")
 def split_segments(body: str) -> list[tuple[str, bool]]:
     """Split body into (segment, is_protected) chunks. Protected segments are
     fenced code, inline code, existing markdown links, ATX headings, and
-    raw HTML blocks — we don't touch those."""
+    raw HTML blocks: we don't touch those."""
     PROTECT_RE = re.compile(
         r"(?ms)"
         r"(```[\s\S]*?```)"  # fenced code blocks
@@ -147,7 +147,7 @@ def _applicable_entities(body: str, stem: str) -> list[tuple[list[str], str]]:
     """Entities this post may link.
 
     Drops the entity whose canonical post IS this file (no self-link), and any
-    entity whose canonical URL is already present — the across-runs
+    entity whose canonical URL is already present: the across-runs
     idempotency guard, since a previous pass placed exactly one link for it.
     """
     out: list[tuple[list[str], str]] = []
@@ -206,7 +206,7 @@ def process_post(path: Path) -> int:
 
 
 def main() -> None:
-    # `--dir` is REQUIRED, with no default — see ADR-0003. This linker rewrites
+    # `--dir` is REQUIRED, with no default: see ADR-0003. This linker rewrites
     # post bodies in place; defaulting to `_posts` meant a bare run silently
     # mutated committed source. Callers pass `--dir _posts` (intentional source
     # write) or `--dir _posts_build` (build copy).

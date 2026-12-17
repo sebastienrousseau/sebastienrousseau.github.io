@@ -15,7 +15,7 @@ keywords: "dotfiles, Chezmoi, MCP, Model Context Protocol, SLSA, SOPS, age titko
 
 A deklaratív munkaállomás-konfiguráció és a biztonságos szoftverellátási láncok közötti szakadék áthidalása a helyi MI-modellek és az ügynöki fejlesztőeszközök korában.
 
-E cikk nyílt forráskódú viszonyítási pontja a [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — deklaratív munkaállomás-konfiguráció"). A tárolót így pozicionálják: deklaratív dotfiles macOS, Linux és WSL rendszerekre, amely több shell közötti paritást, másodperc alatti indulást, SLSA-val aláírt kiadásokat és MI/MCP-tudatos konfigurációt kínál.
+E cikk nyílt forráskódú viszonyítási pontja a [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: deklaratív munkaállomás-konfiguráció"). A tárolót így pozicionálják: deklaratív dotfiles macOS, Linux és WSL rendszerekre, amely több shell közötti paritást, másodperc alatti indulást, SLSA-val aláírt kiadásokat és MI/MCP-tudatos konfigurációt kínál.
 
 ## Miért fontos ez a nyílt forráskódú projekt 2026-ban
 

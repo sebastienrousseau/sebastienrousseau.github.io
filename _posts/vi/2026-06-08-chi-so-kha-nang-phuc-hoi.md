@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ảnh kiến trúc trừu tượng làm hình ảnh chủ đạo cho Chỉ số Khả năng Phục hồi Ngân hàng 2026 — kết hợp rủi ro AI, tập trung đám mây, bảo mật an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu vào một bảng điểm khả năng phục hồi vận hành"
+banner_alt: "Ảnh kiến trúc trừu tượng làm hình ảnh chủ đạo cho Chỉ số Khả năng Phục hồi Ngân hàng 2026: kết hợp rủi ro AI, tập trung đám mây, bảo mật an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu vào một bảng điểm khả năng phục hồi vận hành"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Chỉ số Khả năng Phục hồi Ngân hàng 2026"
 short_name: "sebastienrousseau"
 subtitle: "Khả năng phục hồi vận hành nay trải khắp hệ thống AI, nền tảng đám mây, phụ thuộc mật mã, kênh thanh toán và nhà cung cấp bên thứ ba; ngân hàng cần một chỉ số tổng hợp."
 tags: "khả năng phục hồi ngân hàng, DORA, rủi ro AI, tập trung đám mây, rủi ro lượng tử, khả năng phục hồi thanh toán"
-excerpt: "Chỉ số khả năng phục hồi ngân hàng 2026 — kết hợp rủi ro AI, tập trung đám mây, chuyển đổi an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu vào một bảng điểm khả năng phục hồi vận hành mà hội đồng quản trị và cơ quan giám sát đều đọc được."
+excerpt: "Chỉ số khả năng phục hồi ngân hàng 2026: kết hợp rủi ro AI, tập trung đám mây, chuyển đổi an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu vào một bảng điểm khả năng phục hồi vận hành mà hội đồng quản trị và cơ quan giám sát đều đọc được."
 theme-color: "0, 83, 191"
 title: "Chỉ số Khả năng Phục hồi Ngân hàng 2026: AI, Đám mây, Lượng tử, Thanh toán và Rủi ro Tập trung Bên Thứ Ba"
 url: "https://sebastienrousseau.com/vi/2026-06-08-chi-so-kha-nang-phuc-hoi"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Chỉ số khả năng phục hồi ngân hàng 2026 — rủi ro AI, tập trung đám mây, chuyển đổi an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu được đo cùng nhau, không phải năm khoang tuân thủ tách biệt.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Chỉ số khả năng phục hồi ngân hàng 2026: rủi ro AI, tập trung đám mây, chuyển đổi an toàn lượng tử, tính liên tục thanh toán và phụ thuộc bên thứ ba trọng yếu được đo cùng nhau, không phải năm khoang tuân thủ tách biệt.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Khả năng phục hồi không còn theo từng miền.</strong> AI, đám mây, mật mã, thanh toán và bên thứ ba tạo thành một bề mặt thất bại phụ thuộc lẫn nhau — chỉ số đo hệ thống, không đo từng phần.</li>
+  <li><strong>Khả năng phục hồi không còn theo từng miền.</strong> AI, đám mây, mật mã, thanh toán và bên thứ ba tạo thành một bề mặt thất bại phụ thuộc lẫn nhau: chỉ số đo hệ thống, không đo từng phần.</li>
   <li><strong>Hội đồng quản trị cần một bảng điểm duy nhất.</strong> RTO, RPO, bằng chứng phục hồi, độ mới của kiểm thử rút lui và các chỉ số tập trung được tổng hợp thành một bản đọc duy nhất mà ủy ban kiểm toán đọc được trong một phiên họp.</li>
-  <li><strong>DORA là khung pháp lý ràng buộc.</strong> Sổ đăng ký ICT, kế hoạch rút lui, TLPT và giới hạn tập trung bên thứ ba xác định ý nghĩa của "sẵn sàng" tại EU — và cơ quan giám sát nay yêu cầu bằng chứng, không phải tường thuật.</li>
+  <li><strong>DORA là khung pháp lý ràng buộc.</strong> Sổ đăng ký ICT, kế hoạch rút lui, TLPT và giới hạn tập trung bên thứ ba xác định ý nghĩa của "sẵn sàng" tại EU: và cơ quan giám sát nay yêu cầu bằng chứng, không phải tường thuật.</li>
   <li><strong>Chuyển đổi an toàn lượng tử là chỉ số khả năng phục hồi vận hành, không phải chỉ số bảo mật.</strong> Dữ liệu dài hạn bị phơi bày hôm nay sẽ không vượt qua kiểm thử khả năng phục hồi của ngày mai.</li>
   <li><strong>Tập trung bên thứ ba nay mang tính hệ thống.</strong> Phụ thuộc vào một hyperscaler duy nhất, một PSP duy nhất, một nhà cung cấp LLM duy nhất tương ứng với những điểm thất bại đơn lẻ trên bảng điểm khả năng phục hồi.</li>
 </ul>

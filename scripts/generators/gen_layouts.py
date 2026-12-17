@@ -11,7 +11,7 @@ main body. Aside is dropped (it lives on the homepage only).
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -674,7 +674,7 @@ REPORT_BREADCRUMB = (
 IMAGE_OBJ = '{"@type":"ImageObject","url":"{{image}}","width":"{{image_width}}","height":"{{image_height}}"}'
 # The article banner is the visual lead, and the right artwork for
 # Article.image per Google's structured-data guidance. ``{{image}}`` was
-# the small 162×162 author headshot — wrong shape for a social preview.
+# the small 162×162 author headshot: wrong shape for a social preview.
 BANNER_OBJ = (
     '{"@type":"ImageObject","url":"{{banner}}","width":"{{banner_width}}",'
     '"height":"{{banner_height}}","caption":"{{banner_alt}}"}'
@@ -829,7 +829,7 @@ def page_layout() -> str:
 
 
 # /projects/ hero: the rotating animated title IS the page H1 (no duplicate
-# block in the body). Static layout markup — not a {{var}}, so unaffected by
+# block in the body). Static layout markup, not a {{var}}, so unaffected by
 # template escaping. The last word repeats so the CSS loop resets seamlessly.
 PROJECT_HERO_MAIN = """    <section class="ap-hero">
       <h1 class="rotating-title" aria-label="Open source for banks, financial institutions, enterprise and small business.">
@@ -991,7 +991,7 @@ def contact_layout() -> str:
     html = html.replace("    </style>", contact_css + "    </style>")
     # reCAPTCHA is lazy-loaded on first form interaction by main.js
     # (recaptchaLazy) so its ~800 KB of third-party JS stays off the initial
-    # /contact/ load — previously it eager-loaded here and pushed LCP to ~2.7s.
+    # /contact/ load: previously it eager-loaded here and pushed LCP to ~2.7s.
     return html
 
 
@@ -1010,7 +1010,7 @@ def report_layout() -> str:
 
 
 # ---------------------------------------------------------------------------
-# /playlists/ — copy lives in scripts/lib/_playlist_copy.py so the
+# /playlists/: copy lives in scripts/lib/_playlist_copy.py so the
 # translation pipeline can key each localized string off the same source.
 # ---------------------------------------------------------------------------
 
@@ -1195,7 +1195,7 @@ def playlist_layout() -> str:
       @media (max-width:940px){.pl-hero-inner{grid-template-columns:1fr}}
       .pl-hero-kicker{margin:0 0 12px;font-size:var(--fs-micro);letter-spacing:.14em;
         text-transform:uppercase;font-weight:700;color:var(--pl-red)}
-      /* Sans, tight, heavy — the Apple register. Not the site's serif. */
+      /* Sans, tight, heavy: the Apple register. Not the site's serif. */
       .pl-hero-title{font-family:var(--type-body);margin:0 0 18px;
         font-size:var(--fs-display);line-height:1.02;letter-spacing:-.035em;
         font-weight:700;color:var(--ink)}
@@ -1402,7 +1402,7 @@ def playlist_layout() -> str:
     # --type-display. The shared shell preloads the 129 KB Newsreader subset
     # for the pages that do use it; on this one it downloads at high priority,
     # competes with the LCP image, and is never painted with. Drop just the
-    # preload — the @font-face stays, so any future serif here still loads.
+    # preload: the @font-face stays, so any future serif here still loads.
     out = out.replace(
         '    <link rel="preload" as="font" type="font/woff2" '
         'href="/fonts/newsreader-latin.woff2" crossorigin />\n',
@@ -1414,7 +1414,7 @@ def playlist_layout() -> str:
 _BANNER_SRC_META = '    <meta name="banner-src" content="{{banner}}" />\n'
 # Layouts whose pages are not BlogPosting. postbuild_lib.seo reads this meta
 # to rebuild og:image/twitter:image from the real banner; without it ssg
-# scrapes the first body <img> — a share-button icon — and the social card
+# scrapes the first body <img>, a share-button icon, and the social card
 # renders small. Emitting it here rather than hand-editing the generated
 # file is the point: a hand edit is silently deleted the next time this
 # generator runs, which is exactly how #396 kept regressing.
@@ -1427,7 +1427,7 @@ def with_banner_src(html: str) -> str:
         return html
     anchor = '    <link rel="canonical"'
     if anchor not in html:
-        raise RuntimeError("canonical link not found — cannot place banner-src meta")
+        raise RuntimeError("canonical link not found: cannot place banner-src meta")
     return html.replace(anchor, _BANNER_SRC_META + anchor, 1)
 
 

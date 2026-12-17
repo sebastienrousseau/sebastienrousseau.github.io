@@ -106,12 +106,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **De volgorde is inventarisatie, dan agility, dan migratie.** De richtlijn van de NCSC legt een gedefinieerde inventarisatiemijlpaal vast in 2028, de migratie met de hoogste prioriteit in 2031 en de voltooiing in 2035. Een instelling die begint te migreren voordat zij heeft geïnventariseerd, migreert de systemen die zij toevallig kent.
 > - **Het register dat u heeft, beantwoordt de vraag niet die u nu krijgt.** DORA artikel 8 verplicht financiële entiteiten ICT-assets te identificeren, te classificeren en te documenteren en hun onderlinge afhankelijkheden in kaart te brengen. Het vereist geen enkele cryptografische eigenschap, waardoor een register dat aan artikel 8 voldoet compleet kan zijn en toch nutteloos voor de planning van crypto-agility.
-> - **De standaard bestaat al.** Cryptografische assets — algoritmen met sleutellengte, modus en curve; sleutels; certificaten; protocollen — zijn representeerbaar in CycloneDX, dat is gepubliceerd als ECMA-424. Dit is een schemavraagstuk, geen inkoopvraagstuk.
+> - **De standaard bestaat al.** Cryptografische assets: algoritmen met sleutellengte, modus en curve; sleutels; certificaten; protocollen: zijn representeerbaar in CycloneDX, dat is gepubliceerd als ECMA-424. Dit is een schemavraagstuk, geen inkoopvraagstuk.
 > - **Het lastigste kwart kunt u niet zelf scannen.** Hardware security modules, betaalappliances, door leveranciers ingebedde bibliotheken en SaaS-aanbieders laten zich niet inventariseren door er een scanner op te richten. Dat deel van de inventaris bouwt u op uit contractuele attestatie, en de clausule moet er zijn voordat de roadmap er kan zijn.
 
 ## De deadline die niemand heeft begroot
 
-Lees de gepubliceerde migratietijdlijnen zorgvuldig en de volgorde is ondubbelzinnig. De roadmap van het National Cyber Security Centre zet **inventarisatie — een volledig beeld van welke systemen en diensten van cryptografie afhankelijk zijn — op 2028**, het migratiewerk met de hoogste prioriteit op **2031**, en de voltooiing over alle systemen, diensten en producten op **2035**. Het transitierapport van NIST, IR 8547, loopt op een verenigbaar spoor: kwantumkwetsbare publiekesleutelalgoritmen waaronder RSA en ECC worden na **2030** buiten gebruik gesteld en na **2035** verboden.
+Lees de gepubliceerde migratietijdlijnen zorgvuldig en de volgorde is ondubbelzinnig. De roadmap van het National Cyber Security Centre zet **inventarisatie, een volledig beeld van welke systemen en diensten van cryptografie afhankelijk zijn, op 2028**, het migratiewerk met de hoogste prioriteit op **2031**, en de voltooiing over alle systemen, diensten en producten op **2035**. Het transitierapport van NIST, IR 8547, loopt op een verenigbaar spoor: kwantumkwetsbare publiekesleutelalgoritmen waaronder RSA en ECC worden na **2030** buiten gebruik gesteld en na **2035** verboden.
 
 De meeste bankprogramma's hebben 2035 als de datum verinnerlijkt. Dat is het verkeerde uiteinde van het schema om vanaf te plannen.
 
@@ -123,7 +123,7 @@ Tussen nu en 2028 liggen minder dan dertig maanden. Dat is één, misschien twee
 
 Hier zit het deel dat mensen verrast. De meeste grote Europese banken houden al een gedetailleerde, regelmatig herziene inventaris van ICT-assets bij, omdat DORA hun dat oplegt.
 
-Artikel 8 van Verordening (EU) 2022/2554 verplicht financiële entiteiten alle door ICT ondersteunde bedrijfsfuncties, de informatie en ICT-assets die deze ondersteunen en hun rollen en afhankelijkheden in relatie tot ICT-risico te identificeren, te classificeren en adequaat te documenteren — en de configuratie van die assets en de verbindingen daartussen in kaart te brengen en onder review te houden.
+Artikel 8 van Verordening (EU) 2022/2554 verplicht financiële entiteiten alle door ICT ondersteunde bedrijfsfuncties, de informatie en ICT-assets die deze ondersteunen en hun rollen en afhankelijkheden in relatie tot ICT-risico te identificeren, te classificeren en adequaat te documenteren: en de configuratie van die assets en de verbindingen daartussen in kaart te brengen en onder review te houden.
 
 Dat is een serieuze inventaris. Het is ook de verkeerde vorm voor dit probleem.
 
@@ -131,12 +131,12 @@ Dat is een serieuze inventaris. Het is ook de verkeerde vorm voor dit probleem.
 
 | Vraag | ICT-assetregister (DORA artikel 8) | Cryptografische inventarisatie (CBOM) |
 | ---- | ---- | ---- |
-| Wat is dit asset en wie is de eigenaar? | Ja — dit is de kern van het register | Niet het doel ervan |
-| Hoe kritiek is het en waarvan hangt het af? | Ja — classificatie en afhankelijkheidsanalyse | Overgenomen uit het assetregister |
-| Welke algoritmen gebruikt het, en waar? | **Nee** | Ja — per component, met sleutellengte, modus en curve |
+| Wat is dit asset en wie is de eigenaar? | Ja: dit is de kern van het register | Niet het doel ervan |
+| Hoe kritiek is het en waarvan hangt het af? | Ja: classificatie en afhankelijkheidsanalyse | Overgenomen uit het assetregister |
+| Welke algoritmen gebruikt het, en waar? | **Nee** | Ja: per component, met sleutellengte, modus en curve |
 | Welke bibliotheek implementeert ze, in welke versie? | Deels, via de SBOM als die bestaat | Ja, als expliciete relatie |
 | Welke certificaten presenteert het, en wanneer verlopen die? | Zelden, en meestal in een aparte PKI-tool | Ja |
-| Waar staan de sleutels en hoe zijn ze beschermd? | Nee | Ja — inclusief of er een HSM in het pad zit |
+| Waar staan de sleutels en hoe zijn ze beschermd? | Nee | Ja: inclusief of er een HSM in het pad zit |
 | Is dit asset kwantumkwetsbaar? | Niet af te leiden | **Direct te beantwoorden** |
 
 De laatste rij is het hele argument. Een instelling kan volledig voldoen aan artikel 8, haar onderzoek doorstaan en toch niet kunnen beantwoorden hoeveel van haar systemen in 2030 breken, zonder daarvoor van nul af een inventarisatieproject op te tuigen.
@@ -161,25 +161,25 @@ Dat telt zwaarder dan het klinkt. Het verschil tussen een standaard die het haal
 | **Protocol** | Protocol en versie, met de aangeboden cipher suites | Wat wordt er feitelijk op de lijn onderhandeld, in tegenstelling tot wat het configuratiebestand beweert? |
 | **Gerelateerde component** | De bibliotheek, versie en codelocatie die het bovenstaande implementeren | Als deze bibliotheek wordt vervangen, wat verhuist er dan mee? |
 
-De laatste rij maakt van een inventaris een plan. Een lijst van algoritmen vertelt u de omvang van het probleem. Een lijst van algoritmen **gekoppeld aan de componenten die ze implementeren** vertelt u de vorm van het werk — en dat is waaruit een migratievolgorde daadwerkelijk wordt opgebouwd.
+De laatste rij maakt van een inventaris een plan. Een lijst van algoritmen vertelt u de omvang van het probleem. Een lijst van algoritmen **gekoppeld aan de componenten die ze implementeren** vertelt u de vorm van het werk: en dat is waaruit een migratievolgorde daadwerkelijk wordt opgebouwd.
 
 ## Inventarisatie is vier problemen, niet één
 
 Inventarisatie behandelen als één werkstroom is de meest voorkomende manier waarop deze programma's stranden. Het zijn vier verschillende problemen met vier verschillende tools, vier verschillende eigenaren en zeer uiteenlopende betrouwbaarheidsniveaus.
 
-**1. Broncode — wat de code vraagt.** Statische analyse over uw eigen repository's vindt cryptografische aanroepen, hard gecodeerde parameters en de aangeroepen bibliotheken. Open tooling bestaat: het CBOMkit-project en de bijbehorende SonarQube-plug-in detecteren cryptografische assets in broncode en produceren CycloneDX. Hoogste betrouwbaarheid, smalste dekking — het ziet alleen code die u zelf hebt geschreven en nog steeds bouwt.
+**1. Broncode: wat de code vraagt.** Statische analyse over uw eigen repository's vindt cryptografische aanroepen, hard gecodeerde parameters en de aangeroepen bibliotheken. Open tooling bestaat: het CBOMkit-project en de bijbehorende SonarQube-plug-in detecteren cryptografische assets in broncode en produceren CycloneDX. Hoogste betrouwbaarheid, smalste dekking: het ziet alleen code die u zelf hebt geschreven en nog steeds bouwt.
 
-**2. Binaries en containers — wat er werkelijk uitgaat.** Broncodeanalyse mist alles wat als gecompileerde afhankelijkheid binnenkomt of in een base image is gebakken. Container- en bestandssysteemscans dichten een deel van dat gat. Verwacht dat de twee beelden elkaar tegenspreken; die tegenspraak is zelf een bevinding.
+**2. Binaries en containers: wat er werkelijk uitgaat.** Broncodeanalyse mist alles wat als gecompileerde afhankelijkheid binnenkomt of in een base image is gebakken. Container- en bestandssysteemscans dichten een deel van dat gat. Verwacht dat de twee beelden elkaar tegenspreken; die tegenspraak is zelf een bevinding.
 
-**3. Het netwerk — wat er werkelijk wordt onderhandeld.** Configuratie is een intentie, geen waarneming. Passieve observatie van live TLS-onderhandeling over de hele omgeving is de enige manier om te ontdekken dat een dienst die TLS 1.3 documenteert nog steeds iets ouders accepteert bij een interne tegenpartij die nooit is geüpgraded. In een betalingsomgeving is dat vaak precies de tegenpartij die ertoe doet.
+**3. Het netwerk: wat er werkelijk wordt onderhandeld.** Configuratie is een intentie, geen waarneming. Passieve observatie van live TLS-onderhandeling over de hele omgeving is de enige manier om te ontdekken dat een dienst die TLS 1.3 documenteert nog steeds iets ouders accepteert bij een interne tegenpartij die nooit is geüpgraded. In een betalingsomgeving is dat vaak precies de tegenpartij die ertoe doet.
 
-**4. Het leveranciers- en hardwaredomein — wat u helemaal niet kunt scannen.** Hardware security modules, betaalterminals, netwerkappliances, mainframesubsystemen en elke SaaS-aanbieder in de keten. Geen enkele scanner komt daarbij. Dit kwart inventariseert u door ernaar te vragen, onder contract, en daar concentreert zich de werkelijke blootstelling van wholesale banking, want de systemen die clearen en settelen komen onevenredig vaak van leveranciers.
+**4. Het leveranciers- en hardwaredomein: wat u helemaal niet kunt scannen.** Hardware security modules, betaalterminals, netwerkappliances, mainframesubsystemen en elke SaaS-aanbieder in de keten. Geen enkele scanner komt daarbij. Dit kwart inventariseert u door ernaar te vragen, onder contract, en daar concentreert zich de werkelijke blootstelling van wholesale banking, want de systemen die clearen en settelen komen onevenredig vaak van leveranciers.
 
 Met het vierde begint u nu, want het heeft de langste doorlooptijd en het is geen technische taak. Het is een inkooptaak: een clausule over cryptografische disclosure en crypto-agility in het contract krijgen, en in de verlengingssjabloon, zodat het antwoord in 2028 binnenkomt als verplichting van de leverancier in plaats van als gunst. Elk kwartaal dat die clausule niet in de sjabloon staat, is een kwartaal aan verlengingen die later moeten worden opengebroken.
 
 ## Er een beheersmaatregel van maken in plaats van een project
 
-De faalmodus waarop ik zou wedden, is niet dat banken de inventaris overslaan. Het is dat ze die eenmalig laten opstellen, in 2028 een verdedigbare momentopname opleveren en hem laten verlopen — omdat hij is gefinancierd als projectresultaat binnen een post-quantumprogramma in plaats van gebouwd als onderhouden beheersmaatregel.
+De faalmodus waarop ik zou wedden, is niet dat banken de inventaris overslaan. Het is dat ze die eenmalig laten opstellen, in 2028 een verdedigbare momentopname opleveren en hem laten verlopen: omdat hij is gefinancierd als projectresultaat binnen een post-quantumprogramma in plaats van gebouwd als onderhouden beheersmaatregel.
 
 Een cryptografische inventarisatie veroudert sneller dan een assetregister. Certificaten roteren. Bibliotheken worden opgehoogd door afhankelijkheidsautomatisering. Een base image verandert en een hele dienst krijgt stilzwijgend een andere TLS-stack. Een momentopname uit 2028 is in 2029 materieel onjuist, en dat is precies wanneer het prioriteringswerk voor 2031 ervan afhangt.
 
@@ -187,7 +187,7 @@ Drie toezeggingen voorkomen dat.
 
 **Genereer hem in de pipeline, niet in een uitvraag.** Een CBOM hoort door de build te worden geproduceerd, naast de SBOM, en als geversioneerd artefact bij de release te worden opgeslagen. Een inventaris die is samengesteld door applicatie-eigenaren een vragenlijst te mailen, is bij aankomst al verouderd en laat zich niet diffen.
 
-**Diff hem, en alarmeer op de diff.** Het waardevolle signaal is niet de inventaris; het is de verandering in de inventaris. Een dienst die een nieuwe cryptografische afhankelijkheid heeft gekregen, een certificaat dat korter is geworden, een algoritme dat opduikt waar het er eerder niet was — dat zijn de gebeurtenissen die een beheersmaatregel waard zijn. Het is dezelfde redenering die het diffen van SBOM's nuttiger maakt dan het archiveren ervan.
+**Diff hem, en alarmeer op de diff.** Het waardevolle signaal is niet de inventaris; het is de verandering in de inventaris. Een dienst die een nieuwe cryptografische afhankelijkheid heeft gekregen, een certificaat dat korter is geworden, een algoritme dat opduikt waar het er eerder niet was: dat zijn de gebeurtenissen die een beheersmaatregel waard zijn. Het is dezelfde redenering die het diffen van SBOM's nuttiger maakt dan het archiveren ervan.
 
 **Koppel hem aan het register dat u al bijhoudt.** De CBOM beantwoordt "welke cryptografie"; het artikel 8-register beantwoordt "hoe kritiek, van wie, en wat ervan afhangt". Geen van beide is op zichzelf een prioritering. Gekoppeld leveren ze de enige rangorde die telt: kwantumkwetsbare bewerkingen gesorteerd op de kriticiteit van de bedrijfsfunctie die erbovenop draait. Die koppeling is het werkelijke resultaat van een inventarisatieprogramma, en het is de moeite waard dat in het plan ook zo te benoemen.
 

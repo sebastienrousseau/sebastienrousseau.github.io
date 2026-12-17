@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 imposait une API aux banques. FiDA leur impose un marché.
 
-**Sous PSD2, une banque pouvait se mettre en conformité seule.** Construire l'endpoint, publier la spécification, tenir l'objectif de disponibilité, terminé. La proposition Financial Data Access de la Commission européenne supprime cette option. La conformité passe par un dispositif de partage de données financières — un accord-cadre négocié entre détenteurs de données, utilisateurs de données et représentants des clients — et aucun établissement ne peut en constituer un à lui seul. Le travail technique est la moindre part. La part la plus lourde est une négociation commerciale sur le périmètre, les normes, la responsabilité et le prix, et elle se joue maintenant, pendant que la plupart des banques attendent un texte définitif.
+**Sous PSD2, une banque pouvait se mettre en conformité seule.** Construire l'endpoint, publier la spécification, tenir l'objectif de disponibilité, terminé. La proposition Financial Data Access de la Commission européenne supprime cette option. La conformité passe par un dispositif de partage de données financières (un accord-cadre négocié entre détenteurs de données, utilisateurs de données et représentants des clients) et aucun établissement ne peut en constituer un à lui seul. Le travail technique est la moindre part. La part la plus lourde est une négociation commerciale sur le périmètre, les normes, la responsabilité et le prix, et elle se joue maintenant, pendant que la plupart des banques attendent un texte définitif.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> FiDA n'est pas PSD2 avec davantage d'endpoints. Trois ruptures structurelles changent le sens de la conformité : l'accès est gouverné par un dispositif auquel il faut adhérer, et non par une interface que l'on construit seul ; les détenteurs de données pourraient demander une rémunération raisonnable, l'accès devenant alors un produit tarifé plutôt qu'une obligation gratuite ; et le périmètre atteint les crédits immobiliers, l'épargne, les investissements, les retraites et l'assurance non-vie — les produits sur lesquels les banques gagnent réellement de l'argent. Le texte est toujours en trilogue, mais les dispositifs qui définiront les normes se conçoivent dès maintenant, et c'est là que se situe le levier.</p>
+<p class="post-lead-tldr"><strong>En bref.</strong> FiDA n'est pas PSD2 avec davantage d'endpoints. Trois ruptures structurelles changent le sens de la conformité : l'accès est gouverné par un dispositif auquel il faut adhérer, et non par une interface que l'on construit seul ; les détenteurs de données pourraient demander une rémunération raisonnable, l'accès devenant alors un produit tarifé plutôt qu'une obligation gratuite ; et le périmètre atteint les crédits immobiliers, l'épargne, les investissements, les retraites et l'assurance non-vie : les produits sur lesquels les banques gagnent réellement de l'argent. Le texte est toujours en trilogue, mais les dispositifs qui définiront les normes se conçoivent dès maintenant, et c'est là que se situe le levier.</p>
 <p class="post-lead-heading"><strong>À retenir</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Aucune conformité unilatérale n'est possible.</strong> Un dispositif de partage de données financières est un accord-cadre multipartite couvrant les normes, les exigences d'interface, la répartition de la responsabilité et le règlement des différends. L'adhésion est la voie de conformité.</li>
   <li><strong>L'accès aux données acquiert un prix.</strong> Contrairement à l'accès gratuit aux comptes de paiement sous PSD2, la proposition autorise les détenteurs de données à percevoir une rémunération raisonnable liée au coût de mise à disposition des données. C'est une capacité de tarification dont la plupart des banques ne disposent pas.</li>
-  <li><strong>Le périmètre atteint les produits rentables.</strong> Crédits immobiliers, prêts, épargne, investissements, crypto-actifs, retraites et assurance non-vie — pas seulement le compte courant.</li>
+  <li><strong>Le périmètre atteint les produits rentables.</strong> Crédits immobiliers, prêts, épargne, investissements, crypto-actifs, retraites et assurance non-vie, pas seulement le compte courant.</li>
   <li><strong>Le texte n'est pas définitif, et c'est précisément l'enjeu.</strong> FiDA a failli être abandonné début 2025 et a survécu. Le texte reste en trilogue, et les règlements intérieurs des dispositifs se rédigent en parallèle, par ceux qui se présentent.</li>
 </ul>
 <p class="post-lead-related"><strong>À lire également :</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">The UK Payments Forward Plan in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 After Migration: Turning Payment Data into Banking Products</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Toute stratégie construite sur FiDA doit commencer par un constat honnête de l'état réel du dossier.
 
-La Commission l'a proposé en **juin 2023**, aux côtés du paquet paiements qui porte PSD3 et le règlement sur les services de paiement. Début 2025, la fuite d'un projet de programme de travail de la Commission a laissé entendre que FiDA pourrait être retiré — présenté à l'époque comme une réponse aux inquiétudes sur la charge pesant sur les établissements financiers européens. Le programme de travail définitif l'a maintenu parmi les propositions en cours, et la négociation s'est poursuivie. Le texte est passé par le trilogue et les institutions travaillent à un accord politique, les obligations devant s'appliquer progressivement après adoption, à mesure que les dispositifs se constituent.
+La Commission l'a proposé en **juin 2023**, aux côtés du paquet paiements qui porte PSD3 et le règlement sur les services de paiement. Début 2025, la fuite d'un projet de programme de travail de la Commission a laissé entendre que FiDA pourrait être retiré : présenté à l'époque comme une réponse aux inquiétudes sur la charge pesant sur les établissements financiers européens. Le programme de travail définitif l'a maintenu parmi les propositions en cours, et la négociation s'est poursuivie. Le texte est passé par le trilogue et les institutions travaillent à un accord politique, les obligations devant s'appliquer progressivement après adoption, à mesure que les dispositifs se constituent.
 
 Deux conséquences découlent de cet historique, et elles tirent en sens opposés.
 
 La proposition est **politiquement viable mais pas politiquement à l'abri** : un programme qui suppose que le texte actuel sortira inchangé s'expose. Le périmètre, le calendrier et le mécanisme de rémunération sont précisément les dispositions qui bougent en trilogue.
 
-Dans le même temps, les éléments les plus susceptibles de subsister sont les éléments **structurels** — gouvernance par dispositif, tableaux de bord des autorisations, principe de rémunération — parce qu'ils constituent l'architecture de la proposition plutôt que ses paramètres. Ce sont aussi ceux dont le délai de construction est le plus long.
+Dans le même temps, les éléments les plus susceptibles de subsister sont les éléments **structurels** (gouvernance par dispositif, tableaux de bord des autorisations, principe de rémunération) parce qu'ils constituent l'architecture de la proposition plutôt que ses paramètres. Ce sont aussi ceux dont le délai de construction est le plus long.
 
 La bonne posture n'est donc ni « attendre le texte définitif » ni « construire sur le projet actuel ». Elle consiste à bâtir les capacités que toute version plausible exigera, et à être présent là où les paramètres se décident.
 
@@ -154,7 +154,7 @@ C'est le volet le plus sous-doté du programme FiDA moyen. Les établissements o
 
 PSD2 obligeait les banques à céder gratuitement l'accès aux comptes de paiement. La proposition FiDA adopte une position différente : les détenteurs de données pourraient demander une **rémunération raisonnable** aux utilisateurs de données, liée au coût de mise à disposition, selon une méthodologie objective, transparente et non discriminatoire.
 
-Ce seul changement convertit une obligation en quelque chose qui se rapproche d'une ligne de produits régulée — et il exige une capacité dont la plupart des banques n'ont jamais eu besoin.
+Ce seul changement convertit une obligation en quelque chose qui se rapproche d'une ligne de produits régulée, et il exige une capacité dont la plupart des banques n'ont jamais eu besoin.
 
 ### Tableau 2 : ce à quoi une position de rémunération défendable doit répondre
 
@@ -179,16 +179,16 @@ Trois capacités portent le délai de construction, et aucune ne dépend du text
 
 **La normalisation des données produits.** Un dispositif définira des formats communs. Quels qu'ils soient, le travail de mise en correspondance des données produits historiques vers *n'importe quelle* norme externe est le même travail, et c'est le poste le plus lourd du plan.
 
-**L'état des autorisations comme infrastructure.** Un tableau de bord est une vue. En dessous doit se trouver un registre durable et auditable indiquant quelle autorisation a été accordée, par qui, sur quelles données, pour quelle durée, et quand elle a été retirée — interrogeable en temps réel par chaque système qui sert une requête. Les établissements qui construisent le tableau de bord avant le registre des autorisations construisent ce qu'ils devront reconstruire.
+**L'état des autorisations comme infrastructure.** Un tableau de bord est une vue. En dessous doit se trouver un registre durable et auditable indiquant quelle autorisation a été accordée, par qui, sur quelles données, pour quelle durée, et quand elle a été retirée : interrogeable en temps réel par chaque système qui sert une requête. Les établissements qui construisent le tableau de bord avant le registre des autorisations construisent ce qu'ils devront reconstruire.
 
 ## Le plan d'action opérationnel
 
-1. **Placez quelqu'un dans la discussion sur le dispositif.** Pas un architecte — un négociateur commercial mandaté sur la responsabilité et la tarification. C'est l'action au plus fort effet de levier, et celle que l'on reporte le plus souvent.
+1. **Placez quelqu'un dans la discussion sur le dispositif.** Pas un architecte : un négociateur commercial mandaté sur la responsabilité et la tarification. C'est l'action au plus fort effet de levier, et celle que l'on reporte le plus souvent.
 2. **Chiffrez la fourniture de données maintenant.** Construisez le modèle d'affectation tant que la question reste interne. Une méthodologie de rémunération inventée sous pression de négociation ne résistera pas à l'examen.
 3. **Lancez la résolution d'identité avant que le périmètre soit arrêté.** Toute version de FiDA suppose de savoir que votre client est un seul client. Rien de cela ne change en trilogue.
 4. **Construisez le registre des autorisations, pas le tableau de bord.** L'artefact visible représente une semaine de travail front-end. Le registre en dessous se déploie sur deux ans.
 5. **Inventoriez les silos honnêtement.** Identifiez les produits dans le périmètre qui sont aujourd'hui incapables de produire des données structurées et à jour. Cette liste est le véritable plan de programme.
-6. **Suivez le périmètre, pas les gros titres.** Les paramètres les plus susceptibles de bouger en trilogue — quels produits, quelles données, quel calendrier — sont exactement ceux que votre plan doit pouvoir absorber sans refonte.
+6. **Suivez le périmètre, pas les gros titres.** Les paramètres les plus susceptibles de bouger en trilogue (quels produits, quelles données, quel calendrier) sont exactement ceux que votre plan doit pouvoir absorber sans refonte.
 
 PSD2 a appris aux banques à traiter les données ouvertes comme un coût de conformité à minimiser. Cet instinct est le mauvais point de départ ici. Quand l'accès est tarifé, délimité par négociation et qu'il couvre les produits sur lesquels une banque gagne réellement de l'argent, les établissements qui le traitent comme un marché fixeront les conditions de ceux qui le traitent comme une charge.
 
@@ -207,7 +207,7 @@ Un accord-cadre entre détenteurs de données, utilisateurs de données et repr�
 Les éléments dont toute version aura besoin : la résolution d'identité client à travers les silos produits, la normalisation des données produits historiques vers une norme externe, et un registre durable des autorisations sous le tableau de bord. Aucun ne dépend de l'issue du périmètre ou du calendrier, et tous trois ont de longs délais de construction.
 
 **Faut-il résister à FiDA ou s'y engager ?**  
-Résister à une proposition qui a déjà survécu à une tentative de retrait est un mauvais emploi de la fenêtre restante. La question plus productive est de savoir si votre établissement est un détenteur net ou un utilisateur net de données sur les segments qui vous intéressent — car cela détermine si vous voulez une méthodologie de rémunération haute ou basse, et cet arbitrage se règle dans le dispositif, pas à Bruxelles.
+Résister à une proposition qui a déjà survécu à une tentative de retrait est un mauvais emploi de la fenêtre restante. La question plus productive est de savoir si votre établissement est un détenteur net ou un utilisateur net de données sur les segments qui vous intéressent, car cela détermine si vous voulez une méthodologie de rémunération haute ou basse, et cet arbitrage se règle dans le dispositif, pas à Bruxelles.
 
 ## Références
 

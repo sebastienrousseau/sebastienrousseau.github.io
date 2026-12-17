@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # De portemonnee komt in december, de acceptatieplicht een jaar later.
 
-**Tien jaar lang bezaten banken de login.** De instelling gaf de verklaring uit, voerde de authenticatie uit, hield het auditspoor bij en bepaalde wat "geverifieerd" betekende. De Europese verordening over digitale identiteit beëindigt die opzet zonder dat ooit met zoveel woorden te zeggen. Zij verplicht elke lidstaat om vóór december 2026 een portemonnee beschikbaar te stellen aan burgers, en zij verplicht banken — bij sector genoemd, niet bij gevolgtrekking — om die portemonnee vóór december 2027 te accepteren voor sterke gebruikersauthenticatie. Tussen die twee data ligt een jaar waarin de verklaring bestaat, klanten haar bij zich dragen en de verplichting nog niet bijt. De meeste instellingen behandelen dat jaar als speling. Het is het bouwvenster.
+**Tien jaar lang bezaten banken de login.** De instelling gaf de verklaring uit, voerde de authenticatie uit, hield het auditspoor bij en bepaalde wat "geverifieerd" betekende. De Europese verordening over digitale identiteit beëindigt die opzet zonder dat ooit met zoveel woorden te zeggen. Zij verplicht elke lidstaat om vóór december 2026 een portemonnee beschikbaar te stellen aan burgers, en zij verplicht banken (bij sector genoemd, niet bij gevolgtrekking) om die portemonnee vóór december 2027 te accepteren voor sterke gebruikersauthenticatie. Tussen die twee data ligt een jaar waarin de verklaring bestaat, klanten haar bij zich dragen en de verplichting nog niet bijt. De meeste instellingen behandelen dat jaar als speling. Het is het bouwvenster.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 herschreef eIDAS. Twee data tellen: vóór <strong>24 december 2026</strong> moet elke lidstaat ten minste één European Digital Identity Wallet aanbieden, en vóór <strong>24 december 2027</strong> moeten grote en middelgrote vertrouwende partijen in de genoemde sectoren — waaronder het bank- en financiële wezen — die accepteren voor sterke gebruikersauthenticatie zodra een gebruiker daarom vraagt. De rol van de bank verschuift van uitgever van verklaringen naar geregistreerde vertrouwende partij, en registratie is een juridische voorwaarde vooraf, geen technische. De engineering is onopvallend. De gevolgen voor governance, aansprakelijkheid en identiteitsvaststelling zijn dat niet.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 herschreef eIDAS. Twee data tellen: vóór <strong>24 december 2026</strong> moet elke lidstaat ten minste één European Digital Identity Wallet aanbieden, en vóór <strong>24 december 2027</strong> moeten grote en middelgrote vertrouwende partijen in de genoemde sectoren, waaronder het bank- en financiële wezen, die accepteren voor sterke gebruikersauthenticatie zodra een gebruiker daarom vraagt. De rol van de bank verschuift van uitgever van verklaringen naar geregistreerde vertrouwende partij, en registratie is een juridische voorwaarde vooraf, geen technische. De engineering is onopvallend. De gevolgen voor governance, aansprakelijkheid en identiteitsvaststelling zijn dat niet.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Acceptatie gebeurt op voorwaarden van de gebruiker.</strong> De verplichting wordt geactiveerd door het vrijwillige verzoek van de gebruiker. Een bank bepaalt niet welke klanten een portemonnee mogen tonen, alleen of zij er klaar voor is wanneer zij dat doen.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Dit is vaststaand recht, anders dan het meeste in het dossier 2026.** Regulation (EU) 2024/1183 is van kracht. De data staan vast in de tekst in plaats van te wachten op de triloog, waardoor dit een van de weinige programma's is waarop met vertrouwen kan worden gepland.
 > - **De bank wordt een vertrouwende partij.** Dat is een omschreven juridische rol met een registratieplicht eraan vast. Het is het eerste identiteitsregime waarin een bank formeel, bij een publieke registerhouder, moet verklaren wat zij haar klanten wil vragen.
-> - **Acceptatie is geen authenticatiestrategie.** De verplichting is om een presentatie uit de portemonnee te accepteren wanneer een gebruiker die aanbiedt. Wat de bank met de verkregen zekerheid doet — en hoe zij die rijmt met haar eigen risicomodel — blijft aan de bank.
+> - **Acceptatie is geen authenticatiestrategie.** De verplichting is om een presentatie uit de portemonnee te accepteren wanneer een gebruiker die aanbiedt. Wat de bank met de verkregen zekerheid doet, en hoe zij die rijmt met haar eigen risicomodel, blijft aan de bank.
 > - **Het lastige begint nadat de verklaring is geverifieerd.** Een cryptografisch geldige presentatie vertelt u dat de houder is wie de staat zegt dat hij is. Zij vertelt u niet of hij de persoon is die in 2014 de rekening opende.
 
 ## Twee data, één gat
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 wijzigde de oorspronkelijke eIDAS-verordening, Regulat
 
 De eerste rust op de lidstaten. Vóór **24 december 2026** moet elke lidstaat ten minste één European Digital Identity Wallet beschikbaar stellen aan burgers en ingezetenen. Dat is een leveringsplicht: de staat, of een partij die hij aanwijst, levert de portemonnee, en natuurlijke personen betalen er niet voor.
 
-De tweede rust op vertrouwende partijen. Vóór **24 december 2027** moeten grote en middelgrote vertrouwende partijen die wettelijk of contractueel verplicht zijn sterke gebruikersauthenticatie toe te passen bij identificatie — en die actief zijn in een van de genoemde sectoren, waaronder het bank- en financiële wezen — de portemonnee accepteren wanneer een gebruiker daar vrijwillig om vraagt, op grond van Article 5f.
+De tweede rust op vertrouwende partijen. Vóór **24 december 2027** moeten grote en middelgrote vertrouwende partijen die wettelijk of contractueel verplicht zijn sterke gebruikersauthenticatie toe te passen bij identificatie (en die actief zijn in een van de genoemde sectoren, waaronder het bank- en financiële wezen) de portemonnee accepteren wanneer een gebruiker daar vrijwillig om vraagt, op grond van Article 5f.
 
 Daar zitten twaalf maanden tussen, en de volgorde doet ertoe. De verklaring komt eerst. De plicht om haar te accepteren komt een jaar later.
 
-De meeste programmaplannen die ik heb gezien, ankeren op de datum in 2027. Dat is een redelijke lezing van een compliancedeadline en een slechte lezing van het werkelijke risico. Vanaf december 2026 kunnen klanten van een bank een door de staat uitgegeven digitale identiteitsverklaring bezitten die de bank nog niet kan verwerken. Concurrenten die dat wel kunnen, zullen haar gebruiken — voor klantacceptatie in seconden in plaats van dagen, en voor herauthenticatietrajecten die het uploaden van documenten volledig overslaan. De deadline is 2027. De concurrentiële blootstelling begint in 2026.
+De meeste programmaplannen die ik heb gezien, ankeren op de datum in 2027. Dat is een redelijke lezing van een compliancedeadline en een slechte lezing van het werkelijke risico. Vanaf december 2026 kunnen klanten van een bank een door de staat uitgegeven digitale identiteitsverklaring bezitten die de bank nog niet kan verwerken. Concurrenten die dat wel kunnen, zullen haar gebruiken: voor klantacceptatie in seconden in plaats van dagen, en voor herauthenticatietrajecten die het uploaden van documenten volledig overslaan. De deadline is 2027. De concurrentiële blootstelling begint in 2026.
 
 ## Vertrouwende partij is een juridische rol, geen integratiepatroon
 
 Dit is de bepaling die in technische lezingen het vaakst wordt overgeslagen, en het is de bepaling met de langste doorlooptijd.
 
-Op grond van Article 5b moet een partij die zich op European Digital Identity Wallets wil verlaten, zich registreren in de lidstaat waar zij is gevestigd. Registratie is geen aanmelding op een ontwikkelaarsportaal. Zij identificeert de instelling, legt de lidstaat van vestiging en het registratienummer vast en dekt — cruciaal — het beoogde gebruik, inclusief de attributen die de vertrouwende partij zal opvragen.
+Op grond van Article 5b moet een partij die zich op European Digital Identity Wallets wil verlaten, zich registreren in de lidstaat waar zij is gevestigd. Registratie is geen aanmelding op een ontwikkelaarsportaal. Zij identificeert de instelling, legt de lidstaat van vestiging en het registratienummer vast en dekt, cruciaal, het beoogde gebruik, inclusief de attributen die de vertrouwende partij zal opvragen.
 
 Daaruit volgen drie gevolgen, en geen ervan is een engineeringprobleem.
 
@@ -135,7 +135,7 @@ Daaruit volgen drie gevolgen, en geen ervan is een engineeringprobleem.
 
 **Productwijzigingen krijgen een registratieafhankelijkheid.** Een nieuw traject dat een attribuut buiten de geregistreerde reikwijdte nodig heeft, is geen sprintitem. Wat de administratieve doorlooptijd per lidstaat ook blijkt te zijn, dezelfde dag is het niet.
 
-**Banken in meerdere jurisdicties registreren zich op meerdere plaatsen.** Een instelling die in verschillende lidstaten is gevestigd, heeft met verschillende registerhouders te maken. De portemonnee is ontworpen om grensoverschrijdend te werken — een Duitse portemonnee werkt bij een Franse vertrouwende partij — maar de registratieplicht hangt aan de vestiging, en de groepsstructuur bepaalt hoeveel gesprekken dat betekent.
+**Banken in meerdere jurisdicties registreren zich op meerdere plaatsen.** Een instelling die in verschillende lidstaten is gevestigd, heeft met verschillende registerhouders te maken. De portemonnee is ontworpen om grensoverschrijdend te werken, een Duitse portemonnee werkt bij een Franse vertrouwende partij, maar de registratieplicht hangt aan de vestiging, en de groepsstructuur bepaalt hoeveel gesprekken dat betekent.
 
 ### Tabel 1: Waar de bank vóór en na staat
 
@@ -166,7 +166,7 @@ Een presentatie uit de portemonnee geeft cryptografische zekerheid dat een reeks
 
 Zij vertelt u niet dat deze persoon de klant is die de rekening heeft geopend.
 
-Voor klantacceptatie maakt dat onderscheid weinig uit — de portemonnee benadert het ideaal, en identiteitsvaststelling die nu een documentscan, een liveness-controle en een handmatige beoordeling vergt, klapt samen tot één presentatie. Voor een bestaande portefeuille maakt het enorm uit. Een door de staat uitgegeven digitale identiteit koppelen aan een rekening die in 2014 werd geopend op een inmiddels verlopen paspoort, onder een naam die mogelijk is gewijzigd, is een recordkoppelingsprobleem. Het is hetzelfde werk aan entiteitsresolutie dat open finance- en klantdataprogramma's telkens opnieuw ontdekken, en het wordt niet eenvoudiger doordat de binnenkomende verklaring cryptografisch uitmuntend is.
+Voor klantacceptatie maakt dat onderscheid weinig uit: de portemonnee benadert het ideaal, en identiteitsvaststelling die nu een documentscan, een liveness-controle en een handmatige beoordeling vergt, klapt samen tot één presentatie. Voor een bestaande portefeuille maakt het enorm uit. Een door de staat uitgegeven digitale identiteit koppelen aan een rekening die in 2014 werd geopend op een inmiddels verlopen paspoort, onder een naam die mogelijk is gewijzigd, is een recordkoppelingsprobleem. Het is hetzelfde werk aan entiteitsresolutie dat open finance- en klantdataprogramma's telkens opnieuw ontdekken, en het wordt niet eenvoudiger doordat de binnenkomende verklaring cryptografisch uitmuntend is.
 
 Instellingen die integratie van de portemonnee als een kanaalproject behandelen, bouwen een werkende presentatiestroom en ontdekken daarna dat de interessante faalwijze het matchpercentage tegen hun eigen klantenbestand is. Dat werk heeft een lange doorlooptijd en geen afhankelijkheid van welke uitvoeringshandeling dan ook. Het kan nu beginnen.
 
@@ -176,7 +176,7 @@ Instellingen die integratie van de portemonnee als een kanaalproject behandelen,
 |---|---|---|
 | Registratie als vertrouwende partij in elke lidstaat van vestiging | Registerhouder operationeel | Bepaal de attribuutreikwijdte die u verklaart |
 | Verificatie van presentaties, vertrouwenslijst en afhandeling van intrekking | Ja, voor end-to-end-testen | Protocolkeuze en dienstontwerp |
-| Een geverifieerde identiteit koppelen aan een bestaand klantrecord | Nee | Ja — dit is de langste paal |
+| Een geverifieerde identiteit koppelen aan een bestaand klantrecord | Nee | Ja: dit is de langste paal |
 | Acceptatie van de portemonnee rijmen met SCA-verplichtingen | Nee | Ja |
 | Aansprakelijkheid, incident- en geschilafhandeling voor een verklaring die u niet uitgaf | Nee | Ja |
 | Toetsing op attribuutminimalisatie van bestaande trajecten | Nee | Ja |

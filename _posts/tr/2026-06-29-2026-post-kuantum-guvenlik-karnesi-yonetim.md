@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kuantum kafeslerine dönüşen soyut dijital yönetim kurulu masası — temel bankacılık altyapısını FIPS 203 ve 204'e taşımak için gereken stratejik yönetişimi görselleştiriyor"
+banner_alt: "Kuantum kafeslerine dönüşen soyut dijital yönetim kurulu masası: temel bankacılık altyapısını FIPS 203 ve 204'e taşımak için gereken stratejik yönetişimi görselleştiriyor"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Sonuç
 
-Birinci kademe bir bankanın kriptografik ortamı artık yalnızca bir CISO meselesi değildir. Mali sorumluluk altyapısıdır. NIST FIPS 203 ve 204 algoritmaları belirler; DORA Madde 5 hesap verebilirlik yüzeyini belirler; SM&CR ise bunu adı belli bir üst yöneticiye bağlar. Yukarıdaki karne — Envanter Bütünlüğü, HNDL Maruziyeti, Göç İlerlemesi, Kripto-Çeviklik — bir yönetim kuruluna bu ortamı kriptografik kodu okumak zorunda kalmadan yönetmek için gereken dört rakamı verir.
+Birinci kademe bir bankanın kriptografik ortamı artık yalnızca bir CISO meselesi değildir. Mali sorumluluk altyapısıdır. NIST FIPS 203 ve 204 algoritmaları belirler; DORA Madde 5 hesap verebilirlik yüzeyini belirler; SM&CR ise bunu adı belli bir üst yöneticiye bağlar. Yukarıdaki karne (Envanter Bütünlüğü, HNDL Maruziyeti, Göç İlerlemesi, Kripto-Çeviklik) bir yönetim kuruluna bu ortamı kriptografik kodu okumak zorunda kalmadan yönetmek için gereken dört rakamı verir.
 
 En önemli rakam HNDL Maruziyeti'dir. Bugün bir toptan ödeme arşivinde duran her eski şifreli kayıt, ilk kriptografik açıdan ilgili kuantum bilgisayarın teslim edildiği gün okunabilir hale gelecektir. Geri sayım sessiz ve asimetriktir: savunucular yalnızca ellerindeki veri üzerinden hareket edebilirken düşmanlar yıllar önce sızdırdıkları veri üzerinden hareket edebilir. 2024'te RSA-2048 ile şifrelenmiş 30 yıllık bir kurumsal tahvil sözleşmesi, bir CRQC devreye girdiği gün gizlilik garantisini kaybeden bir sözleşmedir.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) ve benzerleri, bunu çok yıllı bir platform yeniden yazımından bir yapılandırma değişikliğine indirger. Yönetim kurulunun işi kodu yazmak değildir. Yönetim kurulunun işi, Kripto-Çeviklik Hazırlık Endeksi'nin — soyutlanmış bir kriptografik arayüzün arkasındaki çekirdek uygulamaların payı — on iki ay içinde %85'i geçmesini talep etmek ve üç ayda bir karneyi okumaktır.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) ve benzerleri, bunu çok yıllı bir platform yeniden yazımından bir yapılandırma değişikliğine indirger. Yönetim kurulunun işi kodu yazmak değildir. Yönetim kurulunun işi, Kripto-Çeviklik Hazırlık Endeksi'nin, soyutlanmış bir kriptografik arayüzün arkasındaki çekirdek uygulamaların payı, on iki ay içinde %85'i geçmesini talep etmek ve üç ayda bir karneyi okumaktır.
 
 <aside class="author-card" aria-label="Yazar hakkında"><img alt="Sebastien Rousseau'nun portresi" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Uygulamalı yapay zeka, ISO 20022 göçü, finansal hizmetler için post-kuantum kriptografi ve toptan ödemelerin yapısal dönüşümü üzerine yazan kıdemli bankacılık teknoloğu.</span><span class="author-credentials">HSBC Ticari & Yatırım Bankacılığı, PayPal, Barclays, Shazam genelinde 20+ yıl. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Son inceleme <time datetime="2026-06-29">2026-06-29</time>.</p>

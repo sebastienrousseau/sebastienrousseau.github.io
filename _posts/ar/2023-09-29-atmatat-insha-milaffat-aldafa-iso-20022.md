@@ -109,12 +109,12 @@ last_reviewed: "2026-05-24"
 > **ملخص تنفيذي / نقاط رئيسية**
 >
 > - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) هو تنسيق XML منظم يستخدم لبدء التحويلات الائتمانية ضمن SEPA (EPC SCT rulebook) وCBPR+، معيار رسائل SWIFT العابرة للحدود الإلزامي للبنوك المراسلة من نوفمبر 2025.
-> - تقرأ **[pain001 ⧉][00]** بيانات الدفع من CSV أو SQLite، وتربط الصفوف بهرمية رسالة pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf)، ثم تولد ملف XML مطابقًا عبر مولد قائم على template — ثلاث أسطر Python من البيانات إلى XML موثق.
+> - تقرأ **[pain001 ⧉][00]** بيانات الدفع من CSV أو SQLite، وتربط الصفوف بهرمية رسالة pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf)، ثم تولد ملف XML مطابقًا عبر مولد قائم على template: ثلاث أسطر Python من البيانات إلى XML موثق.
 > - يعمل **تحقق XSD** على كل ملف مولد قبل كتابة المخرجات؛ ترفع المكتبة استثناءً وصفيًا يحدد العنصر الفاشل أو cardinality أو type mismatch، فتُلتقط الأخطاء وقت التوليد بدلًا من مرحلة الإرسال إلى البنك.
 > - يُحسب **CtrlSum وNbOfTxs** من مجموعة المعاملات ولا يُدخلان يدويًا، مما يزيل أكثر أسباب رفض ملفات الدفع شيوعًا في بوابات معالجة SEPA وCBPR+.
 > - تدعم المكتبة كلًا من **SEPA Credit Transfer** (EUR داخل منطقة SEPA) و**CBPR+** (عابر للحدود ومتعدد العملات) عبر معامل `message_type`، مع معالجة اختلافات التحقق على مستوى الحقول داخليًا.
 
-[**pain001 ⧉**][00] مكتبة Python مفتوحة المصدر لتوليد ملفات بدء الدفع وفق ISO 20022. تقرأ بيانات الدفع من إدخال منظم (CSV أو SQLite)، وتتحقق من البيانات، وتولد مستند XML مطابقًا بصيغة pain.001.001.09، ثم تتحقق من المخرجات مقابل مخطط ISO 20022 XSD — كل ذلك في استدعاء دالة واحد.
+[**pain001 ⧉**][00] مكتبة Python مفتوحة المصدر لتوليد ملفات بدء الدفع وفق ISO 20022. تقرأ بيانات الدفع من إدخال منظم (CSV أو SQLite)، وتتحقق من البيانات، وتولد مستند XML مطابقًا بصيغة pain.001.001.09، ثم تتحقق من المخرجات مقابل مخطط ISO 20022 XSD: كل ذلك في استدعاء دالة واحد.
 
 يصف هذا المقال بنية رسالة ISO 20022 pain.001، وكيف يربط pain001 بيانات الإدخال بعناصر الرسالة، وخط التحقق، وخيارات تهيئة SEPA مقابل CBPR+.
 
@@ -122,7 +122,7 @@ last_reviewed: "2026-05-24"
 
 تتكون رسالة ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) من ثلاثة مستويات:
 
-**GrpHdr** (Group Header) — كتلة واحدة لكل ملف:
+**GrpHdr** (Group Header): كتلة واحدة لكل ملف:
 
 | العنصر | الوصف | مثال |
 |---|---|---|
@@ -132,18 +132,18 @@ last_reviewed: "2026-05-24"
 | `CtrlSum` | مجموع كل المبالغ المطلوبة | `15000.00` |
 | `InitgPty/Nm` | اسم الطرف المنشئ | `Acme Corp` |
 
-**PmtInf** (Payment Information) — كتلة واحدة أو أكثر لكل ملف، وتجمع المعاملات حسب حساب المدين وتاريخ الدفع:
+**PmtInf** (Payment Information): كتلة واحدة أو أكثر لكل ملف، وتجمع المعاملات حسب حساب المدين وتاريخ الدفع:
 
 | العنصر | الوصف |
 |---|---|
 | `PmtInfId` | معرف معلومات الدفع |
-| `PmtMtd` | طريقة الدفع — دائمًا `TRF` للتحويل الائتماني |
+| `PmtMtd` | طريقة الدفع: دائمًا `TRF` للتحويل الائتماني |
 | `ReqdExctnDt/Dt` | تاريخ التنفيذ المطلوب |
 | `Dbtr/Nm` | اسم المدين (المرسل) |
 | `DbtrAcct/Id/IBAN` | رقم IBAN للمدين |
 | `DbtrAgt/FinInstnId/BICFI` | رمز BIC لبنك المدين |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — عنصر واحد أو أكثر داخل كل كتلة PmtInf:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): عنصر واحد أو أكثر داخل كل كتلة PmtInf:
 
 | العنصر | الوصف |
 |---|---|
@@ -266,9 +266,9 @@ create_xml_v9(
 ## المراجع
 
 1. European Payments Council. *إرشادات تنفيذ مخطط SEPA Credit Transfer من العميل إلى البنك (v1.1)*. EPC، 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *إرشادات استخدام CBPR+ — بدء التحويل الائتماني للعميل (pain.001)*. SWIFT Standards، 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — الخدمات المالية — مخطط الرسائل العالمي للقطاع المالي*. ISO.org، 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — مولد ملفات دفع ISO 20022*. GitHub، 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *إرشادات استخدام CBPR+: بدء التحويل الائتماني للعميل (pain.001)*. SWIFT Standards، 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022، الخدمات المالية، مخطط الرسائل العالمي للقطاع المالي*. ISO.org، 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: مولد ملفات دفع ISO 20022*. GitHub، 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

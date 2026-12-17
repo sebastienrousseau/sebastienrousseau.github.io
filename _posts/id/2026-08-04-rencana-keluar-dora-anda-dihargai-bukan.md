@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Rencana keluar DORA Anda dihargai, bukan direncanakan. Pada Januari harganya lenyap.
 
-**Dalam lima bulan, tagihan yang membuat keluar dari cloud tak terbayangkan dinolkan oleh undang-undang, dan alasan paling awet dalam manajemen risiko pihak ketiga ikut lenyap bersamanya.** DORA mewajibkan strategi keluar bagi layanan TIK yang menopang fungsi kritis atau penting sejak aturan itu mulai berlaku. Sebagian besar bank menuliskannya. Jauh lebih sedikit yang menghitung biayanya, dan lebih sedikit lagi yang melatihnya, karena jawaban jujur atas pertanyaan "apa yang dibutuhkan untuk pergi?" melibatkan tagihan egress data yang tak seorang pun ingin sodorkan ke komite biaya. Mulai **12 Januari 2027**, Undang-Undang Data Uni Eropa menghapus biaya perpindahan penyedia sepenuhnya, termasuk egress data. Itu tidak membuat migrasi menjadi mudah. Itu menyingkirkan satu-satunya hambatan yang bisa disebut tak teratasi tanpa ada yang perlu menguji apakah memang demikian — dan begitu penghalang komersial hilang, yang tersisa adalah persoalan rekayasa yang berhak dilihat jawabannya oleh pengawas.
+**Dalam lima bulan, tagihan yang membuat keluar dari cloud tak terbayangkan dinolkan oleh undang-undang, dan alasan paling awet dalam manajemen risiko pihak ketiga ikut lenyap bersamanya.** DORA mewajibkan strategi keluar bagi layanan TIK yang menopang fungsi kritis atau penting sejak aturan itu mulai berlaku. Sebagian besar bank menuliskannya. Jauh lebih sedikit yang menghitung biayanya, dan lebih sedikit lagi yang melatihnya, karena jawaban jujur atas pertanyaan "apa yang dibutuhkan untuk pergi?" melibatkan tagihan egress data yang tak seorang pun ingin sodorkan ke komite biaya. Mulai **12 Januari 2027**, Undang-Undang Data Uni Eropa menghapus biaya perpindahan penyedia sepenuhnya, termasuk egress data. Itu tidak membuat migrasi menjadi mudah. Itu menyingkirkan satu-satunya hambatan yang bisa disebut tak teratasi tanpa ada yang perlu menguji apakah memang demikian: dan begitu penghalang komersial hilang, yang tersisa adalah persoalan rekayasa yang berhak dilihat jawabannya oleh pengawas.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratis tidak sama dengan mudah.</strong> Undang-undang ini menghapus biayanya, bukan penataan ulang arsitekturnya. Ketergantungan pada layanan terkelola tidak menjadi portabel hanya karena transfernya kini gratis.</li>
   <li><strong>"Diuji secukupnya" adalah frasa yang menggigit.</strong> DORA meminta rencana keluar yang teruji, bukan yang tertulis, dan alasan komersial atas kesenjangan itu ditarik pada tanggal yang sudah diketahui.</li>
   <li><strong>Kontrak adalah pekerjaan jangka dekat.</strong> Ketentuan yang disusun di seputar rezim penagihan yang akan lenyap perlu ditulis ulang sebelum siklus perpanjangan, bukan sesudahnya.</li>
-  <li><strong>Pertanyaan yang tidak nyaman adalah konsentrasi.</strong> Jika keluar kini murah dan tetap tidak kredibel, alasannya bersifat arsitektural — dan itulah persis yang ditanyakan para pengawas.</li>
+  <li><strong>Pertanyaan yang tidak nyaman adalah konsentrasi.</strong> Jika keluar kini murah dan tetap tidak kredibel, alasannya bersifat arsitektural: dan itulah persis yang ditanyakan para pengawas.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan terkait:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA menyelamatkan Anda dari NIS2. Ia tidak akan menyelamatkan Anda dari CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Tim merah menjadi rantai pasok yang diawasi: apa yang sebenarnya dituntut rezim TLPT DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Sebuah tanggal, bukan arah.** Biaya perpindahan berakhir pada 12 Januari 2027. Hak menurut undang-undang untuk berpindah, dan menerima bantuan teknis untuk itu, sudah berlaku sejak 12 September 2025.
 > - **Yang ditarik adalah alasannya, bukan kesulitannya.** Penetapan harga egress tak pernah menjadi satu-satunya sebab rencana keluar tetap teoretis. Itu adalah sebab yang tidak menuntut siapa pun mengakui adanya masalah arsitektur.
 > - **DORA sudah meminta lebih dari sekadar dokumen.** Pasal 28(8) mewajibkan strategi keluar yang menyeluruh, terdokumentasi, diuji secukupnya, dan ditinjau berkala.
-> - **Pertanyaan pengawas berubah bentuk.** Bukan "apakah Anda punya rencana keluar?" melainkan "Anda bilang kendalanya biaya — biaya itu hilang, jadi tunjukkan latihannya."
+> - **Pertanyaan pengawas berubah bentuk.** Bukan "apakah Anda punya rencana keluar?" melainkan "Anda bilang kendalanya biaya: biaya itu hilang, jadi tunjukkan latihannya."
 
 ## Apa yang sebenarnya berubah pada 12 Januari 2027
 
@@ -117,7 +117,7 @@ Sejak **12 September 2025**, pelanggan layanan pemrosesan data yang tercakup mem
 
 Sejak undang-undang itu berlaku, sebuah rezim transisi membatasi apa yang boleh ditagih penyedia. Dalam jendela itu, biaya perpindahan dan egress tidak boleh melampaui biaya yang benar-benar ditanggung penyedia dan yang terkait langsung dengan proses perpindahan bersangkutan. Tanpa margin, tanpa penetapan harga strategis.
 
-Mulai **12 Januari 2027**, berdasarkan ketentuan penghapusan bertahap dalam Pasal 29, biaya perpindahan dilarang sepenuhnya. Itu termasuk biaya egress data — penetapan harga transfer per gigabyte yang paling berperan membuat pemodelan keluar tampak mustahil ditanggung.
+Mulai **12 Januari 2027**, berdasarkan ketentuan penghapusan bertahap dalam Pasal 29, biaya perpindahan dilarang sepenuhnya. Itu termasuk biaya egress data: penetapan harga transfer per gigabyte yang paling berperan membuat pemodelan keluar tampak mustahil ditanggung.
 
 Tiga konsekuensi langsung menyusul, dan hanya satu di antaranya soal uang.
 
@@ -141,11 +141,11 @@ Di bawahnya, tiga kendala yang lebih berat mengerjakan pekerjaan sesungguhnya, d
 
 | Hambatan untuk keluar | Dihapus pada 12 Januari 2027? |
 |---|---|
-| Biaya egress dan perpindahan | **Ya** — dilarang sepenuhnya |
-| Ketentuan kontrak yang dibangun di seputar biaya itu | Tidak — perlu dinegosiasikan ulang |
-| Keterikatan pada layanan terkelola | Tidak — penataan ulang arsitektur, bukan transfer |
+| Biaya egress dan perpindahan | **Ya**: dilarang sepenuhnya |
+| Ketentuan kontrak yang dibangun di seputar biaya itu | Tidak: perlu dinegosiasikan ulang |
+| Keterikatan pada layanan terkelola | Tidak: penataan ulang arsitektur, bukan transfer |
 | Gravitasi data di lingkungan analitik | Tidak |
-| Ketiadaan peralihan yang pernah dilatih | Tidak — itulah pekerjaannya |
+| Ketiadaan peralihan yang pernah dilatih | Tidak: itulah pekerjaannya |
 
 Kolom kedua itulah intinya. Satu baris berubah, dan itulah baris yang selama ini mewakili semua baris lainnya.
 
@@ -153,7 +153,7 @@ Kolom kedua itulah intinya. Satu baris berubah, dan itulah baris yang selama ini
 
 Kewajiban yang tersingkap di sini bukan hal baru, dan ia lebih menuntut daripada yang biasa dianggap.
 
-Pasal 28(8) mewajibkan entitas keuangan menyusun strategi keluar bagi layanan TIK yang menopang fungsi kritis atau penting. Strategi itu harus memperhitungkan kegagalan penyedia, penurunan mutu layanan, gangguan usaha akibat penyediaan yang tidak memadai, serta risiko material terhadap penyelenggaraan layanan yang berkesinambungan. Rencananya harus menyeluruh, terdokumentasi, dan — frasa yang penting — **diuji secukupnya serta ditinjau berkala**.
+Pasal 28(8) mewajibkan entitas keuangan menyusun strategi keluar bagi layanan TIK yang menopang fungsi kritis atau penting. Strategi itu harus memperhitungkan kegagalan penyedia, penurunan mutu layanan, gangguan usaha akibat penyediaan yang tidak memadai, serta risiko material terhadap penyelenggaraan layanan yang berkesinambungan. Rencananya harus menyeluruh, terdokumentasi, dan, frasa yang penting, **diuji secukupnya serta ditinjau berkala**.
 
 "Diuji secukupnya" selalu menjadi klausul yang sulit. Dokumen yang menguraikan migrasi bukanlah bukti bahwa migrasi itu mungkin dilakukan dalam rentang waktu yang dapat ditoleransi. Ekspektasi pengawas tertuju pada kemampuannya, bukan pada artefaknya.
 
@@ -182,7 +182,7 @@ Dari sini muncul satu pekerjaan tersendiri dengan tenggat alami: identifikasi pe
 
 Ada kemungkinan tak nyaman yang layak disebut, karena tanggal Januari akan memaksanya ke permukaan.
 
-Jika berpindah itu gratis dan keluar tetap tidak kredibel, maka biaya tak pernah menjadi kendala yang mengikat. Kendala yang mengikat adalah konsentrasi — fungsi kritis yang berada pada penyedia yang secara praktis tak bisa ditinggalkan, yang persis merupakan kondisi yang keberadaan rezim pihak ketiga DORA dimaksudkan untuk menyingkapnya, dan alasan mengapa penyedia pihak ketiga TIK yang kritis ditetapkan dan diawasi sejak awal.
+Jika berpindah itu gratis dan keluar tetap tidak kredibel, maka biaya tak pernah menjadi kendala yang mengikat. Kendala yang mengikat adalah konsentrasi: fungsi kritis yang berada pada penyedia yang secara praktis tak bisa ditinggalkan, yang persis merupakan kondisi yang keberadaan rezim pihak ketiga DORA dimaksudkan untuk menyingkapnya, dan alasan mengapa penyedia pihak ketiga TIK yang kritis ditetapkan dan diawasi sejak awal.
 
 Ini bukan argumen untuk memulangkan beban kerja. Cloud tetap jawaban yang tepat bagi sebagian besar yang dijalankan bank, dan keluar yang dieksekusi buruk lebih buruk daripada ketergantungan yang dikelola baik. Ini argumen untuk mengetahui Anda berada di antara dua situasi itu yang mana, dan mampu membuktikannya. Lembaga yang bisa berkata "kami menguji keluar sebagian dari layanan ini, memakan sebelas minggu, inilah yang rusak" berada dalam percakapan pengawasan yang jauh berbeda dari lembaga yang menghasilkan dokumen empat puluh halaman dan sebuah perkiraan.
 
@@ -192,13 +192,13 @@ Regulasi telah menyingkirkan alasannya. Ia tidak menyingkirkan masalahnya, dan m
 
 Lima langkah, dan yang pertama bukan telaah kontrak.
 
-1. **Pilih satu fungsi kritis atau penting dan hitung biaya keluarnya secara jujur — sekarang, dengan harga lama.** Anda menginginkan angkanya selagi egress masih berharga, karena ia memberi tahu seberapa besar keengganan Anda yang benar-benar bersifat finansial. Kerap jawabannya: lebih kecil daripada dugaan semua orang.
+1. **Pilih satu fungsi kritis atau penting dan hitung biaya keluarnya secara jujur: sekarang, dengan harga lama.** Anda menginginkan angkanya selagi egress masih berharga, karena ia memberi tahu seberapa besar keengganan Anda yang benar-benar bersifat finansial. Kerap jawabannya: lebih kecil daripada dugaan semua orang.
 2. **Latih satu keluar sebagian.** Bukan seluruh lingkungan. Satu layanan, satu ketergantungan, satu pemulihan ke penyedia kedua atau ke infrastruktur sendiri, dengan jam berjalan. Keluarannya adalah durasi dan daftar cacat, dan itulah yang diminta "diuji secukupnya".
 3. **Inventarisasi ketentuan yang mati pada Januari.** Biaya perpindahan, penetapan harga egress, kewajiban bantuan yang dikalibrasi terhadapnya. Masukkan koreksi ke siklus perpanjangan alih-alih membiarkan klausul tak tertegakkan tetap berlaku karena inersia.
 4. **Pisahkan transfer dari penulisan ulang, per beban kerja.** Dua kolom. Apa yang bisa dipindahkan bila egress gratis, dan apa yang harus dibangun ulang. Kolom kedua adalah cakrawala keluar Anda yang sebenarnya, dan itulah angka yang tak pernah diterima direksi.
 5. **Tunjuk pemilik kemampuan ini di antara pengujian.** Kesiapan keluar adalah sifat arsitektur saat ini, bukan dokumen dengan tanggal peninjauan. Tanpa pemilik yang disebut namanya, ia merosot diam-diam pada setiap sprint yang menambah satu ketergantungan terkelola.
 
-Keringanan regulasi biasanya datang sebagai sesuatu yang dihapus. Yang ini menghapus sebuah angka yang selama ini mewakili sebuah argumen. Lembaga yang akan tampak paling buruk pada 2027 bukanlah yang masih bertumpu pada satu penyedia — sebagian besar memang begitu. Melainkan yang menghabiskan dua tahun memberi tahu pengawas bahwa hambatannya adalah biaya, dan tak punya apa-apa untuk dikatakan pada Januari ketika ternyata bukan.
+Keringanan regulasi biasanya datang sebagai sesuatu yang dihapus. Yang ini menghapus sebuah angka yang selama ini mewakili sebuah argumen. Lembaga yang akan tampak paling buruk pada 2027 bukanlah yang masih bertumpu pada satu penyedia: sebagian besar memang begitu. Melainkan yang menghabiskan dua tahun memberi tahu pengawas bahwa hambatannya adalah biaya, dan tak punya apa-apa untuk dikatakan pada Januari ketika ternyata bukan.
 
 ## Pertanyaan yang Sering Diajukan
 

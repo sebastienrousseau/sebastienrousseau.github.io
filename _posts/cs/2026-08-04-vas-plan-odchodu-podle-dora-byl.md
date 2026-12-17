@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Váš plán odchodu podle DORA byl naceněn, ne naplánován. V lednu cena zmizí.
 
-**Za pět měsíců bude faktura, která činila odchod z cloudu nemyslitelným, zákonem vynulována — a s ní zmizí nejtrvanlivější výmluva v řízení rizika třetích stran.** DORA vyžaduje strategie odchodu pro ICT služby podporující kritické nebo důležité funkce ode dne své použitelnosti. Většina bank je sepsala. Mnohem méně jich je nacenilo a ještě méně nacvičilo, protože poctivá odpověď na otázku „co by bylo potřeba, abychom odešli?" obsahovala fakturu za odchozí data, kterou nikdo nechtěl položit před nákladový výbor. Od **12. ledna 2027** evropské nařízení o datech ruší poplatky za změnu poskytovatele úplně, včetně odchozích dat. Migraci to snadnou nedělá. Odstraňuje to jedinou překážku, kterou bylo možné označit za nepřekonatelnou, aniž by kdokoli musel ověřit, zda taková skutečně je — a jakmile obchodní bariéra padne, zůstává inženýrská otázka, na jejíž odpověď má dozor právo.
+**Za pět měsíců bude faktura, která činila odchod z cloudu nemyslitelným, zákonem vynulována: a s ní zmizí nejtrvanlivější výmluva v řízení rizika třetích stran.** DORA vyžaduje strategie odchodu pro ICT služby podporující kritické nebo důležité funkce ode dne své použitelnosti. Většina bank je sepsala. Mnohem méně jich je nacenilo a ještě méně nacvičilo, protože poctivá odpověď na otázku „co by bylo potřeba, abychom odešli?" obsahovala fakturu za odchozí data, kterou nikdo nechtěl položit před nákladový výbor. Od **12. ledna 2027** evropské nařízení o datech ruší poplatky za změnu poskytovatele úplně, včetně odchozích dat. Migraci to snadnou nedělá. Odstraňuje to jedinou překážku, kterou bylo možné označit za nepřekonatelnou, aniž by kdokoli musel ověřit, zda taková skutečně je: a jakmile obchodní bariéra padne, zůstává inženýrská otázka, na jejíž odpověď má dozor právo.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Zdarma není totéž co snadno.</strong> Nařízení odstraňuje poplatek, nikoli přestavbu architektury. Závislosti na řízených službách se nestanou přenositelnými proto, že přenos zlevnil na nulu.</li>
   <li><strong>„Dostatečně otestované" je formulace, která kouše.</strong> DORA žádala otestované plány odchodu, ne sepsané, a obchodní výmluva pro tuto mezeru se stahuje ke známému datu.</li>
   <li><strong>Smlouvy jsou práce nejbližší doby.</strong> Ujednání psaná kolem cenového režimu, který přestane existovat, je třeba přepsat před obnovovacím cyklem, ne po něm.</li>
-  <li><strong>Nepohodlnou otázkou je koncentrace.</strong> Je-li odchod nyní levný a stále nevěrohodný, důvod je architektonický — a přesně na to se dozor ptá.</li>
+  <li><strong>Nepohodlnou otázkou je koncentrace.</strong> Je-li odchod nyní levný a stále nevěrohodný, důvod je architektonický: a přesně na to se dozor ptá.</li>
 </ul>
 <p class="post-lead-related"><strong>Související četba:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA vás ušetřila NIS2. Od CRA vás neušetří.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Z red teamu se stal dohlížený dodavatelský řetězec: co režim TLPT v DORA skutečně vyžaduje</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Datum, nikoli trend.** Poplatky za změnu končí 12. ledna 2027. Zákonné právo změnit poskytovatele a získat k tomu technickou podporu platí od 12. září 2025.
 > - **Stahuje se výmluva, ne obtížnost.** Ceny za odchozí data nikdy nebyly jediným důvodem, proč plány odchodu zůstávaly teoretické. Byly důvodem, který nikoho nenutil přiznat architektonický problém.
 > - **DORA už dříve žádala víc než dokument.** Článek 28 odst. 8 vyžaduje strategie odchodu komplexní, zdokumentované, dostatečně otestované a pravidelně přezkoumávané.
-> - **Dozorová otázka mění tvar.** Už ne „máte plán odchodu?", nýbrž „řekli jste nám, že omezením jsou náklady — ty zmizely, ukažte nám nácvik".
+> - **Dozorová otázka mění tvar.** Už ne „máte plán odchodu?", nýbrž „řekli jste nám, že omezením jsou náklady: ty zmizely, ukažte nám nácvik".
 
 ## Co se 12. ledna 2027 skutečně mění
 
@@ -117,11 +117,11 @@ Od **12. září 2025** mají zákazníci dotčených služeb zpracování dat z
 
 Od nabytí účinnosti nařízení přechodný režim omezoval, co smějí poskytovatelé účtovat. V tomto okně nesměly poplatky za změnu a odchozí data převýšit náklady, které poskytovateli skutečně vznikly a byly přímo spojeny s daným procesem změny. Žádná marže, žádné strategické ceny.
 
-Od **12. ledna 2027** jsou podle ustanovení o postupném zrušení v článku 29 poplatky za změnu zakázány úplně. To zahrnuje poplatky za odchozí data — ceny za gigabajt, které odvedly většinu práce na tom, aby modelování odchodu vypadalo prohibitivně.
+Od **12. ledna 2027** jsou podle ustanovení o postupném zrušení v článku 29 poplatky za změnu zakázány úplně. To zahrnuje poplatky za odchozí data: ceny za gigabajt, které odvedly většinu práce na tom, aby modelování odchodu vypadalo prohibitivně.
 
 Z toho okamžitě plynou tři důsledky a jen jeden se týká peněz.
 
-Obchodní argument pro setrvání ztrácí položku, která často nesla značnou rétorickou zátěž. Smluvní ujednání psaná kolem cenového režimu, který nebude existovat, vyžadují revizi. A analytická otázka se posouvá od *kolik by to stálo* k *co by to obnášelo* — otázce podstatně hůře ponechatelné bez odpovědi v materiálu pro představenstvo.
+Obchodní argument pro setrvání ztrácí položku, která často nesla značnou rétorickou zátěž. Smluvní ujednání psaná kolem cenového režimu, který nebude existovat, vyžadují revizi. A analytická otázka se posouvá od *kolik by to stálo* k *co by to obnášelo*: otázce podstatně hůře ponechatelné bez odpovědi v materiálu pro představenstvo.
 
 ## Proč plány odchodu zůstaly na papíře
 
@@ -141,11 +141,11 @@ Pod ní odváděla skutečnou práci tři tvrdší omezení a žádného z nich 
 
 | Překážka odchodu | Odstraněna 12. ledna 2027? |
 |---|---|
-| Poplatky za odchozí data a změnu | **Ano** — zakázány úplně |
-| Smluvní ujednání postavená na těchto poplatcích | Ne — vyžadují nové vyjednání |
-| Vazba na řízené služby | Ne — přestavba architektury, nikoli přenos |
+| Poplatky za odchozí data a změnu | **Ano**: zakázány úplně |
+| Smluvní ujednání postavená na těchto poplatcích | Ne: vyžadují nové vyjednání |
+| Vazba na řízené služby | Ne: přestavba architektury, nikoli přenos |
 | Gravitace dat v analytické vrstvě | Ne |
-| Absence nacvičeného přepnutí | Ne — to je právě ta práce |
+| Absence nacvičeného přepnutí | Ne: to je právě ta práce |
 
 Pravý sloupec je jádro věci. Mění se jeden řádek, a je to ten, který zastupoval všechny ostatní.
 
@@ -153,7 +153,7 @@ Pravý sloupec je jádro věci. Mění se jeden řádek, a je to ten, který zas
 
 Povinnost zde obnažená není nová a je náročnější, než jak se s ní obvykle zachází.
 
-Článek 28 odst. 8 ukládá finančním subjektům zavést strategie odchodu pro ICT služby podporující kritické nebo důležité funkce. Tyto strategie musí zohlednit selhání poskytovatele, zhoršení kvality služby, přerušení činnosti plynoucí z nedostatečného poskytování a podstatná rizika pro průběžné nasazování služby. Plány musí být komplexní, zdokumentované a — zde je ta rozhodující formulace — **dostatečně otestované a pravidelně přezkoumávané**.
+Článek 28 odst. 8 ukládá finančním subjektům zavést strategie odchodu pro ICT služby podporující kritické nebo důležité funkce. Tyto strategie musí zohlednit selhání poskytovatele, zhoršení kvality služby, přerušení činnosti plynoucí z nedostatečného poskytování a podstatná rizika pro průběžné nasazování služby. Plány musí být komplexní, zdokumentované a, zde je ta rozhodující formulace, **dostatečně otestované a pravidelně přezkoumávané**.
 
 „Dostatečně otestované" bylo vždy tou tvrdou klauzulí. Dokument popisující migraci není důkazem, že migrace je možná ve snesitelném okně. Dozorové očekávání míří na schopnost, nikoli na artefakt.
 
@@ -161,7 +161,7 @@ Dva roky byly náklady důvodem, proč testovací klauzule zůstávala v praxi n
 
 ## Smluvní práce, kterou nikdo nezařadil do plánu
 
-Krátkodobý výstup je nevděčný a časově ohraničený — v tomto oboru vzácná kombinace.
+Krátkodobý výstup je nevděčný a časově ohraničený: v tomto oboru vzácná kombinace.
 
 Cloudové smlouvy sepsané v posledních letech obsahují ekonomiku změny a odchozích dat, jejíž účtování bude protiprávní. Některé obsahují výpovědní lhůty, povinnosti součinnosti a ustanovení o vrácení dat kalibrované na svět, v němž se očekávalo, že zákazník za tuto výsadu zaplatí. Tato ustanovení se 12. ledna 2027 sama neopraví; prostě se stanou ujednáními, jež v daném znění nelze vymáhat, usazenými ve smlouvách, které nadále upravují vše ostatní.
 
@@ -182,7 +182,7 @@ Vzniká tak vymezená práce s přirozeným termínem: identifikovat dotčené s
 
 Existuje nepohodlná možnost, kterou je třeba pojmenovat, protože lednové datum ji vytlačí na světlo.
 
-Je-li změna zdarma a odchod přesto nevěrohodný, pak náklady nikdy nebyly svazujícím omezením. Svazujícím omezením byla koncentrace — kritická funkce usazená u poskytovatele, kterého prakticky nemůže opustit; přesně ten stav, k jehož odhalení režim třetích stran v DORA existuje, a důvod, proč jsou kritičtí poskytovatelé ICT služeb třetích stran určováni a dohlíženi.
+Je-li změna zdarma a odchod přesto nevěrohodný, pak náklady nikdy nebyly svazujícím omezením. Svazujícím omezením byla koncentrace: kritická funkce usazená u poskytovatele, kterého prakticky nemůže opustit; přesně ten stav, k jehož odhalení režim třetích stran v DORA existuje, a důvod, proč jsou kritičtí poskytovatelé ICT služeb třetích stran určováni a dohlíženi.
 
 Není to argument pro repatriaci zátěží. Cloud zůstává správnou odpovědí pro většinu toho, co banky provozují, a špatně provedený odchod je horší než dobře řízená závislost. Je to argument pro to, vědět, v které ze dvou situací jste, a umět to doložit. Instituce, která může říci „otestovali jsme částečný odchod této služby, trval jedenáct týdnů, tohle se rozbilo", vede podstatně jiný dozorový rozhovor než ta, která předloží čtyřicetistránkový dokument a odhad.
 
@@ -192,13 +192,13 @@ Regulace odstranila výmluvu. Problém neodstranila a nikdy to neměla v úmyslu
 
 Pět kroků, a ten první není revize smluv.
 
-1. **Vyberte jednu kritickou nebo důležitou funkci a poctivě naceňte odchod — teď, za staré ceny.** To číslo chcete, dokud mají odchozí data cenu, protože vám řekne, jak velká část vaší zdrženlivosti kdy byla finanční. Odpověď bývá: menší, než všichni předpokládali.
+1. **Vyberte jednu kritickou nebo důležitou funkci a poctivě naceňte odchod: teď, za staré ceny.** To číslo chcete, dokud mají odchozí data cenu, protože vám řekne, jak velká část vaší zdrženlivosti kdy byla finanční. Odpověď bývá: menší, než všichni předpokládali.
 2. **Nacvičte částečný odchod.** Ne celé prostředí. Jedna služba, jedna závislost, jedno obnovení u druhého poskytovatele nebo na vlastní infrastruktuře, se spuštěnými stopkami. Výstupem je doba trvání a seznam závad, a přesně o to „dostatečně otestováno" žádá.
 3. **Zinventarizujte ujednání, která v lednu umírají.** Poplatky za změnu, ceny za odchozí data, na ně kalibrované povinnosti součinnosti. Zapracujte opravy do obnovovacího cyklu namísto ponechávání nevymahatelných ujednání v platnosti ze setrvačnosti.
 4. **Oddělte přenos od přepsání, zátěž po zátěži.** Dva sloupce. Co by se při bezplatných odchozích datech mohlo přestěhovat, a co by bylo nutné postavit znovu. Druhý sloupec je váš skutečný horizont odchodu a číslo, které představenstvo nikdy nedostalo.
 5. **Přiřaďte schopnosti vlastníka na dobu mezi testy.** Připravenost k odchodu je vlastností současné architektury, nikoli dokumentem s datem přezkumu. Bez jmenovaného vlastníka se tiše zhoršuje s každým sprintem, který přidá řízenou závislost.
 
-Regulatorní úleva přichází obvykle jako něco odebraného. Tato odebírá číslo, které zastupovalo argument. Nejhůře v roce 2027 nedopadnou instituce, které stále sedí u jediného poskytovatele — bude jich většina. Nýbrž ty, které dva roky říkaly dozoru, že překážkou jsou náklady, a v lednu nebudou mít co říct, až jí přestanou být.
+Regulatorní úleva přichází obvykle jako něco odebraného. Tato odebírá číslo, které zastupovalo argument. Nejhůře v roce 2027 nedopadnou instituce, které stále sedí u jediného poskytovatele: bude jich většina. Nýbrž ty, které dva roky říkaly dozoru, že překážkou jsou náklady, a v lednu nebudou mít co říct, až jí přestanou být.
 
 ## Často kladené otázky
 
@@ -223,6 +223,6 @@ Nacvičit částečný odchod jedné kritické nebo důležité funkce a zazname
 ## Literatura
 
 * Evropský parlament a Rada Evropské unie, 2023\. *Nařízení (EU) 2023/2854 o harmonizovaných pravidlech pro spravedlivý přístup k datům a jejich využívání (akt o datech)*. Brusel: Úřední věstník Evropské unie. Dostupné z: [Evropský parlament a Rada Evropské unie, 2023\.](https://eur-lex.europa.eu/eli/reg/2023/2854/oj "Evropský parlament a Rada Evropské unie, 2023.").  
-* Evropská komise, 2026\. *Akt o datech — vysvětlení*. Brusel: Generální ředitelství pro komunikační sítě, obsah a technologie. Dostupné z: [Evropská komise, 2026\.](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained "Evropská komise, 2026.").  
+* Evropská komise, 2026\. *Akt o datech: vysvětlení*. Brusel: Generální ředitelství pro komunikační sítě, obsah a technologie. Dostupné z: [Evropská komise, 2026\.](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained "Evropská komise, 2026.").  
 * Evropský parlament a Rada Evropské unie, 2022\. *Nařízení (EU) 2022/2554 o digitální provozní odolnosti finančního sektoru (DORA)*. Brusel: Úřední věstník Evropské unie. Dostupné z: [Evropský parlament a Rada Evropské unie, 2022\.](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Evropský parlament a Rada Evropské unie, 2022.").  
 * Evropský orgán pro bankovnictví, 2025\. *Obecné pokyny k outsourcingu*. Paříž: Evropský orgán pro bankovnictví. Dostupné z: [Evropský orgán pro bankovnictví, 2025\.](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Evropský orgán pro bankovnictví, 2025.").

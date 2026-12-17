@@ -1,5 +1,5 @@
-title: "BankStatementParser — vereinheitlichte Transaktionsintelligenz für das Treasury"
-banner_alt: "Modernes Finanzbüro bei Nacht — Sinnbild für vereinheitlichte Transaktionsintelligenz über CAMT-, MT940-, OFX- und CSV-Kontoauszugsformate hinweg"
+title: "BankStatementParser: vereinheitlichte Transaktionsintelligenz für das Treasury"
+banner_alt: "Modernes Finanzbüro bei Nacht: Sinnbild für vereinheitlichte Transaktionsintelligenz über CAMT-, MT940-, OFX- und CSV-Kontoauszugsformate hinweg"
 sector: "Open Source · Corporate Treasury · Risikodaten-Aggregation"
 role: "Autor und Maintainer"
 status: "Produktiv im Einsatz, aktiv gepflegt"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   „Schema-validierte CAMT-/MT940-/PAIN-Parser, OCR-Fallback für gescannte
-  PDFs, deterministisches Field Mapping, Audit-Nachweise auf SR 11-7-Niveau —
+  PDFs, deterministisches Field Mapping, Audit-Nachweise auf SR 11-7-Niveau:
   jeder Transformationsschritt protokolliert und reproduzierbar."
 
 problem: >
@@ -36,7 +36,7 @@ rigour:
   - metric: "Normalisierungsziel"
     value: "Ein einziges, vereinheitlichtes Transaktions-Datensatzschema"
   - metric: "Audit-Trail"
-    value: "Provenienz pro Feld — Quellformat und Parser-Version je Zeile protokolliert"
+    value: "Provenienz pro Feld: Quellformat und Parser-Version je Zeile protokolliert"
   - metric: "Lizenz"
     value: "Apache-2.0 / MIT"
 

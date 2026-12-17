@@ -16,10 +16,10 @@ keywords: "Akande, assistente vocale, GPT, OpenAI, sintesi PDF, assistenza esecu
 >
 > **Punti chiave**
 >
-> - **Interazione naturale** — riconoscimento vocale + LLM per dialoghi conversazionali fluidi.
-> - **Sintesi documentale** — caricamento PDF con riassunto e Q&A contestuale.
-> - **Caching intelligente** — riduzione di costi e latenza tramite cache delle risposte frequenti.
-> - **Privacy by design** — controllo locale sui dati sensibili.
+> - **Interazione naturale**: riconoscimento vocale + LLM per dialoghi conversazionali fluidi.
+> - **Sintesi documentale**: caricamento PDF con riassunto e Q&A contestuale.
+> - **Caching intelligente**: riduzione di costi e latenza tramite cache delle risposte frequenti.
+> - **Privacy by design**: controllo locale sui dati sensibili.
 
 ---
 

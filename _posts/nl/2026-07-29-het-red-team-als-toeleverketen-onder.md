@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Het red team werd een toeleverketen onder toezicht: wat het TLPT-regime van DORA werkelijk eist
 
-**Dreigingsgestuurde penetratietests zijn geen penetratietests met extra papierwerk.** Nu de technische reguleringsnormen onder Article 26 van DORA van kracht zijn via Commission Delegated Regulation (EU) 2025/1190, is aanvalssimulatie in de Europese financiële sector een activiteit onder toezicht geworden: met een benoemde reikwijdte, een voorgeschreven cadans, een markt van geaccrediteerde leveranciers, en één regel die de hele oefening stilzwijgend hertekent — de leverancier van dreigingsinformatie moet altijd extern zijn aan de geteste instelling. De meeste banken hebben de test doorgerekend. Minder banken hebben de toeleverketen doorgerekend waarvan die test nu afhangt.
+**Dreigingsgestuurde penetratietests zijn geen penetratietests met extra papierwerk.** Nu de technische reguleringsnormen onder Article 26 van DORA van kracht zijn via Commission Delegated Regulation (EU) 2025/1190, is aanvalssimulatie in de Europese financiële sector een activiteit onder toezicht geworden: met een benoemde reikwijdte, een voorgeschreven cadans, een markt van geaccrediteerde leveranciers, en één regel die de hele oefening stilzwijgend hertekent, de leverancier van dreigingsinformatie moet altijd extern zijn aan de geteste instelling. De meeste banken hebben de test doorgerekend. Minder banken hebben de toeleverketen doorgerekend waarvan die test nu afhangt.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Aanwijzing, geen zelfbeoordeling.</strong> Bevoegde autoriteiten bepalen welke entiteiten TLPT moeten uitvoeren, op basis van systeemrelevantie, omvang en ICT-risicoprofiel. Micro-ondernemingen vallen erbuiten. U meldt zich niet aan, en u meldt zich ook niet stilletjes af.</li>
   <li><strong>De leveranciersmarkt is de beperking.</strong> Article 27 stelt eisen aan accreditatie of formele gedragscodes, aan een onafhankelijke assurancerapportage, en aan beroepsaansprakelijkheidsdekking inclusief wangedrag en nalatigheid. Dat is een kleine vijver, en elke aangewezen entiteit in de Unie loopt op dezelfde klok van drie jaar.</li>
-  <li><strong>Interne red teams kunnen het programma niet dragen.</strong> Ze zijn toegestaan voor maximaal twee van elke drie tests, met goedkeuring van de toezichthouder en beheersing van belangenconflicten — en de dreigingsinformatie moet hoe dan ook van buiten de instelling komen.</li>
+  <li><strong>Interne red teams kunnen het programma niet dragen.</strong> Ze zijn toegestaan voor maximaal twee van elke drie tests, met goedkeuring van de toezichthouder en beheersing van belangenconflicten: en de dreigingsinformatie moet hoe dan ook van buiten de instelling komen.</li>
   <li><strong>Uw uitbestede kritieke functies vallen binnen de reikwijdte.</strong> Waar een kritieke of belangrijke functie afhankelijk is van een ICT-dienstverlener van derden, kan die dienstverlener de test in worden getrokken. Het contract moet dat toestaan vóór het gesprek over de reikwijdte, niet erna.</li>
 </ul>
 <p class="post-lead-related"><strong>Gerelateerde artikelen:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">De Banking Resilience Index in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, de EU AI Act en datasoevereiniteit</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Managementsamenvatting**
 >
 > - **Het regime is nu uitgewerkt, niet geschetst.** Commission Delegated Regulation (EU) 2025/1190, op 18 juni 2025 gepubliceerd in het Publicatieblad, vult DORA Article 26 aan met technische reguleringsnormen over reikwijdte, methodologie, resultaten, de inzet van interne testaanbieders, en samenwerking tussen toezichthouders inclusief wederzijdse erkenning tussen lidstaten.
-> - **TIBER-EU is de onderlaag.** Het regime is gebouwd op het Europese raamwerk voor threat intelligence-gestuurd ethisch red teaming, dus instellingen met TIBER-ervaring — in Nederland TIBER-NL — beginnen niet bij nul. Maar deelname aan TIBER was vrijwillig en dit is dat niet.
+> - **TIBER-EU is de onderlaag.** Het regime is gebouwd op het Europese raamwerk voor threat intelligence-gestuurd ethisch red teaming, dus instellingen met TIBER-ervaring, in Nederland TIBER-NL, beginnen niet bij nul. Maar deelname aan TIBER was vrijwillig en dit is dat niet.
 > - **Drie jaar is de ondergrens, niet het plan.** Aangewezen entiteiten testen minstens elke drie jaar over hun kritieke functies heen, en een bevoegde autoriteit kan die frequentie verhogen of verlagen op basis van het risicoprofiel van de entiteit.
-> - **Testen is maar de helft van het werk.** Een TLPT levert bewijs voor de toezichthouder. De artefacten — onderbouwing van de reikwijdte, dreigingsinformatie, aanvalsverhaal, herstel en hertest — vormen de output die telt, en die moeten tijdens de oefening ontstaan in plaats van achteraf bij elkaar geraapt te worden.
+> - **Testen is maar de helft van het werk.** Een TLPT levert bewijs voor de toezichthouder. De artefacten (onderbouwing van de reikwijdte, dreigingsinformatie, aanvalsverhaal, herstel en hertest) vormen de output die telt, en die moeten tijdens de oefening ontstaan in plaats van achteraf bij elkaar geraapt te worden.
 
 ## Wat er werkelijk verandert zodra een test een TLPT wordt
 
@@ -158,9 +158,9 @@ Instellingen die het inkopen van een testaanbieder behandelen als routinematige 
 
 Banken met een volwassen offensieve capaciteit vragen zich terecht af of het interne team dit kan opvangen. Deels.
 
-Interne testaanbieders zijn toegestaan, mits de toezichthouder goedkeurt, de bemensing toereikend is en belangenconflicten worden beheerst — maar met twee harde grenzen. Elke drie tests moeten externe testaanbieders worden gecontracteerd, dus een intern team kan hooguit twee van elke drie cycli dekken. En de leverancier van dreigingsinformatie moet **bij elke test** extern zijn aan de instelling, ook bij de tests die het interne team uitvoert.
+Interne testaanbieders zijn toegestaan, mits de toezichthouder goedkeurt, de bemensing toereikend is en belangenconflicten worden beheerst: maar met twee harde grenzen. Elke drie tests moeten externe testaanbieders worden gecontracteerd, dus een intern team kan hooguit twee van elke drie cycli dekken. En de leverancier van dreigingsinformatie moet **bij elke test** extern zijn aan de instelling, ook bij de tests die het interne team uitvoert.
 
-Die tweede regel is de interessantere, want hij gaat niet echt over capaciteit. Een interne inlichtingenfunctie weet welke conclusies ongelegen komen. Eisen dat de dreigingsinformatie van buiten komt, is een structurele verdediging tegen een red team dat stilzwijgend test waarop de organisatie het toch al comfortabel vindt om getest te worden — de faalmodus die van een oefening iets geruststellends maakt in plaats van iets informatiefs.
+Die tweede regel is de interessantere, want hij gaat niet echt over capaciteit. Een interne inlichtingenfunctie weet welke conclusies ongelegen komen. Eisen dat de dreigingsinformatie van buiten komt, is een structurele verdediging tegen een red team dat stilzwijgend test waarop de organisatie het toch al comfortabel vindt om getest te worden: de faalmodus die van een oefening iets geruststellends maakt in plaats van iets informatiefs.
 
 Het praktische planningsgevolg: bouw de interne capaciteit voor de cycli die zij kan bedienen, maar behandel externe dreigingsinformatie als een permanente begrotingspost in plaats van een periodieke.
 
@@ -172,7 +172,7 @@ Voor een wholesale bank is dat geen voetnoot. Kritieke functies in betalingsverk
 
 1. **Staat het contract het toe?** Right-to-test-clausules die zijn geschreven voor conventionele beoordelingen voorzien vaak niet in een inlichtingengestuurd red team dat tegen productie opereert zonder dat de operationele staf van de dienstverlener vooraf is ingelicht.
 2. **Wie draagt het risico als de test een incident veroorzaakt?** Tussen de bank, de testaanbieder en de dienstverlener moet dit schriftelijk zijn geregeld vóór de afbakening, niet onder tijdsdruk worden uitonderhandeld zodra een testvenster is geboekt.
-3. **Kan de dienstverlener iedereen tegelijk bedienen?** Een geconcentreerde dienstverlener die veel aangewezen entiteiten bedient, krijgt dezelfde gesynchroniseerde vraag als de markt voor testaanbieders — en heeft geen enkele verplichting om u voorrang te geven.
+3. **Kan de dienstverlener iedereen tegelijk bedienen?** Een geconcentreerde dienstverlener die veel aangewezen entiteiten bedient, krijgt dezelfde gesynchroniseerde vraag als de markt voor testaanbieders: en heeft geen enkele verplichting om u voorrang te geven.
 
 Het clausulewerk heeft een langere doorlooptijd dan de test. Het hoort nu al in het verlengingssjabloon thuis, om dezelfde reden en op dezelfde logica als elk ander toezichtrechtelijk toegangsrecht.
 
@@ -191,7 +191,7 @@ Drie toezeggingen maken het verschil tussen een oefening die bewijs oplevert en 
 ## Het operationele draaiboek
 
 1. **Stel vast of u aanwijzing verwacht, en plan alsof het zo is.** De inkoopdoorlooptijd is lang genoeg dat wachten op formele kennisgeving de dure optie is.
-2. **Zet de inkoop van testaanbieders op een driejarig meerjarenplan, niet op een projectplanning.** Kwalificeer een panel tegen de voorwaarden van Article 27 — accreditatie of aansluiting bij een gedragscode, assurancerapportage, aansprakelijkheidsdekking — ruim voordat een tijdvenster nodig is.
+2. **Zet de inkoop van testaanbieders op een driejarig meerjarenplan, niet op een projectplanning.** Kwalificeer een panel tegen de voorwaarden van Article 27 (accreditatie of aansluiting bij een gedragscode, assurancerapportage, aansprakelijkheidsdekking) ruim voordat een tijdvenster nodig is.
 3. **Contracteer externe dreigingsinformatie als staande afspraak.** Zij is in elke cyclus vereist, ongeacht wie de test uitvoert, en is dus geen variabele kostenpost.
 4. **Repareer de clausules met derde partijen dit kwartaal.** Recht om te testen, deelnameverplichtingen, toewijzing van incidentrisico. Dit heeft de langste doorlooptijd van alles hier en het is geen engineeringtaak.
 5. **Verhoog het detailniveau van uw detectietelemetrie vóór de eerste oefening.** Het bewijsdossier is niet beter dan wat er is vastgelegd terwijl het red team opereerde.
@@ -202,7 +202,7 @@ De instellingen die hier comfortabel mee omgaan, zijn niet de instellingen met h
 ## Veelgestelde vragen
 
 **Moet elke onder DORA gereguleerde entiteit een TLPT uitvoeren?**  
-Nee. Bevoegde autoriteiten bepalen welke entiteiten de test moeten uitvoeren, op basis van systeemrelevantie, omvang en ICT-risicoprofiel, en micro-ondernemingen zijn uitgesloten. Entiteiten die niet zijn aangewezen, blijven onderworpen aan de algemene DORA-eisen voor het testen van digitale operationele veerkracht — de verwachting verdwijnt niet, alleen het formele regime.
+Nee. Bevoegde autoriteiten bepalen welke entiteiten de test moeten uitvoeren, op basis van systeemrelevantie, omvang en ICT-risicoprofiel, en micro-ondernemingen zijn uitgesloten. Entiteiten die niet zijn aangewezen, blijven onderworpen aan de algemene DORA-eisen voor het testen van digitale operationele veerkracht: de verwachting verdwijnt niet, alleen het formele regime.
 
 **Hoe vaak moet een aangewezen entiteit testen?**  
 Minstens elke drie jaar, over kritieke of belangrijke functies. Een bevoegde autoriteit kan een hogere of lagere frequentie eisen, afhankelijk van het risicoprofiel en de operationele omstandigheden van de entiteit.
@@ -211,7 +211,7 @@ Minstens elke drie jaar, over kritieke of belangrijke functies. Een bevoegde aut
 Voor maximaal twee van elke drie tests, mits de toezichthouder goedkeurt, de bemensing toereikend is en belangenconflicten worden beheerst; elke derde test moeten externe testaanbieders worden gecontracteerd. Los daarvan, en in elke cyclus, moet de leverancier van dreigingsinformatie extern zijn aan de instelling.
 
 **Moeten onze uitbestede dienstverleners meedoen?**  
-Zij kunnen daartoe worden verplicht. Waar een kritieke of belangrijke functie afhankelijk is van een ICT-dienstverlener van derden, kunnen de systemen van die dienstverlener binnen de reikwijdte van de test vallen en kan de dienstverlener worden verplicht deel te nemen — en daarom moeten het recht om te testen en de toewijzing van incidentrisico vooraf contractueel worden vastgelegd.
+Zij kunnen daartoe worden verplicht. Waar een kritieke of belangrijke functie afhankelijk is van een ICT-dienstverlener van derden, kunnen de systemen van die dienstverlener binnen de reikwijdte van de test vallen en kan de dienstverlener worden verplicht deel te nemen: en daarom moeten het recht om te testen en de toewijzing van incidentrisico vooraf contractueel worden vastgelegd.
 
 **Wij draaien al TIBER-EU-oefeningen. Voldoen wij?**  
 U staat er goed voor, want het regime is op hetzelfde raamwerk gebouwd, maar de twee zijn niet gelijkwaardig. Deelname aan TIBER was vrijwillig; de DORA-verplichting staat onder toezicht, kent een voorgeschreven cadans, en komt met de specifieke voorwaarden voor testaanbieders en de regelingen voor grensoverschrijdende erkenning die in de technische reguleringsnormen zijn vastgelegd.

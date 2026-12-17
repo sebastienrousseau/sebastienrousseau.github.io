@@ -136,7 +136,7 @@ main footer {
   color: var(--lab-muted);
 }
 
-/* Footer code chips: no background tint — the card grey only reaches
+/* Footer code chips: no background tint, the card grey only reaches
    6.96:1 against --ink, just under the 7:1 WCAG AAA threshold. The
    mono font + ink colour is enough visual distinction. */
 main footer code {

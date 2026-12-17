@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "DORA TLPT: zespół czerwony jako nadzorowany łańcuch dostaw"
 short_name: "sebastienrousseau"
-subtitle: "Odczyt operacyjny dla bankowych CISO i szefów odporności: regulacyjne standardy techniczne do Article 26 DORA zamieniły symulację działań przeciwnika w nadzorowany obowiązek wytwarzający dowody, a ograniczenia, które naprawdę wiążą, nie są techniczne — to rynek akredytowanych dostawców testów, trzyletnia kadencja i strony trzecie, na których działają wasze funkcje krytyczne."
+subtitle: "Odczyt operacyjny dla bankowych CISO i szefów odporności: regulacyjne standardy techniczne do Article 26 DORA zamieniły symulację działań przeciwnika w nadzorowany obowiązek wytwarzający dowody, a ograniczenia, które naprawdę wiążą, nie są techniczne, to rynek akredytowanych dostawców testów, trzyletnia kadencja i strony trzecie, na których działają wasze funkcje krytyczne."
 tags: "DORA, testy penetracyjne oparte na analizie zagrożeń, TLPT, TIBER-EU, red teaming, zespół czerwony, odporność operacyjna, ryzyko stron trzecich, architektura bezpieczeństwa, bankowość, zgodność regulacyjna, inżynieria detekcji"
 theme-color: "0, 83, 191"
 title: "Zespół czerwony pod nadzorem: czego naprawdę wymaga TLPT w DORA"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Zespół czerwony pod nadzorem: czego naprawdę wymaga TLPT w DORA
 
-**Testy penetracyjne oparte na analizie zagrożeń to nie testy penetracyjne z grubszą teczką dokumentów.** Odkąd regulacyjne standardy techniczne do Article 26 DORA obowiązują na mocy Commission Delegated Regulation (EU) 2025/1190, symulacja działań przeciwnika w europejskich finansach stała się działalnością nadzorowaną: z nazwanym zakresem testu, narzuconą kadencją, rynkiem akredytowanych dostawców i zasadą, która po cichu przebudowuje całe ćwiczenie — dostawca analizy zagrożeń musi być zawsze zewnętrzny wobec testowanej instytucji. Większość banków wyceniła sam test. Mniej z nich wyceniło łańcuch dostaw, od którego test teraz zależy.
+**Testy penetracyjne oparte na analizie zagrożeń to nie testy penetracyjne z grubszą teczką dokumentów.** Odkąd regulacyjne standardy techniczne do Article 26 DORA obowiązują na mocy Commission Delegated Regulation (EU) 2025/1190, symulacja działań przeciwnika w europejskich finansach stała się działalnością nadzorowaną: z nazwanym zakresem testu, narzuconą kadencją, rynkiem akredytowanych dostawców i zasadą, która po cichu przebudowuje całe ćwiczenie, dostawca analizy zagrożeń musi być zawsze zewnętrzny wobec testowanej instytucji. Większość banków wyceniła sam test. Mniej z nich wyceniło łańcuch dostaw, od którego test teraz zależy.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Wskazanie, nie samoocena.</strong> Właściwe organy wskazują, które podmioty muszą przeprowadzać TLPT, kierując się znaczeniem systemowym, wielkością i profilem ryzyka ICT. Mikroprzedsiębiorstwa są poza reżimem. Nie zgłaszacie się sami i nie wypiszecie się po cichu.</li>
   <li><strong>Ograniczeniem jest rynek dostawców.</strong> Article 27 ustanawia wymóg akredytacji lub formalnego kodeksu postępowania, niezależnego raportu poświadczającego oraz ubezpieczenia odpowiedzialności cywilnej zawodowej obejmującego także nadużycia i zaniedbania. To wąska pula, a każdy wskazany podmiot w Unii działa na tym samym trzyletnim zegarze.</li>
-  <li><strong>Wewnętrzne zespoły czerwone nie udźwigną programu.</strong> Są dopuszczone w maksymalnie dwóch z trzech testów, pod warunkiem zgody nadzoru i kontroli konfliktu interesów — a analiza zagrożeń i tak musi pochodzić spoza instytucji.</li>
+  <li><strong>Wewnętrzne zespoły czerwone nie udźwigną programu.</strong> Są dopuszczone w maksymalnie dwóch z trzech testów, pod warunkiem zgody nadzoru i kontroli konfliktu interesów: a analiza zagrożeń i tak musi pochodzić spoza instytucji.</li>
   <li><strong>Wasze outsourcowane funkcje krytyczne są w zakresie testu.</strong> Gdy funkcja krytyczna lub istotna zależy od zewnętrznego dostawcy ICT, tego dostawcę można wciągnąć do testu. Umowa musi na to pozwalać przed rozmową o zakresie, a nie po niej.</li>
 </ul>
 <p class="post-lead-related"><strong>Powiązane lektury:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Indeks odporności bankowej w 2026 roku</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, unijny AI Act i suwerenność danych</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Streszczenie wykonawcze**
 >
 > - **Reżim jest już doprecyzowany, a nie naszkicowany.** Commission Delegated Regulation (EU) 2025/1190, opublikowane w Dzienniku Urzędowym 18 czerwca 2025 r., uzupełnia Article 26 DORA o regulacyjne standardy techniczne obejmujące zakres testu, metodykę, wyniki, wykorzystanie testerów wewnętrznych oraz współpracę nadzorczą, w tym wzajemne uznawanie testów między państwami członkowskimi.
-> - **TIBER-EU jest podłożem.** Reżim opiera się na europejskich ramach etycznego red teamingu opartego na analizie zagrożeń, więc instytucje z doświadczeniem TIBER nie zaczynają od zera — z tym że udział w TIBER był dobrowolny, a ten obowiązek nie jest.
+> - **TIBER-EU jest podłożem.** Reżim opiera się na europejskich ramach etycznego red teamingu opartego na analizie zagrożeń, więc instytucje z doświadczeniem TIBER nie zaczynają od zera: z tym że udział w TIBER był dobrowolny, a ten obowiązek nie jest.
 > - **Trzy lata to podłoga, nie plan.** Wskazane podmioty testują funkcje krytyczne co najmniej raz na trzy lata, a właściwy organ może tę częstotliwość podnieść lub obniżyć zależnie od profilu ryzyka podmiotu.
-> - **Test to tylko połowa produktu.** TLPT wytwarza dowody dla nadzoru. To artefakty — uzasadnienie zakresu testu, analiza zagrożeń, narracja ataku, działania naprawcze i retest — są rezultatem, który się liczy, a powstawać muszą w trakcie ćwiczenia, nie być składane po fakcie.
+> - **Test to tylko połowa produktu.** TLPT wytwarza dowody dla nadzoru. To artefakty (uzasadnienie zakresu testu, analiza zagrożeń, narracja ataku, działania naprawcze i retest) są rezultatem, który się liczy, a powstawać muszą w trakcie ćwiczenia, nie być składane po fakcie.
 
 ## Co naprawdę się zmienia, gdy test staje się TLPT
 
@@ -158,9 +158,9 @@ Instytucje, które potraktują zakup usług dostawcy testów jako rutynowe post�
 
 Banki z dojrzałą zdolnością ofensywną zasadnie pytają, czy zespół wewnętrzny to wchłonie. Częściowo.
 
-Testerzy wewnętrzni są dopuszczeni, pod warunkiem zgody nadzoru, odpowiednich zasobów i zarządzania konfliktem interesów — ale z dwoma twardymi ograniczeniami. Zewnętrznych dostawców testów trzeba zakontraktować co trzeci test, więc zespół wewnętrzny obsłuży najwyżej dwa cykle z trzech. A dostawca analizy zagrożeń musi być zewnętrzny wobec instytucji **w każdym teście**, także w tych wykonywanych przez zespół wewnętrzny.
+Testerzy wewnętrzni są dopuszczeni, pod warunkiem zgody nadzoru, odpowiednich zasobów i zarządzania konfliktem interesów: ale z dwoma twardymi ograniczeniami. Zewnętrznych dostawców testów trzeba zakontraktować co trzeci test, więc zespół wewnętrzny obsłuży najwyżej dwa cykle z trzech. A dostawca analizy zagrożeń musi być zewnętrzny wobec instytucji **w każdym teście**, także w tych wykonywanych przez zespół wewnętrzny.
 
-Ta druga zasada jest ciekawsza, bo w istocie nie dotyczy zdolności. Wewnętrzna funkcja analityczna wie, które wnioski byłyby niewygodne. Wymóg, by analiza pochodziła z zewnątrz, jest strukturalną obroną przed zespołem czerwonym, który po cichu testuje to, co organizacja już akceptuje jako przedmiot testu — tryb awarii, w którym ćwiczenie uspokaja, zamiast informować.
+Ta druga zasada jest ciekawsza, bo w istocie nie dotyczy zdolności. Wewnętrzna funkcja analityczna wie, które wnioski byłyby niewygodne. Wymóg, by analiza pochodziła z zewnątrz, jest strukturalną obroną przed zespołem czerwonym, który po cichu testuje to, co organizacja już akceptuje jako przedmiot testu: tryb awarii, w którym ćwiczenie uspokaja, zamiast informować.
 
 Praktyczna konsekwencja planistyczna: budujcie zdolność wewnętrzną pod cykle, które może obsłużyć, ale traktujcie zewnętrzną analizę zagrożeń jako stałą, a nie okresową pozycję budżetu.
 
@@ -172,7 +172,7 @@ Dla banku korporacyjnego to nie przypis. Funkcje krytyczne w płatnościach, pow
 
 1. **Czy umowa na to pozwala?** Klauzule prawa do testu pisane pod konwencjonalną ocenę często nie przewidują zespołu czerwonego działającego na podstawie analizy zagrożeń przeciwko produkcji, bez uprzedzenia personelu operacyjnego dostawcy.
 2. **Kto ponosi ryzyko, jeśli test wywoła incydent?** Między bankiem, dostawcą testów i dostawcą usług trzeba to rozstrzygnąć na piśmie przed ustaleniem zakresu, a nie negocjować pod presją czasu, gdy okno testowe jest już zarezerwowane.
-3. **Czy dostawca obsłuży wszystkich naraz?** Skoncentrowany dostawca obsługujący wiele wskazanych podmiotów mierzy się z tym samym zsynchronizowanym popytem co rynek dostawców testów — i nie ma obowiązku traktować was priorytetowo.
+3. **Czy dostawca obsłuży wszystkich naraz?** Skoncentrowany dostawca obsługujący wiele wskazanych podmiotów mierzy się z tym samym zsynchronizowanym popytem co rynek dostawców testów: i nie ma obowiązku traktować was priorytetowo.
 
 Praca nad klauzulami ma dłuższy czas realizacji niż sam test. Jej miejsce jest w szablonie odnowień już teraz, z tego samego powodu i na tej samej logice co każde inne nadzorcze prawo dostępu.
 
@@ -191,7 +191,7 @@ Trzy zobowiązania decydują o różnicy między ćwiczeniem, które wytwarza do
 ## Podręcznik operacyjny
 
 1. **Ustalcie, czy spodziewacie się wskazania, i planujcie tak, jakby już nastąpiło.** Czas realizacji zakupów jest na tyle długi, że czekanie na formalne powiadomienie to opcja kosztowna.
-2. **Wpiszcie zakup usług dostawcy testów w plan trzyletni, nie w harmonogram projektu.** Zakwalifikujcie panel dostawców wobec warunków Article 27 — akredytacja lub stosowanie kodeksu, raport poświadczający, ubezpieczenie odpowiedzialności — na długo przed tym, zanim okno testowe będzie potrzebne.
+2. **Wpiszcie zakup usług dostawcy testów w plan trzyletni, nie w harmonogram projektu.** Zakwalifikujcie panel dostawców wobec warunków Article 27 (akredytacja lub stosowanie kodeksu, raport poświadczający, ubezpieczenie odpowiedzialności) na długo przed tym, zanim okno testowe będzie potrzebne.
 3. **Zakontraktujcie zewnętrzną analizę zagrożeń jako umowę stałą.** Jest wymagana w każdym cyklu niezależnie od tego, kto wykonuje test, więc nie jest kosztem zmiennym.
 4. **Naprawcie klauzule dla stron trzecich w tym kwartale.** Prawo do testu, obowiązki udziału, alokacja ryzyka incydentu. To ma najdłuższy czas realizacji ze wszystkiego tutaj i nie jest zadaniem inżynierskim.
 5. **Podnieście rozdzielczość telemetrii detekcji przed pierwszym ćwiczeniem.** Pakiet dowodowy jest wart tyle, ile zarejestrowano w czasie, gdy zespół czerwony działał.
@@ -202,7 +202,7 @@ Instytucje, które poradzą sobie z tym spokojnie, to nie te z najbardziej impon
 ## Najczęściej zadawane pytania
 
 **Czy każdy podmiot regulowany przez DORA musi przeprowadzać TLPT?**  
-Nie. Właściwe organy wskazują podmioty zobowiązane do jego przeprowadzenia na podstawie znaczenia systemowego, wielkości i profilu ryzyka ICT, a mikroprzedsiębiorstwa są wyłączone. Podmioty niewskazane nadal podlegają ogólnym wymogom DORA dotyczącym testowania cyfrowej odporności operacyjnej — oczekiwanie nie znika, znika tylko formalny reżim.
+Nie. Właściwe organy wskazują podmioty zobowiązane do jego przeprowadzenia na podstawie znaczenia systemowego, wielkości i profilu ryzyka ICT, a mikroprzedsiębiorstwa są wyłączone. Podmioty niewskazane nadal podlegają ogólnym wymogom DORA dotyczącym testowania cyfrowej odporności operacyjnej: oczekiwanie nie znika, znika tylko formalny reżim.
 
 **Jak często wskazany podmiot musi testować?**  
 Co najmniej raz na trzy lata, w odniesieniu do funkcji krytycznych lub istotnych. Właściwy organ może wymagać wyższej lub niższej częstotliwości zależnie od profilu ryzyka podmiotu i okoliczności operacyjnych.
@@ -211,7 +211,7 @@ Co najmniej raz na trzy lata, w odniesieniu do funkcji krytycznych lub istotnych
 W maksymalnie dwóch z trzech testów, pod warunkiem zgody nadzoru, odpowiednich zasobów i zarządzania konfliktem interesów; co trzeci test musi być zakontraktowany u zewnętrznych dostawców testów. Niezależnie od tego, w każdym cyklu dostawca analizy zagrożeń musi być zewnętrzny wobec instytucji.
 
 **Czy nasi dostawcy outsourcingowi muszą wziąć udział?**  
-Można ich do tego zobowiązać. Gdy funkcja krytyczna lub istotna zależy od zewnętrznego dostawcy ICT, systemy tego dostawcy mogą znaleźć się w zakresie testu, a dostawca może zostać zobowiązany do udziału — dlatego prawo do testu i alokację ryzyka incydentu trzeba rozstrzygnąć umownie z wyprzedzeniem.
+Można ich do tego zobowiązać. Gdy funkcja krytyczna lub istotna zależy od zewnętrznego dostawcy ICT, systemy tego dostawcy mogą znaleźć się w zakresie testu, a dostawca może zostać zobowiązany do udziału: dlatego prawo do testu i alokację ryzyka incydentu trzeba rozstrzygnąć umownie z wyprzedzeniem.
 
 **Prowadzimy już ćwiczenia TIBER-EU. Czy jesteśmy zgodni?**  
 Jesteście w dobrej pozycji, bo reżim opiera się na tych samych ramach, ale te dwie rzeczy nie są równoważne. Udział w TIBER był dobrowolny; obowiązek z DORA jest nadzorowany, niesie narzuconą kadencję i przychodzi z konkretnymi warunkami dla dostawców testów oraz z transgranicznymi mechanizmami uznawania określonymi w regulacyjnych standardach technicznych.

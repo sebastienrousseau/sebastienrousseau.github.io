@@ -1,7 +1,7 @@
 ---
 title: 'KyberLib: lá chắn Rust chống các mối đe doạ lượng tử'
 subtitle: 'Triển khai Rust an toàn và nhanh của ML-KEM (FIPS 203)'
-description: 'KyberLib — triển khai Rust thuần tuý của CRYSTALS-Kyber (ML-KEM/FIPS 203) được tối ưu hoá cho hiệu năng, tính di động và an toàn bộ nhớ.'
+description: 'KyberLib: triển khai Rust thuần tuý của CRYSTALS-Kyber (ML-KEM/FIPS 203) được tối ưu hoá cho hiệu năng, tính di động và an toàn bộ nhớ.'
 date: 'November 28, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -17,7 +17,7 @@ keywords: 'KyberLib, Rust, CRYSTALS-Kyber, ML-KEM, FIPS 203, hậu lượng tử
 > **Điểm chính**
 >
 > - **Ý tưởng.** Một triển khai Rust 100% (không có mã C hoặc unsafe) của ML-KEM.
-> - **Đổi mới.** Hỗ trợ Kyber-512, Kyber-768 và Kyber-1024 — bao gồm cả các mức bảo mật khác nhau.
+> - **Đổi mới.** Hỗ trợ Kyber-512, Kyber-768 và Kyber-1024: bao gồm cả các mức bảo mật khác nhau.
 > - **Trường hợp sử dụng.** Tích hợp vào TLS, các giao thức thanh toán, VPN, các kênh truyền thông an toàn.
 > - **Tác động.** Nền tảng cho xác thực thanh toán kháng lượng tử.
 

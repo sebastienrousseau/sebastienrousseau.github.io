@@ -1,5 +1,5 @@
 {
-  "_comment": "FR home-page chrome patches — extracted from build_translations.py for symmetry with _data/i18n/de/home_patches.json. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "FR home-page chrome patches: extracted from build_translations.py for symmetry with _data/i18n/de/home_patches.json. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements — du temps réel au règlement transfrontalier — reposent sur des protections que le quantique finira par rendre obsolètes."
+      "L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements, du temps réel au règlement transfrontalier, reposent sur des protections que le quantique finira par rendre obsolètes."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,7 +138,7 @@
       ">Recherches et écrits récents sur la cryptographie résistante au quantique, la migration ISO 20022 et l'avenir des paiements wholesale.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Les stablecoins ne peuvent pas verser de rendement sous le GENIUS Act. Les dépôts BRSRV et BSTBL de BlackRock dévoilent le contournement : un fonds monétaire tokenisé qui roule en parallèle d'un stablecoin régulé pour livrer du rendement via un rail conforme adjacent.</p>"
     ],
     [

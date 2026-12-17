@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "গভীর নীল জলে ভাসমান ক্রিপ্টোগ্রাফিক কী উপাদান — এখন-সংগ্রহ-পরে-ডিক্রিপ্ট পদ্ধতিতে পেমেন্ট বার্তা ধরে রাখার প্রতীক, যেগুলির RSA ও ECC এনভেলপ ক্রিপ্টোএনালিটিক্যালি প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার থেকে টিকবে না"
+banner_alt: "গভীর নীল জলে ভাসমান ক্রিপ্টোগ্রাফিক কী উপাদান: এখন-সংগ্রহ-পরে-ডিক্রিপ্ট পদ্ধতিতে পেমেন্ট বার্তা ধরে রাখার প্রতীক, যেগুলির RSA ও ECC এনভেলপ ক্রিপ্টোএনালিটিক্যালি প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার থেকে টিকবে না"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি, PQC পেমেন্ট, ক্রিপ্টো-চটপটে, এখন-সংগ্রহ-পরে-ডিক্রিপ্ট, HNDL, NIST পোস্ট-কোয়ান্টাম মান, ML-KEM, ML-DSA, FIPS 203, FIPS 204, পেমেন্ট রেল মাইগ্রেশন, ISO 20022 PQC, SWIFT MT প্রতিস্থাপন, HSM, PKI ভাঙন, অপারেশনাল স্থিতিস্থাপকতা, Quantum Computing Cybersecurity Preparedness Act"
 language: "bn"
-excerpt: "এখন-সংগ্রহ-পরে-ডিক্রিপ্ট আজকের TLS-সুরক্ষিত পেমেন্ট বার্তাকে আগামীকালের ডিক্রিপ্ট-উন্মোচনে পরিণত করে। ML-KEM ও ML-DSA-এর আকার RSA ও ECC কী-এর তুলনায় এক মাত্রা বড় — অভিযোজনের ফলে খণ্ডিতকরণ, লেটেন্সি ও HSM ক্ষয় ঘটে। ২০২৬-এর স্থাপত্য সিদ্ধান্ত: প্যাচ, না প্রতিস্থাপন।"
+excerpt: "এখন-সংগ্রহ-পরে-ডিক্রিপ্ট আজকের TLS-সুরক্ষিত পেমেন্ট বার্তাকে আগামীকালের ডিক্রিপ্ট-উন্মোচনে পরিণত করে। ML-KEM ও ML-DSA-এর আকার RSA ও ECC কী-এর তুলনায় এক মাত্রা বড়: অভিযোজনের ফলে খণ্ডিতকরণ, লেটেন্সি ও HSM ক্ষয় ঘটে। ২০২৬-এর স্থাপত্য সিদ্ধান্ত: প্যাচ, না প্রতিস্থাপন।"
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "bn_BD"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="নিবন্ধের সারসংক্ষেপ">
-<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> SWIFT MT ও ISO 20022 পেমেন্ট বহনকারী ক্রিপ্টোগ্রাফিক এনভেলপগুলি RSA-2048 ও ECC-র জন্য আকারিত হয়েছিল। NIST-এর মানক পোস্ট-কোয়ান্টাম অ্যালগরিদম — ML-KEM (FIPS 203) ও ML-DSA (FIPS 204) — যে পাবলিক কী ও স্বাক্ষর তৈরি করে তা বিশ গুণ পর্যন্ত বড়। সেই পেলোড লিগ্যাসি রেলে অভিযোজনের ফলে প্যাকেট খণ্ডিতকরণ, HSM ক্ষয় ও লেটেন্সি লেজ তৈরি হয়, যা অপারেশন দল সামলাতে পারে না। এখন-সংগ্রহ-পরে-ডিক্রিপ্ট অপেক্ষার বিকল্পই কেড়ে নেয়। ২০২৬-এ যৌক্তিক স্থাপত্য পছন্দ ক্রিপ্টো-চটপটে রেলে প্রতিস্থাপন, প্যাচ নয়।</p>
+<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> SWIFT MT ও ISO 20022 পেমেন্ট বহনকারী ক্রিপ্টোগ্রাফিক এনভেলপগুলি RSA-2048 ও ECC-র জন্য আকারিত হয়েছিল। NIST-এর মানক পোস্ট-কোয়ান্টাম অ্যালগরিদম, ML-KEM (FIPS 203) ও ML-DSA (FIPS 204), যে পাবলিক কী ও স্বাক্ষর তৈরি করে তা বিশ গুণ পর্যন্ত বড়। সেই পেলোড লিগ্যাসি রেলে অভিযোজনের ফলে প্যাকেট খণ্ডিতকরণ, HSM ক্ষয় ও লেটেন্সি লেজ তৈরি হয়, যা অপারেশন দল সামলাতে পারে না। এখন-সংগ্রহ-পরে-ডিক্রিপ্ট অপেক্ষার বিকল্পই কেড়ে নেয়। ২০২৬-এ যৌক্তিক স্থাপত্য পছন্দ ক্রিপ্টো-চটপটে রেলে প্রতিস্থাপন, প্যাচ নয়।</p>
 <p class="post-lead-heading"><strong>মূল বিষয়</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL ২০৩৫-এর ঝুঁকি নয়, ২০২৬-এর ক্ষতি।</strong> আজ ধরা পড়া এনক্রিপ্ট করা পেমেন্ট ট্র্যাফিক সেদিনই ডিক্রিপ্ট হবে যেদিন ক্রিপ্টোএনালিটিক্যালি প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার আসবে — নিয়ন্ত্রক ঘড়ি ইতিমধ্যেই চলছে।</li>
+  <li><strong>HNDL ২০৩৫-এর ঝুঁকি নয়, ২০২৬-এর ক্ষতি।</strong> আজ ধরা পড়া এনক্রিপ্ট করা পেমেন্ট ট্র্যাফিক সেদিনই ডিক্রিপ্ট হবে যেদিন ক্রিপ্টোএনালিটিক্যালি প্রাসঙ্গিক কোয়ান্টাম কম্পিউটার আসবে: নিয়ন্ত্রক ঘড়ি ইতিমধ্যেই চলছে।</li>
   <li><strong>আকার সমস্যা লিগ্যাসি রেল ভাঙে।</strong> ML-KEM-768 পাবলিক কী ১,১৮৪ বাইট; ML-DSA-65 স্বাক্ষর ৩,৩০৯ বাইট। SWIFT MT ও বহু ISO 20022 বাস্তবায়ন এই মাপের জন্য কখনো আকারিত হয়নি।</li>
-  <li><strong>অভিযোজনের আয়ু মাসের, বছরের নয়।</strong> চালু রেল থেকে RSA সরানোর প্যাচ প্রতিস্থাপন কর্মসূচির জন্য সময় কেনে — তা প্রতিস্থাপন নয়।</li>
+  <li><strong>অভিযোজনের আয়ু মাসের, বছরের নয়।</strong> চালু রেল থেকে RSA সরানোর প্যাচ প্রতিস্থাপন কর্মসূচির জন্য সময় কেনে: তা প্রতিস্থাপন নয়।</li>
   <li><strong>ক্রিপ্টো-চটপটে একমাত্র টেকসই নকশা ধর্ম।</strong> অ্যালগরিদম পছন্দ অবশ্যই কনফিগারেশন প্যারামিটার হবে, লোড-বহনকারী অনুমান নয়।</li>
-  <li><strong>PKI ভাঙনই সিস্টেমিক ব্যর্থতার রূপ।</strong> CA-র স্বাক্ষর অ্যালগরিদম ভাঙলে নিচের প্রতিটি শংসাপত্র প্রমাণ হিসেবে বাতিল হয় — সেটাই প্রতিষ্ঠানের পরিচালনযোগ্য এক্সপোজার।</li>
+  <li><strong>PKI ভাঙনই সিস্টেমিক ব্যর্থতার রূপ।</strong> CA-র স্বাক্ষর অ্যালগরিদম ভাঙলে নিচের প্রতিটি শংসাপত্র প্রমাণ হিসেবে বাতিল হয়: সেটাই প্রতিষ্ঠানের পরিচালনযোগ্য এক্সপোজার।</li>
 </ul>
 <p class="post-lead-related"><strong>সম্পর্কিত পঠন:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">২০২৬-এ কোয়ান্টাম ক্রিপ্টোগ্রাফি রিসেট: PQC মান, QKD নিশ্চয়তা ও ব্যাংকগুলি স্থগিত রাখতে পারবে না এমন মাইগ্রেশন কাজ</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">লেজার সুরক্ষিত করা: কর্পোরেট অর্থায়নে পোস্ট-কোয়ান্টাম মাইগ্রেশনের জন্য বোর্ড-স্তরের নির্দেশিকা</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">২০২৬-এ সেরা ক্লাউড পরিকাঠামো স্থাপত্য: আর্থিক পরিষেবার জন্য একটি AI-নেটিভ, মাল্টি-ক্লাউড, কোয়ান্টাম-সচেতন ব্লুপ্রিন্ট</a>।</p>
 </aside>
 <!-- lead-end -->
 
-আজ উৎপাদনে প্রতিটি পাইকারি পেমেন্ট প্রমাণীকরণকারী ক্রিপ্টোগ্রাফিক প্রিমিটিভ — RSA, ECDSA, ECDH — একটি মেয়াদ-শেষের তারিখ বহন করে। মার্কিন [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") ২০২২ সালের শেষে সেই মেয়াদকে ফেডারেল ক্রয় আইনে লিখে দিয়েছে। [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") কেন্দ্রীয় ব্যাংকের তত্ত্বাবধান কাঠামোয় একই মেয়াদ স্থাপন করেছে। [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") ও [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") ২০২৪ সালের অগস্টে প্রতিস্থাপনগুলি প্রকাশ করেছে।
+আজ উৎপাদনে প্রতিটি পাইকারি পেমেন্ট প্রমাণীকরণকারী ক্রিপ্টোগ্রাফিক প্রিমিটিভ (RSA, ECDSA, ECDH) একটি মেয়াদ-শেষের তারিখ বহন করে। মার্কিন [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") ২০২২ সালের শেষে সেই মেয়াদকে ফেডারেল ক্রয় আইনে লিখে দিয়েছে। [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") কেন্দ্রীয় ব্যাংকের তত্ত্বাবধান কাঠামোয় একই মেয়াদ স্থাপন করেছে। [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") ও [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") ২০২৪ সালের অগস্টে প্রতিস্থাপনগুলি প্রকাশ করেছে।
 
 পেমেন্ট পরিকাঠামো এর অর্থ এখনো শোষণ করেনি।
 
@@ -117,19 +117,19 @@ site_software: "Static Site Generator, Rust"
 > - **আকার-পার্থক্য লিগ্যাসি অনুমান ভাঙে।** পাবলিক কী ও স্বাক্ষর RSA-2048 সমতুল্যের চেয়ে ৫–২০× বড়। সেটি পেমেন্ট নেটওয়ার্কে MTU, MT বার্তা হ্যান্ডলারে স্থির-বাফার অনুমান ও স্থাপিত HSM বহরের ক্রিপ্টোগ্রাফিক থ্রুপুটের সঙ্গে সংঘর্ষে পড়ে।
 > - **হাইব্রিড (ক্ল্যাসিকাল + PQC) মাইগ্রেশন বাহন, গন্তব্য নয়।** হাইব্রিড TLS ও হাইব্রিড X.509 প্রোডাকশন রেল প্রতিস্থাপনের সময় দুই থেকে তিন বছর আন্তঃকার্যকারিতা কেনে। মূল ধারণক্ষমতা সমস্যা সমাধান করে না।
 > - **PKI হলো লোড-বহনকারী দেয়াল।** যে শংসাপত্র কর্তৃপক্ষের স্বাক্ষর অ্যালগরিদম জালিযোগ্য হয়ে যায়, তার নিচের প্রতিটি শংসাপত্র অবৈধ হয়। ব্যাংকের প্রাতিষ্ঠানিক এক্সপোজার একক এন্ডপয়েন্ট নয়, বিশ্বাসের চেইন।
-> - **ক্রিপ্টো-চটপটে সেই স্থাপত্য ধর্ম যার জন্য নকশা করতে হয়।** অ্যালগরিদম শনাক্তকারী, কী ফরম্যাট, স্বাক্ষর এনভেলপ ও HSM পার্টিশন — সব প্যারামিটারযোগ্য হতে হবে। কম্পাইল-সময়ে RSA-র সঙ্গে স্থির করা সব কিছু এমন প্রযুক্তিগত ঋণ, যা একসঙ্গে দাবি হয়ে আসবে।
+> - **ক্রিপ্টো-চটপটে সেই স্থাপত্য ধর্ম যার জন্য নকশা করতে হয়।** অ্যালগরিদম শনাক্তকারী, কী ফরম্যাট, স্বাক্ষর এনভেলপ ও HSM পার্টিশন: সব প্যারামিটারযোগ্য হতে হবে। কম্পাইল-সময়ে RSA-র সঙ্গে স্থির করা সব কিছু এমন প্রযুক্তিগত ঋণ, যা একসঙ্গে দাবি হয়ে আসবে।
 >
 ---
 
 ## এখন সংগ্রহ, পরে ডিক্রিপ্ট: যে হুমকি মডেল অপেক্ষার বিকল্প তুলে নেয়
 
-HNDL স্বাভাবিক ক্রিপ্টোগ্রাফিক সময়রেখাকে উল্টে দেয়। প্রচলিত ঝুঁকি মূল্যায়ন প্রশ্ন করে হুমকি কখন বাস্তবায়িত হবে। HNDL প্রশ্ন করে আজ ধরা পড়া তথ্য প্রতিপক্ষের কাছে কখন কাজের হয়ে উঠবে। পেমেন্ট বার্তার ক্ষেত্রে — সুবিধাভোগী পরিচয়, অ্যাকাউন্ট নম্বর, কাঠামোগত রেমিট্যান্স তথ্য, নিষেধাজ্ঞা স্ক্রিনিং পেলোড, অন্তঃব্যাংক নিষ্পত্তি নির্দেশ — সংবেদনশীলতার জানালা বছর থেকে দশকের। সেই ট্র্যাফিকের অধিকাংশই এখনই কোথাও না কোথাও রেকর্ড হচ্ছে।
+HNDL স্বাভাবিক ক্রিপ্টোগ্রাফিক সময়রেখাকে উল্টে দেয়। প্রচলিত ঝুঁকি মূল্যায়ন প্রশ্ন করে হুমকি কখন বাস্তবায়িত হবে। HNDL প্রশ্ন করে আজ ধরা পড়া তথ্য প্রতিপক্ষের কাছে কখন কাজের হয়ে উঠবে। পেমেন্ট বার্তার ক্ষেত্রে (সুবিধাভোগী পরিচয়, অ্যাকাউন্ট নম্বর, কাঠামোগত রেমিট্যান্স তথ্য, নিষেধাজ্ঞা স্ক্রিনিং পেলোড, অন্তঃব্যাংক নিষ্পত্তি নির্দেশ) সংবেদনশীলতার জানালা বছর থেকে দশকের। সেই ট্র্যাফিকের অধিকাংশই এখনই কোথাও না কোথাও রেকর্ড হচ্ছে।
 
-[NSA-র CNSA 2.0 সময়রেখা ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") জাতীয়-নিরাপত্তা ব্যবস্থাকে ২০৩৫ পর্যন্ত সময় দেয়। আর্থিক তত্ত্বাবধায়করা দ্রুত সময়সূচিতে চলছেন — [PRA-র অপারেশনাল স্থিতিস্থাপকতার প্রত্যাশা ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") ক্রিপ্টোগ্রাফিক চটপটিতাকে তৃতীয়-পক্ষ ঘনত্ব ঝুঁকি হিসেবে গণ্য করে। ২০২৬-এ প্রত্যাশা হলো গুরুত্বপূর্ণ পেমেন্ট রেল তাদের স্থিতিস্থাপকতা স্ব-প্রমাণনে PQC মাইগ্রেশন পরিকল্পনা প্রকাশ করবে।
+[NSA-র CNSA 2.0 সময়রেখা ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") জাতীয়-নিরাপত্তা ব্যবস্থাকে ২০৩৫ পর্যন্ত সময় দেয়। আর্থিক তত্ত্বাবধায়করা দ্রুত সময়সূচিতে চলছেন: [PRA-র অপারেশনাল স্থিতিস্থাপকতার প্রত্যাশা ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") ক্রিপ্টোগ্রাফিক চটপটিতাকে তৃতীয়-পক্ষ ঘনত্ব ঝুঁকি হিসেবে গণ্য করে। ২০২৬-এ প্রত্যাশা হলো গুরুত্বপূর্ণ পেমেন্ট রেল তাদের স্থিতিস্থাপকতা স্ব-প্রমাণনে PQC মাইগ্রেশন পরিকল্পনা প্রকাশ করবে।
 
 HNDL প্রতিপক্ষের আজ CRQC লাগে না। যা লাগে:
 
-1. **নেটওয়ার্ক অবস্থান।** সাবমেরিন-কেবল ট্যাপ, ISP-স্তরের ক্যাপচার ও আপোসকৃত মিডলবক্স — সবই পরিধির মধ্যে। পাইকারি পেমেন্ট ট্র্যাফিক অল্পসংখ্যক নেটওয়ার্ক পথের মাধ্যমে ঘনীভূত হয়।
+1. **নেটওয়ার্ক অবস্থান।** সাবমেরিন-কেবল ট্যাপ, ISP-স্তরের ক্যাপচার ও আপোসকৃত মিডলবক্স: সবই পরিধির মধ্যে। পাইকারি পেমেন্ট ট্র্যাফিক অল্পসংখ্যক নেটওয়ার্ক পথের মাধ্যমে ঘনীভূত হয়।
 2. **স্টোরেজ।** ২০২৬-এ এক পেটাবাইট কাঠামোগত পেমেন্ট তথ্য একটি পরিচালনযোগ্য আর্কাইভ।
 3. **ধৈর্য।** প্রতি বার্তা ক্যাপচার করতে কোনো খরচ নেই। ফলন পরে আসে।
 
@@ -154,7 +154,7 @@ PQC মাইগ্রেশন নিয়ে সর্বজনীন আল�
 - **HSM থ্রুপুট।** স্থাপিত HSM বহরে ML-DSA স্বাক্ষরন প্রতি অপারেশনে ECDSA-র চেয়ে ৩–১০× ধীর, এমন হার্ডওয়্যারে যার প্রতি-সেকেন্ড কী বাজেট ইতিমধ্যেই দিনশেষ ব্যাচ জানালায় উত্তপ্ত।
 - **শংসাপত্র চেইন ওজন।** ML-DSA স্বাক্ষর দিয়ে পুনঃইস্যু করা চার-স্তরের CA শ্রেণিবিন্যাস প্রায় ৬ KB থেকে প্রায় ৬০ KB-তে বাড়ে। রেলে প্রতিটি TLS হ্যান্ডশেক সেই দাম দেয়।
 
-অভিযোজন পথ হলো এই সীমাবদ্ধতাগুলি আলাদা আলাদা সামলানো — এক জায়গায় বড় বাফার, আরেক জায়গায় দ্রুততর HSM, মিডলবক্সে খণ্ডিতকরণ সহনশীলতা। এটি ছয় মাসের যৌক্তিক সেতু। স্থাপত্য নয়।
+অভিযোজন পথ হলো এই সীমাবদ্ধতাগুলি আলাদা আলাদা সামলানো: এক জায়গায় বড় বাফার, আরেক জায়গায় দ্রুততর HSM, মিডলবক্সে খণ্ডিতকরণ সহনশীলতা। এটি ছয় মাসের যৌক্তিক সেতু। স্থাপত্য নয়।
 
 ## অভিযোজন বনাম প্রতিস্থাপন: যে সিদ্ধান্ত কর্মসূচি নির্ধারণ করে
 
@@ -167,7 +167,7 @@ PQC মাইগ্রেশন নিয়ে সর্বজনীন আল�
 - পেমেন্ট VPN-এ বড় MT বাফার ও কঠোর MTU নীতি।
 - বিক্রেতা যেখানে PQC প্রিমিটিভ সমর্থন করে সেখানে HSM ফার্মওয়্যার আপডেট; যেখানে করে না সেখানে পূর্ণ HSM প্রতিস্থাপন।
 
-এই কাজ করা যায়। মূল সমস্যা এতে সমাধান হয় না — SWIFT MT ও বহু ISO 20022 বাস্তবায়ন ক্রিপ্টোগ্রাফিক এনভেলপকে এমন বার্তা ফরম্যাটের ভেতর এনকোড করে যা অ্যালগরিদমকে স্থির করে রাখে। পরবর্তী অ্যালগরিদম পরিবর্তন — যা ঘটবেই, যখন ML-KEM কোনো দুর্বলতা দেখাবে বা নতুন মান এসে স্থলাভিষিক্ত হবে — একই রেলে একই মাইগ্রেশন আবার চালায়।
+এই কাজ করা যায়। মূল সমস্যা এতে সমাধান হয় না, SWIFT MT ও বহু ISO 20022 বাস্তবায়ন ক্রিপ্টোগ্রাফিক এনভেলপকে এমন বার্তা ফরম্যাটের ভেতর এনকোড করে যা অ্যালগরিদমকে স্থির করে রাখে। পরবর্তী অ্যালগরিদম পরিবর্তন, যা ঘটবেই, যখন ML-KEM কোনো দুর্বলতা দেখাবে বা নতুন মান এসে স্থলাভিষিক্ত হবে: একই রেলে একই মাইগ্রেশন আবার চালায়।
 
 প্রতিস্থাপন মানে স্বীকার করা যে ক্রিপ্টোগ্রাফিক স্তর বার্তা ফরম্যাটের ধর্ম নয়। এটি একটি পৃথকযোগ্য এনভেলপ পরিষেবার ধর্ম, যাকে বার্তা ফরম্যাট ডাকে। বাস্তবে:
 
@@ -198,7 +198,7 @@ PQC মাইগ্রেশনে গুরুত্বপূর্ণ পর�
 
 ### গ্লোবাল ব্যাংক
 
-গ্লোবাল ব্যাংক বৃহত্তম স্থাপিত HSM বহর, দীর্ঘতম শংসাপত্র চেইন ও প্রতিপক্ষের মধ্যে সবচেয়ে জটিল নেটওয়ার্ক পথ পরিচালনা করে। প্রধান ঝুঁকি অ্যালগরিদম নির্বাচন নয় — শত শত অভ্যন্তরীণ পরিষেবা ও কয়েক ডজন বাহ্যিক প্রতিপক্ষের মধ্যে একসঙ্গে অ্যালগরিদম পরিবর্তনের সমন্বয় খরচ।
+গ্লোবাল ব্যাংক বৃহত্তম স্থাপিত HSM বহর, দীর্ঘতম শংসাপত্র চেইন ও প্রতিপক্ষের মধ্যে সবচেয়ে জটিল নেটওয়ার্ক পথ পরিচালনা করে। প্রধান ঝুঁকি অ্যালগরিদম নির্বাচন নয়: শত শত অভ্যন্তরীণ পরিষেবা ও কয়েক ডজন বাহ্যিক প্রতিপক্ষের মধ্যে একসঙ্গে অ্যালগরিদম পরিবর্তনের সমন্বয় খরচ।
 
 নির্দেশ: কোনো একটি রেল অভিযোজনের আগে ২০২৬-এর কাজ হিসেবে PQC-সক্ষম CA, ক্রিপ্টো-চটপটে ট্রান্সপোর্ট সীমা ও অ্যালগরিদম-প্যারামিটারযোগ্য স্বাক্ষর পরিষেবায় অর্থায়ন করুন। তখন অভিযোজন একটি জ্ঞাত কাঠামোর ভেতরে রুটিন প্রোডাকশন পরিবর্তনে পরিণত হয়। কাঠামো ছাড়া প্রতিটি রেল অভিযোজন একই স্থাপত্য সিদ্ধান্ত নতুন করে শুরু করে।
 
@@ -206,17 +206,17 @@ PQC মাইগ্রেশনে গুরুত্বপূর্ণ পর�
 
 আঞ্চলিক ব্যাংকের অ্যালগরিদমিক পৃষ্ঠ ছোট, কিন্তু বিশেষজ্ঞ কর্মী আনুপাতিকভাবে কম। প্রধান ঝুঁকি হলো বিক্রেতা সমর্থনে অঙ্গীকার করেনি এমন অ্যালগরিদমে HSM বিক্রেতা লক-ইন।
 
-নির্দেশ: ২০২৬ থেকে প্রতিটি HSM চুক্তি নবায়নে PQC সমর্থন — নির্দিষ্টভাবে ML-KEM ও ML-DSA, পরীক্ষিত ফার্মওয়্যার আপগ্রেড পথ সহ — লিখুন। এই ধারা ছাড়া ব্যাংকগুলি নিজের সময়সূচি নয়, বিক্রেতার সময়সূচিতে জোরপূর্বক হার্ডওয়্যার প্রতিস্থাপন উত্তরাধিকার পায়।
+নির্দেশ: ২০২৬ থেকে প্রতিটি HSM চুক্তি নবায়নে PQC সমর্থন (নির্দিষ্টভাবে ML-KEM ও ML-DSA, পরীক্ষিত ফার্মওয়্যার আপগ্রেড পথ সহ) লিখুন। এই ধারা ছাড়া ব্যাংকগুলি নিজের সময়সূচি নয়, বিক্রেতার সময়সূচিতে জোরপূর্বক হার্ডওয়্যার প্রতিস্থাপন উত্তরাধিকার পায়।
 
 ### ফিনটেক ও PSP
 
 পেমেন্ট পরিষেবা প্রদানকারী ও ফিনটেক সাধারণত ব্যাংক প্রতিপক্ষ এবং বণিক বা শেষ-ব্যবহারকারী সিস্টেমের মাঝে থাকে। তাদের ক্রিপ্টোগ্রাফিক এক্সপোজার দুই পাশের API সীমা।
 
-নির্দেশ: ২০২৬-এর বাণিজ্যিক আলোচনার ন্যূনতম শর্ত হিসেবে ব্যাংক-মুখী দিকে হাইব্রিড TLS ইন্টারফেস — ক্ল্যাসিকাল ও ML-KEM — প্রকাশ করুন। যে ফিনটেক ইতিমধ্যেই PQC আন্তঃকার্যকারিতা প্রদর্শন করে এসেছে, সে ইন্টিগ্রেশন চক্রে এগিয়ে থাকা ফিনটেকের সঙ্গে জিতবে যে এখনো শুরু করেনি।
+নির্দেশ: ২০২৬-এর বাণিজ্যিক আলোচনার ন্যূনতম শর্ত হিসেবে ব্যাংক-মুখী দিকে হাইব্রিড TLS ইন্টারফেস, ক্ল্যাসিকাল ও ML-KEM, প্রকাশ করুন। যে ফিনটেক ইতিমধ্যেই PQC আন্তঃকার্যকারিতা প্রদর্শন করে এসেছে, সে ইন্টিগ্রেশন চক্রে এগিয়ে থাকা ফিনটেকের সঙ্গে জিতবে যে এখনো শুরু করেনি।
 
 ### কর্পোরেট ট্রেজারার
 
-ট্রেজারার সরাসরি ক্রিপ্টোগ্রাফিক পরিকাঠামো পরিচালনা করেন না। তবে ভোগ করেন — প্রতিটি ব্যাংক API, প্রতিটি নিরাপদ ফাইল স্থানান্তর, প্রতিটি স্বাক্ষরিত নিশ্চয়তা ব্যাংকের PKI-র উপর নির্ভর করে।
+ট্রেজারার সরাসরি ক্রিপ্টোগ্রাফিক পরিকাঠামো পরিচালনা করেন না। তবে ভোগ করেন: প্রতিটি ব্যাংক API, প্রতিটি নিরাপদ ফাইল স্থানান্তর, প্রতিটি স্বাক্ষরিত নিশ্চয়তা ব্যাংকের PKI-র উপর নির্ভর করে।
 
 নির্দেশ: ২০২৬-এ প্রতিটি ব্যাংক RFP-তে তিনটি প্রশ্ন যোগ করুন: ব্যাংক আজ গ্রাহক-মুখী TLS-এ কোন PQC অ্যালগরিদম ব্যবহার করছে, ML-DSA-স্বাক্ষরিত পেমেন্ট নিশ্চয়তার পরিকল্পনা কী, এবং RSA অবসানের পর ঐতিহাসিক স্বাক্ষরিত রেকর্ডের যাচাইযোগ্যতা ব্যাংক কীভাবে সংরক্ষণ করবে। যে ব্যাংকগুলি এই প্রশ্নের উত্তর দিতে পারে না, তারা তাদের অন্তর্নিহিত প্রকৌশল প্রস্তুতি সম্পর্কে সংকেত দিচ্ছে।
 
@@ -242,7 +242,7 @@ ML-KEM (CRYSTALS-Kyber-এর মানকীকৃত সংস্করণ) �
 
 **ML-DSA-র বদলে সব জায়গায় SLH-DSA নয় কেন?**
 
-SLH-DSA (SPHINCS+-এর মানকীকৃত সংস্করণ) হ্যাশ-ভিত্তিক, তাই কেবল হ্যাশ-ফাংশন নিরাপত্তার উপর নির্ভর করে — যা প্রাপ্যতমদের মধ্যে সবচেয়ে রক্ষণশীল অনুমান। এর স্বাক্ষর ML-DSA-র তুলনায় ৫–২০× বড়। এটি আর্কাইভাল পাল্টা-স্বাক্ষরের জন্য গ্রহণযোগ্য, কিন্তু লেনদেনভিত্তিক স্বাক্ষরের জন্য অকার্যকর যেখানে প্রতি বার্তায় আকার গুরুত্বপূর্ণ। মানক প্যাটার্ন হলো প্রোডাকশন স্বাক্ষরের জন্য ML-DSA এবং আর্কাইভাল নিশ্চয়তার জন্য SLH-DSA।
+SLH-DSA (SPHINCS+-এর মানকীকৃত সংস্করণ) হ্যাশ-ভিত্তিক, তাই কেবল হ্যাশ-ফাংশন নিরাপত্তার উপর নির্ভর করে: যা প্রাপ্যতমদের মধ্যে সবচেয়ে রক্ষণশীল অনুমান। এর স্বাক্ষর ML-DSA-র তুলনায় ৫–২০× বড়। এটি আর্কাইভাল পাল্টা-স্বাক্ষরের জন্য গ্রহণযোগ্য, কিন্তু লেনদেনভিত্তিক স্বাক্ষরের জন্য অকার্যকর যেখানে প্রতি বার্তায় আকার গুরুত্বপূর্ণ। মানক প্যাটার্ন হলো প্রোডাকশন স্বাক্ষরের জন্য ML-DSA এবং আর্কাইভাল নিশ্চয়তার জন্য SLH-DSA।
 
 **ব্যাংক কি রেল PQC প্রোফাইল প্রকাশের জন্য অপেক্ষা করতে পারে?**
 
@@ -250,17 +250,17 @@ SLH-DSA (SPHINCS+-এর মানকীকৃত সংস্করণ) হ্�
 
 **সবচেয়ে বেশি লিভারেজ-সম্পন্ন একটি জিনিস কোনটিতে আগে অর্থায়ন করা উচিত?**
 
-একটি PQC-সক্ষম অধস্তন শংসাপত্র কর্তৃপক্ষ, যা বিদ্যমান PKI-তে সংহত এবং প্রোডাকশন বিশ্বাস ব্যাহত না করে দ্বৈত-অ্যালগরিদম শংসাপত্র (RSA ও ML-DSA) ইস্যু করতে পারে। সেটি ঘূর্ণন প্রিমিটিভ প্রতিষ্ঠা করে। বাকি সব — ট্রান্সপোর্ট আপগ্রেড, HSM পার্টিশন পরিকল্পনা, বার্তা-এনভেলপ পরিবর্তন — তার চারপাশে সময়সূচি করা যায়।
+একটি PQC-সক্ষম অধস্তন শংসাপত্র কর্তৃপক্ষ, যা বিদ্যমান PKI-তে সংহত এবং প্রোডাকশন বিশ্বাস ব্যাহত না করে দ্বৈত-অ্যালগরিদম শংসাপত্র (RSA ও ML-DSA) ইস্যু করতে পারে। সেটি ঘূর্ণন প্রিমিটিভ প্রতিষ্ঠা করে। বাকি সব (ট্রান্সপোর্ট আপগ্রেড, HSM পার্টিশন পরিকল্পনা, বার্তা-এনভেলপ পরিবর্তন) তার চারপাশে সময়সূচি করা যায়।
 
 ## তথ্যসূত্র
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act")।
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203")।
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204")।
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205")।
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act")।
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203")।
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204")।
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205")।
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0")।
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208")।
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21")।
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208")।
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21")।
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="লেখক সম্পর্কে"><img alt="সেবাস্তিয়ান রুসোর প্রতিকৃতি" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">সেবাস্তিয়ান রুসো</a></strong><span class="author-card-bio">সিনিয়র ব্যাংকিং প্রযুক্তিবিদ, প্রয়োগ-ভিত্তিক AI, ISO 20022 মাইগ্রেশন, আর্থিক পরিষেবার জন্য পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি এবং পাইকারি পেমেন্টের কাঠামোগত রূপান্তর নিয়ে লেখেন।</span><span class="author-credentials">HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group-এ ২০+ বছরের অভিজ্ঞতা। <a href="/about/index.html">সম্পূর্ণ প্রোফাইল</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -268,9 +268,9 @@ SLH-DSA (SPHINCS+-এর মানকীকৃত সংস্করণ) হ্�
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">সম্পর্কিত পঠন</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="২০২৬-এ কোয়ান্টাম ক্রিপ্টোগ্রাফি রিসেট: PQC মান, QKD নিশ্চয়তা ও ব্যাংকগুলি স্থগিত রাখতে পারবে না এমন মাইগ্রেশন কাজ" tabindex="-1"><img alt="২০২৬-এর কোয়ান্টাম-নিরাপদ ক্রিপ্টোগ্রাফি মাইগ্রেশন মানচিত্র — NIST PQC মান, হাইব্রিড প্রোটোকল কাজ, QKD নিশ্চয়তা, ক্রিপ্টো-চটপটে ও ব্যাংক তথ্য-ঝুঁকি স্তর" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">২০২৬-এ কোয়ান্টাম ক্রিপ্টোগ্রাফি রিসেট: PQC মান, QKD নিশ্চয়তা ও ব্যাংকগুলি স্থগিত রাখতে পারবে না এমন মাইগ্রেশন কাজ</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="লেজার সুরক্ষিত করা: কর্পোরেট অর্থায়নে পোস্ট-কোয়ান্টাম মাইগ্রেশনের জন্য বোর্ড-স্তরের নির্দেশিকা" tabindex="-1"><img alt="পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মাইগ্রেশন রোডম্যাপ চিত্র — কর্পোরেট ব্যাংকিং পরিকাঠামো RSA থেকে ML-KEM ও ML-DSA-তে রূপান্তর" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">লেজার সুরক্ষিত করা: কর্পোরেট অর্থায়নে পোস্ট-কোয়ান্টাম মাইগ্রেশনের জন্য বোর্ড-স্তরের নির্দেশিকা</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="২০২৬-এ সেরা ক্লাউড পরিকাঠামো স্থাপত্য: আর্থিক পরিষেবার জন্য একটি AI-নেটিভ, মাল্টি-ক্লাউড, কোয়ান্টাম-সচেতন ব্লুপ্রিন্ট" tabindex="-1"><img alt="২০২৬-এর ছয়-স্তম্ভ ক্লাউড স্থাপত্য চিত্র — AI-নেটিভ, মাল্টি-ক্লাউড, সার্ভারলেস, এজ, DevSecOps ও টেকসই নকশা" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">২০২৬-এ সেরা ক্লাউড পরিকাঠামো স্থাপত্য: আর্থিক পরিষেবার জন্য একটি AI-নেটিভ, মাল্টি-ক্লাউড, কোয়ান্টাম-সচেতন ব্লুপ্রিন্ট</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="২০২৬-এ কোয়ান্টাম ক্রিপ্টোগ্রাফি রিসেট: PQC মান, QKD নিশ্চয়তা ও ব্যাংকগুলি স্থগিত রাখতে পারবে না এমন মাইগ্রেশন কাজ" tabindex="-1"><img alt="২০২৬-এর কোয়ান্টাম-নিরাপদ ক্রিপ্টোগ্রাফি মাইগ্রেশন মানচিত্র, NIST PQC মান, হাইব্রিড প্রোটোকল কাজ, QKD নিশ্চয়তা, ক্রিপ্টো-চটপটে ও ব্যাংক তথ্য-ঝুঁকি স্তর" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">২০২৬-এ কোয়ান্টাম ক্রিপ্টোগ্রাফি রিসেট: PQC মান, QKD নিশ্চয়তা ও ব্যাংকগুলি স্থগিত রাখতে পারবে না এমন মাইগ্রেশন কাজ</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="লেজার সুরক্ষিত করা: কর্পোরেট অর্থায়নে পোস্ট-কোয়ান্টাম মাইগ্রেশনের জন্য বোর্ড-স্তরের নির্দেশিকা" tabindex="-1"><img alt="পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মাইগ্রেশন রোডম্যাপ চিত্র, কর্পোরেট ব্যাংকিং পরিকাঠামো RSA থেকে ML-KEM ও ML-DSA-তে রূপান্তর" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">লেজার সুরক্ষিত করা: কর্পোরেট অর্থায়নে পোস্ট-কোয়ান্টাম মাইগ্রেশনের জন্য বোর্ড-স্তরের নির্দেশিকা</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="২০২৬-এ সেরা ক্লাউড পরিকাঠামো স্থাপত্য: আর্থিক পরিষেবার জন্য একটি AI-নেটিভ, মাল্টি-ক্লাউড, কোয়ান্টাম-সচেতন ব্লুপ্রিন্ট" tabindex="-1"><img alt="২০২৬-এর ছয়-স্তম্ভ ক্লাউড স্থাপত্য চিত্র, AI-নেটিভ, মাল্টি-ক্লাউড, সার্ভারলেস, এজ, DevSecOps ও টেকসই নকশা" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">২০২৬-এ সেরা ক্লাউড পরিকাঠামো স্থাপত্য: আর্থিক পরিষেবার জন্য একটি AI-নেটিভ, মাল্টি-ক্লাউড, কোয়ান্টাম-সচেতন ব্লুপ্রিন্ট</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

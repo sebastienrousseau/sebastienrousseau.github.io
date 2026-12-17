@@ -9,13 +9,13 @@
 content (which we emit ourselves)" alone. Nothing else translated it, so
 every locale's paged article listing shipped FEED / Page N of M /
 N visible / Category / Year / All categories / All years and the six
-pillar names in English — the body-translation gate scored /articles/ at
+pillar names in English: the body-translation gate scored /articles/ at
 1.000 across all 34 locales.
 
 This checks ``_data/i18n/<code>/listings.json`` against the English
 reference in ``scripts/lib/_listing_copy.py``: same keys, placeholders
 preserved, values safe to splice into HTML, and prose actually
-translated. "Open source" and "FEED" are exempt from the last check —
+translated. "Open source" and "FEED" are exempt from the last check:
 both are borrowed verbatim in many languages.
 
 Run from repo root: ``python3 tests/validation/test_i18n_listings.py``.
@@ -35,7 +35,7 @@ import _listing_copy  # type: ignore[import-not-found]
 
 # Terms many languages keep verbatim; identical-to-English is a choice,
 # not a gap. "FEED" is a borrowed word in most of the Latin-script
-# locales, and "Pagination" is simply the French, German and Dutch word —
+# locales, and "Pagination" is simply the French, German and Dutch word:
 # it is also an aria-label, never shown.
 _TRANSLATION_OPTIONAL = frozenset({"eyebrow", "paginationAria"})
 _PILLARS_OPTIONAL = frozenset({"open-source"})
@@ -105,7 +105,7 @@ def check(code: str, ref: dict) -> list[str]:
 
 # Pages another generator owns. Declaring one here makes
 # build_translations fork the English page over the top of the generator's
-# localised output — /articles/ shipped English on the 22 locales that
+# localised output: /articles/ shipped English on the 22 locales that
 # listed it, because build_translations runs after build_listings.
 _GENERATOR_OWNED = ("articles",)
 
@@ -117,7 +117,7 @@ def check_no_static_page_conflict(code: str) -> list[str]:
     except _lang_registry.LanguageError as e:
         return [str(e)]
     return [
-        f"[{code}/static_pages] {slug!r} is owned by its own generator — "
+        f"[{code}/static_pages] {slug!r} is owned by its own generator: "
         f"listing it here makes build_translations overwrite the localised page"
         for slug in _GENERATOR_OWNED
         if slug in pages

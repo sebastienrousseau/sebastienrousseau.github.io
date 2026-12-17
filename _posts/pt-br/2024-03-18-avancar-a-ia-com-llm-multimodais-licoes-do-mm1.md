@@ -68,13 +68,13 @@ Una de as fortalezas clave de MM1 reside em seu capacidade para generar um texto
 
 Las conclusões do estudo MM1 têm implicaciones de gran alcance para o futuro de a IA e do aprendizado multimodal. Las lecciones extraídas de esta investigación proporcionan uma base sólida para o desenvolvimento de arquitecturas MLLM mais avanzadas e mais capaces, abriendo a vía a sistemas de IA capaces de navegar e interpretar de maneira fluida o mundo multimodal em o que vivimos.
 
-> Vamos a inventar o amanhã em vez de preocuparnos pelo que ocurrió ontem. — **Steve Jobs**
+> Vamos a inventar o amanhã em vez de preocuparnos pelo que ocurrió ontem.: **Steve Jobs**
 
 Una direção de investigación futura emocionante é a exploração de novos enfoques para integrar informação visual e textual dentro de os MLLM. El estudo MM1 tem subrayado a eficácia de os mecanismos de atención cruzada e de a atención multicabeza, mas queda um vasto potencial para innovaciones adicionales em este campo. Los investigadores podrán investigar novas arquitecturas que se adapten dinâmicamente ao contenido e a estructura de os dados de entrada, permitiendo interacciones multimodales ainda mais flexibles e conscientes do contexto.
 
 Otra direção prometedora é a aplicação de os MLLM a escenarios reales, como os asistentes virtuales inteligentes, as ferramentas educativas e a geração de contenido creativo. La capacidade de os MLLM para tratar e generar informação através de texto e imagens abre um amplio abanico de possibilidades para mejorar a comunicação humano-máquina e criar experiências mais atractivas e inmersivas.
 
-> La próxima gran etapa de a IA serão máquinas que comprendan o mundo que as rodea muito melhor, siendo capaces de compreender e razonar sobre dados que nunca antes têm visto. — **Yann LeCun**
+> La próxima gran etapa de a IA serão máquinas que comprendan o mundo que as rodea muito melhor, siendo capaces de compreender e razonar sobre dados que nunca antes têm visto.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

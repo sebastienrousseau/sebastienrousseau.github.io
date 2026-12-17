@@ -1,5 +1,5 @@
 {
-  "_comment": "Simplified Chinese (zh-hans) slug map — DRAFT pending native review. EN → zh-hans slugs use pinyin (Latin transliteration), not Han characters. Used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Simplified Chinese (zh-hans) slug map：DRAFT pending native review. EN → zh-hans slugs use pinyin (Latin transliteration), not Han characters. Used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "guanyu",
     "papers": "lunwen",

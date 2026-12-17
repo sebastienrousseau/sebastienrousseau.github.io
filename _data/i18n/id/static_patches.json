@@ -1,5 +1,5 @@
 {
-  "_comment": "Indonesian static_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
+  "_comment": "Indonesian static_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">AI generatif, LLM multimodal, model suara dan ucapan — dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1.</p>"
+      "<p class=\"newsroom-excerpt\">AI generatif, LLM multimodal, model suara dan ucapan: dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,7 +162,7 @@
       ">Bagaimana enkripsi homomorfik penuh merevolusi keamanan data di perbankan dan layanan keuangan, menjaga privasi dari ancaman era kuantum.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">Analisis makalah MM1 Apple tentang model bahasa besar multimodal: arsitektur, strategi pra-pelatihan, dan kemampuan yang mulai muncul.<"
     ],
     [

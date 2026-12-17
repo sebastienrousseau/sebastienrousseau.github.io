@@ -1,6 +1,6 @@
 name: scorecard
 
-# OpenSSF Scorecard — supply-chain security posture score. Results upload to
+# OpenSSF Scorecard: supply-chain security posture score. Results upload to
 # the Security tab (and the public Scorecard API). Target ≥8.
 # improvement-plan-2026.md Phase 2.3 / ADR-0005.
 

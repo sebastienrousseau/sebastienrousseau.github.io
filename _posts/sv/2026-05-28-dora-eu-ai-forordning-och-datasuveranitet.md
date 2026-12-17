@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, datasuveränitet banker, operativ resiliens, koncentrationsrisk moln, AI-efterlevnad finansiella tjänster, högrisk AI"
 language: "sv"
-excerpt: "DORA, EU:s AI-förordning, GDPR, koncentrationsrisk i molnet och datasuveränitet konvergerar 2026 till en gemensam efterlevnadsstack för banker. Den strategiska frågan handlar om designdisciplin — att driva efterlevnad, AI-styrning, IKT-resiliensbevis och suveräna dataval som en arkitektur, inte fem parallella program."
+excerpt: "DORA, EU:s AI-förordning, GDPR, koncentrationsrisk i molnet och datasuveränitet konvergerar 2026 till en gemensam efterlevnadsstack för banker. Den strategiska frågan handlar om designdisciplin: att driva efterlevnad, AI-styrning, IKT-resiliensbevis och suveräna dataval som en arkitektur, inte fem parallella program."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "sv_SE"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Bankernas efterlevnadsstack 2026 — DORA-resiliens, transparens enligt EU:s AI-förordning, suverän datakontroll, AI-loggar, koncentrationsrisk i molnet och bevis från tredjepartsleverantörer."
+item_description: "Bankernas efterlevnadsstack 2026: DORA-resiliens, transparens enligt EU:s AI-förordning, suverän datakontroll, AI-loggar, koncentrationsrisk i molnet och bevis från tredjepartsleverantörer."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Bankernas efterlevnadsstack 2026 — DORA-resiliens, transparens enligt EU:s AI-förordning, suverän datakontroll, AI-loggar, koncentrationsrisk i molnet och bevis från tredjepartsleverantörer."
+twitter_description: "Bankernas efterlevnadsstack 2026: DORA-resiliens, transparens enligt EU:s AI-förordning, suverän datakontroll, AI-loggar, koncentrationsrisk i molnet och bevis från tredjepartsleverantörer."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> DORA, EU:s AI-förordning, GDPR, koncentrationsrisk i molnet och regler om datasuveränitet konvergerar 2026 till en gemensam efterlevnadsstack för banker. Den strategiska frågan har flyttats från "vilket regelverk ska införas" till "vilken arkitektur orkestrerar alla fem" — att driva IKT-resiliensbevis, AI-riskklassificering, register över rättslig grund, koncentrationsgränser för tredje part och suveräna dataval genom en operativ modell som tillsynsmyndigheter kan granska. Fem parallella program bygger nästa decenniums operativa risk; ett orkestreringslager med mätbara bevis vinner.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> DORA, EU:s AI-förordning, GDPR, koncentrationsrisk i molnet och regler om datasuveränitet konvergerar 2026 till en gemensam efterlevnadsstack för banker. Den strategiska frågan har flyttats från "vilket regelverk ska införas" till "vilken arkitektur orkestrerar alla fem": att driva IKT-resiliensbevis, AI-riskklassificering, register över rättslig grund, koncentrationsgränser för tredje part och suveräna dataval genom en operativ modell som tillsynsmyndigheter kan granska. Fem parallella program bygger nästa decenniums operativa risk; ett orkestreringslager med mätbara bevis vinner.</p>
 <p class="post-lead-heading"><strong>Viktiga slutsatser</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>De fem regelverken är ett arkitekturproblem.</strong> DORA (IKT-resiliens) + AI-förordningen (modellrisk) + GDPR (data) + molnkoncentration + suveränitet är olika vinklar på samma tillsynsfråga: kan ni bevisa kontroll från ända till ända?</li>
-  <li><strong>Bevis är leveransen, inte policy.</strong> Tillsynsmyndigheterna vill ha granskningsbara artefakter — riskklassificeringar, incidentloggar, modelldokumentation, kartor över underbiträden — producerade som en biprodukt av verksamheten, inte hopsamlade i panik före en inspektion.</li>
+  <li><strong>Bevis är leveransen, inte policy.</strong> Tillsynsmyndigheterna vill ha granskningsbara artefakter (riskklassificeringar, incidentloggar, modelldokumentation, kartor över underbiträden) producerade som en biprodukt av verksamheten, inte hopsamlade i panik före en inspektion.</li>
   <li><strong>Suveränitet är nu en designrestriktion.</strong> Beslut om datalokalisering, utträdesstrategi och jurisdiktionell routing hör hemma i 2026 års plattformsarkitektur, inte i juridiska fotnoter.</li>
-  <li><strong>AI-styrning sker i realtid.</strong> Högrisk-klassificering enligt AI-förordningen, övervakning efter marknadsintroduktion och incidentrapportering kräver bevis i arbetsflödeshastighet — batchrapporter räcker inte.</li>
+  <li><strong>AI-styrning sker i realtid.</strong> Högrisk-klassificering enligt AI-förordningen, övervakning efter marknadsintroduktion och incidentrapportering kräver bevis i arbetsflödeshastighet: batchrapporter räcker inte.</li>
   <li><strong>Fragmentering är fienden.</strong> Fem efterlevnadsteam, fem verktyg, fem bevisarkiv = framtida granskningsmisslyckande. Ett orkestreringslager med mätbar ekonomi vinner.</li>
 </ul>
 </aside>

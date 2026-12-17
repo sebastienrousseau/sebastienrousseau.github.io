@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Uma composição editorial aérea de Miguel Sousa sugerindo sistemas entrelaçados — o registro visual escolhido para uma visão de painel do conselho do Índice de Infraestrutura Bancária 2026"
+banner_alt: "Uma composição editorial aérea de Miguel Sousa sugerindo sistemas entrelaçados: o registro visual escolhido para uma visão de painel do conselho do Índice de Infraestrutura Bancária 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "A infraestrutura bancária em 2026 chegou ao ponto em que precisa de um índice, não de mais uma lista de tendências. Um framework inspirado no Stanford AI Index para medir a prontidão dos bancos em IA agêntica, segurança quântica, resiliência nativa em nuvem e pagamentos de atacado — medidos como um único modelo operacional."
+excerpt: "A infraestrutura bancária em 2026 chegou ao ponto em que precisa de um índice, não de mais uma lista de tendências. Um framework inspirado no Stanford AI Index para medir a prontidão dos bancos em IA agêntica, segurança quântica, resiliência nativa em nuvem e pagamentos de atacado: medidos como um único modelo operacional."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-  <p class="post-lead-tldr"><strong>Sobre o que é este artigo:</strong> Um framework no estilo do Stanford AI Index para medir a prontidão dos bancos nos quatro domínios de infraestrutura que em 2026 passam a se mover em conjunto — IA agêntica, criptografia pós-quântica, resiliência nativa em nuvem e pagamentos de atacado — somados às cinco métricas de nível de conselho que convertem o framework em capacidade operacional.</p>
+  <p class="post-lead-tldr"><strong>Sobre o que é este artigo:</strong> Um framework no estilo do Stanford AI Index para medir a prontidão dos bancos nos quatro domínios de infraestrutura que em 2026 passam a se mover em conjunto (IA agêntica, criptografia pós-quântica, resiliência nativa em nuvem e pagamentos de atacado) somados às cinco métricas de nível de conselho que convertem o framework em capacidade operacional.</p>
   <p class="post-lead-takeaways"><strong>Para quem é a leitura:</strong> CTOs de bancos, líderes de engenharia, diretores de risco e resiliência, líderes de pagamentos, líderes de engenharia criptográfica, conselheiros com responsabilidade de supervisão tecnológica e os reguladores (PRA, BCE, FCA, OCC) que os supervisionam.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ A infraestrutura bancária em 2026 chegou ao ponto em que precisa de um índice,
 >
 ---
 
-![Um painel do conselho do Índice de Infraestrutura Bancária 2026 mostrando quatro domínios de prontidão — IA agêntica, criptografia pós-quântica, resiliência nativa em nuvem e pagamentos de atacado — medidos lado a lado contra um único modelo operacional](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Um painel do conselho do Índice de Infraestrutura Bancária 2026 mostrando quatro domínios de prontidão (IA agêntica, criptografia pós-quântica, resiliência nativa em nuvem e pagamentos de atacado) medidos lado a lado contra um único modelo operacional](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Por que 2026 é o ano em que este índice importa
 

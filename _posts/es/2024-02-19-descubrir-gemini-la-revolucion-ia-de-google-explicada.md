@@ -14,7 +14,7 @@ keywords: "Gemini 1.5, Google AI, arquitectura Mixture-of-Experts, eficiencia co
 
 ## La evolución de Gemini: de 1.0 a 1.5
 
-Gemini 1.5 está construido sobre una nueva versión de la arquitectura Mixture of Experts (MoE), reforzando su capacidad para activar selectivamente las rutas más pertinentes de su red neuronal. Este avance aumenta significativamente la eficiencia y el rendimiento, permitiendo a Gemini 1.5 tratar hasta un millón de tokens. Esta funcionalidad permite al modelo tratar grandes conjuntos de datos —vídeos, audios y bases de código complejas— superando a Gemini 1.0.
+Gemini 1.5 está construido sobre una nueva versión de la arquitectura Mixture of Experts (MoE), reforzando su capacidad para activar selectivamente las rutas más pertinentes de su red neuronal. Este avance aumenta significativamente la eficiencia y el rendimiento, permitiendo a Gemini 1.5 tratar hasta un millón de tokens. Esta funcionalidad permite al modelo tratar grandes conjuntos de datos (vídeos, audios y bases de código complejas) superando a Gemini 1.0.
 
 ### Avance en eficiencia y calidad
 

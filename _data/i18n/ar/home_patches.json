@@ -1,5 +1,5 @@
 {
-  "_comment": "Arabic home-page chrome patches — DRAFT pending native review.",
+  "_comment": "Arabic home-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "تُهدّد الحوسبة الكمومية الأسس التشفيرية للخدمات المالية. فالمدفوعات — من الزمن الحقيقي إلى التسوية العابرة للحدود — ترتكز على وسائل حماية ستجعلها الحوسبة الكمومية في نهاية المطاف عتيقة."
+      "تُهدّد الحوسبة الكمومية الأسس التشفيرية للخدمات المالية. فالمدفوعات، من الزمن الحقيقي إلى التسوية العابرة للحدود، ترتكز على وسائل حماية ستجعلها الحوسبة الكمومية في نهاية المطاف عتيقة."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,7 +138,7 @@
       ">أبحاث وكتابات حديثة حول التشفير المقاوم للحوسبة الكمومية، والترحيل إلى ISO 20022، ومستقبل مدفوعات الجملة.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>لا يحقّ للعملات المستقرة دفع عائد بموجب GENIUS Act. تكشف إيداعات BRSRV وBSTBL الخاصة بـ BlackRock الالتفاف على ذلك: صندوق سوق نقد مرمَّز يعمل جنبًا إلى جنب مع عملة مستقرة منظَّمة لتقديم العائد عبر قناة متاخمة ممتثلة.</p>"
     ],
     [

@@ -85,11 +85,11 @@ MM1 benchmark ne saboda yana gwada shawarar architecture da ta dace da amfani na
 
 MM1 ya ba da tushe ga MLLM architecture mafi ƙarfi. A gaba, ana bukatar connector mai daidaitawa, attention mai inganci, da evaluation mafi tsauri don yanayin amfani na zahiri.
 
-> Mu ƙirƙiri gobe maimakon damuwa da jiya. — **Steve Jobs**
+> Mu ƙirƙiri gobe maimakon damuwa da jiya.: **Steve Jobs**
 
 Aikace-aikace sun haɗa da assistants masu fahimtar allo, kayan koyarwa, nazarin takardu, da ƙirƙirar abun ciki. Amma model multimodal ya fi wahalar tantancewa. Ƙarin modality yana nufin ƙarin aikin validation.
 
-> Babban mataki na gaba a AI shi ne machine da ke fahimtar duniya a kusa da su sosai, har ma su iya yin reasoning kan data da ba su taɓa gani ba. — **Yann LeCun**
+> Babban mataki na gaba a AI shi ne machine da ke fahimtar duniya a kusa da su sosai, har ma su iya yin reasoning kan data da ba su taɓa gani ba.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

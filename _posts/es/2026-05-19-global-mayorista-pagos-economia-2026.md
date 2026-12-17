@@ -210,7 +210,7 @@ No. Las stablecoins pueden influir en el diseño de los pagos transfronterizos, 
 ## Referencias
 
 - BIS CPMI, (2026). [El futuro de la mensajería financiera: navegar por la migración a ISO 20022 ⧉](https://www.bis.org/cpmi/publ/brief11.htm "BIS CPMI Brief No 11").
-- FSB, (2026). [Reformar los pagos transfronterizos — discurso de apertura en el FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
+- FSB, (2026). [Reformar los pagos transfronterizos: discurso de apertura en el FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
 - BIS, (2026). [Interconectar para estabilizar: los pagos transfronterizos en un mundo en fragmentación ⧉](https://www.bis.org/cpmi/speeches/sp260505.pdf "Discurso de Fabio Panetta").
 - Bank of England, (2026). [El servicio RTGS renovado: beneficios clave ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
 - Atlantic Council, (2026). [Los sistemas de pago mundiales se están fragmentando: lo que puede hacer el G20 ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").

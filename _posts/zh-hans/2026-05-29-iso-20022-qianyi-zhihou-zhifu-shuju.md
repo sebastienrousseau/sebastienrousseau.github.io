@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "ISO 20022 支付数据产品示意图——展示结构化地址、用途代码、对账、欺诈检测、流动性预测、制裁筛查与分析产品"
+banner_alt: "ISO 20022 支付数据产品示意图：展示结构化地址、用途代码、对账、欺诈检测、流动性预测、制裁筛查与分析产品"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, 结构化地址, CBPR+, 支付数据产品, 用途代码, 企业财资, 对账, 制裁筛查, 欺诈检测"
 language: "zh-hans"
-excerpt: "ISO 20022 迁移之后并非项目收尾——而是数据产品机会的起点。结构化地址、用途代码、发票明细与丰富状态事件，正在演化为对账、欺诈、流动性与合规产品。2026 年的问题是设计纪律：哪项支付数据承载哪条客户工作流，按哪类企业定价。"
+excerpt: "ISO 20022 迁移之后并非项目收尾：而是数据产品机会的起点。结构化地址、用途代码、发票明细与丰富状态事件，正在演化为对账、欺诈、流动性与合规产品。2026 年的问题是设计纪律：哪项支付数据承载哪条客户工作流，按哪类企业定价。"
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "zh_CN"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年的 ISO 20022 产品蓝图——结构化地址、用途代码、增强汇款信息、对账、制裁筛查、支付修复与财资分析。"
+item_description: "2026 年的 ISO 20022 产品蓝图：结构化地址、用途代码、增强汇款信息、对账、制裁筛查、支付修复与财资分析。"
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年的 ISO 20022 产品蓝图——结构化地址、用途代码、增强汇款信息、对账、制裁筛查、支付修复与财资分析。"
+twitter_description: "2026 年的 ISO 20022 产品蓝图：结构化地址、用途代码、增强汇款信息、对账、制裁筛查、支付修复与财资分析。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 标志"
 twitter_site: "@wwdseb"
@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>ISO 20022 迁移之后并非项目收尾——而是数据产品机会的起点。结构化地址、用途代码、发票明细、调查报文与丰富的状态事件，将演化为对账、欺诈、流动性、合规与分析产品，企业客户愿意为之付出溢价。2026 年银行的战略问题在于设计纪律：哪项支付数据产品承载哪条客户工作流、哪些控制以工作流速度运行、如何为编排定价。把 ISO 20022 视作"已完成的迁移"的银行会失去数据红利；把它视作"产品平台"的银行则把红利复利化。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>ISO 20022 迁移之后并非项目收尾：而是数据产品机会的起点。结构化地址、用途代码、发票明细、调查报文与丰富的状态事件，将演化为对账、欺诈、流动性、合规与分析产品，企业客户愿意为之付出溢价。2026 年银行的战略问题在于设计纪律：哪项支付数据产品承载哪条客户工作流、哪些控制以工作流速度运行、如何为编排定价。把 ISO 20022 视作"已完成的迁移"的银行会失去数据红利；把它视作"产品平台"的银行则把红利复利化。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>数据红利是真实存在的。</strong>结构化地址 + 用途代码 + 汇款信息明细 + 丰富状态事件，是商业基底，而不只是合规字段。</li>
-  <li><strong>产品高于迁移。</strong>20022 一旦上线，问题就从"是否完成迁移"转向"建成了哪些数据产品"——对账、欺诈信号、流动性预测、合规证据。</li>
-  <li><strong>实时是关键解锁项。</strong>20022 数据只有以工作流速度进入决策，才能交付价值——批处理报告会浪费结构化数据的投入。</li>
+  <li><strong>产品高于迁移。</strong>20022 一旦上线，问题就从"是否完成迁移"转向"建成了哪些数据产品"：对账、欺诈信号、流动性预测、合规证据。</li>
+  <li><strong>实时是关键解锁项。</strong>20022 数据只有以工作流速度进入决策，才能交付价值：批处理报告会浪费结构化数据的投入。</li>
   <li><strong>溢价在编排上。</strong>把 20022 增强数据通过一套编排层路由的银行，定价能力高于只交付一份 CSV 的银行。</li>
   <li><strong>碎片化是敌人。</strong>按通道 / 产品分仓的做法，会丢掉 20022 原本设计要释放的跨通道智能。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-ISO 20022 迁移之后是一次数据产品机会。结构化地址、用途代码、发票明细、调查报文与更丰富的支付状态事件，可以转化为对账、欺诈、流动性、合规与分析产品。2026 年的信号是：支付数据产品已从创新表演阶段进入银行的运营模型，决定性的问题是设计纪律——哪些数据、通道、控制、责任与客户工作流应当放在一起 ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
+ISO 20022 迁移之后是一次数据产品机会。结构化地址、用途代码、发票明细、调查报文与更丰富的支付状态事件，可以转化为对账、欺诈、流动性、合规与分析产品。2026 年的信号是：支付数据产品已从创新表演阶段进入银行的运营模型，决定性的问题是设计纪律：哪些数据、通道、控制、责任与客户工作流应当放在一起 ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
 
 ---
 
@@ -187,7 +187,7 @@ ISO 20022 迁移之后归根到底是一道架构题。胜出的机构不会是�
 
 **银行应先建什么？**
 
-银行应从存在可计量价值的工作流入手——更快的结算、更低的对账成本、更少的调查、更好的欺诈防范，或更佳的流动性可视化。
+银行应从存在可计量价值的工作流入手：更快的结算、更低的对账成本、更少的调查、更好的欺诈防范，或更佳的流动性可视化。
 
 **应如何衡量成功？**
 

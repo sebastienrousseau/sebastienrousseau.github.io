@@ -38,7 +38,7 @@ def _fr_bound(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# _chrome — JSON-LD patch passes
+# _chrome: JSON-LD patch passes
 # ---------------------------------------------------------------------------
 
 BREADCRUMB = (
@@ -62,7 +62,7 @@ def test_swap_breadcrumb_localises_items():
 
 def test_swap_breadcrumb_home_label_follows_bound_language():
     """Regression: the Home crumb was hardcoded to French "Accueil" for
-    every locale — de/ja/ar pages shipped a French breadcrumb name."""
+    every locale: de/ja/ar pages shipped a French breadcrumb name."""
     st.bind_lang("de")
     out = _chrome._swap_breadcrumb(f"<html>{BREADCRUMB}</html>", "mein-slug", "Titel DE")
     assert '"name":"Startseite"' in out
@@ -72,7 +72,7 @@ def test_swap_breadcrumb_home_label_follows_bound_language():
 def test_swap_breadcrumb_malformed_json_warns_and_keeps_html(capsys):
     """Task-2 regression: a malformed BreadcrumbList block must leave
     the HTML byte-identical AND print a one-line stderr warning naming
-    the page — silent failure is how /he/ shipped a broken breadcrumb."""
+    the page: silent failure is how /he/ shipped a broken breadcrumb."""
     html = (
         '<html><script type="application/ld+json">'
         '{"@type":"BreadcrumbList","itemListElement":[{oops]}'
@@ -177,7 +177,7 @@ def test_localize_inlanguage_globally_skips_malformed_and_absent():
 
 
 # ---------------------------------------------------------------------------
-# _chrome — lang attribute, dates, links
+# _chrome: lang attribute, dates, links
 # ---------------------------------------------------------------------------
 
 
@@ -277,7 +277,7 @@ def test_date_today_is_iso():
 
 
 # ---------------------------------------------------------------------------
-# _state — bind_lang contract
+# _state: bind_lang contract
 # ---------------------------------------------------------------------------
 
 
@@ -296,7 +296,7 @@ def test_fr_slug_falls_back_to_en():
 
 
 # ---------------------------------------------------------------------------
-# _maps — EN URL canonicalisation + title/desc maps
+# _maps: EN URL canonicalisation + title/desc maps
 # ---------------------------------------------------------------------------
 
 
@@ -319,7 +319,7 @@ def test_rewrite_en_urls_absorbs_an_existing_locale_prefix():
     The origin group is optional and the pattern unanchored, so on
     "…com/fr/<slug>" the origin matched empty right after "/fr" and the
     replacement re-added the prefix, emitting "/fr/fr/…". 103 links across
-    the site 404'd on it — invisible to the internal audit, which treats an
+    the site 404'd on it: invisible to the internal audit, which treats an
     absolute self-link as external.
     """
     en = next(iter(st.EN_TO_FR))
@@ -378,7 +378,7 @@ def test_title_and_description_maps_cache_per_language():
 
 
 # ---------------------------------------------------------------------------
-# _search — text extraction
+# _search: text extraction
 # ---------------------------------------------------------------------------
 
 
@@ -405,7 +405,7 @@ def test_build_fr_search_index_missing_out_dir(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# _run — driver edge cases
+# _run: driver edge cases
 # ---------------------------------------------------------------------------
 
 
@@ -457,7 +457,7 @@ def test_render_static_translation_unknown_slug_returns_none():
 
 
 # ---------------------------------------------------------------------------
-# _article — lead / takeaway derivation edge cases
+# _article: lead / takeaway derivation edge cases
 # ---------------------------------------------------------------------------
 
 
@@ -550,13 +550,13 @@ def test_strip_postbuild_furniture_removes_en_ws2_components():
     assert '<p class="sub">' in out  # deck demoted, not removed
     assert 'class="share-rail' not in out
     assert 'class="byline-strap"' not in out
-    # Idempotent — second pass produces the same byte stream.
+    # Idempotent: second pass produces the same byte stream.
     assert _article._strip_postbuild_furniture(out) == out
 
 
 def test_derive_fr_takeaways_h2_then_h3():
     md = (
-        "## Introduction\n\nGeneric — skipped.\n\n"
+        "## Introduction\n\nGeneric: skipped.\n\n"
         "## Vrai sujet\n\nPremière **phrase** du sujet. Deuxième.\n\n"
         "### Sous-sujet\n\nDétail [lien](https://x) ici.\n"
     )
@@ -566,7 +566,7 @@ def test_derive_fr_takeaways_h2_then_h3():
 
 
 # ---------------------------------------------------------------------------
-# _maps — empty-state and miss branches
+# _maps: empty-state and miss branches
 # ---------------------------------------------------------------------------
 
 
@@ -679,7 +679,7 @@ def test_rewrite_related_card_unknown_and_untitled_slugs():
 
 
 # ---------------------------------------------------------------------------
-# _pages — shell-missing and JSON-LD branches
+# _pages: shell-missing and JSON-LD branches
 # ---------------------------------------------------------------------------
 
 
@@ -763,7 +763,7 @@ def test_write_static_translations_topic_subpages(monkeypatch, tmp_path, capsys)
 
 
 # ---------------------------------------------------------------------------
-# _chrome — breadcrumb items not a list
+# _chrome: breadcrumb items not a list
 # ---------------------------------------------------------------------------
 
 
@@ -777,7 +777,7 @@ def test_swap_breadcrumb_item_list_not_a_list():
 
 
 # ---------------------------------------------------------------------------
-# _run — skip-no-title branch
+# _run: skip-no-title branch
 # ---------------------------------------------------------------------------
 
 
@@ -799,7 +799,7 @@ def test_render_one_lang_skips_posts_without_title(monkeypatch, tmp_path, capsys
     monkeypatch.setattr(st, "PUBLIC", tmp_path)
     written = _run._render_one_lang("fr")
     out = capsys.readouterr().out
-    assert "skip 2026-01-01-untitled — no title" in out
+    assert "skip 2026-01-01-untitled: no title" in out
     assert written == 0
     assert (tmp_path / "out" / "search-index.json").is_file()
 
@@ -812,7 +812,7 @@ def test_main_module_entrypoint_importable():
 
 
 # ---------------------------------------------------------------------------
-# Package surface — the smoke-test import contract
+# Package surface: the smoke-test import contract
 # ---------------------------------------------------------------------------
 
 

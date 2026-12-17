@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/security.js — UA/ASN pre-filter that guards any
+ * Tests for workers/security.js: UA/ASN pre-filter that guards any
  * future KV-write endpoint.
  */
 import { test } from 'node:test';
@@ -20,7 +20,7 @@ import {
 function makeReq({ ua, asn } = {}) {
   const headers = ua ? { 'user-agent': ua } : {};
   // Node Request doesn't carry .cf, but the Worker runtime exposes it as a
-  // plain object property — we simulate that.
+  // plain object property: we simulate that.
   const req = new Request('https://sebastienrousseau.com/api/sample', { headers });
   if (asn !== undefined) Object.defineProperty(req, 'cf', { value: { asn } });
   return req;
@@ -61,7 +61,7 @@ test('classifyRequest: real browser UA is allowed', () => {
   assert.equal(v.reason, null);
 });
 
-test('classifyRequest: missing UA is allowed (don\'t deny on absence — false positives)', () => {
+test('classifyRequest: missing UA is allowed (don\'t deny on absence, false positives)', () => {
   const v = classifyRequest(makeReq({}));
   assert.equal(v.blocked, false);
 });

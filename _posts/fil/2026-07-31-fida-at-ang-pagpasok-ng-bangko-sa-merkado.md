@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "FiDA: Merkado ang Open Finance, Hindi Isang API"
 short_name: "sebastienrousseau"
-subtitle: "Isang pagbasa sa estratehiya para sa mga pinuno ng open banking at data monetisation: pinapalitan ng panukalang Financial Data Access ng EU ang unilateral na modelo ng pagsunod ng PSD2 ng scheme membership at may-presyong access, kaya't nagiging komersyal na negosasyon ang isang teknikal na obligasyon — negosasyong wala ang mga bangko sa ngayon."
+subtitle: "Isang pagbasa sa estratehiya para sa mga pinuno ng open banking at data monetisation: pinapalitan ng panukalang Financial Data Access ng EU ang unilateral na modelo ng pagsunod ng PSD2 ng scheme membership at may-presyong access, kaya't nagiging komersyal na negosasyon ang isang teknikal na obligasyon, negosasyong wala ang mga bangko sa ngayon."
 tags: "open finance, FiDA, PSD2, open banking, estratehiya sa datos, regulasyon ng EU, API, pagbabangko, data monetisation, pagsunod sa regulasyon, datos ng kostumer"
 theme-color: "0, 83, 191"
 title: "Nagpagawa ng API ang PSD2. Pinapasali ng FiDA ang Bangko sa Merkado."
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Hindi PSD2 na may dagdag na endpoint ang FiDA. Ginagawang merkadong dapat salihan ng mga bangko ang open finance ng scheme at may-presyong access — at isinusulat na ngayon ang mga tuntunin."
+twitter_description: "Hindi PSD2 na may dagdag na endpoint ang FiDA. Ginagawang merkadong dapat salihan ng mga bangko ang open finance ng scheme at may-presyong access: at isinusulat na ngayon ang mga tuntunin."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Nagpagawa ng API ang PSD2. Pinapasali ng FiDA ang Bangko sa Merkado.
 
-**Sa ilalim ng PSD2, kayang sumunod ng isang bangko nang mag-isa.** Itayo ang endpoint, ilathala ang espesipikasyon, abutin ang target sa availability, tapos. Inaalis ng panukalang Financial Data Access ng European Commission ang opsyong iyon. Dumadaan ang pagsunod sa isang Financial Data Sharing Scheme — isang framework agreement na pinag-uusapan ng mga data holder, data user at kinatawan ng kostumer — at walang institusyong makakabuo nito nang mag-isa. Ang teknikal na gawain ang mas maliit na kalahati. Komersyal na negosasyon tungkol sa scope, standards, liability at presyo ang mas malaking kalahati, at nangyayari ito ngayon habang naghihintay ang karamihan sa mga bangko ng pinal na teksto.
+**Sa ilalim ng PSD2, kayang sumunod ng isang bangko nang mag-isa.** Itayo ang endpoint, ilathala ang espesipikasyon, abutin ang target sa availability, tapos. Inaalis ng panukalang Financial Data Access ng European Commission ang opsyong iyon. Dumadaan ang pagsunod sa isang Financial Data Sharing Scheme (isang framework agreement na pinag-uusapan ng mga data holder, data user at kinatawan ng kostumer) at walang institusyong makakabuo nito nang mag-isa. Ang teknikal na gawain ang mas maliit na kalahati. Komersyal na negosasyon tungkol sa scope, standards, liability at presyo ang mas malaking kalahati, at nangyayari ito ngayon habang naghihintay ang karamihan sa mga bangko ng pinal na teksto.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi PSD2 na may dagdag na endpoint ang FiDA. Tatlong estruktural na putol ang nagpapabago sa kahulugan ng pagsunod: pinamamahalaan ng isang scheme na dapat mong salihan ang access, hindi ng interface na itinatayo mong mag-isa; puwedeng humingi ng makatwirang compensation ang mga data holder, kaya nagiging may-presyong produkto ang access sa halip na libreng tungkulin; at umaabot ang scope sa mortgage, ipon, pamumuhunan, pensiyon at non-life insurance — ang mga produktong talagang kinikitaan ng mga bangko. Nasa trilogue pa rin ang teksto, ngunit dinidisenyo na ngayon ang mga scheme na magtatakda ng mga standard, at doon nakalagay ang leverage.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi PSD2 na may dagdag na endpoint ang FiDA. Tatlong estruktural na putol ang nagpapabago sa kahulugan ng pagsunod: pinamamahalaan ng isang scheme na dapat mong salihan ang access, hindi ng interface na itinatayo mong mag-isa; puwedeng humingi ng makatwirang compensation ang mga data holder, kaya nagiging may-presyong produkto ang access sa halip na libreng tungkulin; at umaabot ang scope sa mortgage, ipon, pamumuhunan, pensiyon at non-life insurance: ang mga produktong talagang kinikitaan ng mga bangko. Nasa trilogue pa rin ang teksto, ngunit dinidisenyo na ngayon ang mga scheme na magtatakda ng mga standard, at doon nakalagay ang leverage.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Hindi ka makakasunod nang unilateral.</strong> Isang multi-party na framework agreement ang Financial Data Sharing Scheme na sumasaklaw sa mga standard, interface requirement, liability allocation at dispute resolution. Ang pagiging miyembro ang ruta ng pagsunod.</li>
   <li><strong>Nagkakaroon ng presyo ang access sa datos.</strong> Hindi tulad ng libreng access sa payment account sa ilalim ng PSD2, pinapayagan ng panukala ang mga data holder na kumuha ng makatwirang compensation na nakatali sa gastos ng paglalabas ng datos. Isa iyong kakayahan sa pagpepresyo na wala sa karamihan ng mga bangko.</li>
-  <li><strong>Umaabot ang scope sa mga kumikitang produkto.</strong> Mortgage, pautang, ipon, pamumuhunan, crypto-asset, pensiyon at non-life insurance — hindi lamang ang current account.</li>
+  <li><strong>Umaabot ang scope sa mga kumikitang produkto.</strong> Mortgage, pautang, ipon, pamumuhunan, crypto-asset, pensiyon at non-life insurance: hindi lamang ang current account.</li>
   <li><strong>Hindi pinal ang teksto, at iyon mismo ang punto.</strong> Muntik nang ibasura ang FiDA noong unang bahagi ng 2025 at nakaligtas ito. Nananatili itong nasa trilogue, at kasabay nitong idinadrapt ang mga rulebook ng scheme ng sinumang dumadalo.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na babasahin:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Ang UK Payments Forward Plan sa 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 Pagkatapos ng Migration: Paggawang Produkto ng Datos ng Bayad</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Anumang estratehiyang nakasandal sa FiDA ay kailangang magsimula sa tapat na pahayag kung nasaan talaga ang file.
 
-Iminungkahi ito ng Commission noong **Hunyo 2023**, kasabay ng payments package na nagdadala ng PSD3 at ng Payment Services Regulation. Noong unang bahagi ng 2025, iminungkahi ng isang na-leak na draft ng work programme ng Commission na maaaring iurong ang FiDA — iniulat noon bilang tugon sa mga alalahanin tungkol sa bigat na dala nito sa mga institusyong pampinansiya ng EU. Pinanatili ito ng pinal na work programme sa mga nakabinbing panukala, at nagpatuloy ang negosasyon. Dumaan na ito sa trilogue at patungo sa politikal na kasunduan ang mga institusyon, na inaasahang unti-unting papasok ang mga obligasyon pagkatapos ng pag-aampon habang itinatatag ang mga scheme.
+Iminungkahi ito ng Commission noong **Hunyo 2023**, kasabay ng payments package na nagdadala ng PSD3 at ng Payment Services Regulation. Noong unang bahagi ng 2025, iminungkahi ng isang na-leak na draft ng work programme ng Commission na maaaring iurong ang FiDA: iniulat noon bilang tugon sa mga alalahanin tungkol sa bigat na dala nito sa mga institusyong pampinansiya ng EU. Pinanatili ito ng pinal na work programme sa mga nakabinbing panukala, at nagpatuloy ang negosasyon. Dumaan na ito sa trilogue at patungo sa politikal na kasunduan ang mga institusyon, na inaasahang unti-unting papasok ang mga obligasyon pagkatapos ng pag-aampon habang itinatatag ang mga scheme.
 
 Dalawang bagay ang sumusunod sa kasaysayang iyon, at magkasalungat ang hila ng dalawa.
 
 **Nakakaligtas sa politika ngunit hindi ligtas sa politika** ang panukala, kaya nakalantad ang programang nag-aakalang lalabas nang walang pagbabago ang kasalukuyang teksto. Ang scope, timing at mekanismo ng compensation mismo ang mga probisyong gumagalaw sa trilogue.
 
-Kasabay nito, ang mga bahaging malamang makaligtas ay ang mga **estruktural** — pamamahalang nakabatay sa scheme, permission dashboard, compensation sa prinsipyo — dahil arkitektura ng panukala ang mga ito, hindi parametro nito. Ang mga ito rin ang may pinakamahabang lead time sa pagtatayo.
+Kasabay nito, ang mga bahaging malamang makaligtas ay ang mga **estruktural** (pamamahalang nakabatay sa scheme, permission dashboard, compensation sa prinsipyo) dahil arkitektura ng panukala ang mga ito, hindi parametro nito. Ang mga ito rin ang may pinakamahabang lead time sa pagtatayo.
 
 Kaya ni hindi "hintayin ang pinal na teksto" ni "magtayo ayon sa kasalukuyang draft" ang tamang posisyon. Ito ay ang buuin ang mga kakayahang kinakailangan ng bawat posibleng bersyon, at ang dumalo kung saan pinapasyahan ang mga parametro.
 
@@ -154,7 +154,7 @@ Ito ang pinakakulang sa resources na bahagi ng karaniwang programa sa FiDA. May 
 
 Inobliga ng PSD2 ang mga bangko na ibigay nang libre ang access sa payment account. Ibang posisyon ang tinatahak ng panukalang FiDA: puwedeng humingi ang mga data holder ng **makatwirang compensation** mula sa mga data user, nakatali sa gastos ng paglalabas ng datos, sa metodolohiyang obhetibo, transparent at hindi diskriminatoryo.
 
-Ang isang pagbabagong iyon ang nagpapalit sa isang obligasyon tungo sa isang bagay na mas malapit sa reguladong linya ng produkto — at humihingi ito ng kakayahang hindi pa kailanman kinailangan ng karamihan sa mga bangko.
+Ang isang pagbabagong iyon ang nagpapalit sa isang obligasyon tungo sa isang bagay na mas malapit sa reguladong linya ng produkto: at humihingi ito ng kakayahang hindi pa kailanman kinailangan ng karamihan sa mga bangko.
 
 ### Talahanayan 2: Ano ang dapat masagot ng maipagtatanggol na posisyon sa compensation
 
@@ -179,16 +179,16 @@ Tatlong kakayahan ang may pinakamahabang lead time, at wala sa kanilang nakadepe
 
 **Normalisasyon ng datos ng produkto.** Magtatakda ang isang scheme ng karaniwang format. Anuman ang lumabas, iisa ang gawain ng pagmamapa ng legacy na datos ng produkto sa *anumang* panlabas na standard, at ito ang pinakamalaking aytem sa plano.
 
-**Ang permission state bilang imprastruktura.** Isang view ang dashboard. Sa ilalim nito dapat nakalagay ang matibay at naa-audit na talaan kung aling pahintulot ang ibinigay, ng sino, sa anong datos, hanggang kailan, at kailan ito binawi — matatanong nang real time ng bawat sistemang naglilingkod sa isang request. Ang mga institusyong nagtatayo ng dashboard bago ang permission ledger ay nagtatayo ng bagay na kailangan nilang itayong muli.
+**Ang permission state bilang imprastruktura.** Isang view ang dashboard. Sa ilalim nito dapat nakalagay ang matibay at naa-audit na talaan kung aling pahintulot ang ibinigay, ng sino, sa anong datos, hanggang kailan, at kailan ito binawi: matatanong nang real time ng bawat sistemang naglilingkod sa isang request. Ang mga institusyong nagtatayo ng dashboard bago ang permission ledger ay nagtatayo ng bagay na kailangan nilang itayong muli.
 
 ## Ang Operating Playbook
 
-1. **Maglagay ng tao sa usapan tungkol sa scheme.** Hindi arkitekto — isang komersyal na negosyador na may mandato sa liability at pagpepresyo. Ito ang aksyong may pinakamataas na leverage at ang pinakamadalas ipagpaliban.
+1. **Maglagay ng tao sa usapan tungkol sa scheme.** Hindi arkitekto: isang komersyal na negosyador na may mandato sa liability at pagpepresyo. Ito ang aksyong may pinakamataas na leverage at ang pinakamadalas ipagpaliban.
 2. **Tayahin ang gastos ng probisyon ng datos ngayon.** Buuin ang attribution model habang panloob na tanong pa ito. Hindi tatagal sa pagsusuri ang metodolohiya sa compensation na naimbento sa ilalim ng presyon ng negosasyon.
 3. **Simulan ang entity resolution bago maayos ang scope.** Kailangan ng bawat bersyon ng FiDA na alam mong iisang kostumer ang iyong kostumer. Walang nagbabago roon sa trilogue.
 4. **Itayo ang permission ledger, hindi ang dashboard.** Isang linggong front-end na gawain ang nakikitang artefact. Ang talaan sa ilalim nito ang bahaging may dalawang taong buntot.
 5. **Imbentaryuhin nang tapat ang mga silo.** Tukuyin kung aling mga produktong saklaw ang hindi kayang maglabas ngayon ng estrukturado at kasalukuyang datos. Ang listahang iyon ang tunay na plano ng programa.
-6. **Subaybayan ang scope, hindi ang balita.** Ang mga parametrong malamang gumalaw sa trilogue — aling produkto, aling datos, anong timing — ang mismong mga dapat kayang salukin ng iyong plano nang hindi nagdidisenyong muli.
+6. **Subaybayan ang scope, hindi ang balita.** Ang mga parametrong malamang gumalaw sa trilogue (aling produkto, aling datos, anong timing) ang mismong mga dapat kayang salukin ng iyong plano nang hindi nagdidisenyong muli.
 
 Tinuruan ng PSD2 ang mga bangko na ituring na gastos sa pagsunod na dapat bawasan ang open data. Maling panimulang punto ang instinct na iyon dito. Kapag may presyo ang access, natatakda ng negosasyon ang saklaw nito, at sinasaklaw nito ang mga produktong talagang kinikitaan ng bangko, ang mga institusyong tutratuhin itong merkado ang magtatakda ng tuntunin para sa mga tumitingin dito bilang pasanin.
 
@@ -207,7 +207,7 @@ Isang framework agreement sa pagitan ng mga data holder, data user at kinatawan 
 Ang mga bahaging kailangan ng bawat bersyon: customer entity resolution sa mga product silo, normalisasyon ng legacy na datos ng produkto tungo sa isang panlabas na standard, at matibay na permission ledger sa ilalim ng dashboard. Wala sa mga iyon ang nakadepende sa kung paano maaayos ang scope o timing, at mahaba ang lead time ng tatlo.
 
 **Dapat ba naming labanan ang FiDA o yakapin ito?**  
-Hindi magandang gamit ng natitirang panahon ang paglaban sa panukalang nakaligtas na sa isang pagtatangkang iurong ito. Mas produktibong tanong kung ang inyong institusyon ba ay net data holder o net data user sa mga segment na mahalaga sa inyo — dahil iyon ang tutukoy kung gusto ninyong mataas o mababa ang metodolohiya sa compensation, at sa scheme naaayos ang argumentong iyon, hindi sa Brussels.
+Hindi magandang gamit ng natitirang panahon ang paglaban sa panukalang nakaligtas na sa isang pagtatangkang iurong ito. Mas produktibong tanong kung ang inyong institusyon ba ay net data holder o net data user sa mga segment na mahalaga sa inyo: dahil iyon ang tutukoy kung gusto ninyong mataas o mababa ang metodolohiya sa compensation, at sa scheme naaayos ang argumentong iyon, hindi sa Brussels.
 
 ## Mga Sanggunian
 

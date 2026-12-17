@@ -1,6 +1,6 @@
 ---
 title: "क्वांटम-युग में डेटा-सुरक्षा: hash-लाइब्रेरी hsh"
-subtitle: "Rust में Argon2i, bcrypt और scrypt हैशिंग — एक एकीकृत API"
+subtitle: "Rust में Argon2i, bcrypt और scrypt हैशिंग: एक एकीकृत API"
 description: "hsh एक Rust हैश-लाइब्रेरी है जो Argon2i, bcrypt और scrypt को एक एकीकृत और सुरक्षित API के अंतर्गत समाहित करती है।"
 date: "October 16, 2023"
 language: "hi-IN"
@@ -12,7 +12,7 @@ keywords: "hsh, hash, Argon2i, bcrypt, scrypt, Rust, क्रिप्टोग
 
 ![क्रिप्टोग्राफिक हैश की अमूर्त डिजिटल छवि](https://cloudcdn.pro/stocks/images/galina-nelyubova-7ej8VWfwFsg.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** hsh एक Rust हैश-लाइब्रेरी है जो Argon2i, bcrypt और scrypt को एक एकीकृत और सुरक्षित API के अंतर्गत समाहित करती है। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** hsh एक Rust हैश-लाइब्रेरी है जो Argon2i, bcrypt और scrypt को एक एकीकृत और सुरक्षित API के अंतर्गत समाहित करती है। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -43,14 +43,14 @@ Hoy, Alice और Bob pueden comunicarse का forma segura mediante कुं�
 
 ##### Leyenda
 
-* *Alice hacia Eve — Alice envía एक mensaje cifrado*
-* *Eve intercepta — Eve intercepta वह mensaje का Alice*
-* *Eve intenta descifrar — Eve lo intenta परंतु नहीं logra descifrar*
-* *Eve hacia Bob — Eve envía एक mensaje cifrado को Bob*
-* *Bob hacia Eve — Bob envía एक respuesta cifrada को Eve*
-* *Eve intercepta — Eve intercepta वह respuesta का Bob*
-* *Eve intenta descifrar — Eve नहीं logra descifrar का नया*
-* *Eve hacia Alice — Eve envía एक mensaje cifrado को Alice*
+* *Alice hacia Eve: Alice envía एक mensaje cifrado*
+* *Eve intercepta: Eve intercepta वह mensaje का Alice*
+* *Eve intenta descifrar: Eve lo intenta परंतु नहीं logra descifrar*
+* *Eve hacia Bob: Eve envía एक mensaje cifrado को Bob*
+* *Bob hacia Eve: Bob envía एक respuesta cifrada को Eve*
+* *Eve intercepta: Eve intercepta वह respuesta का Bob*
+* *Eve intenta descifrar: Eve नहीं logra descifrar का नया*
+* *Eve hacia Alice: Eve envía एक mensaje cifrado को Alice*
 
 ##### Explicación
 

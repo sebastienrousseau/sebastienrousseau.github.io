@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kusa-kusa na tasha na mai haɓakawa wanda ke nuna fitar da mai tarawa na Rust — horon da ake gani na tushen cryptography mai aminci na ƙwaƙwalwa, mai-iya-bita a ƙarƙashin gidan tabbatar da gaskiya na banki na kamfanoni"
+banner_alt: "Kusa-kusa na tasha na mai haɓakawa wanda ke nuna fitar da mai tarawa na Rust: horon da ake gani na tushen cryptography mai aminci na ƙwaƙwalwa, mai-iya-bita a ƙarƙashin gidan tabbatar da gaskiya na banki na kamfanoni"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Kula da Cryptography ba tare da Sauke ba a Rust don Banki"
 short_name: "sebastienrousseau"
-subtitle: "Yadda tari na pure-Rust na cryptography ke ba bankuna damar haɓaka tsoffin passwords zuwa Argon2id tare da HSM interlocks — da abin da yake nufi ga biyayya ga DORA da Basel III."
+subtitle: "Yadda tari na pure-Rust na cryptography ke ba bankuna damar haɓaka tsoffin passwords zuwa Argon2id tare da HSM interlocks: da abin da yake nufi ga biyayya ga DORA da Basel III."
 tags: "hsh, Rust, banki, cryptography, Argon2id, HSM, DORA, Basel-III, tsaro, open-source, juriya na aiki"
 theme-color: "0, 83, 191"
 title: "Tabbatar da Sarrafa Password a Banki na Kamfanoni: Hashing Mai Algorithms da yawa da Haɓakawa tare da hsh"
@@ -108,13 +108,13 @@ twitter_image_alt: "Hoton Sebastien Rousseau a baki da fari"
 </aside>
 <!-- lead-end -->
 
-> **Taƙaitaccen bayanin gudanarwa.** Tabbatar da gaskiya na banki da aka gina kan samfurin barazana na 2018 ba ya dacewa da manufa a ƙarƙashin tsarin doka na 2026 ba. Fashin GPU-accelerated, yawan ASIC, da kusancin sararin post-quantum sun rushe iyakar aminci na PBKDF2 da scrypt na farkon ma'auni; Mataki na 5 na DORA ya juya wannan ruɓewa zuwa alhaki da hukumar ta hau alhakinsa. hsh, tari na open-source pure-Rust, yana magance matsalar a matakai uku kafada da kafada: dispatcher na `verify_and_upgrade` da ke sake-hash shaidar da aka adana zuwa ma'aunin Argon2id na yanzu kan kowace shiga mai nasara ba tare da taga kiyayewa ba; laushin peppering da HSM- ko KMS-interlocked yake da shi wanda ke sa cin amana na database kawai bai samar da komai mai fasawa ba; da jerin samar da kayayyaki mai aminci na ƙwaƙwalwa wanda ke kawar da farfajiyar harin foreign-function-interface na asali ga tarukan cryptography na C-backed. Sakamakon shine tushen da ke biyan DORA, horon haɗarin aiki na Basel III, alhakin manyan manajoji na SM&CR, da sararin ƙaura na post-quantum na NIST IR 8547 — ba tare da shirin sake-saiti mai yawa da tarihi ya buƙata don haɓaka gidan tabbatar da gaskiya ba.
+> **Taƙaitaccen bayanin gudanarwa.** Tabbatar da gaskiya na banki da aka gina kan samfurin barazana na 2018 ba ya dacewa da manufa a ƙarƙashin tsarin doka na 2026 ba. Fashin GPU-accelerated, yawan ASIC, da kusancin sararin post-quantum sun rushe iyakar aminci na PBKDF2 da scrypt na farkon ma'auni; Mataki na 5 na DORA ya juya wannan ruɓewa zuwa alhaki da hukumar ta hau alhakinsa. hsh, tari na open-source pure-Rust, yana magance matsalar a matakai uku kafada da kafada: dispatcher na `verify_and_upgrade` da ke sake-hash shaidar da aka adana zuwa ma'aunin Argon2id na yanzu kan kowace shiga mai nasara ba tare da taga kiyayewa ba; laushin peppering da HSM- ko KMS-interlocked yake da shi wanda ke sa cin amana na database kawai bai samar da komai mai fasawa ba; da jerin samar da kayayyaki mai aminci na ƙwaƙwalwa wanda ke kawar da farfajiyar harin foreign-function-interface na asali ga tarukan cryptography na C-backed. Sakamakon shine tushen da ke biyan DORA, horon haɗarin aiki na Basel III, alhakin manyan manajoji na SM&CR, da sararin ƙaura na post-quantum na NIST IR 8547: ba tare da shirin sake-saiti mai yawa da tarihi ya buƙata don haɓaka gidan tabbatar da gaskiya ba.
 
-Mafi yawan tabbatar da gaskiya na banki na kamfanoni har yanzu ya dogara da laushin password da aka taurara zuwa samfurin barazana na 2018. Kayan aikin da ke karya shi sun ci gaba. Yayin da gonakin GPU ke faɗaɗa kuma kwamfutoci na quantum masu mahimmancin cryptography (CRQCs) ke kusantowa, hashing na gado — PBKDF2, scrypt na farko — yana ruɓewa a cikin kowace awa na ƙididdiga da maharan ke kashewa a layin fashin offline. Ruɓewar tana shiru: babu abin da ke cikin database na samarwa ya gaya maka cewa hash ɗin da ya kasance mai ƙarfi jiya ba haka ba ne yanzu.
+Mafi yawan tabbatar da gaskiya na banki na kamfanoni har yanzu ya dogara da laushin password da aka taurara zuwa samfurin barazana na 2018. Kayan aikin da ke karya shi sun ci gaba. Yayin da gonakin GPU ke faɗaɗa kuma kwamfutoci na quantum masu mahimmancin cryptography (CRQCs) ke kusantowa, hashing na gado (PBKDF2, scrypt na farko) yana ruɓewa a cikin kowace awa na ƙididdiga da maharan ke kashewa a layin fashin offline. Ruɓewar tana shiru: babu abin da ke cikin database na samarwa ya gaya maka cewa hash ɗin da ya kasance mai ƙarfi jiya ba haka ba ne yanzu.
 
-A ƙarƙashin [Dokar Juriya ta Aiki ta Dijital (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — Digital Operational Resilience Act"), barin tsoffin kadarorin cryptography da ba a juya ba a samarwa ba bashi na fasaha ba ne yanzu. Alhakin doka ne da aka ambata.
+A ƙarƙashin [Dokar Juriya ta Aiki ta Dijital (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: Digital Operational Resilience Act"), barin tsoffin kadarorin cryptography da ba a juya ba a samarwa ba bashi na fasaha ba ne yanzu. Alhakin doka ne da aka ambata.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — pure-Rust password hashing framework") yana rufe gibin. Tari na pure-Rust ne, yana sarrafa nau'ikan hash da yawa kafada da kafada kuma yana haɓaka shaidun masu rauni a tashi yayin zaman shiga mai aiki. Tsarin tabbatar da gaskiya yana daidaitawa zuwa umarnin juriya na 2026 ba tare da taga kiyayewa ba, ba tare da turbiya na tilas ba, ba tare da daƙiƙa ɗaya na lokacin sauke ba.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: pure-Rust password hashing framework") yana rufe gibin. Tari na pure-Rust ne, yana sarrafa nau'ikan hash da yawa kafada da kafada kuma yana haɓaka shaidun masu rauni a tashi yayin zaman shiga mai aiki. Tsarin tabbatar da gaskiya yana daidaitawa zuwa umarnin juriya na 2026 ba tare da taga kiyayewa ba, ba tare da turbiya na tilas ba, ba tare da daƙiƙa ɗaya na lokacin sauke ba.
 
 ## 01. Matsalar Ruɓewar Cryptography a Banki
 
@@ -122,19 +122,19 @@ Don fahimtar buƙatar tari kamar hsh, dole ne mutum ya fahimci tsawon rayuwar pa
 
 **Gibin saurin ASIC/GPU.** Algorithms kamar PBKDF2 an ƙera su don zama masu tsada ga CPUs. Yau, maharan suna amfani da GPUs masu daidaitawa sosai don aiwatar da harin ƙamus na offline. Tsohuwar hash da aka samar a 2018 ta fi rauni sosai a kan maƙiyi na 2026.
 
-**Haɗarin ƙaurar big-bang.** Lokacin da CISO ya yanke shawarar haɓaka daga PBKDF2 zuwa algorithm mai ƙarfin ƙwaƙwalwa kamar Argon2id, ba zai iya juya hashes don sake encrypt ɗin su ba. Mafita na gargajiya — tilasta turbiya na password na masu amfani miliyoyi — yana haifar da matsi mai yawa na abokan ciniki da haɗarin aiki.
+**Haɗarin ƙaurar big-bang.** Lokacin da CISO ya yanke shawarar haɓaka daga PBKDF2 zuwa algorithm mai ƙarfin ƙwaƙwalwa kamar Argon2id, ba zai iya juya hashes don sake encrypt ɗin su ba. Mafita na gargajiya, tilasta turbiya na password na masu amfani miliyoyi, yana haifar da matsi mai yawa na abokan ciniki da haɗarin aiki.
 
 **Jerin samar da C-library.** A tarihi, middleware na banki ya dogara ga libraries kamar `argonautica` ko ɗanyen C bindings don hashing. Waɗannan libraries suna ɗauke da haɗarin jerin samar da kayayyaki na ɓoye: buffer overflow ɗaya na ƙwaƙwalwa a cikin sashin tabbatar da gaskiya na iya haifar da remote code execution (RCE) a layin mafi ƙwararru na tarin banki.
 
-### Kwatancen algorithm — juriya na kayan aiki da farfajiyar daidaitawa
+### Kwatancen algorithm: juriya na kayan aiki da farfajiyar daidaitawa
 
 Algorithms guda uku da bankin zai gamu da su a aikace a cikin tarin ƙaura sun bambanta ƙasa da zaɓin primitive na cryptography kuma fiye da yadda suke tsufa a ƙarƙashin matsi na kayan aiki. Tebur ɗin da ke ƙasa ya taƙaita matsayin aikace-aikace.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | A'a | Ƙanƙanci — yana vectorise akan GPU; ƙasa da millisecond kowane tsammani akan kayan aiki na yau da kullum. | Ƙidayar iteration kawai. | Na gado. Ana yarda kawai a matsayin fallback na verify-side yayin ƙaura. |
-| **scrypt** | Eh (matsakaici) | Matsakaici — kuɗin ƙwaƙwalwa ya doke gonakin GPU masu sauƙi; ana iya amortise ASIC a girma. | `N` (CPU/memory), `r` (girman block), `p` (parallelism). | An gushe ga greenfield. Yana aiki a tarin ƙaura. |
-| **Argon2id** | Eh (high) | High — memory- da time-hard; yana tsayayya da harin side-channel da TMTO. | Kuɗin ƙwaƙwalwa (`m`), kuɗin lokaci (`t`), parallelism (`p`), asiri (pepper). | Tsoho da aka ba da shawarar. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
+| **PBKDF2** | A'a | Ƙanƙanci: yana vectorise akan GPU; ƙasa da millisecond kowane tsammani akan kayan aiki na yau da kullum. | Ƙidayar iteration kawai. | Na gado. Ana yarda kawai a matsayin fallback na verify-side yayin ƙaura. |
+| **scrypt** | Eh (matsakaici) | Matsakaici: kuɗin ƙwaƙwalwa ya doke gonakin GPU masu sauƙi; ana iya amortise ASIC a girma. | `N` (CPU/memory), `r` (girman block), `p` (parallelism). | An gushe ga greenfield. Yana aiki a tarin ƙaura. |
+| **Argon2id** | Eh (high) | High: memory- da time-hard; yana tsayayya da harin side-channel da TMTO. | Kuɗin ƙwaƙwalwa (`m`), kuɗin lokaci (`t`), parallelism (`p`), asiri (pepper). | Tsoho da aka ba da shawarar. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
 
 Abin da za a ɗauka don tsarin ƙaura kunkuntar ne: PBKDF2 wani yanayi ne na *verify-side*, ba *write-side* makoma ba. Kowace shiga mai nasara akan rikodin PBKDF2 ya kamata ya samar da rikodin Argon2id a fitar.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Tsarin aiwatarwa — `verify_and_upgrade` dispatch
+### Tsarin aiwatarwa: `verify_and_upgrade` dispatch
 
 Farfajiyar haɗawa a cikin sabis na tabbatar da gaskiya ƙarami ne. Hanyar code na gado ta kasance a matsayin fallback; sabuwar hanyar code ita ce dispatcher.
 
@@ -214,9 +214,9 @@ Kaddarori uku suna da mahimmanci:
 
 - **Saninya na yanayi.** `verify_and_upgrade` yana duba prefix na PHC string. Idan alamar algorithm ɗin ta gado ce, tari ɗin yana fara sake-hashing ta atomatik a kan manufar Argon2id da aka saita. Babu reshe a cikin code mai kira.
 - **Atomicity.** Sake-hashing yana faruwa ne kawai bayan tabbatar da gado ya yi nasara, a cikin abu ɗaya na tabbatar da gaskiya. Babu wani aikin batch daban, babu taga ƙaura da aka tsara, kuma babu ƙaurar bulk mai lalata don juyawa baya.
-- **Tabbatarwa.** Bambancin `UpgradeResult::Upgraded` yana ɗauke da sabon PHC string. Aikace-aikacen yana tabbatar da shi ta hanyar bayanai iri ɗaya da ke akwai don rikodin gado — babu farfajiyar rubuta a layi ɗaya, babu yarjejeniyar rubutawa mataki biyu.
+- **Tabbatarwa.** Bambancin `UpgradeResult::Upgraded` yana ɗauke da sabon PHC string. Aikace-aikacen yana tabbatar da shi ta hanyar bayanai iri ɗaya da ke akwai don rikodin gado: babu farfajiyar rubuta a layi ɗaya, babu yarjejeniyar rubutawa mataki biyu.
 
-**Hanyoyin gazawa.** Idan rubutun database ya gaza ko KMS bai isa ba a takaice yayin rubutun haɓakawa, zaman har yanzu yana yin nasara a kan hash na gado kuma rikodin yana kasancewa akan tsohon algorithm. Shiga mai nasara na gaba yana sake gwada haɓakawa. Babu yanayin rabin-ƙaurar kuma babu gazawa mai gani ga mai amfani — ƙaurar tana monotonic a fadin abubuwan shiga, kuma kuɗin kowane rikodi na gazawar haɓakawa shine kawai sake gwadawa ɗaya akan shiga ta gaba.
+**Hanyoyin gazawa.** Idan rubutun database ya gaza ko KMS bai isa ba a takaice yayin rubutun haɓakawa, zaman har yanzu yana yin nasara a kan hash na gado kuma rikodin yana kasancewa akan tsohon algorithm. Shiga mai nasara na gaba yana sake gwada haɓakawa. Babu yanayin rabin-ƙaurar kuma babu gazawa mai gani ga mai amfani: ƙaurar tana monotonic a fadin abubuwan shiga, kuma kuɗin kowane rikodi na gazawar haɓakawa shine kawai sake gwadawa ɗaya akan shiga ta gaba.
 
 ## 04. Hashes Masu Peppered ta hanyar HSM / KMS Interlock
 
@@ -224,7 +224,7 @@ Hashing na password na yau da kullum yana karewa daga zubar bayanai na database 
 
 hsh yana gabatar da laushin tsaro mai ƙarfi na "peppered". Ta hanyar haɗawa da Hardware Security Modules (HSMs) ko Key Management Services (KMS) na cloud-native, ana naɗe samar da Argon2id na ƙarshe a cryptography tare da maɓalli mai babban entropy wanda ba ya barin iyakar kayan aiki masu aminci. Idan an fitar da database na mai amfani, maharin yana da blobs masu encrypted kawai. Ba zai iya fara fashin passwords ba tare da kuma cin amana ga kayan aikin HSM na banki da aka ware a zahiri ba.
 
-Zane na gine-gine da ke ƙasa yana bin hanyar sirri. Pepper ba ya taɓa shiga database; database ba ya riƙe wani abu mai iya warwarewa shi kaɗai. Ɗakunan ajiya biyu na iya gaza da kansu — tsarin yana rasa sirri kawai idan duka biyu sun gaza tare.
+Zane na gine-gine da ke ƙasa yana bin hanyar sirri. Pepper ba ya taɓa shiga database; database ba ya riƙe wani abu mai iya warwarewa shi kaɗai. Ɗakunan ajiya biyu na iya gaza da kansu: tsarin yana rasa sirri kawai idan duka biyu sun gaza tare.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Tsarin aiwatarwa — Argon2id mai peppered da HSM ke goyon baya
+### Tsarin aiwatarwa: Argon2id mai peppered da HSM ke goyon baya
 
 Ana samun pepper daga HSM a lokacin buƙata, ba daga fayil ɗin saiti ba. `Argon2::new_with_secret` yana cinye shi ta hanyar ma'aunin sirri na algorithm, ba ta haɗakar string ba.
 
@@ -289,7 +289,7 @@ Sakamako uku da suka dace da DORA suna fitowa daga wannan siffa:
 
 - **Juyawar maɓalli a matsayin matsalar sarrafa-maɓalli.** Pepper yana zaune a baya iyakar HSM/KMS, ba a cikin database ba. Juyawa ya zama canjin sarrafa-maɓalli, ba yaƙin sake-hashing a fadin gidan masu amfani ba. Sabbin hashes suna ɗaure da sigar pepper ta yanzu; tsoffin hashes suna tabbatarwa a ƙarƙashin sigar da aka ɗaure har sai sun haɓaka a zahiri.
 - **Rabuwar ayyuka.** Asalin sabis ɗin da ke karanta pepper dole ne a iya bita kuma a sami iyaka mafi ƙarancin gata. Cikakken fitarwar database ba tare da daidai grant na HSM ba ba ya samar da komai mai fasawa. Cin amana na HSM-grant ba tare da database ba ba ya samar da komai mai magancewa. Radius ɗin fashewar kowace gazawar ɗaya ya iyakance.
-- **Guji bug ɗin tsawaita tsayi da haɗawa.** Yin amfani da ma'aunin sirri na Argon2 maimakon haɗakar string yana cire dukan rukunin gotchas na cryptography — tsawaita-tsayi, haɗakar UTF-8 mai-rashin daidaitawa, bug ɗin tsarin salt/pepper — daga farfajiyar aiwatarwa.
+- **Guji bug ɗin tsawaita tsayi da haɗawa.** Yin amfani da ma'aunin sirri na Argon2 maimakon haɗakar string yana cire dukan rukunin gotchas na cryptography (tsawaita-tsayi, haɗakar UTF-8 mai-rashin daidaitawa, bug ɗin tsarin salt/pepper) daga farfajiyar aiwatarwa.
 
 ## 05. Daidaita Doka: DORA, Basel III, da SM&CR
 
@@ -303,7 +303,7 @@ Sakamako uku da suka dace da DORA suna fitowa daga wannan siffa:
 Laburaren open-source ne, an rubuta shi, kuma yana yin amfani da Argon2id ta hanyar `argon2` crate ɗaya da ke ƙarƙashin yanayin password-hashing na RustCrypto. Karɓuwa a matakin koli yana bin himmar bankin: bita na lambar mai zaman kanta, tabbatarwa na ginin sake-aikatawa, ɗaure jerin dogaro, gwajin haɗakar mai siyar da HSM, da amincewar Risk na Aiki. hsh yana ba da tushen; bankin yana ba da tabbacin ƙaddamarwa.
 
 **Yaya `verify_and_upgrade` ke guje wa haɗarin ƙaurar bulk?**
-Verifier yana duba PHC string a lokacin parse, yana gudanar da algorithm na gado don tabbatar da password, kuma — idan algorithm da aka adana ko saitin ma'auni ƙasa ne da bene na yanzu — yana sake-hash plaintext a ƙarƙashin Argon2id tare da pepper na HSM da ke ɗaure kuma yana rubuta sabon PHC string baya cikin atom. Mai amfani yana fuskantar shiga ta yau da kullum. Gidan yana ƙarfafa da rikodi ɗaya kowace tabbatar da gaskiya mai nasara. Babu yaƙin sake-saiti, babu taga kiyayewa, babu abin da ya faru na haɗarin aiki.
+Verifier yana duba PHC string a lokacin parse, yana gudanar da algorithm na gado don tabbatar da password, kuma, idan algorithm da aka adana ko saitin ma'auni ƙasa ne da bene na yanzu, yana sake-hash plaintext a ƙarƙashin Argon2id tare da pepper na HSM da ke ɗaure kuma yana rubuta sabon PHC string baya cikin atom. Mai amfani yana fuskantar shiga ta yau da kullum. Gidan yana ƙarfafa da rikodi ɗaya kowace tabbatar da gaskiya mai nasara. Babu yaƙin sake-saiti, babu taga kiyayewa, babu abin da ya faru na haɗarin aiki.
 
 **Me ke faruwa ga asusu masu sake-aiki da ba sa shiga?**
 Rikodin da ba sa tabbatar da gaskiya ba sa sake-hash. Bankuna suna magance wannan da manufofi guda biyu masu dacewa: ƙofar dormancy da aka rubuta (yawancin watanni 18–24) bayan haka ana sarrafa juya asusun a ƙarƙashin yaƙin sake-saiti mai sarrafawa, da gudanar da sake-hash na roba yayin kiyayewa da aka tsara don asusu a cikin ɗimbin da aka bayyana (mai ƙimar koli, mai-gata-koli, an tsara su). Duka biyu manufofi ne, ba halayen laburare ba; hsh yana yin rikodin yanke shawara na dispatch a cikin telemetry na audit don mai mallakar aikin ya tabbatar da ɗauke.
@@ -312,25 +312,25 @@ Rikodin da ba sa tabbatar da gaskiya ba sa sake-hash. Bankuna suna magance wanna
 HSM ɗaya da yake sa hannu kan saƙonnin biya kuma yana juya maɓallai da KMS ke goyon baya yana kan hanyar. Haɗarin yayi daidai da matsayin bankin da ke akwai; hsh yana gadon shi maimakon gabatar da shi. Magunguna na yau da kullum ne: ma'auratan HSM HA, yankuna na KMS na ajiyar zafi, samar da pepper a lokacin buƙata tare da fall-back na karya-da'ira zuwa yanayin karatu-kawai, da littafin aiki da aka bayyana don rashin samuwar HSM. Pepper shine ma'aunin sirri na `argon2`, ana cinye shi a cikin tsari kuma a jefa shi daga ƙwaƙwalwa bayan amfani.
 
 **A ina hsh yake zama dangane da ƙaurar post-quantum?**
-hsh shine tari na password-da-sirri-hashing, ba primitive na key-encapsulation ko sa hannu ba. Canjin PQC da aka rubuta a cikin [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") yana hari kafa-maɓalli (ML-KEM, FIPS 203) da sa hannu (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Laushin hashing da hsh yake ɗauke yawanci orthogonal ne ga wannan ƙaurar. Su biyu sun haɗu a matakin tushe — duka biyu suna so jerin samar da kayayyaki na cryptography mai aminci na ƙwaƙwalwa, mai-iya-bita, mai-sake-aikatawa — wanda yake daidai matsayin da hsh ke baiwa yanzu.
+hsh shine tari na password-da-sirri-hashing, ba primitive na key-encapsulation ko sa hannu ba. Canjin PQC da aka rubuta a cikin [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") yana hari kafa-maɓalli (ML-KEM, FIPS 203) da sa hannu (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Laushin hashing da hsh yake ɗauke yawanci orthogonal ne ga wannan ƙaurar. Su biyu sun haɗu a matakin tushe (duka biyu suna so jerin samar da kayayyaki na cryptography mai aminci na ƙwaƙwalwa, mai-iya-bita, mai-sake-aikatawa) wanda yake daidai matsayin da hsh ke baiwa yanzu.
 
 ## Kammalawa
 
-Hashing na password mai turawa-da-mantawa ya kare. DORA ya matsar da rashin aiki na cryptography daga bashi na fasaha zuwa cikin alhakin doka da aka ambata, kuma lankwasan kayan aiki yana ƙara tsanani kowace shekara. Gudunmawar hsh ba algorithm mai ƙarfi ba ce — Argon2id ya kasance ana samunsa shekaru. Gudunmawar shine injin aiki don ƙaura zuwa gare shi ba tare da tsara lokacin sauke ba, ba tare da tilasta turbiya na masu amfani ba, kuma ba tare da amincewa da C-based FFI shims tare da hanyar tabbatar da gaskiya ta banki ba.
+Hashing na password mai turawa-da-mantawa ya kare. DORA ya matsar da rashin aiki na cryptography daga bashi na fasaha zuwa cikin alhakin doka da aka ambata, kuma lankwasan kayan aiki yana ƙara tsanani kowace shekara. Gudunmawar hsh ba algorithm mai ƙarfi ba ce: Argon2id ya kasance ana samunsa shekaru. Gudunmawar shine injin aiki don ƙaura zuwa gare shi ba tare da tsara lokacin sauke ba, ba tare da tilasta turbiya na masu amfani ba, kuma ba tare da amincewa da C-based FFI shims tare da hanyar tabbatar da gaskiya ta banki ba.
 
-[Lambar tushe ta hsh](https://github.com/sebastienrousseau/hsh "hsh — pure-Rust password hashing framework, MIT and Apache 2.0 dual licence") ana samunta a ƙarƙashin lasisi biyu na MIT da Apache 2.0.
+[Lambar tushe ta hsh](https://github.com/sebastienrousseau/hsh "hsh: pure-Rust password hashing framework, MIT and Apache 2.0 dual licence") ana samunta a ƙarƙashin lasisi biyu na MIT da Apache 2.0.
 
 ## Manazarta
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Available at: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Available at: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Available at: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Available at: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Available at: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Available at: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Available at: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Available at: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Available at: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

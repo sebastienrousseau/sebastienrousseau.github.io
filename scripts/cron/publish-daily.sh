@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Daily-publish wrapper — fires once a day via launchd LaunchAgent
+# Daily-publish wrapper: fires once a day via launchd LaunchAgent
 # (or cron if you prefer; see scripts/cron/README.md).
 #
 # Pre-flight:
@@ -12,7 +12,7 @@
 #     so the publish-today slash command can promote the draft, scaffold
 #     27 locale stubs, translate them via parallel sub-agents, build,
 #     commit + sign, push to a fresh `content/<today>-*` branch, and
-#     open the PR via `gh` — all in one non-interactive run.
+#     open the PR via `gh`: all in one non-interactive run.
 #
 # Post:
 #   * macOS notification on success or failure.
@@ -55,27 +55,27 @@ DRAFT=( _drafts/${TODAY}-*.md )
 EXISTING=( _posts/${TODAY}-*.md )
 
 if [[ ${#DRAFT[@]} -eq 0 && ${#EXISTING[@]} -eq 0 ]]; then
-  echo "publish-daily: no _drafts/${TODAY}-*.md and no _posts/${TODAY}-*.md — nothing to publish, exiting cleanly."
+  echo "publish-daily: no _drafts/${TODAY}-*.md and no _posts/${TODAY}-*.md: nothing to publish, exiting cleanly."
   exit 0
 fi
 
 if [[ ${#DRAFT[@]} -gt 0 ]]; then
-  echo "publish-daily: draft ready — ${DRAFT[0]}"
+  echo "publish-daily: draft ready, ${DRAFT[0]}"
 else
-  echo "publish-daily: draft already promoted earlier — ${EXISTING[0]}; resuming pipeline."
+  echo "publish-daily: draft already promoted earlier, ${EXISTING[0]}; resuming pipeline."
 fi
 
 echo "publish-daily: refreshing main"
 git checkout main >/dev/null 2>&1
 git pull --ff-only origin main >/dev/null 2>&1 || {
-  echo "ERROR: git pull failed — main not fast-forwardable from origin/main"
-  /usr/bin/osascript -e "display notification \"git pull failed — see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
+  echo "ERROR: git pull failed, main not fast-forwardable from origin/main"
+  /usr/bin/osascript -e "display notification \"git pull failed: see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
   exit 1
 }
 
 if ! command -v claude >/dev/null 2>&1; then
   echo "ERROR: claude binary not on PATH"
-  /usr/bin/osascript -e "display notification \"claude binary not found — see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
+  /usr/bin/osascript -e "display notification \"claude binary not found: see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
   exit 1
 fi
 
@@ -108,9 +108,9 @@ set -e
 echo "publish-daily: claude exited $rc at $(ts)"
 
 # Detect failure modes claude doesn't surface via exit code:
-#   * "Exceeded USD budget" — claude prints this and exits 0, which
+#   * "Exceeded USD budget": claude prints this and exits 0, which
 #     looked like success but left the routine half-finished.
-#   * No "/pull/" URL in the output — the routine should always emit a
+#   * No "/pull/" URL in the output: the routine should always emit a
 #     PR URL on the happy path; absence is a strong signal we never
 #     made it that far (translation died, build failed, etc.).
 budget_hit=0
@@ -124,7 +124,7 @@ if /usr/bin/grep -qE "github\\.com/[^[:space:]]+/pull/[0-9]+" "$CLAUDE_OUT"; the
 fi
 
 if [[ $rc -eq 0 && $budget_hit -eq 0 && $pr_opened -eq 1 ]]; then
-  echo "publish-daily: SUCCESS — PR opened"
+  echo "publish-daily: SUCCESS, PR opened"
   /usr/bin/osascript -e "display notification \"PR opened for ${TODAY}\" with title \"publish-daily\" subtitle \"see ${LOG}\"" || true
   exit 0
 fi
@@ -132,11 +132,11 @@ fi
 # Failure path: figure out which one and report.
 reason="exit $rc"
 if [[ $budget_hit -eq 1 ]]; then
-  reason="budget cap hit (\$$MAX_BUDGET_USD) — raise MAX_BUDGET_USD"
+  reason="budget cap hit (\$$MAX_BUDGET_USD): raise MAX_BUDGET_USD"
 elif [[ $rc -eq 0 && $pr_opened -eq 0 ]]; then
   reason="claude exited 0 but no PR URL in output"
 fi
 
-echo "publish-daily: FAILED — $reason"
-/usr/bin/osascript -e "display notification \"FAILED — $reason — see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
+echo "publish-daily: FAILED, $reason"
+/usr/bin/osascript -e "display notification \"FAILED, $reason, see ${LOG}\" with title \"publish-daily\" sound name \"Basso\"" || true
 exit 1

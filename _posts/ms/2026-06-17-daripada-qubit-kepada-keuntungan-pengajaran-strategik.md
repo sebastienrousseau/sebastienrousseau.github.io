@@ -99,7 +99,7 @@ Dr Intallura berhujah bahawa pendekatan "tunggu-dan-lihat" yang lazim dalam kala
 
 - **ROI jangka pendek adalah nyata.** Dalam ujian empirikal, HSBC telah mengatasi model yang kini berjalan dalam pengeluaran, menghubungkan kerja kuantum kepada bahagian lain perniagaan, menggunakan kuantum untuk memperdalam hubungan dengan sebahagian pelanggan terbesarnya, dan menarik perniagaan baharu yang ketara ke dalam **HSBC Innovation Banking**.
 - **Kuantum ialah keluk penerimaan yang curam.** Membina keupayaan, menetapkan strategi, mendapatkan pembiayaan, dan menjalankan kitaran eksperimen dalam organisasi yang dikawal selia dengan ketat bukanlah usaha yang singkat. Proses mesti diuji dan disesuaikan secara sistematik untuk teknologi tersebut.
-- **Kuantum ialah satu ekosistem.** Tiada satu pihak pun sampai ke sana bersendirian. Setiap kertas penyelidikan, POC, dan perintis yang dilaksanakan HSBC telah dilakukan dalam kerjasama rapat dengan penyedia kuantum — dan dalam beberapa kes, kerjasama meluas kepada akademia, pengawal selia, dan kerajaan.
+- **Kuantum ialah satu ekosistem.** Tiada satu pihak pun sampai ke sana bersendirian. Setiap kertas penyelidikan, POC, dan perintis yang dilaksanakan HSBC telah dilakukan dalam kerjasama rapat dengan penyedia kuantum: dan dalam beberapa kes, kerjasama meluas kepada akademia, pengawal selia, dan kerajaan.
 
 **Arahan penutup lembaga pengarah:** *"Keupayaan yang anda perlukan pada hari pertama ketahanan-kerosakan ialah keupayaan yang anda bina sekarang."*
 
@@ -138,7 +138,7 @@ Untuk menterjemahkan pandangan sidang kemuncak Commercialising Quantum Global 20
 ## 07. Soalan Lazim
 
 **Apakah "harvest now, decrypt later" (SNDL) dan mengapa ia penting hari ini?**
-SNDL ialah amalan memintas dan menyimpan data tersulit hari ini, dengan niat untuk menyahsulitnya kemudian sebaik sahaja komputer kuantum yang relevan secara kriptografi tersedia. Set data sensitif berhayat panjang — harta intelek, rekod pelanggan, komunikasi kerajaan — sudah pun disasarkan. Migrasi ke NIST ML-KEM ialah keputusan fidusiari yang tidak boleh ditangguhkan oleh lembaga.
+SNDL ialah amalan memintas dan menyimpan data tersulit hari ini, dengan niat untuk menyahsulitnya kemudian sebaik sahaja komputer kuantum yang relevan secara kriptografi tersedia. Set data sensitif berhayat panjang (harta intelek, rekod pelanggan, komunikasi kerajaan) sudah pun disasarkan. Migrasi ke NIST ML-KEM ialah keputusan fidusiari yang tidak boleh ditangguhkan oleh lembaga.
 
 **Mengapa penderiaan kuantum ialah gelombang komersial pertama dan bukan pengkomputeran?**
 Penderia kuantum mengukur pemalar fizikal dengan ketepatan sub-atom dan tidak memerlukan perkakasan tahan-kerosakan seperti yang diperlukan pengkomputeran kuantum. Jam kuantum, gravimeter, dan penderia inersia sudah dalam penggerakan perintis untuk navigasi bebas GPS, grid tenaga ultra-stabil, dan komunikasi angkasa lepas.

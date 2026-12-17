@@ -1,5 +1,5 @@
-title: "pain001 — automatisering av ISO 20022-betalningsfiler"
-banner_alt: "Stadssiluett från luften i skymning — bild för automatisering av strukturerade betalningsfiler enligt ISO 20022 över globala clearingnätverk"
+title: "pain001: automatisering av ISO 20022-betalningsfiler"
+banner_alt: "Stadssiluett från luften i skymning: bild för automatisering av strukturerade betalningsfiler enligt ISO 20022 över globala clearingnätverk"
 sector: "Öppen källkod · Corporate treasury · ISO 20022"
 role: "Författare och underhållare"
 status: "I produktion, aktivt underhållen"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   "Citerad i EPAA:s Quantum-Safe Payments-vitbok (september 2025).
-  Öppen källkod, granskningsbar från dag ett — ingen proprietär
+  Öppen källkod, granskningsbar från dag ett: ingen proprietär
   översättare mellan ditt affärssystem och clearingnätverket."
 
 problem: >
@@ -26,8 +26,8 @@ what_i_built: >
   Ett Python-bibliotek med öppen källkod som genererar validerade
   ISO 20022 PAIN.001-meddelanden (Customer Credit Transfer Initiation)
   från CSV, SQLite eller Parquet. XSD-förvalidering, IBAN- och
-  BIC-kontrollsummor, PII-maskering och fullständig XSD-schemaöverensstämmelse
-  — allt inuti ett Python-arbetsflöde som hakar in i befintliga
+  BIC-kontrollsummor, PII-maskering och fullständig XSD-schemaöverensstämmelse:
+  allt inuti ett Python-arbetsflöde som hakar in i befintliga
   affärssystem- och treasury-pipelines.
 
 rigour:
@@ -38,7 +38,7 @@ rigour:
   - metric: "Levererade validatorer"
     value: "IBAN-kontrollsiffra, BIC- och LEI-kontrollsumma (ISO 7064 Modulo 97-10)"
   - metric: "Licens"
-    value: "Apache-2.0 / MIT — fri att använda, forka och granska"
+    value: "Apache-2.0 / MIT: fri att använda, forka och granska"
 
 validation:
   - "Citerad i EPAA:s Quantum-Safe Payments-vitbok (september 2025)"

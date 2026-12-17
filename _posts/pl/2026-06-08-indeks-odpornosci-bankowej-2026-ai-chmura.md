@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakcyjna fotografia architektoniczna jako wizualny klucz Indeksu Odporności Bankowej 2026 — łączącego ryzyko AI, koncentrację chmury, bezpieczeństwo kwantowoodporne, ciągłość płatności i krytyczną zależność od stron trzecich w jeden wskaźnik odporności operacyjnej"
+banner_alt: "Abstrakcyjna fotografia architektoniczna jako wizualny klucz Indeksu Odporności Bankowej 2026: łączącego ryzyko AI, koncentrację chmury, bezpieczeństwo kwantowoodporne, ciągłość płatności i krytyczną zależność od stron trzecich w jeden wskaźnik odporności operacyjnej"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Indeks odporności bankowej 2026"
 short_name: "sebastienrousseau"
 subtitle: "Odporność operacyjna obejmuje dziś systemy AI, platformy chmurowe, zależności kryptograficzne, szyny płatnicze i strony trzecie; banki potrzebują jednego indeksu."
 tags: "odporność bankowa, DORA, ryzyko AI, koncentracja chmury, ryzyko kwantowe, odporność płatności"
-excerpt: "Indeks odporności bankowej 2026 — ryzyko AI, koncentracja chmury, migracja kwantowoodporna, ciągłość płatności i krytyczna zależność od stron trzecich połączone w jeden wskaźnik odporności operacyjnej czytelny zarówno dla zarządu, jak i dla nadzorcy."
+excerpt: "Indeks odporności bankowej 2026: ryzyko AI, koncentracja chmury, migracja kwantowoodporna, ciągłość płatności i krytyczna zależność od stron trzecich połączone w jeden wskaźnik odporności operacyjnej czytelny zarówno dla zarządu, jak i dla nadzorcy."
 theme-color: "0, 83, 191"
 title: "Indeks odporności bankowej w 2026: AI, chmura, kwanty, płatności i ryzyko koncentracji stron trzecich"
 url: "https://sebastienrousseau.com/pl/2026-06-08-indeks-odpornosci-bankowej-2026-ai-chmura"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>W skrócie.</strong> Indeks odporności bankowej 2026 — ryzyko AI, koncentracja chmury, migracja kwantowoodporna, ciągłość płatności i krytyczna zależność od stron trzecich mierzone łącznie, a nie jako pięć odrębnych silosów zgodności.</p>
+<p class="post-lead-tldr"><strong>W skrócie.</strong> Indeks odporności bankowej 2026: ryzyko AI, koncentracja chmury, migracja kwantowoodporna, ciągłość płatności i krytyczna zależność od stron trzecich mierzone łącznie, a nie jako pięć odrębnych silosów zgodności.</p>
 <p class="post-lead-heading"><strong>Wnioski kluczowe</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Odporność nie jest już domenowa.</strong> AI, chmura, kryptografia, płatności i strony trzecie tworzą jedną współzależną powierzchnię awarii — indeks mierzy system, a nie jego części.</li>
+  <li><strong>Odporność nie jest już domenowa.</strong> AI, chmura, kryptografia, płatności i strony trzecie tworzą jedną współzależną powierzchnię awarii: indeks mierzy system, a nie jego części.</li>
   <li><strong>Zarząd potrzebuje jednego wskaźnika.</strong> RTO, RPO, dowody odzyskiwania, świeżość testów planów wyjścia i metryki koncentracji złożone w jeden odczyt, który komitet audytu przeczyta na jednym posiedzeniu.</li>
-  <li><strong>DORA jest wiążącą ramą regulacyjną.</strong> Rejestr ICT, plany wyjścia, TLPT i limity koncentracji stron trzecich definiują, co w UE znaczy „gotowy" — a nadzorcy proszą dziś o dowody, nie o narrację.</li>
+  <li><strong>DORA jest wiążącą ramą regulacyjną.</strong> Rejestr ICT, plany wyjścia, TLPT i limity koncentracji stron trzecich definiują, co w UE znaczy „gotowy": a nadzorcy proszą dziś o dowody, nie o narrację.</li>
   <li><strong>Migracja kwantowoodporna to metryka odporności operacyjnej, a nie metryka bezpieczeństwa.</strong> Długoterminowe dane ujawnione dziś nie zdadzą jutrzejszego testu odporności.</li>
   <li><strong>Koncentracja stron trzecich jest dziś systemowa.</strong> Zależność od jednego hyperscalera, jednego PSP, jednego dostawcy LLM przekłada się na pojedynczy punkt awarii w indeksie odporności.</li>
 </ul>
@@ -140,7 +140,7 @@ Praktyczne pytanie dla banku nie brzmi, czy każda z domen jest ważna. Brzmi: c
 | **Uprawnienia nadzorcze DORA wobec CTPP** | Krytyczni dostawcy zewnętrzni mogą podlegać inspekcjom i rekomendacjom | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "Rozporządzenie o odporności operacyjnej cyfrowej") |
 | **Utrata nadzoru ludzkiego na poziomie 55%** | Agentowa AI tworzy specyficzne ryzyko odporności operacyjnej | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Globalny raport AI w usługach finansowych 2026") |
 | **Standardy PQC NIST sfinalizowane** | Odporność kryptograficzna ma dziś ścieżkę wdrożenia | [NIST ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Pierwsze trzy sfinalizowane standardy szyfrowania post-kwantowego") |
-| **Kamień milowy danych strukturalnych SWIFT** | Odporność płatnicza zależy od danych poprawnie zarejestrowanych u źródła | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 — listopad 2026, adresy strukturalne") |
+| **Kamień milowy danych strukturalnych SWIFT** | Odporność płatnicza zależy od danych poprawnie zarejestrowanych u źródła | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022: listopad 2026, adresy strukturalne") |
 
 ## Połączona mapa odporności
 
@@ -198,7 +198,7 @@ Najczęstszą słabością jest mapowanie zależności kończące się na dostaw
 
 - Cambridge Centre for Alternative Finance, (2026). [Globalny raport AI w usługach finansowych 2026 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Globalny raport AI w usługach finansowych 2026").
 - NIST, (2026). [Pierwsze trzy sfinalizowane standardy szyfrowania post-kwantowego ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Pierwsze trzy sfinalizowane standardy szyfrowania post-kwantowego").
-- SWIFT, (2026). [Kamień milowy ISO 20022 — listopad 2026, adresy strukturalne ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 — listopad 2026, adresy strukturalne").
+- SWIFT, (2026). [Kamień milowy ISO 20022: listopad 2026, adresy strukturalne ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022: listopad 2026, adresy strukturalne").
 - ECB Banking Supervision, (2026). [Priorytety nadzorcze 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety nadzorcze 2026-28").
 - European Banking Authority, (2026). [Rozporządzenie o odporności operacyjnej cyfrowej ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "Rozporządzenie o odporności operacyjnej cyfrowej").
 

@@ -7,7 +7,7 @@
 # then be combined. The data file is written next to the source tree.
 #
 # This script assumes ./build.sh has already produced public/ at least
-# once — the per-script CLIs that mutate public/ need a starting tree.
+# once: the per-script CLIs that mutate public/ need a starting tree.
 # Run order matches build.sh so the data lands consistently.
 #
 # Usage:
@@ -54,7 +54,7 @@ source_state() {
 SOURCE_BEFORE="$(source_state)"
 
 # Each CLI gets one --append'd coverage data file. Failures don't stop
-# the run — we want the report to include partial data for diagnosis.
+# the run: we want the report to include partial data for diagnosis.
 run() {
   echo "coverage[$1]:"
   python3 -m coverage run "$@" 2>&1 | tail -3 || true
@@ -82,7 +82,7 @@ run tests/validation/test_rtl_safe.py --strict
 run tests/validation/test_csp_strict.py
 
 # Also exercise the import-side of the validators that ./build.sh doesn't
-# call directly — these are referenced by tests/ or by ad-hoc tooling.
+# call directly: these are referenced by tests/ or by ad-hoc tooling.
 run scripts/seo_and_audit/validate_jsonld.py || true
 run scripts/seo_and_audit/jsonld_diff.py || true
 run scripts/seo_and_audit/audit_links.py --no-network || true

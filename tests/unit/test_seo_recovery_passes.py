@@ -184,13 +184,13 @@ def test_paged_listing_gets_localised_page_label_and_site_name(tmp_path: Path) -
 
 
 def test_cross_locale_collision_gets_native_language_name(tmp_path: Path) -> None:
-    a = _write_page(tmp_path, "cs/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
-    b = _write_page(tmp_path, "de/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
+    a = _write_page(tmp_path, "cs/kontakt/index.html", "Kontakt · Sebastien Rousseau", "K.")
+    b = _write_page(tmp_path, "de/kontakt/index.html", "Kontakt · Sebastien Rousseau", "K.")
     um.make_unique(
         [(a, "cs/kontakt/index.html", "cs", True), (b, "de/kontakt/index.html", "de", True)]
     )
-    assert "<title>Kontakt — Sebastien Rousseau · Čeština</title>" in a.read_text()
-    assert "<title>Kontakt — Sebastien Rousseau · Deutsch</title>" in b.read_text()
+    assert "<title>Kontakt · Sebastien Rousseau · Čeština</title>" in a.read_text()
+    assert "<title>Kontakt · Sebastien Rousseau · Deutsch</title>" in b.read_text()
     assert 'content="K. (Deutsch)"' in b.read_text()
 
 

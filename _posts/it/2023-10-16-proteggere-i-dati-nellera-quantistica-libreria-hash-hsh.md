@@ -18,10 +18,10 @@ keywords: "HSH, hash, digest, Rust, crittografia, post-quantistica, password, au
 >
 > **Punti chiave**
 >
-> - **Resistenza al quantum** — algoritmi selezionati per resistere agli attacchi degli avversari quantistici (Grover, ecc.).
-> - **API Rust idiomatica** — interfaccia type-safe, zero-cost e auditabile.
-> - **Caso d'uso bancario** — pensata per password hashing in sistemi di autenticazione regolamentati.
-> - **Open source** — disponibile su crates.io e GitHub con licenza Apache-2.0.
+> - **Resistenza al quantum**: algoritmi selezionati per resistere agli attacchi degli avversari quantistici (Grover, ecc.).
+> - **API Rust idiomatica**: interfaccia type-safe, zero-cost e auditabile.
+> - **Caso d'uso bancario**: pensata per password hashing in sistemi di autenticazione regolamentati.
+> - **Open source**: disponibile su crates.io e GitHub con licenza Apache-2.0.
 
 ---
 
@@ -45,14 +45,14 @@ Hoy, Alice e Bob possono comunicarse in modo segura mediante chiavi crittografic
 
 ##### Leyenda
 
-* *Alice verso Eve — Alice envía un messaggio cifrado*
-* *Eve intercepta — Eve intercepta il messaggio di Alice*
-* *Eve intenta descifrar — Eve lo intenta ma non logra descifrar*
-* *Eve verso Bob — Eve envía un messaggio cifrado a Bob*
-* *Bob verso Eve — Bob envía una respuesta cifrada a Eve*
-* *Eve intercepta — Eve intercepta la respuesta di Bob*
-* *Eve intenta descifrar — Eve non logra descifrar di nuovo*
-* *Eve verso Alice — Eve envía un messaggio cifrado a Alice*
+* *Alice verso Eve: Alice envía un messaggio cifrado*
+* *Eve intercepta: Eve intercepta il messaggio di Alice*
+* *Eve intenta descifrar: Eve lo intenta ma non logra descifrar*
+* *Eve verso Bob: Eve envía un messaggio cifrado a Bob*
+* *Bob verso Eve: Bob envía una respuesta cifrada a Eve*
+* *Eve intercepta: Eve intercepta la respuesta di Bob*
+* *Eve intenta descifrar: Eve non logra descifrar di nuovo*
+* *Eve verso Alice: Eve envía un messaggio cifrado a Alice*
 
 ##### Explicación
 

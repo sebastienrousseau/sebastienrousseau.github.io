@@ -1,5 +1,5 @@
 ---
-title: "Lucy Besson — kennisoverdracht in AI en kwantum"
+title: "Lucy Besson: kennisoverdracht in AI en kwantum"
 subtitle: "Lessen uit een mentor-mentee-traject over AI en post-kwantumcryptografie"
 description: "Een reflectie op kennisoverdracht in AI en post-kwantumcryptografie via het mentor-mentee-traject met Lucy Besson."
 date: "May 11, 2026"

@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Mimo oblast působnosti není mimo riziko: SR 26-2 a GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Výklad pro ředitele rizik a šéfy modelového rizika: americké úřady v dubnu 2026 přepsaly řízení modelového rizika a výslovně vyloučily generativní a agentní AI, zatímco britské technologicky neutrální dohledové stanovisko tytéž modely dál zahrnuje — skupinovým bankám tak zůstává jeden model se dvěma odpověďmi."
+subtitle: "Výklad pro ředitele rizik a šéfy modelového rizika: americké úřady v dubnu 2026 přepsaly řízení modelového rizika a výslovně vyloučily generativní a agentní AI, zatímco britské technologicky neutrální dohledové stanovisko tytéž modely dál zahrnuje, skupinovým bankám tak zůstává jeden model se dvěma odpověďmi."
 tags: "modelové riziko, generativní AI, governance AI, SR 26-2, PRA SS1/23, akt EU o AI, bankovní dohled, regulatorní compliance, validace, riziko třetích stran, bankovnictví"
 theme-color: "0, 83, 191"
 title: "Mimo oblast působnosti není mimo riziko: revize modelového rizika 2026 vynechala modely, které banky reálně nasazují"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Americké úřady v dubnu 2026 přepsaly řízení modelového rizika a výslovně vyloučily generativní a agentní AI. Mimo oblast působnosti není mimo riziko — a britské technologicky neutrální stanovisko s tím nesouhlasí."
+twitter_description: "Americké úřady v dubnu 2026 přepsaly řízení modelového rizika a výslovně vyloučily generativní a agentní AI. Mimo oblast působnosti není mimo riziko: a britské technologicky neutrální stanovisko s tím nesouhlasí."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Mimo oblast působnosti není mimo riziko: revize modelového rizika 2026 vynechala modely, které banky reálně nasazují
 
-**Dubnová revize přepsala patnáct let doktríny modelového rizika a nejzávažnější odstavec je ten, který říká, co dohledové pokyny nepokrývají.** Dne 17. dubna 2026 vydaly Federal Reserve, OCC a FDIC revidované dohledové pokyny k řízení modelového rizika, které nahrazují rámec z roku 2011, kolem něhož se odvětví patnáct let organizovalo. Revize je pečlivá, založená na riziku a z velké části vítaná. Zároveň výslovně uvádí, že modely generativní a agentní AI nespadají do její oblasti působnosti — a že bude následovat veřejná konzultace. Banky se tak ocitají v mezidobí: nasazují modely, které rámec vylučuje, pod rámcem, který dosud nikdo nenapsal.
+**Dubnová revize přepsala patnáct let doktríny modelového rizika a nejzávažnější odstavec je ten, který říká, co dohledové pokyny nepokrývají.** Dne 17. dubna 2026 vydaly Federal Reserve, OCC a FDIC revidované dohledové pokyny k řízení modelového rizika, které nahrazují rámec z roku 2011, kolem něhož se odvětví patnáct let organizovalo. Revize je pečlivá, založená na riziku a z velké části vítaná. Zároveň výslovně uvádí, že modely generativní a agentní AI nespadají do její oblasti působnosti: a že bude následovat veřejná konzultace. Banky se tak ocitají v mezidobí: nasazují modely, které rámec vylučuje, pod rámcem, který dosud nikdo nenapsal.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Shrnutí pro vedení**
 >
-> - **Uspořádání z roku 2011 končí.** SR 26-2 a OCC Bulletin 2026-13, oba datované 17. dubna 2026, nahrazují dlouholeté pokyny z roku 2011 i jejich doplněk z roku 2021. Třípilířová architektura — kvalitní vývoj, účinné zpochybnění, průběžné monitorování — zůstává v platnosti.
+> - **Uspořádání z roku 2011 končí.** SR 26-2 a OCC Bulletin 2026-13, oba datované 17. dubna 2026, nahrazují dlouholeté pokyny z roku 2011 i jejich doplněk z roku 2021. Třípilířová architektura (kvalitní vývoj, účinné zpochybnění, průběžné monitorování) zůstává v platnosti.
 > - **Proporcionalita je nyní výslovná.** Úřady uvádějí, že pokyny budou nejrelevantnější pro bankovní organizace s celkovými aktivy nad 30 miliard dolarů, přičemž zůstávají relevantní i pro menší instituce s významným modelovým rizikem. To je podstatný posun důrazu, nikoli výjimka.
 > - **Otázka AI byla odložena, nikoli zodpovězena.** Generativní a agentní AI jsou z těchto pokynů vyloučeny a bude následovat veřejná konzultace k řízení modelového rizika obecně a k využívání AI bankami zvlášť.
-> - **Odklad není povolení.** Správné čtení zní, že úřady dosud nerozhodly, jak nad těmito modely vykonávat dohled — což je něco zásadně jiného než rozhodnout, že žádné řízení nepotřebují.
+> - **Odklad není povolení.** Správné čtení zní, že úřady dosud nerozhodly, jak nad těmito modely vykonávat dohled: což je něco zásadně jiného než rozhodnout, že žádné řízení nepotřebují.
 
 ## Co úřady skutečně změnily
 
@@ -135,7 +135,7 @@ Většina revize je evoluce. Jedna pasáž nikoli:
 
 > Modely generativní AI a agentní AI jsou nové a rychle se vyvíjejí. Jako takové nespadají do oblasti působnosti těchto pokynů.
 
-Ve spojení se závazkem vydat veřejnou konzultaci k řízení modelového rizika obecně a k využívání AI bankami — včetně generativní a agentní AI — zvlášť je význam dost jasný. Úřady netvrdí, že jsou tyto systémy málo rizikové. Říkají, že dosud nevyřešily, jak nad nimi vykonávat dohled, a raději se poradí, než aby uzákonily rámec, který rychle se vyvíjející technologie během jednoho cyklu předběhne.
+Ve spojení se závazkem vydat veřejnou konzultaci k řízení modelového rizika obecně a k využívání AI bankami, včetně generativní a agentní AI, zvlášť je význam dost jasný. Úřady netvrdí, že jsou tyto systémy málo rizikové. Říkají, že dosud nevyřešily, jak nad nimi vykonávat dohled, a raději se poradí, než aby uzákonily rámec, který rychle se vyvíjející technologie během jednoho cyklu předběhne.
 
 To je obhajitelné regulatorní řemeslo. Pro banku, která už má generativní AI v produkci, je to ale nepříjemná pozice.
 
@@ -153,7 +153,7 @@ Nejdražší chybný výklad dostupný v roce 2026 zní, že vyloučení z pokyn
 | Zasahuje do úvěrového nebo cenového rozhodnutí | Ochrana spotřebitele a nediskriminační úvěrování | Prokážete, že výsledek nebyl diskriminační, a zrekonstruujete, jak k němu systém dospěl? |
 | Sedí v procesu vůči klientovi nebo v provozním procesu | Operační riziko a odolnost | Co se stane, když se jeho kvalita zhorší, a kdo si toho všimne? |
 | Produkuje výstup, na který se zaměstnanci spoléhají | Řízení a odpovědnost vrcholového vedení | Kdo je vlastníkem tohoto systému a co mu bylo řečeno o jeho limitech? |
-| Je nasazen v EU nebo ve Spojeném království | Akt EU o AI; PRA SS1/23 | Odpověď na oblast působnosti je zde jiná — viz níže |
+| Je nasazen v EU nebo ve Spojeném království | Akt EU o AI; PRA SS1/23 | Odpověď na oblast působnosti je zde jiná: viz níže |
 
 Žádná z nich není novou povinností. Právě o to jde: dubnové pokyny zúžily to, co pokrývají *ony*, a nic nepřesunuly ven z čehokoli jiného.
 
@@ -163,7 +163,7 @@ Stojí za to bez obalu pojmenovat i asymetrii dohledových očekávání. Když 
 
 Pro instituci působící na obou stranách Atlantiku vytváří dubnové rozhodnutí aktivní rozpor.
 
-Britské dohledové stanovisko k zásadám řízení modelového rizika pro banky, SS1/23, nabylo účinnosti 17. května 2024. Stojí na pěti zásadách — identifikace a registr modelů, řízení, vývoj a implementace a použití, nezávislá validace a opatření ke zmírnění u modelů s nedostatky — a je záměrně technologicky neutrální. Umělá inteligence a strojové učení z něj vyňaty nejsou; naopak se s nimi počítá.
+Britské dohledové stanovisko k zásadám řízení modelového rizika pro banky, SS1/23, nabylo účinnosti 17. května 2024. Stojí na pěti zásadách (identifikace a registr modelů, řízení, vývoj a implementace a použití, nezávislá validace a opatření ke zmírnění u modelů s nedostatky) a je záměrně technologicky neutrální. Umělá inteligence a strojové učení z něj vyňaty nejsou; naopak se s nimi počítá.
 
 Tentýž generativní model, nasazený ve stejné skupině a ve stejné obchodní linii, tak leží uvnitř britského perimetru modelového rizika a mimo ten nově revidovaný americký. Přidejte povinnosti aktu EU o AI pro evropské nasazení a odpovědi jsou tři, nikoli dvě.
 
@@ -171,7 +171,7 @@ Instituce mají přesně dvě konzistentní reakce.
 
 **Provozovat jeden rámec podle nejpřísnějšího standardu.** Řídit generativní AI, jako by spadala do oblasti působnosti všude, protože někde do ní spadá a po uzavření konzultace do ní bude spadat šířeji. Teď to stojí víc a je to obhajitelné v každé jurisdikci.
 
-**Provozovat skutečně oddělené perimetry.** Právně možné, provozně mizerné. Znamená to dva registry, dva validační standardy a dvě sady důkazů pro jeden model — a k tomu reputační expozici z vysvětlování po incidentu, že verze kontroly, která by jej zachytila, byla ta uplatňovaná v druhé jurisdikci.
+**Provozovat skutečně oddělené perimetry.** Právně možné, provozně mizerné. Znamená to dva registry, dva validační standardy a dvě sady důkazů pro jeden model: a k tomu reputační expozici z vysvětlování po incidentu, že verze kontroly, která by jej zachytila, byla ta uplatňovaná v druhé jurisdikci.
 
 První je správnou odpovědí téměř pro každou instituci dost velkou na to, aby tohle vůbec byla otázka. Druhá je to, co nastane samospádem, když nikdo nerozhodne.
 
@@ -181,7 +181,7 @@ Veřejná konzultace přijde. Okno mezi dneškem a ustáleným rámcem je ta č�
 
 Tři závazky činí toto mezidobí zvládnutelným.
 
-**Inventarizujte teď, klasifikujte později.** Nejcennějším artefaktem je úplný registr toho, kde generativní a agentní systémy skutečně běží — včetně těch pořízených jako funkce uvnitř produktů SaaS, kde se jich většina skrývá. Zda je každý z nich formálně „modelem“ podle nějaké budoucí definice, je otázka, kterou zodpovíte, až budete vědět, že existují. Nemůžete klasifikovat to, co jste nenašli.
+**Inventarizujte teď, klasifikujte později.** Nejcennějším artefaktem je úplný registr toho, kde generativní a agentní systémy skutečně běží: včetně těch pořízených jako funkce uvnitř produktů SaaS, kde se jich většina skrývá. Zda je každý z nich formálně „modelem“ podle nějaké budoucí definice, je otázka, kterou zodpovíte, až budete vědět, že existují. Nemůžete klasifikovat to, co jste nenašli.
 
 **Sepište validační přístup, který byste obhájili.** Tradiční zpětné testování se na nedeterministický systém čistě nepřenáší, a přesně proto to úřady odložily. To ale není důvod nemít žádný přístup. Testování generování proti vyčleněným případům, sledování lidských zásahů, paralelní analýza výsledků oproti stávajícímu procesu a zdokumentované akceptační prahy jsou dostupné už dnes a všechny jsou pro dohled čitelné.
 
@@ -192,7 +192,7 @@ Tři závazky činí toto mezidobí zvládnutelným.
 1. **Přenastavte základnu podle revidovaných pokynů hned teď.** Ověřte, které z vašich stávajících modelů se posunou pod výslovnou formulaci proporcionality, a to v obou směrech. Některé budou potřebovat méně, jiné víc.
 2. **Kvůli vyloučení AI neodstraňujte z registru modelů nic.** Odstranění je rozhodnutí, které bude zpětně vypadat velmi špatně, a opětovné dohledávání stojí víc než ponechání.
 3. **Označte v registru každý generativní a agentní systém jako čekající na klasifikaci.** Udělejte mezidobí v registru viditelným, místo aby v něm chybělo.
-4. **Namapujte každý z nich na rámce, kterým se skutečně zodpovídá** — třetí strany, operační riziko, ochrana spotřebitele, nediskriminační úvěrování — a potvrďte, že každý má pod nimi jmenovitého vlastníka.
+4. **Namapujte každý z nich na rámce, kterým se skutečně zodpovídá** (třetí strany, operační riziko, ochrana spotřebitele, nediskriminační úvěrování) a potvrďte, že každý má pod nimi jmenovitého vlastníka.
 5. **Přijměte přísnější transatlantický standard jako skupinovou politiku.** Jeden registr, jedna laťka validace, jedna sada důkazů.
 6. **Připravte odpověď na konzultaci.** Je to nejlevnější dostupný vliv na standard, podle kterého vás budou prověřovat.
 
@@ -204,7 +204,7 @@ Tři závazky činí toto mezidobí zvládnutelným.
 Ne. Znamenají, že modely generativní a agentní AI stojí mimo oblast působnosti *těchto konkrétních pokynů*. Tyto systémy nadále podléhají řízení rizika třetích stran, operačnímu riziku, ochraně spotřebitele, nediskriminačnímu úvěrování a obecným očekáváním ohledně bezpečnosti a zdraví instituce. Úřady se rovněž zavázaly k veřejné konzultaci k využívání AI bankami, včetně generativní a agentní AI.
 
 **Co přesně bylo nahrazeno?**  
-Revidované pokyny, vydané 17. dubna 2026 Federal Reserve, OCC a FDIC, nahrazují pokyny k řízení modelového rizika z roku 2011 i jejich doplněk z roku 2021. Základní architektura — kvalitní vývoj, účinné zpochybnění, průběžné monitorování — přetrvává.
+Revidované pokyny, vydané 17. dubna 2026 Federal Reserve, OCC a FDIC, nahrazují pokyny k řízení modelového rizika z roku 2011 i jejich doplněk z roku 2021. Základní architektura (kvalitní vývoj, účinné zpochybnění, průběžné monitorování) přetrvává.
 
 **Znamená práh 30 miliard dolarů, že menší banky to mohou ignorovat?**  
 Ne. Pokyny uvádějí, že mají být nejrelevantnější pro organizace nad touto velikostí, a dodávají, že mohou být relevantní i pro menší organizace s významnou expozicí vůči modelovému riziku kvůli rozšířenosti a složitosti jejich modelů nebo činností mimo tradiční komunitní bankovnictví. Je to vyjádření proporcionality, nikoli hranice výjimky.
@@ -213,7 +213,7 @@ Ne. Pokyny uvádějí, že mají být nejrelevantnější pro organizace nad tou
 Rozchází se s ním. SS1/23, účinný od 17. května 2024, je technologicky neutrální a AI ani strojové učení nevylučuje. Skupinová banka, která provozuje tentýž model v obou jurisdikcích, teď čelí odlišným odpovědím na oblast působnosti, a proto je praktickou cestou řídit se přísnějším standardem.
 
 **Máme nyní odstranit nástroje generativní AI z registru modelů, když jsou mimo oblast působnosti?**  
-Ne — a je to rozhodnutí, kterého budete nejspíš litovat. Úplnost registru je levné udržovat a drahé obnovovat. Označte tyto systémy raději jako čekající na klasifikaci, aby registr odrážel, co je skutečně nasazeno, až rámec dorazí.
+Ne: a je to rozhodnutí, kterého budete nejspíš litovat. Úplnost registru je levné udržovat a drahé obnovovat. Označte tyto systémy raději jako čekající na klasifikaci, aby registr odrážel, co je skutečně nasazeno, až rámec dorazí.
 
 ## Reference
 

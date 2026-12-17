@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "量子格子へと溶け込む抽象的なデジタル取締役会テーブル — 中核銀行インフラを FIPS 203 および 204 へ移行するために必要な戦略的ガバナンスを視覚化"
+banner_alt: "量子格子へと溶け込む抽象的なデジタル取締役会テーブル：中核銀行インフラを FIPS 203 および 204 へ移行するために必要な戦略的ガバナンスを視覚化"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -35,7 +35,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "2026 年版ポスト量子セキュリティ・スコアカード:取締役会向けフレームワーク"
 short_name: "sebastienrousseau"
-subtitle: "NIST FIPS 203 および 204 への移行を取締役会がいかに測定し統治すべきか — CBOM の完全性を追跡し、法人トレジャリーにおける Harvest-Now-Decrypt-Later (HNDL) エクスポージャーを軽減する。"
+subtitle: "NIST FIPS 203 および 204 への移行を取締役会がいかに測定し統治すべきか：CBOM の完全性を追跡し、法人トレジャリーにおける Harvest-Now-Decrypt-Later (HNDL) エクスポージャーを軽減する。"
 tags: "ポスト量子, 暗号, 銀行, ガバナンス, DORA, FIPS-203, FIPS-204, CBOM, HNDL, KyberLib, SM&CR"
 theme-color: "0, 83, 191"
 title: "2026 年版ポスト量子セキュリティ・スコアカード:取締役会レベルの指標フレームワーク"
@@ -161,11 +161,11 @@ graph TD
 
 ## 結論
 
-Tier-1 銀行の暗号資産はもはや CISO の関心事ではありません。受託者インフラそのものです。NIST FIPS 203 および 204 がアルゴリズムを定め、DORA 第 5 条がアカウンタビリティの範囲を定め、SM&CR がそれを特定の上級経営者に紐づけます。上記のスコアカード — インベントリ完全性、HNDL エクスポージャー、移行進捗、暗号アジリティ — は、暗号コードを読まずともその資産を統治するために取締役会が必要とする 4 つの数字を提供します。
+Tier-1 銀行の暗号資産はもはや CISO の関心事ではありません。受託者インフラそのものです。NIST FIPS 203 および 204 がアルゴリズムを定め、DORA 第 5 条がアカウンタビリティの範囲を定め、SM&CR がそれを特定の上級経営者に紐づけます。上記のスコアカード（インベントリ完全性、HNDL エクスポージャー、移行進捗、暗号アジリティ）は、暗号コードを読まずともその資産を統治するために取締役会が必要とする 4 つの数字を提供します。
 
-最も重要な数字は HNDL エクスポージャーです。今日の卸売決済アーカイブに保管されているレガシー暗号化された記録のすべては、最初の暗号学的に意味のある量子コンピューターが出荷される日に解読可能となります。カウントダウンは静かで非対称です — 防御者は保有するデータにしか対応できないのに対し、攻撃者は何年も前にすでに窃取したデータに対して行動できます。2024 年に RSA-2048 で暗号化された 30 年物の社債契約は、CRQC が稼働した日に機密性保証を失う契約です。
+最も重要な数字は HNDL エクスポージャーです。今日の卸売決済アーカイブに保管されているレガシー暗号化された記録のすべては、最初の暗号学的に意味のある量子コンピューターが出荷される日に解読可能となります。カウントダウンは静かで非対称です：防御者は保有するデータにしか対応できないのに対し、攻撃者は何年も前にすでに窃取したデータに対して行動できます。2024 年に RSA-2048 で暗号化された 30 年物の社債契約は、CRQC が稼働した日に機密性保証を失う契約です。
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) とその同類は、これを複数年にわたるプラットフォームの書き直しから構成変更へと転換します。取締役会の仕事はコードを書くことではありません。取締役会の仕事は、暗号アジリティ準備指数 — 抽象化された暗号インターフェイスの背後にある中核アプリケーションの割合 — が 12 か月以内に 85 % を超えて推移するよう要求し、四半期ごとのスコアカードを読むことです。
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) とその同類は、これを複数年にわたるプラットフォームの書き直しから構成変更へと転換します。取締役会の仕事はコードを書くことではありません。取締役会の仕事は、暗号アジリティ準備指数（抽象化された暗号インターフェイスの背後にある中核アプリケーションの割合）が 12 か月以内に 85 % を超えて推移するよう要求し、四半期ごとのスコアカードを読むことです。
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="著者について"><img alt="セバスチャン・ルソーのポートレート" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">応用 AI、ISO 20022 移行、金融サービス向けポスト量子暗号、卸売決済の構造的変革について執筆する上級銀行テクノロジスト。</span><span class="author-credentials">HSBC 商業・投資銀行、PayPal、Barclays、Shazam で 20 年以上の経験。<a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

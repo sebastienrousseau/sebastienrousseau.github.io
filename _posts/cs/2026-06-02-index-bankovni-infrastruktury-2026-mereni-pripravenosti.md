@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Redakční letecká kompozice Alessia Soggettiho naznačující propojené systémy — vizuální rejstřík zvolený pro pohled správní rady na Index bankovní infrastruktury 2026"
+banner_alt: "Redakční letecká kompozice Alessia Soggettiho naznačující propojené systémy: vizuální rejstřík zvolený pro pohled správní rady na Index bankovní infrastruktury 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Bankovní infrastruktura v roce 2026 dospěla do bodu, kdy potřebuje index, nikoli další seznam trendů. Rámec inspirovaný Stanford AI Indexem měří připravenost bank v agentní AI, kvantové bezpečnosti, cloud-native odolnosti a velkoobchodních platbách — jako jeden provozní model."
+excerpt: "Bankovní infrastruktura v roce 2026 dospěla do bodu, kdy potřebuje index, nikoli další seznam trendů. Rámec inspirovaný Stanford AI Indexem měří připravenost bank v agentní AI, kvantové bezpečnosti, cloud-native odolnosti a velkoobchodních platbách: jako jeden provozní model."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-  <p class="post-lead-tldr"><strong>O čem je tento článek:</strong> Rámec ve stylu Stanford AI Indexu pro měření připravenosti bank ve čtyřech doménách infrastruktury roku 2026, které se nyní pohybují společně — agentní AI, postkvantová kryptografie, cloud-native odolnost a velkoobchodní platby — plus pět metrik pro správní radu, které z rámce dělají provozní schopnost.</p>
+  <p class="post-lead-tldr"><strong>O čem je tento článek:</strong> Rámec ve stylu Stanford AI Indexu pro měření připravenosti bank ve čtyřech doménách infrastruktury roku 2026, které se nyní pohybují společně (agentní AI, postkvantová kryptografie, cloud-native odolnost a velkoobchodní platby) plus pět metrik pro správní radu, které z rámce dělají provozní schopnost.</p>
   <p class="post-lead-takeaways"><strong>Komu je článek určen:</strong> CTO bank, ředitelům inženýrství, ředitelům pro riziko a odolnost, ředitelům plateb, ředitelům kryptografického inženýrství, členům správních rad s dohledem nad technologiemi a regulátorům (PRA, ECB, FCA, OCC), kteří je dozorují.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Bankovní infrastruktura v roce 2026 dospěla do bodu, kdy potřebuje index, nik
 >
 ---
 
-![Dashboard Indexu bankovní infrastruktury 2026 pro správní radu zobrazující čtyři domény připravenosti — agentní AI, postkvantovou kryptografii, cloud-native odolnost a velkoobchodní platby — měřené vedle sebe vůči jednomu provoznímu modelu](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Dashboard Indexu bankovní infrastruktury 2026 pro správní radu zobrazující čtyři domény připravenosti (agentní AI, postkvantovou kryptografii, cloud-native odolnost a velkoobchodní platby) měřené vedle sebe vůči jednomu provoznímu modelu](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Proč je rok 2026 rokem, kdy tento index nabývá smyslu
 
@@ -144,7 +144,7 @@ Index by měl banky hodnotit ve čtyřech doménách. Agentní AI měří, zda a
 
 Cloud-native odolnost je doména, která abstraktní povinnost podle DORA převádí na provozní důkazy: přenositelnost mezi poskytovateli, pozorovatelnost napříč každou kritickou funkcí, artefakty exit testů, jež prokazují, že banka se skutečně dokáže přesunout, a kontroly koncentrace, které přežijí výpadek jediného poskytovatele bez kaskádování do plateb, treasury či zákaznických kanálů.
 
-[Vložit interaktivní komponentu: Simulátor cloud-native odolnosti — demonstrace kaskádových selhání a mechanismů jističe]
+[Vložit interaktivní komponentu: Simulátor cloud-native odolnosti, demonstrace kaskádových selhání a mechanismů jističe]
 
 > **Klíčový poznatek:** Odolnost už není jen o vyhýbání se výpadkům; je o prokázání regulátorům (podle DORA), že selhání je zadrženo a obnova je předvídatelná.
 

@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financ
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Planul banking cloud native 2026 — Kubernetes, supraveghere DORA, convergență VM/containere, cloud suveran, reziliență operațională și portabilitatea datelor."
+item_description: "Planul banking cloud native 2026: Kubernetes, supraveghere DORA, convergență VM/containere, cloud suveran, reziliență operațională și portabilitatea datelor."
 item_guid: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_pub_date: "Wed, 20 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Planul banking cloud native 2026 — Kubernetes, supraveghere DORA, convergență VM/containere, cloud suveran, reziliență operațională și portabilitatea datelor."
+twitter_description: "Planul banking cloud native 2026: Kubernetes, supraveghere DORA, convergență VM/containere, cloud suveran, reziliență operațională și portabilitatea datelor."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -174,7 +174,7 @@ Băncile de prim eșalon ar trebui să construiască platforme interne controlat
 
 Băncile de eșalon mediu ar trebui să standardizeze, în loc să personalizeze. O platformă Kubernetes gestionată solid, o selecție disciplinată a furnizorilor de cloud, strategii de ieșire clare și generarea automatizată de probe sunt mai valoroase decât o ambiție multi-cloud extinsă pe care instituția nu o poate opera.
 
-### Infrastructuri de piață financiară (FMI — Financial Market Infrastructures)
+### Infrastructuri de piață financiară (FMI: Financial Market Infrastructures)
 
 FMI-urile au nevoie, mai presus de orice, de dovezi ale rezilienței. Ar trebui să trateze abordarea cloud-native drept o modalitate de a îmbunătăți recuperarea, observabilitatea și schimbarea controlată, mai degrabă decât ca pe un demers de simplă viteză.
 

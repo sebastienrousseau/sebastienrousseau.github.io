@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Toàn cảnh sân khấu của Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact tại London — biểu trưng cho bước chuyển của công nghệ lượng tử từ nghiên cứu vật lý sang quy trình doanh nghiệp sẵn sàng vận hành"
+banner_alt: "Toàn cảnh sân khấu của Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact tại London: biểu trưng cho bước chuyển của công nghệ lượng tử từ nghiên cứu vật lý sang quy trình doanh nghiệp sẵn sàng vận hành"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact — làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
+description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact: làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact — làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
+item_description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact: làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact — làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
+twitter_description: "Bài học hội đồng quản trị từ Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact: làn sóng tài trợ 1,3 tỷ USD, các stack lai không hối tiếc, mức độ cấp bách của di trú mật mã hậu lượng tử, thương mại hoá cảm biến lượng tử và chỉ đạo của HSBC rằng chần chừ là một sai lầm tự gây ra."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo của Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Tiến sĩ Intallura lập luận rằng tâm thế "chờ và xem" phổ biến
 
 - **ROI ngắn hạn là có thật.** Trong thử nghiệm thực nghiệm, HSBC đã vượt qua các mô hình hiện đang chạy trong sản xuất, kết nối công việc lượng tử với các bộ phận khác trong doanh nghiệp, dùng lượng tử để làm sâu sắc thêm quan hệ với một số khách hàng lớn nhất và thu hút công việc mới đáng kể vào **HSBC Innovation Banking**.
 - **Lượng tử có đường cong áp dụng dốc.** Xây dựng năng lực, hoạch định chiến lược, đảm bảo tài trợ và vận hành các chu kỳ thử nghiệm bên trong một tổ chức bị quản lý chặt không phải việc làm trong thời gian ngắn. Các quy trình phải được kiểm thử và điều chỉnh có hệ thống cho công nghệ.
-- **Lượng tử là một hệ sinh thái.** Không một người chơi đơn lẻ nào tới đó một mình. Mọi bài báo nghiên cứu, POC và thử nghiệm mà HSBC đã thực thi đều có sự hợp tác chặt chẽ với một nhà cung cấp lượng tử — và trong một số trường hợp, hợp tác mở rộng tới giới hàn lâm, cơ quan quản lý và chính phủ.
+- **Lượng tử là một hệ sinh thái.** Không một người chơi đơn lẻ nào tới đó một mình. Mọi bài báo nghiên cứu, POC và thử nghiệm mà HSBC đã thực thi đều có sự hợp tác chặt chẽ với một nhà cung cấp lượng tử: và trong một số trường hợp, hợp tác mở rộng tới giới hàn lâm, cơ quan quản lý và chính phủ.
 
 **Chỉ đạo khép lại cho hội đồng quản trị:** *"Năng lực quý vị cần trong ngày đầu tiên của chịu lỗi là năng lực quý vị xây dựng ngay bây giờ."*
 
@@ -228,7 +228,7 @@ graph TD
 ## 07. Câu hỏi thường gặp
 
 **"Thu hoạch ngay, giải mã sau" (SNDL) là gì và vì sao nó quan trọng hôm nay?**
-SNDL là hành vi chặn thu và lưu trữ dữ liệu đã mã hoá hôm nay, với ý định giải mã sau khi máy tính lượng tử có ý nghĩa mật mã trở nên khả dụng. Các tập dữ liệu nhạy cảm có vòng đời dài — sở hữu trí tuệ, hồ sơ khách hàng, thông tin liên lạc chính phủ — đã đang là mục tiêu. Di trú sang NIST ML-KEM là quyết định fiduciary mà hội đồng quản trị không thể trì hoãn.
+SNDL là hành vi chặn thu và lưu trữ dữ liệu đã mã hoá hôm nay, với ý định giải mã sau khi máy tính lượng tử có ý nghĩa mật mã trở nên khả dụng. Các tập dữ liệu nhạy cảm có vòng đời dài (sở hữu trí tuệ, hồ sơ khách hàng, thông tin liên lạc chính phủ) đã đang là mục tiêu. Di trú sang NIST ML-KEM là quyết định fiduciary mà hội đồng quản trị không thể trì hoãn.
 
 **Vì sao cảm biến lượng tử là làn sóng thương mại đầu tiên thay vì điện toán?**
 Cảm biến lượng tử đo các hằng số vật lý với độ chính xác dưới nguyên tử và không cần phần cứng chịu lỗi như điện toán lượng tử. Đồng hồ lượng tử, máy đo trọng lực và cảm biến quán tính đã đang được triển khai thí điểm cho định vị không phụ thuộc GPS, lưới năng lượng siêu ổn định và truyền thông không gian sâu.

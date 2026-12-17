@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA bukan PSD2 dengan lebih banyak endpoint. Keahlian skim, akses berbayar dan skop jauh lebih luas menjadikan kewangan terbuka satu pasaran yang bank wajib sertai — dan syaratnya sedang ditulis sekarang."
+twitter_description: "FiDA bukan PSD2 dengan lebih banyak endpoint. Keahlian skim, akses berbayar dan skop jauh lebih luas menjadikan kewangan terbuka satu pasaran yang bank wajib sertai: dan syaratnya sedang ditulis sekarang."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 Suruh Bank Bina API. FiDA Suruh Bank Sertai Pasaran.
 
-**Di bawah PSD2, sebuah bank boleh mematuhi secara bersendirian.** Bina endpoint, terbitkan spesifikasi, capai sasaran ketersediaan, selesai. Cadangan Financial Data Access daripada Suruhanjaya Eropah menghapuskan pilihan itu. Pematuhan berjalan melalui Skim Perkongsian Data Kewangan — perjanjian rangka kerja yang dirundingkan antara pemegang data, pengguna data dan wakil pelanggan — dan tiada institusi mampu menubuhkannya seorang diri. Kerja teknikal ialah bahagian yang lebih kecil. Bahagian yang lebih besar ialah rundingan komersial tentang skop, piawaian, liabiliti dan harga, dan ia sedang berlaku sekarang, sementara kebanyakan bank menunggu teks muktamad.
+**Di bawah PSD2, sebuah bank boleh mematuhi secara bersendirian.** Bina endpoint, terbitkan spesifikasi, capai sasaran ketersediaan, selesai. Cadangan Financial Data Access daripada Suruhanjaya Eropah menghapuskan pilihan itu. Pematuhan berjalan melalui Skim Perkongsian Data Kewangan (perjanjian rangka kerja yang dirundingkan antara pemegang data, pengguna data dan wakil pelanggan) dan tiada institusi mampu menubuhkannya seorang diri. Kerja teknikal ialah bahagian yang lebih kecil. Bahagian yang lebih besar ialah rundingan komersial tentang skop, piawaian, liabiliti dan harga, dan ia sedang berlaku sekarang, sementara kebanyakan bank menunggu teks muktamad.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA bukan PSD2 dengan lebih banyak endpoint. Tiga keretakan struktur mengubah maksud pematuhan: akses ditadbir oleh skim yang anda mesti sertai, bukan antara muka yang anda bina sendiri; pemegang data boleh menuntut pampasan munasabah, jadi akses menjadi produk berbayar dan bukan kewajipan percuma; dan skop menjangkau gadai janji, simpanan, pelaburan, pencen dan insurans am — produk yang benar-benar menjana pendapatan bank. Teks masih dalam trilog, tetapi skim yang akan menetapkan piawaian sedang direka sekarang, dan di situlah letaknya daya pengaruh.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA bukan PSD2 dengan lebih banyak endpoint. Tiga keretakan struktur mengubah maksud pematuhan: akses ditadbir oleh skim yang anda mesti sertai, bukan antara muka yang anda bina sendiri; pemegang data boleh menuntut pampasan munasabah, jadi akses menjadi produk berbayar dan bukan kewajipan percuma; dan skop menjangkau gadai janji, simpanan, pelaburan, pencen dan insurans am: produk yang benar-benar menjana pendapatan bank. Teks masih dalam trilog, tetapi skim yang akan menetapkan piawaian sedang direka sekarang, dan di situlah letaknya daya pengaruh.</p>
 <p class="post-lead-heading"><strong>Intisari utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Anda tidak boleh mematuhi secara unilateral.</strong> Skim Perkongsian Data Kewangan ialah perjanjian rangka kerja pelbagai pihak yang merangkumi piawaian, keperluan antara muka, pembahagian liabiliti dan penyelesaian pertikaian. Keahlian ialah laluan pematuhan.</li>
   <li><strong>Akses data memperoleh harga.</strong> Tidak seperti akses akaun pembayaran percuma di bawah PSD2, cadangan ini membenarkan pemegang data menuntut pampasan munasabah yang terikat pada kos menyediakan data. Itu keupayaan penetapan harga yang tidak dimiliki kebanyakan bank.</li>
-  <li><strong>Skop menjangkau produk yang menguntungkan.</strong> Gadai janji, pinjaman, simpanan, pelaburan, aset kripto, pencen dan insurans am — bukan sekadar akaun semasa.</li>
+  <li><strong>Skop menjangkau produk yang menguntungkan.</strong> Gadai janji, pinjaman, simpanan, pelaburan, aset kripto, pencen dan insurans am: bukan sekadar akaun semasa.</li>
   <li><strong>Teks belum muktamad, dan itulah intinya.</strong> FiDA hampir digugurkan pada awal 2025 dan terselamat. Ia kekal dalam trilog, dan buku peraturan skim sedang digubal secara selari oleh sesiapa yang hadir.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan berkaitan:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Pelan Hala Tuju Pembayaran UK pada 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 Selepas Migrasi: Menukar Data Pembayaran Menjadi Produk Perbankan</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Mana-mana strategi yang dibina atas FiDA mesti bermula dengan kenyataan jujur tentang di mana fail ini sebenarnya berada.
 
-Suruhanjaya mencadangkannya pada **Jun 2023**, seiring dengan pakej pembayaran yang membawa PSD3 dan Peraturan Perkhidmatan Pembayaran. Pada awal 2025, draf bocor program kerja Suruhanjaya membayangkan FiDA mungkin ditarik balik — dilaporkan ketika itu sebagai tindak balas terhadap kebimbangan tentang beban ke atas institusi kewangan EU. Program kerja muktamad mengekalkannya antara cadangan yang belum selesai, dan rundingan diteruskan. Ia telah melalui trilog dan institusi sedang bergerak ke arah persetujuan politik, dengan kewajipan dijangka masuk secara berperingkat selepas penerimaan apabila skim ditubuhkan.
+Suruhanjaya mencadangkannya pada **Jun 2023**, seiring dengan pakej pembayaran yang membawa PSD3 dan Peraturan Perkhidmatan Pembayaran. Pada awal 2025, draf bocor program kerja Suruhanjaya membayangkan FiDA mungkin ditarik balik: dilaporkan ketika itu sebagai tindak balas terhadap kebimbangan tentang beban ke atas institusi kewangan EU. Program kerja muktamad mengekalkannya antara cadangan yang belum selesai, dan rundingan diteruskan. Ia telah melalui trilog dan institusi sedang bergerak ke arah persetujuan politik, dengan kewajipan dijangka masuk secara berperingkat selepas penerimaan apabila skim ditubuhkan.
 
 Dua perkara berpunca daripada sejarah itu, dan kedua-duanya menarik ke arah bertentangan.
 
 Cadangan ini **boleh bertahan dari segi politik tetapi tidak selamat dari segi politik**, jadi program yang mengandaikan teks semasa akan muncul tanpa perubahan adalah terdedah. Skop, masa dan mekanisme pampasan ialah tepatnya peruntukan yang bergerak dalam trilog.
 
-Pada masa sama, bahagian yang paling mungkin bertahan ialah bahagian **struktur** — tadbir urus berasaskan skim, papan pemuka kebenaran, pampasan secara prinsip — kerana itulah seni bina cadangan ini, bukan parameternya. Itu juga bahagian yang mempunyai masa pembinaan paling panjang.
+Pada masa sama, bahagian yang paling mungkin bertahan ialah bahagian **struktur** (tadbir urus berasaskan skim, papan pemuka kebenaran, pampasan secara prinsip) kerana itulah seni bina cadangan ini, bukan parameternya. Itu juga bahagian yang mempunyai masa pembinaan paling panjang.
 
 Pendirian yang betul oleh itu bukan "tunggu teks muktamad" mahupun "bina mengikut draf semasa". Ia adalah membina keupayaan yang diperlukan oleh setiap versi yang munasabah, dan hadir di tempat parameter diputuskan.
 
@@ -154,7 +154,7 @@ Inilah bahagian program FiDA biasa yang paling kurang diberi sumber. Institusi t
 
 PSD2 mewajibkan bank memberikan akses akaun pembayaran secara percuma. Cadangan FiDA mengambil pendirian berbeza: pemegang data boleh menuntut **pampasan munasabah** daripada pengguna data, terikat pada kos menyediakan data itu, mengikut metodologi yang objektif, telus dan tidak diskriminasi.
 
-Perubahan tunggal itu menukar satu kewajipan menjadi sesuatu yang lebih hampir kepada barisan produk yang dikawal selia — dan ia menuntut keupayaan yang tidak pernah diperlukan oleh kebanyakan bank.
+Perubahan tunggal itu menukar satu kewajipan menjadi sesuatu yang lebih hampir kepada barisan produk yang dikawal selia: dan ia menuntut keupayaan yang tidak pernah diperlukan oleh kebanyakan bank.
 
 ### Jadual 2: Apa yang perlu dijawab oleh kedudukan pampasan yang boleh dipertahankan
 
@@ -179,16 +179,16 @@ Tiga keupayaan membawa masa pembinaan terpanjang, dan tiada satu pun bergantung 
 
 **Normalisasi data produk.** Skim akan menetapkan format bersama. Apa pun formatnya nanti, kerja memetakan data produk warisan kepada *mana-mana* piawaian luaran ialah kerja yang sama, dan ia butiran terbesar dalam pelan itu.
 
-**Keadaan kebenaran sebagai infrastruktur.** Papan pemuka ialah paparan. Di bawahnya mesti ada rekod yang tahan lama dan boleh diaudit tentang kebenaran mana yang diberikan, oleh siapa, ke atas data apa, untuk berapa lama, dan bila ia ditarik balik — boleh disoal dalam masa nyata oleh setiap sistem yang melayani permintaan. Institusi yang membina papan pemuka sebelum lejar kebenaran sedang membina benda yang terpaksa mereka bina semula.
+**Keadaan kebenaran sebagai infrastruktur.** Papan pemuka ialah paparan. Di bawahnya mesti ada rekod yang tahan lama dan boleh diaudit tentang kebenaran mana yang diberikan, oleh siapa, ke atas data apa, untuk berapa lama, dan bila ia ditarik balik: boleh disoal dalam masa nyata oleh setiap sistem yang melayani permintaan. Institusi yang membina papan pemuka sebelum lejar kebenaran sedang membina benda yang terpaksa mereka bina semula.
 
 ## Buku Panduan Operasi
 
-1. **Letakkan seseorang dalam perbualan skim.** Bukan arkitek — seorang perunding komersial dengan mandat atas liabiliti dan penetapan harga. Inilah tindakan berdaya pengaruh tertinggi yang ada dan yang paling kerap ditangguhkan.
+1. **Letakkan seseorang dalam perbualan skim.** Bukan arkitek: seorang perunding komersial dengan mandat atas liabiliti dan penetapan harga. Inilah tindakan berdaya pengaruh tertinggi yang ada dan yang paling kerap ditangguhkan.
 2. **Kira kos penyediaan data sekarang.** Bina model pengagihan kos semasa ia masih soalan dalaman. Metodologi pampasan yang dicipta di bawah tekanan rundingan tidak akan tahan diteliti.
 3. **Mulakan penyatuan identiti pelanggan sebelum skop dimuktamadkan.** Setiap versi FiDA menuntut anda tahu pelanggan anda ialah satu pelanggan. Tiada apa-apa tentang itu berubah dalam trilog.
 4. **Bina lejar kebenaran, bukan papan pemuka.** Artifak yang kelihatan itu seminggu kerja bahagian hadapan. Rekod di bawahnya ialah bahagian yang berekor dua tahun.
 5. **Inventorikan silo dengan jujur.** Kenal pasti produk dalam skop yang langsung tidak mampu menghasilkan data berstruktur dan terkini pada hari ini. Senarai itulah pelan program yang sebenar.
-6. **Jejak skop, bukan tajuk berita.** Parameter yang paling mungkin bergerak dalam trilog — produk mana, data mana, masa bila — ialah tepatnya parameter yang pelan anda perlu mampu serap tanpa reka bentuk semula.
+6. **Jejak skop, bukan tajuk berita.** Parameter yang paling mungkin bergerak dalam trilog (produk mana, data mana, masa bila) ialah tepatnya parameter yang pelan anda perlu mampu serap tanpa reka bentuk semula.
 
 PSD2 mengajar bank melayan data terbuka sebagai kos pematuhan yang perlu diminimumkan. Naluri itu ialah titik permulaan yang salah di sini. Apabila akses berharga, diskopkan melalui rundingan, dan meliputi produk yang benar-benar menjana pendapatan bank, institusi yang melayannya sebagai pasaran akan menetapkan syarat bagi institusi yang melayannya sebagai beban.
 
@@ -207,7 +207,7 @@ Satu perjanjian rangka kerja antara pemegang data, pengguna data dan wakil pelan
 Bahagian yang diperlukan setiap versi: penyatuan identiti pelanggan merentas silo produk, normalisasi data produk warisan ke arah satu piawaian luaran, dan lejar kebenaran yang tahan lama di bawah papan pemuka. Tiada satu pun bergantung pada bagaimana skop atau masa dimuktamadkan, dan ketiga-tiganya mempunyai masa pembinaan yang panjang.
 
 **Patutkah kami menentang FiDA atau menerimanya?**  
-Menentang cadangan yang sudah terselamat daripada cubaan penarikan balik ialah penggunaan tempoh yang tinggal secara tidak berbaloi. Soalan yang lebih produktif ialah sama ada institusi anda pemegang data bersih atau pengguna data bersih dalam segmen yang anda pentingkan — kerana itu menentukan sama ada anda mahu metodologi pampasan tinggi atau rendah, dan hujah itu diselesaikan dalam skim, bukan di Brussels.
+Menentang cadangan yang sudah terselamat daripada cubaan penarikan balik ialah penggunaan tempoh yang tinggal secara tidak berbaloi. Soalan yang lebih produktif ialah sama ada institusi anda pemegang data bersih atau pengguna data bersih dalam segmen yang anda pentingkan: kerana itu menentukan sama ada anda mahu metodologi pampasan tinggi atau rendah, dan hujah itu diselesaikan dalam skim, bukan di Brussels.
 
 ## Rujukan
 

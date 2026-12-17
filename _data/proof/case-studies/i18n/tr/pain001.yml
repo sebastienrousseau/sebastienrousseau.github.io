@@ -1,5 +1,5 @@
-title: "pain001 — ISO 20022 ödeme dosyalarının otomasyonu"
-banner_alt: "Alacakaranlıkta hava perspektifinden şehir manzarası — küresel takas ağlarında ISO 20022 kapsamında yapılandırılmış ödeme dosyası otomasyonunu simgeliyor"
+title: "pain001: ISO 20022 ödeme dosyalarının otomasyonu"
+banner_alt: "Alacakaranlıkta hava perspektifinden şehir manzarası: küresel takas ağlarında ISO 20022 kapsamında yapılandırılmış ödeme dosyası otomasyonunu simgeliyor"
 sector: "Açık kaynak · Kurumsal hazine · ISO 20022"
 role: "Yazar ve sürdürücü"
 status: "Üretimde, etkin biçimde bakımı sürüyor"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   "EPAA Quantum-Safe Payments teknik raporunda atıf aldı (Eylül 2025).
-  Açık kaynak, ilk günden denetlenmiş — ERP'niz ile takas ağı arasında
+  Açık kaynak, ilk günden denetlenmiş: ERP'niz ile takas ağı arasında
   tescilli bir çevirmen yok."
 
 problem: >
@@ -26,7 +26,7 @@ what_i_built: >
   CSV / SQLite / Parquet'ten doğrulanmış ISO 20022 pain.001 (Müşteri
   Kredi Transferi Başlatma) mesajları üreten açık kaynak bir Python
   kütüphanesi. Uçuş öncesi XSD doğrulaması, IBAN / BIC sağlama
-  toplamları, PII maskeleme ve eksiksiz XSD şema uyumu — tümü mevcut
+  toplamları, PII maskeleme ve eksiksiz XSD şema uyumu: tümü mevcut
   ERP ve hazine boru hatlarına yerleşen bir Python iş akışı içinde.
 
 rigour:
@@ -37,7 +37,7 @@ rigour:
   - metric: "Sunulan doğrulayıcılar"
     value: "IBAN kontrol hanesi + BIC + LEI sağlama toplamı (ISO 7064 Modulo 97-10)"
   - metric: "Lisans"
-    value: "Apache-2.0 / MIT — serbest kullanım, çatallama, denetim"
+    value: "Apache-2.0 / MIT: serbest kullanım, çatallama, denetim"
 
 validation:
   - "EPAA Quantum-Safe Payments teknik raporunda atıf aldı (Eylül 2025)"

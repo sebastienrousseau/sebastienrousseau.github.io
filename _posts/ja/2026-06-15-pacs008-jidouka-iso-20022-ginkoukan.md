@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "音声アシスタントとラップトップで作業するオフィスワーカー — pacs.008 自動化がプログラム可能にする、構造化され機械可読な銀行間決済メッセージを象徴する"
+banner_alt: "音声アシスタントとラップトップで作業するオフィスワーカー：pacs.008 自動化がプログラム可能にする、構造化され機械可読な銀行間決済メッセージを象徴する"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "ISO 20022 時代の pacs.008 自動化"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 は、ISO 20022 FI-to-FI 顧客送金メッセージをプログラム可能にするオープンソース Python ツールキットです — 構造化アドレス、検証、ルーティング、コンプライアンス・フック、SWIFT 2026 年 11 月期限がデフォルトとして組み込まれています。"
+excerpt: "pacs008 は、ISO 20022 FI-to-FI 顧客送金メッセージをプログラム可能にするオープンソース Python ツールキットです：構造化アドレス、検証、ルーティング、コンプライアンス・フック、SWIFT 2026 年 11 月期限がデフォルトとして組み込まれています。"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 レガシーな金融データと構造化された銀行間メッセージングの間を、監査可能でスキーマ検証された Python パイプラインで橋渡しします。
 
-本記事のオープンソース基準点は [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — オープンソース Python ライブラリ") です。リポジトリは、ISO 20022 pacs.008 FI-to-FI 顧客送金 XML メッセージを自動化する Python ライブラリとして位置付けられています。
+本記事のオープンソース基準点は [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008：オープンソース Python ライブラリ") です。リポジトリは、ISO 20022 pacs.008 FI-to-FI 顧客送金 XML メッセージを自動化する Python ライブラリとして位置付けられています。
 
 ## なぜこのオープンソース・プロジェクトが 2026 年に重要なのか
 
@@ -207,7 +207,7 @@ pacs008 ライブラリは、絶縁された検証および生成エンジンと
 
 ## 境界づけられた銀行間パイプラインの設計
 
-銀行間清算の主要な脆弱性は「制御されていないバッチ生成」 — 明確で境界づけられた検証ループなしにファイルを生成することです。pacs008 は、厳密に制御された多段階トランザクション・パイプライン内のコア検証エンジンとして動作するよう設計されています。
+銀行間清算の主要な脆弱性は「制御されていないバッチ生成」：明確で境界づけられた検証ループなしにファイルを生成することです。pacs008 は、厳密に制御された多段階トランザクション・パイプライン内のコア検証エンジンとして動作するよう設計されています。
 
 以下の運用フローは、生のトランザクション・データが pacs008 パイプラインを通過し、BAH エンベロープで包まれた暗号学的にセキュアでスキーマ準拠の pacs.008 ファイルを生成する方法を示します。
 
@@ -300,9 +300,9 @@ pacs008 は、ISO 7064 Modulo 97-10 チェックサム計算を用いた Bank Id
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">関連記事</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026 年のグローバル・ホールセール決済:ISO 20022、RTGS 刷新、相互運用性の経済学" tabindex="-1"><img alt="2026 年のグローバル・ホールセール決済アーキテクチャ・マップ — ISO 20022、RTGS 刷新、クロスボーダー回廊、流動性ウィンドウ、DLT 決済パイロットを示す" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026 年のグローバル・ホールセール決済:ISO 20022、RTGS 刷新、相互運用性の経済学</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="決済のオペレーティングシステムとしての AI:2026 年の不正検知、ルーティング、レジリエンス、コンプライアンス" tabindex="-1"><img alt="AI 決済オペレーティングシステムの図 — 不正スコアリング、マルチレール・ルーティング、流動性予測、ISO 20022 データ、コンプライアンス・スクリーニング、例外修復を示す" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">決済のオペレーティングシステムとしての AI:2026 年の不正検知、ルーティング、レジリエンス、コンプライアンス</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026 年 11 月の pacs.008 構造化アドレス期限:6 か月の視点" tabindex="-1"><img alt="ISO 20022 pacs.008 構造化アドレス図 — TwnNm と Ctry がハイライトされたクロスボーダー決済メッセージ・フィールド" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026 年 11 月の pacs.008 構造化アドレス期限:6 か月の視点</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026 年のグローバル・ホールセール決済:ISO 20022、RTGS 刷新、相互運用性の経済学" tabindex="-1"><img alt="2026 年のグローバル・ホールセール決済アーキテクチャ・マップ：ISO 20022、RTGS 刷新、クロスボーダー回廊、流動性ウィンドウ、DLT 決済パイロットを示す" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026 年のグローバル・ホールセール決済:ISO 20022、RTGS 刷新、相互運用性の経済学</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="決済のオペレーティングシステムとしての AI:2026 年の不正検知、ルーティング、レジリエンス、コンプライアンス" tabindex="-1"><img alt="AI 決済オペレーティングシステムの図：不正スコアリング、マルチレール・ルーティング、流動性予測、ISO 20022 データ、コンプライアンス・スクリーニング、例外修復を示す" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">決済のオペレーティングシステムとしての AI:2026 年の不正検知、ルーティング、レジリエンス、コンプライアンス</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026 年 11 月の pacs.008 構造化アドレス期限:6 か月の視点" tabindex="-1"><img alt="ISO 20022 pacs.008 構造化アドレス図：TwnNm と Ctry がハイライトされたクロスボーダー決済メッセージ・フィールド" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026 年 11 月の pacs.008 構造化アドレス期限:6 か月の視点</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

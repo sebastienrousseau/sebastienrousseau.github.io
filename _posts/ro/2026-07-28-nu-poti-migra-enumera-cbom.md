@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Nu poți migra ceea ce nu poți enumera: inventarul criptografic (CBOM) pe care băncile tot nu îl au
 
-**Orice foaie de parcurs post-cuantică din sectorul bancar presupune un inventar care nu există.** Planurile sunt scrise, comitetele de coordonare se întrunesc, tablourile de bord stau pe galben. Sub toate acestea stă presupunerea că cineva, undeva, poate scoate lista tuturor locurilor în care banca execută o operațiune criptografică — ce algoritm, ce lungime a cheii, ce bibliotecă, ce certificat și când expiră. Aproape nicio instituție nu poate. Primul jalon al NCSC nu este un jalon de migrare: este un jalon de **identificare și inventariere**, cu termen 2028, și este singurul pe care nu l-a bugetat nimeni.
+**Orice foaie de parcurs post-cuantică din sectorul bancar presupune un inventar care nu există.** Planurile sunt scrise, comitetele de coordonare se întrunesc, tablourile de bord stau pe galben. Sub toate acestea stă presupunerea că cineva, undeva, poate scoate lista tuturor locurilor în care banca execută o operațiune criptografică: ce algoritm, ce lungime a cheii, ce bibliotecă, ce certificat și când expiră. Aproape nicio instituție nu poate. Primul jalon al NCSC nu este un jalon de migrare: este un jalon de **identificare și inventariere**, cu termen 2028, și este singurul pe care nu l-a bugetat nimeni.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Primul termen post-cuantic este identificarea și inventarierea, nu migrarea — NCSC așteaptă o imagine completă a dependențelor criptografice până în 2028, înaintea jaloanelor de migrare din 2031 și 2035. Băncile nu o pot produce din registrul activelor pe care DORA le obligă deja să îl țină, pentru că acel registru consemnează serverul, proprietarul și criticitatea, dar nu algoritmul, lungimea cheii, biblioteca sau expirarea certificatului. Cryptography Bill of Materials, acum parte din CycloneDX și standardizat ca ECMA-424, este modelul de date care lipsește. Tratarea lui ca un tabel PQC făcut o singură dată, în loc de un control menținut permanent, este greșeala care va costa jalonul din 2031.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Primul termen post-cuantic este identificarea și inventarierea, nu migrarea: NCSC așteaptă o imagine completă a dependențelor criptografice până în 2028, înaintea jaloanelor de migrare din 2031 și 2035. Băncile nu o pot produce din registrul activelor pe care DORA le obligă deja să îl țină, pentru că acel registru consemnează serverul, proprietarul și criticitatea, dar nu algoritmul, lungimea cheii, biblioteca sau expirarea certificatului. Cryptography Bill of Materials, acum parte din CycloneDX și standardizat ca ECMA-424, este modelul de date care lipsește. Tratarea lui ca un tabel PQC făcut o singură dată, în loc de un control menținut permanent, este greșeala care va costa jalonul din 2031.</p>
 <p class="post-lead-heading"><strong>Concluzii esențiale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Identificarea și inventarierea sunt constrângerea care leagă tot.</strong> Ghidul NCSC așază imaginea completă a dependențelor criptografice în 2028, migrarea cu prioritate maximă în 2031 și finalizarea în 2035. NIST IR 8547 depreciază RSA și ECC după 2030 și le interzice după 2035. Pista de inginerie este mai scurtă decât sugerează data din titlu.</li>
@@ -106,16 +106,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ordinea este: identificare, apoi agilitate, apoi migrare.** Ghidul NCSC fixează un jalon clar de identificare și inventariere în 2028, migrarea cu prioritate maximă în 2031 și finalizarea până în 2035. O instituție care începe să migreze înainte de a fi enumerat va migra sistemele pe care se întâmplă să le cunoască.
 > - **Registrul pe care îl aveți nu răspunde la întrebarea cu care vă confruntați acum.** Articolul 8 din DORA cere entităților financiare să identifice, să clasifice și să documenteze activele TIC și să cartografieze interdependențele dintre ele. Nu cere nicio proprietate criptografică, așa că un registru conform cu Articolul 8 poate fi complet și, în același timp, inutil pentru planificarea agilității criptografice.
-> - **Standardul există deja.** Activele criptografice — algoritmi cu dimensiunea cheii, mod și curbă; chei; certificate; protocoale — sunt reprezentabile în CycloneDX, publicat ca ECMA-424. Este o chestiune de schemă, nu una de achiziții.
+> - **Standardul există deja.** Activele criptografice: algoritmi cu dimensiunea cheii, mod și curbă; chei; certificate; protocoale: sunt reprezentabile în CycloneDX, publicat ca ECMA-424. Este o chestiune de schemă, nu una de achiziții.
 > - **Sfertul cel mai greu nu este al vostru, ca să îl scanați.** Modulele hardware de securitate, echipamentele de plăți, bibliotecile integrate de furnizori și providerii SaaS nu pot fi enumerate îndreptând un scaner spre ele. Acea parte a inventarului se construiește din atestări contractuale, iar clauza trebuie să existe înainte să poată exista foaia de parcurs.
 
 ## Termenul pe care nu l-a bugetat nimeni
 
-Citiți cu atenție calendarele de migrare publicate și ordinea este fără echivoc. Foaia de parcurs a National Cyber Security Centre așază **identificarea și inventarierea — imaginea completă a sistemelor și serviciilor care depind de criptografie — în 2028**, lucrările de migrare cu prioritate maximă în **2031**, iar finalizarea pe toate sistemele, serviciile și produsele în **2035**. Raportul de tranziție al NIST, IR 8547, merge pe un traseu compatibil: algoritmii cu cheie publică vulnerabili la atacuri cuantice, între care RSA și ECC, sunt depreciați după **2030** și interziși după **2035**.
+Citiți cu atenție calendarele de migrare publicate și ordinea este fără echivoc. Foaia de parcurs a National Cyber Security Centre așază **identificarea și inventarierea, imaginea completă a sistemelor și serviciilor care depind de criptografie, în 2028**, lucrările de migrare cu prioritate maximă în **2031**, iar finalizarea pe toate sistemele, serviciile și produsele în **2035**. Raportul de tranziție al NIST, IR 8547, merge pe un traseu compatibil: algoritmii cu cheie publică vulnerabili la atacuri cuantice, între care RSA și ECC, sunt depreciați după **2030** și interziși după **2035**.
 
 Majoritatea programelor bancare au interiorizat 2035 ca fiind data. Este capătul greșit al calendarului din care să planifici.
 
-Alte două date contează mult mai mult. Prima este 2028, pentru că identificarea și inventarierea sunt intrarea pentru tot ce urmează — nu poți dimensiona, costa sau secvenția o migrare raportându-te la un numitor necunoscut. A doua este 2030, pentru că „depreciat” nu este un cuvânt blând într-o instituție reglementată: este momentul în care continuarea dependenței de un algoritm devine o decizie pe care cineva trebuie să o semneze.
+Alte două date contează mult mai mult. Prima este 2028, pentru că identificarea și inventarierea sunt intrarea pentru tot ce urmează: nu poți dimensiona, costa sau secvenția o migrare raportându-te la un numitor necunoscut. A doua este 2030, pentru că „depreciat” nu este un cuvânt blând într-o instituție reglementată: este momentul în care continuarea dependenței de un algoritm devine o decizie pe care cineva trebuie să o semneze.
 
 De acum până în 2028 sunt mai puțin de treizeci de luni. Adică un ciclu bugetar, poate două, pentru a construi o capabilitate pe care majoritatea instituțiilor nici măcar nu au început-o.
 
@@ -123,7 +123,7 @@ De acum până în 2028 sunt mai puțin de treizeci de luni. Adică un ciclu bug
 
 Aici se află partea care surprinde. Majoritatea băncilor europene mari țin deja un inventar detaliat și revizuit periodic al activelor TIC, pentru că DORA le obligă.
 
-Articolul 8 din Regulation (EU) 2022/2554 cere entităților financiare să identifice, să clasifice și să documenteze adecvat toate funcțiile de business susținute de TIC, informațiile și activele TIC care le susțin, precum și rolurile și dependențele acestora în raport cu riscul TIC — și să cartografieze configurația acelor active și legăturile dintre ele, ținute sub revizuire.
+Articolul 8 din Regulation (EU) 2022/2554 cere entităților financiare să identifice, să clasifice și să documenteze adecvat toate funcțiile de business susținute de TIC, informațiile și activele TIC care le susțin, precum și rolurile și dependențele acestora în raport cu riscul TIC: și să cartografieze configurația acelor active și legăturile dintre ele, ținute sub revizuire.
 
 Este un inventar serios. Și are forma greșită pentru problema de față.
 
@@ -131,12 +131,12 @@ Este un inventar serios. Și are forma greșită pentru problema de față.
 
 | Întrebare | Registrul activelor TIC (DORA, Articolul 8) | Inventar criptografic (CBOM) |
 | ---- | ---- | ---- |
-| Ce este acest activ și cine îl deține? | Da — acesta este miezul registrului | Nu este scopul lui |
-| Cât de critic este și de ce depinde? | Da — clasificare și cartografierea interdependențelor | Preluat din registrul activelor |
-| Ce algoritmi folosește și unde? | **Nu** | Da — pe componentă, cu dimensiunea cheii, modul și curba |
+| Ce este acest activ și cine îl deține? | Da: acesta este miezul registrului | Nu este scopul lui |
+| Cât de critic este și de ce depinde? | Da: clasificare și cartografierea interdependențelor | Preluat din registrul activelor |
+| Ce algoritmi folosește și unde? | **Nu** | Da: pe componentă, cu dimensiunea cheii, modul și curba |
 | Ce bibliotecă îi implementează și în ce versiune? | Parțial, prin SBOM, dacă există unul | Da, ca relație explicită |
 | Ce certificate prezintă și când expiră? | Rar, și de regulă într-un instrument PKI separat | Da |
-| Unde stau cheile și cum sunt protejate? | Nu | Da — inclusiv dacă un HSM se află pe traseu |
+| Unde stau cheile și cum sunt protejate? | Nu | Da: inclusiv dacă un HSM se află pe traseu |
 | Este acest activ vulnerabil la atacuri cuantice? | Nu poate fi dedus | **Se poate răspunde direct** |
 
 Ultimul rând este întregul argument. O instituție poate fi pe deplin conformă cu Articolul 8, poate trece de inspecție și tot nu poate răspunde la întrebarea „câte dintre sistemele noastre se rup în 2030” fără să comande un proiect de identificare și inventariere de la zero.
@@ -145,7 +145,7 @@ Nu este o critică la adresa DORA. Articolul 8 a fost scris ca să răspundă un
 
 ## Ce conține de fapt un CBOM
 
-Un Cryptography Bill of Materials este un inventar formal al activelor criptografice dintr-un sistem — algoritmii, cheile, certificatele și protocoalele, împreună cu relațiile lor cu componentele software care le folosesc.
+Un Cryptography Bill of Materials este un inventar formal al activelor criptografice dintr-un sistem: algoritmii, cheile, certificatele și protocoalele, împreună cu relațiile lor cu componentele software care le folosesc.
 
 Punctul structural important este că nu vorbim despre un format de fișier nou. Suportul pentru active criptografice a fost contribuit în **CycloneDX**, specificația de bill of materials susținută de OWASP, publicată ca standard Ecma International, **ECMA-424**. Un CBOM este, prin urmare, un document CycloneDX cu câmpurile de criptografie populate. Se validează cu aceeași schemă, circulă prin aceleași pipeline-uri și ajunge în același registru de artefacte ca SBOM-urile pe care o instituție le produce deja pentru lanțul de aprovizionare.
 
@@ -161,25 +161,25 @@ Asta contează mai mult decât pare. Diferența dintre un standard care se livre
 | **Protocol** | Protocolul și versiunea, cu suitele de cifruri oferite | Ce se negociază efectiv pe fir, spre deosebire de ce pretinde fișierul de configurare? |
 | **Componentă asociată** | Biblioteca, versiunea și locul din cod care le implementează | Dacă această bibliotecă este înlocuită, ce altceva se mută odată cu ea? |
 
-Ultimul rând este cel care transformă un inventar într-un plan. O listă de algoritmi vă spune dimensiunea problemei. O listă de algoritmi **legată de componentele care îi implementează** vă spune forma muncii — și exact de acolo se construiește o secvență de migrare.
+Ultimul rând este cel care transformă un inventar într-un plan. O listă de algoritmi vă spune dimensiunea problemei. O listă de algoritmi **legată de componentele care îi implementează** vă spune forma muncii: și exact de acolo se construiește o secvență de migrare.
 
 ## Identificarea și inventarierea sunt patru probleme, nu una
 
 Tratarea identificării și inventarierii ca un singur flux de lucru este modul cel mai frecvent în care aceste programe eșuează. Sunt patru probleme distincte, cu patru instrumente diferite, patru proprietari diferiți și niveluri de încredere foarte diferite.
 
-**1. Codul sursă — ce cere codul.** Analiza statică peste propriile repozitorii găsește apelurile criptografice, parametrii hard-codați și bibliotecile invocate. Instrumentarul deschis există: proiectul CBOMkit și pluginul său pentru SonarQube detectează active criptografice în sursă și emit CycloneDX. Cea mai mare încredere, cea mai îngustă acoperire — vede doar codul pe care l-ați scris și pe care încă îl construiți.
+**1. Codul sursă: ce cere codul.** Analiza statică peste propriile repozitorii găsește apelurile criptografice, parametrii hard-codați și bibliotecile invocate. Instrumentarul deschis există: proiectul CBOMkit și pluginul său pentru SonarQube detectează active criptografice în sursă și emit CycloneDX. Cea mai mare încredere, cea mai îngustă acoperire: vede doar codul pe care l-ați scris și pe care încă îl construiți.
 
-**2. Binare și containere — ce se livrează efectiv.** Analiza sursei ratează tot ce intră ca dependență compilată sau ce este copt într-o imagine de bază. Scanarea containerelor și a sistemului de fișiere închide o parte din această lacună. Așteptați-vă ca cele două perspective să se contrazică; contradicția este ea însăși o constatare.
+**2. Binare și containere: ce se livrează efectiv.** Analiza sursei ratează tot ce intră ca dependență compilată sau ce este copt într-o imagine de bază. Scanarea containerelor și a sistemului de fișiere închide o parte din această lacună. Așteptați-vă ca cele două perspective să se contrazică; contradicția este ea însăși o constatare.
 
-**3. Rețeaua — ce se negociază cu adevărat.** Configurația este o intenție, nu o observație. Observarea pasivă a negocierii TLS reale din tot parcul este singura cale prin care aflați că un serviciu care documentează TLS 1.3 acceptă în continuare ceva mai vechi cu o contraparte internă care nu a făcut niciodată upgrade. Într-un parc de plăți, acea contraparte este adesea exact cea care contează.
+**3. Rețeaua: ce se negociază cu adevărat.** Configurația este o intenție, nu o observație. Observarea pasivă a negocierii TLS reale din tot parcul este singura cale prin care aflați că un serviciu care documentează TLS 1.3 acceptă în continuare ceva mai vechi cu o contraparte internă care nu a făcut niciodată upgrade. Într-un parc de plăți, acea contraparte este adesea exact cea care contează.
 
-**4. Parcul de furnizori și de echipamente — ce nu puteți scana deloc.** Module hardware de securitate, terminale de plată, echipamente de rețea, subsisteme de mainframe și fiecare provider SaaS din lanț. Niciun scaner nu ajunge acolo. Acest sfert se enumeră întrebând, sub contract, și acolo se concentrează expunerea reală a băncilor de investiții și corporate, pentru că sistemele care compensează și decontează sunt disproporționat furnizate din exterior.
+**4. Parcul de furnizori și de echipamente: ce nu puteți scana deloc.** Module hardware de securitate, terminale de plată, echipamente de rețea, subsisteme de mainframe și fiecare provider SaaS din lanț. Niciun scaner nu ajunge acolo. Acest sfert se enumeră întrebând, sub contract, și acolo se concentrează expunerea reală a băncilor de investiții și corporate, pentru că sistemele care compensează și decontează sunt disproporționat furnizate din exterior.
 
 A patra este cea cu care se începe acum, pentru că are cel mai lung timp de execuție și nu este o sarcină de inginerie. Este o sarcină de achiziții: introducerea unei clauze de divulgare criptografică și de agilitate criptografică în contract și în șablonul de reînnoire, astfel încât până în 2028 răspunsul să vină ca obligație a furnizorului, nu ca favoare. Fiecare trimestru în care clauza nu este în șablon este un trimestru de reînnoiri care vor trebui redeschise mai târziu.
 
 ## Un control permanent, nu un proiect
 
-Modul de eșec pe care aș paria nu este că băncile sar peste inventar. Este că îl comandă o singură dată, livrează un instantaneu defendabil în 2028 și îl lasă să se degradeze — pentru că a fost finanțat ca livrabil al unui proiect post-cuantic, nu construit ca un control menținut permanent.
+Modul de eșec pe care aș paria nu este că băncile sar peste inventar. Este că îl comandă o singură dată, livrează un instantaneu defendabil în 2028 și îl lasă să se degradeze: pentru că a fost finanțat ca livrabil al unui proiect post-cuantic, nu construit ca un control menținut permanent.
 
 Un inventar criptografic se degradează mai repede decât registrul activelor. Certificatele se rotesc. Bibliotecile sunt urcate de versiune de automatizarea dependențelor. O imagine de bază se schimbă și un serviciu întreg capătă în tăcere un alt stack TLS. Un instantaneu luat în 2028 va fi semnificativ greșit până în 2029, exact atunci când munca de prioritizare pentru 2031 depinde de el.
 
@@ -187,7 +187,7 @@ Trei angajamente previn asta.
 
 **Generați-l în pipeline, nu într-un chestionar.** Un CBOM trebuie emis de build, alături de SBOM, și stocat ca artefact versionat, legat de release. Un inventar strâns prin trimiterea unui chestionar către proprietarii de aplicații este depășit din momentul sosirii și nu se poate compara între versiuni.
 
-**Comparați versiunile și alertați pe diferență.** Semnalul valoros nu este inventarul; este schimbarea din inventar. Un serviciu care a căpătat o dependență criptografică nouă, un certificat a cărui valabilitate s-a scurtat, un algoritm apărut acolo unde nu era înainte — acestea sunt evenimentele care merită un control. Este același raționament care face compararea SBOM-urilor mai utilă decât arhivarea lor.
+**Comparați versiunile și alertați pe diferență.** Semnalul valoros nu este inventarul; este schimbarea din inventar. Un serviciu care a căpătat o dependență criptografică nouă, un certificat a cărui valabilitate s-a scurtat, un algoritm apărut acolo unde nu era înainte: acestea sunt evenimentele care merită un control. Este același raționament care face compararea SBOM-urilor mai utilă decât arhivarea lor.
 
 **Legați-l de registrul pe care îl țineți deja.** CBOM-ul răspunde la „ce criptografie”; registrul de la Articolul 8 răspunde la „cât de critic, al cui și ce depinde de el”. Niciunul nu este, singur, o prioritizare. Unite, produc singura ierarhie care contează: operațiunile vulnerabile la atacuri cuantice, sortate după criticitatea funcției de business care stă deasupra lor. Acea îmbinare este livrabilul real al unui program de identificare și inventariere și merită numită ca atare în plan.
 

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "অফিসকর্মী ভয়েস অ্যাসিস্ট্যান্ট ও ল্যাপটপের সঙ্গে — pacs.008 অটোমেশন যে কাঠামোগত, মেশিন-পাঠ্য আন্তঃব্যাংক পেমেন্ট বার্তাকে প্রোগ্রামেবল করে, তারই প্রতীক"
+banner_alt: "অফিসকর্মী ভয়েস অ্যাসিস্ট্যান্ট ও ল্যাপটপের সঙ্গে: pacs.008 অটোমেশন যে কাঠামোগত, মেশিন-পাঠ্য আন্তঃব্যাংক পেমেন্ট বার্তাকে প্রোগ্রামেবল করে, তারই প্রতীক"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 একটি ওপেন-সোর্স Python লাইব্রেরি, যা ISO 20022 pacs.008 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার বার্তা তৈরি ও বৈধকরণ অটোমেট করে — কাঠামোগত ঠিকানা, BAH head.001 মোড়ক, BIC/LEI/IBAN চেকসাম, OpenTelemetry UETR ট্রেসিং — নভেম্বর ২০২৬ SWIFT কাটওভারের জন্য তৈরি।"
+description: "Pacs008 একটি ওপেন-সোর্স Python লাইব্রেরি, যা ISO 20022 pacs.008 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার বার্তা তৈরি ও বৈধকরণ অটোমেট করে: কাঠামোগত ঠিকানা, BAH head.001 মোড়ক, BIC/LEI/IBAN চেকসাম, OpenTelemetry UETR ট্রেসিং: নভেম্বর ২০২৬ SWIFT কাটওভারের জন্য তৈরি।"
 format-detection: "telephone=no"
 hreflang: "bn"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "ISO 20022 যুগের জন্য pacs.008 অটোমেশন"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 একটি ওপেন-সোর্স Python টুলকিট, যা ISO 20022 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার বার্তাকে প্রোগ্রামেবল করে তোলে — কাঠামোগত ঠিকানা, বৈধকরণ, রাউটিং, সম্মতি হুক এবং SWIFT-এর নভেম্বর ২০২৬ সময়সীমা ডিফল্ট হিসেবে অন্তর্নিহিত।"
+excerpt: "pacs008 একটি ওপেন-সোর্স Python টুলকিট, যা ISO 20022 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার বার্তাকে প্রোগ্রামেবল করে তোলে: কাঠামোগত ঠিকানা, বৈধকরণ, রাউটিং, সম্মতি হুক এবং SWIFT-এর নভেম্বর ২০২৬ সময়সীমা ডিফল্ট হিসেবে অন্তর্নিহিত।"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -119,9 +119,9 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-লিগ্যাসি আর্থিক ডেটা ও কাঠামোগত আন্তঃব্যাংক বার্তার মধ্যে ফাঁক ভরাট করা — একটি অডিটযোগ্য, স্কিমা-বৈধকৃত Python পাইপলাইনের মাধ্যমে।
+লিগ্যাসি আর্থিক ডেটা ও কাঠামোগত আন্তঃব্যাংক বার্তার মধ্যে ফাঁক ভরাট করা: একটি অডিটযোগ্য, স্কিমা-বৈধকৃত Python পাইপলাইনের মাধ্যমে।
 
-এই নিবন্ধের ওপেন-সোর্স রেফারেন্স পয়েন্ট হল [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — ওপেন-সোর্স Python লাইব্রেরি")। রিপোজিটরি ISO 20022 pacs.008 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার XML বার্তা অটোমেট করার জন্য একটি Python লাইব্রেরি হিসেবে অবস্থান নিয়েছে।
+এই নিবন্ধের ওপেন-সোর্স রেফারেন্স পয়েন্ট হল [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: ওপেন-সোর্স Python লাইব্রেরি")। রিপোজিটরি ISO 20022 pacs.008 FI-to-FI গ্রাহক ক্রেডিট ট্রান্সফার XML বার্তা অটোমেট করার জন্য একটি Python লাইব্রেরি হিসেবে অবস্থান নিয়েছে।
 
 ## ২০২৬-এ এই ওপেন-সোর্স প্রকল্প কেন গুরুত্বপূর্ণ
 
@@ -143,9 +143,9 @@ site_software: "Static Site Generator, Rust"
 তাই সিদ্ধান্তগুলো কোডের ভেতরে অনুক্ত রেখে দেওয়ার বদলে স্পষ্ট করে বলে দেওয়াই ভালো।
 
 **যাচাই চলে তৈরির আগে, পরে নয়।** বেশির ভাগ পেমেন্ট সম্পদে সহজাত প্রবণতা হলো আগে
-বার্তা তৈরি করা, তারপর পরীক্ষা করা — কারণ পর্যালোচনার প্রক্রিয়াটি সেভাবেই গড়া:
+বার্তা তৈরি করা, তারপর পরীক্ষা করা (কারণ পর্যালোচনার প্রক্রিয়াটি সেভাবেই গড়া:
 একটি ফাইল তৈরি হয়, কেউ সেটি দেখে, ব্যতিক্রমগুলো সারিতে যায়। এই ক্রম নিশ্চিত করে যে
-ত্রুটি ধরা পড়বে সবচেয়ে কম সুবিধার জায়গায় — বার্তা গাঁথার কাজ শেষ হওয়ার পরে, এবং
+ত্রুটি ধরা পড়বে সবচেয়ে কম সুবিধার জায়গায়) বার্তা গাঁথার কাজ শেষ হওয়ার পরে, এবং
 প্রায়ই সেটি প্রতিষ্ঠান ছেড়ে যাওয়ার পরে। আগে যাচাই করা মানে অসংগত ঠিকানা বা ত্রুটিপূর্ণ
 IBAN নেটওয়ার্কের প্রত্যাখ্যান না হয়ে বিল্ড ব্যর্থতা হয়ে দাঁড়ায়।
 
@@ -160,7 +160,7 @@ IBAN নেটওয়ার্কের প্রত্যাখ্যান �
 থাকে।
 
 **এটি পর্যালোচনার ধাপ নয়, CI-কে লক্ষ্য করে।** যে যাচাইকারী চালানোর কথা মানুষকে মনে
-রাখতে হয়, সেটি সময়সীমার চাপে চালানো বন্ধ হয়ে যায় — ঠিক যখন সেটি সবচেয়ে বেশি জরুরি।
+রাখতে হয়, সেটি সময়সীমার চাপে চালানো বন্ধ হয়ে যায়: ঠিক যখন সেটি সবচেয়ে বেশি জরুরি।
 
 লাইব্রেরি যা ইচ্ছা করে করে না, তাও সমান ইচ্ছাকৃত। এটি বার্তা-স্তরের সরঞ্জাম। এটি
 পেমেন্ট ইঞ্জিন, নিষেধাজ্ঞা যাচাই ব্যবস্থা, কিংবা প্রতিষ্ঠানকে উৎসে যে গ্রাহক
@@ -197,13 +197,13 @@ pacs008 লাইব্রেরি একটি বিচ্ছিন্ন ব
 
 ওপেন-সোর্স Python লাইব্রেরি ব্যবহার করে প্রতিষ্ঠানগুলি উল্লেখযোগ্য সুবিধা অর্জন করে:
 
-1. **নিম্ন কগনিটিভ লোড ও উচ্চ আন্তঃচালনাযোগ্যতা।** Python একটি সংহত সেতু হিসেবে কাজ করে। এটি ডেভেলপারদের লিগ্যাসি ডেটাবেস থেকে কাঁচা পেমেন্ট নির্দেশ টেনে আনার, জটিল আন্তর্জাতিক ব্যাংকিং নিয়মের বিপরীতে বৈধকরণ ও সম্মতিযুক্ত XML আউটপুট দেওয়ার সরল স্ক্রিপ্ট লিখতে দেয় — সব এক ঐক্যবদ্ধ ওয়ার্কফ্লোতে।
+1. **নিম্ন কগনিটিভ লোড ও উচ্চ আন্তঃচালনাযোগ্যতা।** Python একটি সংহত সেতু হিসেবে কাজ করে। এটি ডেভেলপারদের লিগ্যাসি ডেটাবেস থেকে কাঁচা পেমেন্ট নির্দেশ টেনে আনার, জটিল আন্তর্জাতিক ব্যাংকিং নিয়মের বিপরীতে বৈধকরণ ও সম্মতিযুক্ত XML আউটপুট দেওয়ার সরল স্ক্রিপ্ট লিখতে দেয়: সব এক ঐক্যবদ্ধ ওয়ার্কফ্লোতে।
 2. **"ব্ল্যাক-বক্স" অস্পষ্ট অনুবাদকের অবসান।** মালিকানাধীন ব্যাংকিং পোর্টাল প্রায়ই কাস্টম পেমেন্ট ফাইল অনুবাদকের জন্য উচ্চ লাইসেন্সিং ফি নেয়। এই অনুবাদকগুলি মালিকানাধীন ব্ল্যাক বক্স, ফলে নিরাপত্তা দলগুলি অডিট করতে পারে না কীভাবে ডেটা প্রক্রিয়াজাত হয় বা কী কোথায় সংরক্ষিত। pacs008-এর মতো একটি ওপেন-সোর্স, পরিদর্শনযোগ্য লাইব্রেরি সম্পূর্ণ কোড স্বচ্ছতা নিশ্চিত করে।
 3. **নিরবচ্ছিন্ন CI/CD সংহতকরণ।** Pacs008 সরাসরি ক্রমাগত ইন্টিগ্রেশন ও ডিপ্লয়মেন্ট পাইপলাইনে যুক্ত হয়, ডেভেলপারদের তাদের স্ট্যান্ডার্ড সফটওয়্যার ডেলিভারি লাইফসাইকেলের অংশ হিসেবে পেমেন্ট ফাইল পরীক্ষা অটোমেট করতে দেয়।
 
 ## একটি সীমাবদ্ধ আন্তঃব্যাংক পাইপলাইন ডিজাইন করা
 
-আন্তঃব্যাংক ক্লিয়ারিংয়ে একটি বড় দুর্বলতা হল "অনিয়ন্ত্রিত ব্যাচ জেনারেশন" — স্পষ্ট, সীমাবদ্ধ যাচাই লুপ ছাড়াই ফাইল তৈরি করা। Pacs008 একটি কঠোরভাবে নিয়ন্ত্রিত, বহু-পর্যায়ের লেনদেন পাইপলাইনের ভেতরে মূল বৈধকরণ ইঞ্জিন হিসেবে কাজ করার জন্য ডিজাইন করা।
+আন্তঃব্যাংক ক্লিয়ারিংয়ে একটি বড় দুর্বলতা হল "অনিয়ন্ত্রিত ব্যাচ জেনারেশন": স্পষ্ট, সীমাবদ্ধ যাচাই লুপ ছাড়াই ফাইল তৈরি করা। Pacs008 একটি কঠোরভাবে নিয়ন্ত্রিত, বহু-পর্যায়ের লেনদেন পাইপলাইনের ভেতরে মূল বৈধকরণ ইঞ্জিন হিসেবে কাজ করার জন্য ডিজাইন করা।
 
 নিচের পরিচালনগত প্রবাহ দেখায় কীভাবে কাঁচা লেনদেন ডেটা pacs008 পাইপলাইনের মধ্য দিয়ে যায় এবং BAH মোড়কে আবৃত একটি ক্রিপ্টোগ্রাফিকভাবে সুরক্ষিত, স্কিমা-সম্মতিযুক্ত pacs.008 ফাইল তৈরি করে:
 
@@ -296,9 +296,9 @@ Pacs008-এ ISO 7064 Modulo 97-10 চেকসাম গণনা ব্যব�
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">সম্পর্কিত পঠন</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="২০২৬-এ গ্লোবাল পাইকারি পেমেন্ট: ISO 20022, RTGS নবায়ন ও আন্তঃচালনাযোগ্যতার অর্থনীতি" tabindex="-1"><img alt="২০২৬-এর জন্য গ্লোবাল পাইকারি পেমেন্ট স্থাপত্য মানচিত্র — ISO 20022, RTGS নবায়ন, সীমান্ত-পার করিডোর, তারল্য উইন্ডো ও DLT নিষ্পত্তি পাইলট" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">২০২৬-এ গ্লোবাল পাইকারি পেমেন্ট: ISO 20022, RTGS নবায়ন ও আন্তঃচালনাযোগ্যতার অর্থনীতি</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="পেমেন্টের অপারেটিং সিস্টেম হিসেবে AI: ২০২৬-এ জালিয়াতি, রাউটিং, স্থিতিস্থাপকতা ও সম্মতি" tabindex="-1"><img alt="AI পেমেন্ট অপারেটিং সিস্টেম ডায়াগ্রাম — জালিয়াতি স্কোরিং, মাল্টি-রেল রাউটিং, তারল্য পূর্বাভাস, ISO 20022 ডেটা, সম্মতি স্ক্রিনিং ও ব্যতিক্রম মেরামত" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">পেমেন্টের অপারেটিং সিস্টেম হিসেবে AI: ২০২৬-এ জালিয়াতি, রাউটিং, স্থিতিস্থাপকতা ও সম্মতি</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="নভেম্বর ২০২৬ pacs.008 কাঠামোগত-ঠিকানা সময়সীমা: ছয় মাসের দৃষ্টিভঙ্গি" tabindex="-1"><img alt="ISO 20022 pacs.008 কাঠামোগত ঠিকানা ডায়াগ্রাম — সীমান্ত-পার পেমেন্ট বার্তার ফিল্ড যেখানে TwnNm ও Ctry হাইলাইট করা" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">নভেম্বর ২০২৬ pacs.008 কাঠামোগত-ঠিকানা সময়সীমা: ছয় মাসের দৃষ্টিভঙ্গি</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="২০২৬-এ গ্লোবাল পাইকারি পেমেন্ট: ISO 20022, RTGS নবায়ন ও আন্তঃচালনাযোগ্যতার অর্থনীতি" tabindex="-1"><img alt="২০২৬-এর জন্য গ্লোবাল পাইকারি পেমেন্ট স্থাপত্য মানচিত্র, ISO 20022, RTGS নবায়ন, সীমান্ত-পার করিডোর, তারল্য উইন্ডো ও DLT নিষ্পত্তি পাইলট" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">২০২৬-এ গ্লোবাল পাইকারি পেমেন্ট: ISO 20022, RTGS নবায়ন ও আন্তঃচালনাযোগ্যতার অর্থনীতি</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="পেমেন্টের অপারেটিং সিস্টেম হিসেবে AI: ২০২৬-এ জালিয়াতি, রাউটিং, স্থিতিস্থাপকতা ও সম্মতি" tabindex="-1"><img alt="AI পেমেন্ট অপারেটিং সিস্টেম ডায়াগ্রাম, জালিয়াতি স্কোরিং, মাল্টি-রেল রাউটিং, তারল্য পূর্বাভাস, ISO 20022 ডেটা, সম্মতি স্ক্রিনিং ও ব্যতিক্রম মেরামত" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">পেমেন্টের অপারেটিং সিস্টেম হিসেবে AI: ২০২৬-এ জালিয়াতি, রাউটিং, স্থিতিস্থাপকতা ও সম্মতি</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="নভেম্বর ২০২৬ pacs.008 কাঠামোগত-ঠিকানা সময়সীমা: ছয় মাসের দৃষ্টিভঙ্গি" tabindex="-1"><img alt="ISO 20022 pacs.008 কাঠামোগত ঠিকানা ডায়াগ্রাম: সীমান্ত-পার পেমেন্ট বার্তার ফিল্ড যেখানে TwnNm ও Ctry হাইলাইট করা" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">নভেম্বর ২০২৬ pacs.008 কাঠামোগত-ঠিকানা সময়সীমা: ছয় মাসের দৃষ্টিভঙ্গি</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

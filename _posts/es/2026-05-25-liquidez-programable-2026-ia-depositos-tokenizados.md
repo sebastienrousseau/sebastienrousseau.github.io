@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "liquidez programable 2026, orquestación de tesorería, IA en tesorería, depósitos tokenizados, liquidez en tiempo real, stablecoins tesorería, pagos multi-rail, cuentas virtuales, transaction banking, movilidad de colateral"
 language: "es"
-excerpt: "La liquidez programable en 2026 une previsión con IA, depósitos tokenizados, rails en tiempo real, cuentas virtuales, stablecoins y TMS en una capa de orquestación del capital circulante. La pregunta estratégica para la banca es de disciplina de diseño: qué datos, rails, controles, pasivos y flujos de cliente deben ir juntos — y cómo evidenciar la orquestación ante clientes y supervisores."
+excerpt: "La liquidez programable en 2026 une previsión con IA, depósitos tokenizados, rails en tiempo real, cuentas virtuales, stablecoins y TMS en una capa de orquestación del capital circulante. La pregunta estratégica para la banca es de disciplina de diseño: qué datos, rails, controles, pasivos y flujos de cliente deben ir juntos, y cómo evidenciar la orquestación ante clientes y supervisores."
 last_reviewed: "2026-05-25"
 layout: "report"
 locale: "es_ES"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "El plano de liquidez programable de 2026 — previsión con IA, tesorería en tiempo real, movimiento de dinero multi-rail, depósitos tokenizados, stablecoins, cuentas virtuales y movilidad de colateral."
+item_description: "El plano de liquidez programable de 2026: previsión con IA, tesorería en tiempo real, movimiento de dinero multi-rail, depósitos tokenizados, stablecoins, cuentas virtuales y movilidad de colateral."
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "El plano de liquidez programable de 2026 — previsión con IA, tesorería en tiempo real, movimiento de dinero multi-rail, depósitos tokenizados, stablecoins, cuentas virtuales y movilidad de colateral."
+twitter_description: "El plano de liquidez programable de 2026: previsión con IA, tesorería en tiempo real, movimiento de dinero multi-rail, depósitos tokenizados, stablecoins, cuentas virtuales y movilidad de colateral."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> La liquidez programable en 2026 cose previsión con IA, depósitos tokenizados, rails de pago en tiempo real, cuentas virtuales, stablecoins y sistemas de gestión de tesorería en una capa de orquestación del capital circulante corporativo. La pregunta estratégica para la banca ha pasado de "qué producto lanzar" a "qué arquitectura orquestar" — conectando política, producto, datos, elección de rail, controles de riesgo y evidencia en un único modelo operativo auditable por el supervisor y utilizable por el CFO. El banco capaz de enrutar, gobernar, tarificar, evidenciar y explicar cada flujo de tesorería supera al banco que se limita a incorporar otra herramienta.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> La liquidez programable en 2026 cose previsión con IA, depósitos tokenizados, rails de pago en tiempo real, cuentas virtuales, stablecoins y sistemas de gestión de tesorería en una capa de orquestación del capital circulante corporativo. La pregunta estratégica para la banca ha pasado de "qué producto lanzar" a "qué arquitectura orquestar": conectando política, producto, datos, elección de rail, controles de riesgo y evidencia en un único modelo operativo auditable por el supervisor y utilizable por el CFO. El banco capaz de enrutar, gobernar, tarificar, evidenciar y explicar cada flujo de tesorería supera al banco que se limita a incorporar otra herramienta.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La orquestación de tesorería es estratégica, no novedad de producto.</strong> Los informes 2026 de Standard Chartered, J.P. Morgan y Oliver Wyman convergen en una misma imagen de modelo operativo.</li>
   <li><strong>El principio de diseño es la liquidez continua.</strong> Saldos ociosos, retrasos de liquidación, float de FX y ciclos de cierre del día son la fricción que la capa de orquestación viene a eliminar.</li>
-  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de liquidez, fraude, cumplimiento y riesgo operativo han de ejecutarse a la velocidad del flujo — no a posteriori contra ficheros por lotes.</li>
+  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de liquidez, fraude, cumplimiento y riesgo operativo han de ejecutarse a la velocidad del flujo, no a posteriori contra ficheros por lotes.</li>
   <li><strong>La calidad del dato se convierte en ventaja comercial.</strong> Datos estructurados ISO 20022, contexto transaccional, señales de identidad y registros de auditoría son el sustrato por el que los corporates pagan prima.</li>
-  <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por rail, token o caso de uso de IA construyen el riesgo operativo de la próxima década — solo gana la orquestación con economía medible.</li>
+  <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por rail, token o caso de uso de IA construyen el riesgo operativo de la próxima década: solo gana la orquestación con economía medible.</li>
 </ul>
 </aside>
 <!-- lead-end -->

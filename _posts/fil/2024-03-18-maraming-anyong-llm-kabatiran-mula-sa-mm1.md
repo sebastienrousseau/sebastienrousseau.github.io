@@ -70,13 +70,13 @@ Nasa kakayahan nitong lumikha ng magkakaugnay at kontekstuwal na angkop na tekst
 
 May malayong-abot na kahihinatnan ang resulta ng pag-aaral na MM1 para sa kinabukasan ng AI at ng pagkatutong maraming anyo. At naghahandog ang kabatirang nakuha mula sa pananaliksik na ito ng matatag na saligan para sa pagbuo ng mas abante at mas may-kakayahang arkitekturang MLLM, kaya inihahanda nito ang daan para sa mga sistemang AI na kayang maglayag nang maayos sa mundong maraming anyo na ating ginagalawan at bigyang-kahulugan ito.
 
-> Halina't imbentuhin natin ang bukas sa halip na mag-alala sa nangyari kahapon. — **Steve Jobs**
+> Halina't imbentuhin natin ang bukas sa halip na mag-alala sa nangyari kahapon.: **Steve Jobs**
 
 Isa sa kapana-panabik na larangan ng pananaliksik sa hinaharap ang pagtuklas sa bagong pamamaraan upang pagsamahin ang biswal at tekstuwal na impormasyon sa loob ng malalaking modelo ng wikang maraming anyo. At itinampok ng pag-aaral na MM1 ang bisa ng mekanismo ng cross-attention at ng multi-head attention, ngunit malawak pa rin ang potensiyal para sa higit pang inobasyon sa larangang ito. At maaaring saliksikin ng mga mananaliksik ang bagong arkitekturang kayang dinamikong umangkop sa nilalaman at balangkas ng ipinasok na datos, kaya pinahihintulutan nito ang mas nababaluktot at mas may-kamalayan-sa-konteksto na pakikipag-ugnayang maraming anyo.
 
 At isa pang maaasahang larangan ang paggamit ng mga modelong ito sa mga senaryo sa tunay na buhay, tulad ng matatalinong birtuwal na katulong, ng kasangkapan sa edukasyon, at ng paglikha ng malikhaing nilalaman. Sapagkat binubuksan ng kakayahan ng mga modelong ito na magproseso at lumikha ng impormasyon sa teksto at sa larawan ang malawak na saklaw ng posibilidad para sa pagpapatibay ng komunikasyon sa pagitan ng tao at makina at para sa paglikha ng mas kaakit-akit at mas nakalulubog na karanasan.
 
-> Ang susunod na malaking hakbang sa AI ay magiging mga makinang higit na nauunawaan ang mundo sa paligid nila, sa pamamagitan ng kakayahan nilang unawain at pangatwiranan ang datos na hindi pa nila nakikita noon. — **Yann LeCun**
+> Ang susunod na malaking hakbang sa AI ay magiging mga makinang higit na nauunawaan ang mundo sa paligid nila, sa pamamagitan ng kakayahan nilang unawain at pangatwiranan ang datos na hindi pa nila nakikita noon.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

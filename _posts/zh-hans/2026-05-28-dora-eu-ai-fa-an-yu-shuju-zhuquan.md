@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "合规栈图示——展示 DORA 韧性、EU AI 法案透明度、数据主权、云集中风险、审计日志、模型治理与第三方提供者"
+banner_alt: "合规栈图示：展示 DORA 韧性、EU AI 法案透明度、数据主权、云集中风险、审计日志、模型治理与第三方提供者"
 banner_height: "672"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI 法案 2026, 银行数据主权, 运营韧性, 云集中风险, 金融服务 AI 合规, 高风险 AI"
 language: "zh-hans"
-excerpt: "DORA、EU AI 法案、GDPR、云集中风险与数据主权在 2026 年汇聚为银行的一套合规栈。战略问题是设计纪律——把合规、AI 治理、ICT 韧性证据与主权数据选择当成一套架构来运行，而非五条并行的项目。"
+excerpt: "DORA、EU AI 法案、GDPR、云集中风险与数据主权在 2026 年汇聚为银行的一套合规栈。战略问题是设计纪律：把合规、AI 治理、ICT 韧性证据与主权数据选择当成一套架构来运行，而非五条并行的项目。"
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "zh_CN"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年银行合规栈——DORA 韧性、EU AI 法案透明度、主权数据控制、AI 日志、云集中度与第三方提供者证据。"
+item_description: "2026 年银行合规栈：DORA 韧性、EU AI 法案透明度、主权数据控制、AI 日志、云集中度与第三方提供者证据。"
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年银行合规栈——DORA 韧性、EU AI 法案透明度、主权数据控制、AI 日志、云集中度与第三方提供者证据。"
+twitter_description: "2026 年银行合规栈：DORA 韧性、EU AI 法案透明度、主权数据控制、AI 日志、云集中度与第三方提供者证据。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 标志"
 twitter_site: "@wwdseb"
@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>DORA、EU AI 法案、GDPR、云集中风险与数据主权规则在 2026 年汇聚为银行的单一合规栈。战略问题已从"实施哪一套框架"转变为"用哪一套架构来编排这五项"——把 ICT 韧性证据、AI 风险分类、合法依据记录、第三方集中限额与主权数据选择，统一纳入一个可供监管机构审计的运营模型。五条并行项目会在未来十年累积运营风险；一层可计量证据的编排会胜出。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>DORA、EU AI 法案、GDPR、云集中风险与数据主权规则在 2026 年汇聚为银行的单一合规栈。战略问题已从"实施哪一套框架"转变为"用哪一套架构来编排这五项"：把 ICT 韧性证据、AI 风险分类、合法依据记录、第三方集中限额与主权数据选择，统一纳入一个可供监管机构审计的运营模型。五条并行项目会在未来十年累积运营风险；一层可计量证据的编排会胜出。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>五套体制其实是一个架构问题。</strong>DORA（ICT 韧性）+ AI 法案（模型风险）+ GDPR（数据）+ 云集中度 + 主权，是同一监管问题的不同切面：能否端到端举证控制？</li>
-  <li><strong>交付物是证据，不是政策。</strong>监管机构要求可审计的工件——风险分类、事件日志、模型文档、次级处理者图谱——必须作为运营的副产物自动产出，而非在检查前临时拼凑。</li>
+  <li><strong>交付物是证据，不是政策。</strong>监管机构要求可审计的工件（风险分类、事件日志、模型文档、次级处理者图谱）必须作为运营的副产物自动产出，而非在检查前临时拼凑。</li>
   <li><strong>主权已是设计约束。</strong>数据驻留、退出策略与跨司法管辖路由的决策，将落在 2026 年的平台架构中，而非法律脚注里。</li>
-  <li><strong>AI 治理须实时进行。</strong>AI 法案的高风险分类、上市后监测与事件报告，需要工作流速度的证据——批处理报告跟不上。</li>
+  <li><strong>AI 治理须实时进行。</strong>AI 法案的高风险分类、上市后监测与事件报告，需要工作流速度的证据：批处理报告跟不上。</li>
   <li><strong>碎片化是敌人。</strong>五个合规团队、五套工具、五套证据仓库 = 未来审计失败。一层可计量经济性的编排会胜出。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-DORA、EU AI 法案、GDPR、云集中风险与数据主权正汇聚为银行的 2026 合规栈。2026 年的信号是：合规架构已从创新表演进入银行运营模型，决定性的问题是设计纪律——哪些数据、轨道、控制、责任与客户工作流应当并入同一架构（[European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai "AI Act")）。
+DORA、EU AI 法案、GDPR、云集中风险与数据主权正汇聚为银行的 2026 合规栈。2026 年的信号是：合规架构已从创新表演进入银行运营模型，决定性的问题是设计纪律：哪些数据、轨道、控制、责任与客户工作流应当并入同一架构（[European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai "AI Act")）。
 
 ---
 

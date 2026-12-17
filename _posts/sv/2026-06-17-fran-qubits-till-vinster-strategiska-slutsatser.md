@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Scenvy från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte i London — symboliserar kvantteknikens övergång från fysikforskning till företagsfärdiga arbetsflöden"
+banner_alt: "Scenvy från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte i London, symboliserar kvantteknikens övergång från fysikforskning till företagsfärdiga arbetsflöden"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte — 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
+description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte, 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
 format-detection: "telephone=no"
 hreflang: "sv"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte — 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
+item_description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte, 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte — 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
+twitter_description: "Slutsatser för styrelserummet från Economist Impacts 5:e årliga Commercialising Quantum Global 2026-toppmöte, 1,3 miljarder dollar i finansieringsboom, hybridstackar utan ånger, omedelbar migration till postkvantkryptografi, kommersialisering av kvantsensing och HSBC:s direktiv att avvaktan är ett självförvållat misstag."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotyp för Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura argumenterade för att den vanliga "wait-and-see"-hållningen bland
 
 - **ROI på kort sikt är reell.** I empirisk testning har HSBC presterat bättre än modeller som för närvarande körs i produktion, kopplat kvantarbete till andra delar av verksamheten, använt kvant för att fördjupa relationerna med några av sina största kunder och attraherat betydande nya affärer till **HSBC Innovation Banking**.
 - **Kvant är en brant antagandekurva.** Att bygga kapacitet, sätta strategi, säkra finansiering och köra experimentcykler inom en hårt reglerad organisation är inget kort åtagande. Processer måste systematiskt testas och anpassas för tekniken.
-- **Kvant är ett ekosystem.** Ingen enskild aktör tar sig dit ensam. Varje forskningsartikel, POC och pilot som HSBC har genomfört har skett i nära samarbete med en kvantleverantör — och i vissa fall sträcker sig samarbetet till akademi, tillsynsmyndigheter och regeringar.
+- **Kvant är ett ekosystem.** Ingen enskild aktör tar sig dit ensam. Varje forskningsartikel, POC och pilot som HSBC har genomfört har skett i nära samarbete med en kvantleverantör: och i vissa fall sträcker sig samarbetet till akademi, tillsynsmyndigheter och regeringar.
 
 **Avslutande styrelsedirektiv:** *"Den kapacitet du kommer att behöva på dag ett av feltolerans är den kapacitet du bygger nu."*
 
@@ -228,7 +228,7 @@ För att översätta insikterna från Commercialising Quantum Global 2026-toppm�
 ## 07. Vanliga frågor
 
 **Vad är "harvest now, decrypt later" (SNDL) och varför är det viktigt redan idag?**
-SNDL är praktiken att avlyssna och lagra krypterad data idag, med avsikten att dekryptera den senare när kryptografiskt relevanta kvantdatorer blir tillgängliga. Långlivade känsliga dataset — immateriella tillgångar, kundregister, regeringskommunikation — utsätts redan för riktade angrepp. Migration till NIST ML-KEM är ett fiduciärt beslut som styrelsen inte kan skjuta upp.
+SNDL är praktiken att avlyssna och lagra krypterad data idag, med avsikten att dekryptera den senare när kryptografiskt relevanta kvantdatorer blir tillgängliga. Långlivade känsliga dataset (immateriella tillgångar, kundregister, regeringskommunikation) utsätts redan för riktade angrepp. Migration till NIST ML-KEM är ett fiduciärt beslut som styrelsen inte kan skjuta upp.
 
 **Varför är kvantsensing den första kommersiella vågen i stället för beräkning?**
 Kvantsensorer mäter fysikaliska konstanter med subatomär precision och kräver inte den feltoleranta hårdvara som kvantberäkning gör. Kvantklockor, gravimetrar och inertiella sensorer är redan i pilotdriftsättning för GPS-oberoende navigering, ultrastabila energinät och djuprymdskommunikation.

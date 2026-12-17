@@ -262,12 +262,12 @@ HTML পার্সিং স্তরকে একটি সম্পূর্
 
 ## তথ্যসূত্র
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉। [0.1.0 পর্যায়ে ভঙ্গুর স্ট্রিং ম্যানিপুলেশন প্রতিস্থাপনের জন্য প্রস্তাবিত স্ট্রিমিং, জিরো-কপি HTML রিরাইটার।]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉। [কম্পাইল-টাইম অ্যাক্সেসিবিলিটি গেট দ্বারা প্রয়োগকৃত Level AA সাফল্যের মানদণ্ড।]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉। [যে ICT ঝুঁকি-ব্যবস্থাপনা ও স্থিতিস্থাপকতা অনুচ্ছেদগুলির সঙ্গে নিরাপত্তা অবস্থান মানচিত্রিত হয়।]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉। [1.0-এ যাচাইযোগ্য Level 3 অ্যাটেস্টেশনের জন্য লক্ষ্যকৃত বিল্ড-প্রোভেন্যান্স কাঠামো।]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉। [যে নির্ভরতা-হালকা ইঞ্জিনটি Tera প্রতিস্থাপন করেছে এবং ট্রানজিটিভ ট্রি কমিয়েছে।]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉। [সরবরাহ-শৃঙ্খল অডিটের জন্য প্রতিটি বিল্ডে নির্গত SBOM ফরম্যাট।]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉। [যে অ্যাক্সেসিবিলিটি বাধ্যবাধকতা পূরণের জন্য বিল্ড-টাইম WCAG গেট ডিজাইন করা হয়েছে।]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉। [0.1.0 পর্যায়ে ভঙ্গুর স্ট্রিং ম্যানিপুলেশন প্রতিস্থাপনের জন্য প্রস্তাবিত স্ট্রিমিং, জিরো-কপি HTML রিরাইটার।]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉। [কম্পাইল-টাইম অ্যাক্সেসিবিলিটি গেট দ্বারা প্রয়োগকৃত Level AA সাফল্যের মানদণ্ড।]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉। [যে ICT ঝুঁকি-ব্যবস্থাপনা ও স্থিতিস্থাপকতা অনুচ্ছেদগুলির সঙ্গে নিরাপত্তা অবস্থান মানচিত্রিত হয়।]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉। [1.0-এ যাচাইযোগ্য Level 3 অ্যাটেস্টেশনের জন্য লক্ষ্যকৃত বিল্ড-প্রোভেন্যান্স কাঠামো।]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉। [যে নির্ভরতা-হালকা ইঞ্জিনটি Tera প্রতিস্থাপন করেছে এবং ট্রানজিটিভ ট্রি কমিয়েছে।]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉। [সরবরাহ-শৃঙ্খল অডিটের জন্য প্রতিটি বিল্ডে নির্গত SBOM ফরম্যাট।]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉। [যে অ্যাক্সেসিবিলিটি বাধ্যবাধকতা পূরণের জন্য বিল্ড-টাইম WCAG গেট ডিজাইন করা হয়েছে।]
 
 *সর্বশেষ পর্যালোচনা জুলাই 2026। মূল বিশ্লেষণ v0.0.41-এ `static-site-generator` কোডবেস পরিদর্শনের উপর ভিত্তি করে; উৎসসমূহ উদ্ধৃত, পুনরুৎপাদিত নয়। সংস্করণ নম্বর ও বৈশিষ্ট্যের অবস্থা দ্রুত পরিবর্তিত হয়, পুনঃপ্রকাশের আগে রিপোজিটরির বিপরীতে যাচাই করুন। CC-BY-4.0-এর অধীনে লাইসেন্সকৃত।*

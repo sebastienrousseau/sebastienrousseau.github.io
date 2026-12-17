@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geceleyin parlayan veri merkezi rack yığını — CloudCDN'in üzerine inşa edildiği incelenebilir, ajan tarafından kontrol edilebilir, açık kaynak edge'i simgeliyor"
+banner_alt: "Geceleyin parlayan veri merkezi rack yığını: CloudCDN'in üzerine inşa edildiği incelenebilir, ajan tarafından kontrol edilebilir, açık kaynak edge'i simgeliyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür — sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
+description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür: sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür — sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
+item_description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür: sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -67,14 +67,14 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür — sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
+twitter_description: "CloudCDN, CDN'i kriptografik güvenlikli, ajan kontrollü edge kontrol düzlemine dönüştürür: sıfır güven MCP geçidi, Durable Objects, SLSA Level 3, DORA kanıtı."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau'nun logosu"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Açık Kaynak AI-Yerel Edge Şablonu"
 twitter_url: "https://sebastienrousseau.com/tr/2026-06-11-cloudcdn-2026-da-ai-yerel-edge"
 
-excerpt: "CloudCDN, AI-yerel edge için açık kaynak bir şablondur — 42 araçlı sıfır güven MCP geçidi, Durable Objects ile atomik hız sınırlama, WebAuthn passkeys, imzalı URL'ler, SLSA Level 3 derleme menşei ve DORA, BCBS 239 ile Basel III'e eşlenmiş %100 kapsamda 3.185 test."
+excerpt: "CloudCDN, AI-yerel edge için açık kaynak bir şablondur: 42 araçlı sıfır güven MCP geçidi, Durable Objects ile atomik hız sınırlama, WebAuthn passkeys, imzalı URL'ler, SLSA Level 3 derleme menşei ve DORA, BCBS 239 ile Basel III'e eşlenmiş %100 kapsamda 3.185 test."
 
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
@@ -98,7 +98,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Statik önbellekten sınırlandırılmış kontrol düzlemine.</strong> CloudCDN operasyonel sınırı edge'e taşır; CDN düğümlerini, milisaniyenin altında güvenlik, yönlendirme ve erişim kontrolü kararları yürüten aktif politika kapılarına dönüştürür.</li>
-  <li><strong>Durumlu edge koordinasyonu.</strong> Cloudflare Durable Objects, atomik ve gerçek zamanlı hız sınırlamayı ve durum koordinasyonunu küresel ölçekte uygular — dağıtık yarış koşulu yok, edge bölgeleri arasında sistemik kota istismarı yok.</li>
+  <li><strong>Durumlu edge koordinasyonu.</strong> Cloudflare Durable Objects, atomik ve gerçek zamanlı hız sınırlamayı ve durum koordinasyonunu küresel ölçekte uygular: dağıtık yarış koşulu yok, edge bölgeleri arasında sistemik kota istismarı yok.</li>
   <li><strong>MCP ile güvenli ajansal altyapı yönetimi.</strong> Sıfır güven bir geçit 42 özelleşmiş MCP aracını açar; AI ajanları altyapıyı kriptografik olarak imzalı sınırlar altında inceler, yapılandırır ve işletir.</li>
   <li><strong>Hat çıktısı olarak tedarik zinciri güvenliği.</strong> Her sürümde Sigstore/Cosign ile SLSA Level 3 derleme menşei ve %100 kapsamda 3.185 birim testi.</li>
   <li><strong>Panolar değil, yönetim kurulu düzeyinde kanıt.</strong> Edge telemetrisi doğrudan DORA Madde 5 yönetim kurulu hesap verebilirliğine, BCBS 239 risk raporlamasına ve Basel III operasyonel risk sermaye kurallarına eşlenir.</li>
@@ -119,7 +119,7 @@ Bu makalenin açık kaynak referans noktası [cloudcdn.pro ⧉](https://github.c
 > - **Durable Objects hız sınırlamayı atomik yapar.** Gerçek zamanlı, küresel olarak tutarlı kota uygulaması, nihai tutarlılığa dayanan sınırlayıcıların saldırganlara ve arızalı ajanlara açık bıraktığı yarış koşulu penceresini kapatır.
 > - **Ajanlar altyapıyı 42 sınırlandırılmış MCP aracıyla işletir.** Her çağrı, herhangi bir şey yürütülmeden önce WebAuthn passkeys, imzalı yükler ve OPA politikasına karşı doğrulanır.
 > - **Tedarik zinciri ürünün parçasıdır.** Sigstore/Cosign ile SLSA Level 3 menşei, her sürümü denetlenmiş kaynağına kriptografik olarak bağlar.
-> - **Telemetri uyum kanıtıdır.** Edge operasyonları DORA Madde 5'e, BCBS 239'a ve Basel III operasyonel risk sermayesine eşlenir — sonradan raporlamayla değil, doğrudan.
+> - **Telemetri uyum kanıtıdır.** Edge operasyonları DORA Madde 5'e, BCBS 239'a ve Basel III operasyonel risk sermayesine eşlenir: sonradan raporlamayla değil, doğrudan.
 >
 ---
 
@@ -127,11 +127,11 @@ Bu makalenin açık kaynak referans noktası [cloudcdn.pro ⧉](https://github.c
 
 2026'da kurumsal BT, statik altyapı tedarikinden gerçek zamanlı, olay güdümlü veri orkestrasyonuna geçti. Bu kaymayı iki piyasa gücü yönlendiriyor.
 
-Birincisi, ajansal AI'ın yaygınlaşması. Otonom modeller ve yazılım ajanları artık karmaşık operasyonel görevleri yürütüyor — otomatik tehdit azaltma, yönlendirme kararları, gerçek zamanlı defter dengeleme. Pano kullanmıyorlar. Araç çağırıyorlar.
+Birincisi, ajansal AI'ın yaygınlaşması. Otonom modeller ve yazılım ajanları artık karmaşık operasyonel görevleri yürütüyor: otomatik tehdit azaltma, yönlendirme kararları, gerçek zamanlı defter dengeleme. Pano kullanmıyorlar. Araç çağırıyorlar.
 
 İkincisi, [Dijital Operasyonel Dayanıklılık Yasası'nın (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Finansal sektör için dijital operasyonel dayanıklılığa ilişkin (AB) 2022/2554 sayılı Tüzük") aktif olarak uygulanması. Bankacılık kurumları artık opak, tescilli üçüncü taraf CDN'lere bel bağlayamaz. Düzenleyiciler yazılım tedarik zincirinde tam görünürlük, doğrulanabilir çıkış kabiliyeti ve değiştirilemez kriptografik denetim izleri talep ediyor.
 
-Merkezi sunucu mimarileri, gerçek zamanlı orkestrasyonun ememeyeceği gecikme cezaları dayatır. Tescilli CDN'ler, kurumları göremedikleri — kanıtlamak şöyle dursun — tedarik zinciri ihlallerine maruz bırakan kara kutular olarak çalışır. CloudCDN bu açığı, edge'i aktif bir kontrol düzlemine dönüştüren şeffaf, sıfır güven, açık kaynak bir şablonla kapatır. Teknoloji yöneticileri için konuşmayı uyumun maliyetinden Return on Resilience'a taşır: otomatik, denetime hazır operasyonel hatlarla korunan sermaye.
+Merkezi sunucu mimarileri, gerçek zamanlı orkestrasyonun ememeyeceği gecikme cezaları dayatır. Tescilli CDN'ler, kurumları göremedikleri, kanıtlamak şöyle dursun, tedarik zinciri ihlallerine maruz bırakan kara kutular olarak çalışır. CloudCDN bu açığı, edge'i aktif bir kontrol düzlemine dönüştüren şeffaf, sıfır güven, açık kaynak bir şablonla kapatır. Teknoloji yöneticileri için konuşmayı uyumun maliyetinden Return on Resilience'a taşır: otomatik, denetime hazır operasyonel hatlarla korunan sermaye.
 
 ## Mimari Merceği
 
@@ -201,28 +201,28 @@ Bilgi güvenliği yöneticileri (CISO) için opak tescilli CDN'ler birikerek bü
 
 CloudCDN bu asimetriyi, üç mekanizma üzerine kurulu, tamamen denetlenebilir, açık kaynak bir güven modeliyle değiştirir:
 
-1. **Matematiksel derleme menşei.** SLSA Level 3 altında her sürüm, açık kaynak GitHub deposuna kriptografik olarak bağlıdır. Bir CISO, Cloudflare'in küresel edge düğümlerinde çalışan ikili dosyanın tam olarak denetlenmiş kaynak kodunu içerdiğini — sözleşmeyle değil, matematiksel olarak — doğrulayabilir.
+1. **Matematiksel derleme menşei.** SLSA Level 3 altında her sürüm, açık kaynak GitHub deposuna kriptografik olarak bağlıdır. Bir CISO, Cloudflare'in küresel edge düğümlerinde çalışan ikili dosyanın tam olarak denetlenmiş kaynak kodunu içerdiğini (sözleşmeyle değil, matematiksel olarak) doğrulayabilir.
 2. **Sürekli, kamuya açık güvenlik denetimleri.** Kod tabanı otomatik taramalara, kamuya açık zafiyet bildirimine ve akran incelemeli kod denetimlerine tabidir. Belirsizlik bir kontrol değildir; inceleme öyledir.
-3. **Sağlayıcı kilidi yok (DORA Madde 28).** DORA, bankaların kritik üçüncü taraf sağlayıcılardan açık ve test edilmiş bir çıkış stratejisini kanıtlamasını şart koşar. CloudCDN açık kaynak olduğu ve standart sunucusuz primitifler üzerine inşa edildiği için, kurumlar edge yapılandırmalarını Cloudflare'den diğer sunucusuz çalışma zamanlarına veya özel Kubernetes kümelerine taşıyabilir — ve bu kabiliyeti düzenleyiciye kanıtlayabilir.
+3. **Sağlayıcı kilidi yok (DORA Madde 28).** DORA, bankaların kritik üçüncü taraf sağlayıcılardan açık ve test edilmiş bir çıkış stratejisini kanıtlamasını şart koşar. CloudCDN açık kaynak olduğu ve standart sunucusuz primitifler üzerine inşa edildiği için, kurumlar edge yapılandırmalarını Cloudflare'den diğer sunucusuz çalışma zamanlarına veya özel Kubernetes kümelerine taşıyabilir: ve bu kabiliyeti düzenleyiciye kanıtlayabilir.
 
 ## Banka Kalitesinde Edge Deseni
 
 CloudCDN, küresel finans sektörünün uyum standartlarını karşılamak üzere tasarlanmıştır; teknik edge operasyonlarını, denetçilerin fiilen incelediği çerçevelere doğrudan eşler:
 
 - **Model riski yönetimi ([ABD Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / Birleşik Krallık PRA SS1/23).** Operasyonel görevler yürüten otonom modeller, model riski yönetişiminin kapsamına girer. CloudCDN'in MCP geçidi, ajansal araçları nicel modeller gibi ele alır: katı politika sınırları, gerçek zamanlı günlükleme ve yüksek etkili eylemler için zorunlu döngüde-insan müdahaleleri.
-- **BCBS 239 (risk verisi toplulaştırma).** İşlem verisini edge'de yakalayıp etiketleyerek ve yapılandırarak, operasyonel metrikler gerçek zamanlı üretilir — veri bütünlüğü, zamanlılık ve düzenleyici izlenebilirlik için BCBS 239 gereksinimleriyle uyumlu biçimde.
+- **BCBS 239 (risk verisi toplulaştırma).** İşlem verisini edge'de yakalayıp etiketleyerek ve yapılandırarak, operasyonel metrikler gerçek zamanlı üretilir: veri bütünlüğü, zamanlılık ve düzenleyici izlenebilirlik için BCBS 239 gereksinimleriyle uyumlu biçimde.
 - **DORA Madde 5 (yönetim kurulu hesap verebilirliği).** Operasyonel dayanıklılığın nihai kişisel sorumluluğunu yönetim kurulu taşır. CloudCDN, edge telemetrisini, teknik olmayan yöneticilerin kişisel sorumluluk denetimine götürebileceği nicelleştirilmiş, doğrulanabilir kanıta çevirir.
-- **Basel III operasyonel risk sermayesi.** Bankalar operasyonel riske karşı düzenleyici sermaye tutar. Otomatik felaket kurtarma devri ve SLSA Level 3 menşei, kurumun operasyonel risk profilini düşürür — yalnızca bir denetimi tatmin etmekle kalmaz, bilançoda sermaye korur.
+- **Basel III operasyonel risk sermayesi.** Bankalar operasyonel riske karşı düzenleyici sermaye tutar. Otomatik felaket kurtarma devri ve SLSA Level 3 menşei, kurumun operasyonel risk profilini düşürür: yalnızca bir denetimi tatmin etmekle kalmaz, bilançoda sermaye korur.
 
 ## Bunun Banka Türüne Göre Anlamı
 
 ### Küresel Sistemik Öneme Sahip Bankalar (G-SIB'ler)
 
-G-SIB'ler birden çok yargı alanında devasa işlem hacimleri yürütür. Öncelik, parçalı eski çevre kontrollerini tek ve birleşik bir edge düzlemiyle değiştirmektir. CloudCDN desenini devreye almak, bir G-SIB'in güvenlik politikalarını, API geçitlerini ve ajansal yönetişimi küresel ölçekte standartlaştırmasına olanak tanır — ve DORA uyumlu kanıt hatlarını üç ayda bir telaş olarak değil, operasyonun yan ürünü olarak üretir.
+G-SIB'ler birden çok yargı alanında devasa işlem hacimleri yürütür. Öncelik, parçalı eski çevre kontrollerini tek ve birleşik bir edge düzlemiyle değiştirmektir. CloudCDN desenini devreye almak, bir G-SIB'in güvenlik politikalarını, API geçitlerini ve ajansal yönetişimi küresel ölçekte standartlaştırmasına olanak tanır: ve DORA uyumlu kanıt hatlarını üç ayda bir telaş olarak değil, operasyonun yan ürünü olarak üretir.
 
 ### İşlem Bankacılığı ve Kurumsal Bankalar
 
-İşlem bankaları için müşteriye dönük ürün; yürütme hızı, güvenlik ve veri şeffaflığından oluşan bir pakettir. CloudCDN deseni, bu bankaların kurumsal hazine yöneticilerine güvenli API panoları ve gerçek zamanlı nakit izleme hizmetleri sunmasına olanak tanır — kurumsal mevduatı savunan dayanıklı bir edge duruşu.
+İşlem bankaları için müşteriye dönük ürün; yürütme hızı, güvenlik ve veri şeffaflığından oluşan bir pakettir. CloudCDN deseni, bu bankaların kurumsal hazine yöneticilerine güvenli API panoları ve gerçek zamanlı nakit izleme hizmetleri sunmasına olanak tanır: kurumsal mevduatı savunan dayanıklı bir edge duruşu.
 
 ### Bölgesel ve Daha Küçük Bankalar
 
@@ -234,7 +234,7 @@ Operasyonel dayanıklılık artık görünmez bir arka ofis BT metriği değil; 
 
 Kıdemli teknoloji liderleri için yol haritası kısadır:
 
-1. **Kanıtı bir ürün olarak zorunlu kılın.** Edge'de otomatik, kendini belgeleyen hatlar için bütçe ayırın — denetçi için derlenen değil, operasyonun ürettiği kanıt.
+1. **Kanıtı bir ürün olarak zorunlu kılın.** Edge'de otomatik, kendini belgeleyen hatlar için bütçe ayırın: denetçi için derlenen değil, operasyonun ürettiği kanıt.
 2. **Durumlu edge kontrolüne geçin.** Hız sınırlamayı, WAF'ı ve kimlik doğrulamayı merkezi sunuculardan alıp atomik edge primitiflerine taşıyın.
 3. **Kriptografik ajansal sınırlar kurun.** Her otomatik araç çağrısı için passkey ve OPA doğrulamalı sıfır güven MCP geçitlerini uygulayın.
 4. **Açık kaynak derleme denetimleri talep edin.** SLSA Level 3 derleme menşeini bir hedef değil, dağıtım koşulu yapın.
@@ -251,11 +251,11 @@ Geleneksel dağıtık hız sınırlayıcılar nihai tutarlılığa dayanır; bu 
 
 **CloudCDN'i AI-yerel yapan nedir?**
 
-MCP-kontrollü operasyonları ve ajan-farkında kontrol modeli. Altyapı, kriptografik kimlik ve politika sınırlarına sahip 42 yönetilen araç üzerinden işletilir — yalnızca insan panoları için değil, otonom iş akışları için tasarlanmıştır.
+MCP-kontrollü operasyonları ve ajan-farkında kontrol modeli. Altyapı, kriptografik kimlik ve politika sınırlarına sahip 42 yönetilen araç üzerinden işletilir: yalnızca insan panoları için değil, otonom iş akışları için tasarlanmıştır.
 
 **Açık kaynak kod, sıfırıncı gün istismarı riskini artırır mı?**
 
-Hayır. Tescilli, kapalı kaynaklı CDN'ler belirsizlik yoluyla güvenliğe dayanır. CloudCDN'in kod tabanı sürekli olarak otomatik testlere, kamuya açık akran incelemesine ve SLSA Level 3 doğrulamasına tabidir — doğrulanabilir biçimde daha yüksek bir güven eşiği.
+Hayır. Tescilli, kapalı kaynaklı CDN'ler belirsizlik yoluyla güvenliğe dayanır. CloudCDN'in kod tabanı sürekli olarak otomatik testlere, kamuya açık akran incelemesine ve SLSA Level 3 doğrulamasına tabidir: doğrulanabilir biçimde daha yüksek bir güven eşiği.
 
 ## Kaynakça
 

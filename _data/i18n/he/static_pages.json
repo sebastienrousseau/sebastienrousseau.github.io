@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "חבילת תוכנת AI ארגונית לבנקאות ותשלומים — Sebastien Rousseau",
+    "title": "חבילת תוכנת AI ארגונית לבנקאות ותשלומים · Sebastien Rousseau",
     "subtitle": "חבילת תוכנת ה-AI הארגונית לבנקאות ותשלומים של סבסטיאן רוסו.",
     "description": "חבילת תוכנת ה-AI הארגונית לבנקאות ותשלומים של סבסטיאן רוסו. גלו את ISO 20022 MCP Suite: כלים מאומתים לסוכני AI על התשתית שלכם.",
     "keywords": "תוכנת בנקאות AI, חבילת תוכנת תשלומים, ISO 20022 MCP, שרת MCP, סוכני AI בבנקאות"
   },
   "research": {
-    "title": "מחקר ISO 20022, ניירות עמדה וניתוחים טכניים — Sebastien Rousseau",
+    "title": "מחקר ISO 20022, ניירות עמדה וניתוחים טכניים · Sebastien Rousseau",
     "subtitle": "מחקר ISO 20022, ניירות עמדה וניתוחים טכניים על AI בבנקאות, תשתיות תשלומים והצפנה פוסט-קוונטית, מאת סבסטיאן רוסו.",
     "description": "מחקר ISO 20022, ניירות עמדה וניתוחים טכניים על AI בבנקאות, תשתיות תשלומים והצפנה פוסט-קוונטית, מאת סבסטיאן רוסו.",
     "keywords": "מחקר ISO 20022, ניירות עמדה, ניתוח טכני, מחקר AI בבנקאות, הצפנה פוסט-קוונטית"
   },
   "library": {
-    "title": "ספריית המפתחים: נושאי בנקאות, קוד פתוח ופלייליסטים — Sebastien Rousseau",
+    "title": "ספריית המפתחים: נושאי בנקאות, קוד פתוח ופלייליסטים · Sebastien Rousseau",
     "subtitle": "ספריית המפתחים של סבסטיאן רוסו: נושאי בנקאות נבחרים, פרויקטי קוד פתוח ופלייליסטים של וידאו על AI בבנקאות, תשלומי ISO 20022 ואבטחה פוסט-קוונטית.",
     "description": "ספריית המפתחים של סבסטיאן רוסו: נושאי בנקאות נבחרים, פרויקטי קוד פתוח ופלייליסטים של וידאו על AI בבנקאות, תשלומי ISO 20022 ואבטחה פוסט-קוונטית.",
     "keywords": "ספריית מפתחים, נושאי בנקאות, פלייליסטים, קוד פתוח, ISO 20022"
   },
-  "_comment": "Hebrew static-page metadata — DRAFT pending native review. Mirrors EN/FR/DE static_pages.json shape.",
+  "_comment": "Hebrew static-page metadata: DRAFT pending native review. Mirrors EN/FR/DE static_pages.json shape.",
   "404": {
-    "title": "404 — הדף לא נמצא — Sebastien Rousseau",
+    "title": "404, הדף לא נמצא · Sebastien Rousseau",
     "subtitle": "הדף שחיפשת אינו קיים.",
-    "description": "404 — הדף לא נמצא. חזרו לדף הבית או חפשו באתר.",
+    "description": "404: הדף לא נמצא. חזרו לדף הבית או חפשו באתר.",
     "keywords": "404, שגיאה, דף לא נמצא, Sebastien Rousseau"
   },
   "about": {
-    "title": "אודות — Sebastien Rousseau",
+    "title": "אודות · Sebastien Rousseau",
     "subtitle": "עיצוב עתיד הבנקאות והשירותים הפיננסיים באמצעות אינטגרציה אסטרטגית של AI, קריפטוגרפיה פוסט-קוונטית וטכנולוגיית בלוקצ'יין.",
     "description": "Sebastien Rousseau, מנהיג בכיר בתחום התשלומים והשירותים הפיננסיים: AI יישומי, הגירת ISO 20022, קריפטוגרפיה פוסט-קוונטית, וטרנספורמציה מבנית של תשלומי סיטונאות.",
     "keywords": "Sebastien Rousseau, ביוגרפיה, בנקאות, תשלומים, AI, ISO 20022, קריפטוגרפיה פוסט-קוונטית, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "נגישות — Sebastien Rousseau",
+    "title": "נגישות · Sebastien Rousseau",
     "subtitle": "המחויבות שלנו לנגישות לפי תקני WCAG.",
     "description": "הצהרת נגישות עבור sebastienrousseau.com. WCAG 2.2 רמה AA.",
     "keywords": "נגישות, WCAG, AA, נגיש, Sebastien Rousseau"
   },
   "contact": {
-    "title": "צור קשר — Sebastien Rousseau",
+    "title": "צור קשר · Sebastien Rousseau",
     "subtitle": "צרו קשר בנוגע לייעוץ, שיחות או הזדמנויות שיתוף פעולה.",
     "description": "טופס יצירת קשר מקצועי עבור Sebastien Rousseau: ייעוץ, שיחות, שיתופי פעולה.",
     "keywords": "יצירת קשר, Sebastien Rousseau, ייעוץ, שיחות"
   },
   "made-with-static-site-generator": {
-    "title": "נוצר עם Static Site Generator — Sebastien Rousseau",
+    "title": "נוצר עם Static Site Generator · Sebastien Rousseau",
     "subtitle": "אתר זה נבנה עם מחולל האתרים הסטטי Static Site Generator בשפת Rust.",
     "description": "אתר זה נבנה עם Static Site Generator, מחולל אתרים סטטי בשפת Rust.",
     "keywords": "מחולל אתרים סטטי, Static Site Generator, Rust"
   },
   "offline": {
-    "title": "אתם במצב לא מקוון — Sebastien Rousseau",
+    "title": "אתם במצב לא מקוון · Sebastien Rousseau",
     "subtitle": "אין כרגע חיבור לאינטרנט.",
     "description": "אתם במצב לא מקוון. בדקו את החיבור ונסו שוב.",
     "keywords": "לא מקוון, ללא חיבור, שגיאת רשת"
   },
   "papers": {
-    "title": "פרסומים ומחקר — Sebastien Rousseau",
+    "title": "פרסומים ומחקר · Sebastien Rousseau",
     "subtitle": "ניירות עמדה ומחקר יישומי עבור מקבלי החלטות בכירים בתחום התשלומים, AI וקריפטוגרפיה פוסט-קוונטית.",
     "description": "ניירות לבנים, מחקר שפוט עמיתים, ופתקי תעשייה על תשלומי סיטונאות, ISO 20022, וקריפטוגרפיה פוסט-קוונטית.",
     "keywords": "ניירות לבנים, מחקר, EPAA, תשלומי סיטונאות, ISO 20022, קריפטוגרפיה פוסט-קוונטית"
   },
   "playlists": {
-    "title": "39 פלייליסטים לריכוז ולעבודה עמוקה — Sebastien Rousseau",
-    "subtitle": "ניאו סול, ג'אז פאנק, בום באפ, פרנץ' טאץ', דיפ האוס וקצבים ממערב אפריקה — יותר מ-1,700 רצועות ב-39 פלייליסטים, בחינם ב-Spotify וב-Apple Music.",
+    "title": "39 פלייליסטים לריכוז ולעבודה עמוקה · Sebastien Rousseau",
+    "subtitle": "ניאו סול, ג'אז פאנק, בום באפ, פרנץ' טאץ', דיפ האוס וקצבים ממערב אפריקה: יותר מ-1,700 רצועות ב-39 פלייליסטים, בחינם ב-Spotify וב-Apple Music.",
     "description": "39 פלייליסטים מוזיקליים שנבנו ביד לריכוז ולעבודה עמוקה: ניאו סול, נו ג'אז, בום באפ, פרנץ' טאץ', דיפ האוס, לו-פיי ואפרוביט. יותר מ-1,700 רצועות, בחינם ב-Spotify וב-Apple Music.",
     "keywords": "פלייליסטים לריכוז, מוזיקה לעבודה עמוקה, פלייליסטים לעבודה, פלייליסטים ללימודים, פלייליסט ניאו סול, פלייליסט נו ג'אז, פלייליסט ג'אז פאנק, פלייליסט בום באפ, פלייליסט ג'אז ראפ, פלייליסט פרנץ' טאץ', פלייליסט דיפ האוס, לו-פיי ללימודים, פלייליסט אפרוביט, פלייליסט דיסקו האוס, פלייליסט דאונטמפו, פלייליסט טריפ-הופ, פלייליסטים ב-Spotify, פלייליסטים ב-Apple Music, פלייליסטים נבחרים, מוזיקה לתכנות"
   },
   "privacy": {
-    "title": "מדיניות פרטיות — Sebastien Rousseau",
+    "title": "מדיניות פרטיות · Sebastien Rousseau",
     "subtitle": "איך אנחנו מטפלים בנתונים שלכם.",
     "description": "אילו נתונים אישיים האתר מעבד, מדוע, מי מעבד אותם עבורנו, כמה זמן הם נשמרים, וזכויותיכם לפי תקנות הגנת המידע הכלליות של בריטניה (UK GDPR), כולל הגשת תלונה ל-ICO.",
     "keywords": "הודעת פרטיות, UK GDPR, PECR, טופס יצירת קשר, Formspree, reCAPTCHA, ספירות אנונימיות, עוגיות, אחסון מקומי, זכויות מידע, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "Python, Rust, קוד פתוח, תשלומים, קריפטוגרפיה פוסט-קוונטית, AI"
   },
   "tags": {
-    "title": "תגיות — Sebastien Rousseau",
+    "title": "תגיות · Sebastien Rousseau",
     "subtitle": "עיון בתוכן לפי תגית.",
     "description": "עיון במאמרים ובפרויקטים לפי תגית.",
     "keywords": "תגיות, אינדקס, קלסיפיקציה"
   },
   "terms": {
-    "title": "תנאים — Sebastien Rousseau",
+    "title": "תנאים · Sebastien Rousseau",
     "subtitle": "תנאי שימוש עבור sebastienrousseau.com.",
     "description": "תנאי שימוש עבור sebastienrousseau.com.",
     "keywords": "תנאים, תנאי שימוש, משפטי"
   },
   "thanks": {
-    "title": "תודה — Sebastien Rousseau",
+    "title": "תודה · Sebastien Rousseau",
     "subtitle": "תודה שיצרתם קשר.",
     "description": "תודה. הודעתכם התקבלה.",
     "keywords": "תודה, אישור, יצירת קשר"
   },
   "topics": {
-    "title": "נושאים — Sebastien Rousseau",
+    "title": "נושאים · Sebastien Rousseau",
     "subtitle": "אשכולות נושאים: קריפטוגרפיה פוסט-קוונטית, ISO 20022, AI יישומי, Rust, בלוקצ'יין.",
     "description": "עיון לפי נושא: קריפטוגרפיה פוסט-קוונטית, ISO 20022 ותשלומים, AI יישומי, Rust וקוד פתוח, בלוקצ'יין ונכסים דיגיטליים.",
     "keywords": "קריפטוגרפיה פוסט-קוונטית, ISO 20022, AI, Rust, בלוקצ'יין"

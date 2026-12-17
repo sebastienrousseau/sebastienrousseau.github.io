@@ -4,12 +4,12 @@
 
 """A localised page must not serve an English <title>.
 
-Every locale page is self-canonical and declares its own ``lang`` — ``ms``
+Every locale page is self-canonical and declares its own ``lang``: ``ms``
 pages say ``lang="ms-MY"``, ``zh-hans`` pages say ``lang="zh-hans"``. 2154 of
 the 7004 non-EN pages nonetheless serve a ``<title>`` byte-identical to an
 English page's, from 64 distinct strings repeated across all 34 locales: the
 locale home, the article listing and its pagination, and the tag landings,
-whose title is built as ``f"{name} — Articles by topic"`` in
+whose title is built as ``f"{name}: Articles by topic"`` in
 scripts/generators/tag_landing_render.py.
 
 It matters more than a cosmetic slip. The title is the strongest on-page
@@ -24,7 +24,7 @@ than glossary strings.
 Closing the backlog is a translation job of roughly 64 strings per locale,
 not a code change, so this gate does what the slug-derivable gate does:
 enumerates the current offenders in ``localised-titles-frozen.json`` and
-fails on anything new. The set can only shrink — a page that gets a
+fails on anything new. The set can only shrink: a page that gets a
 translated title must be removed from it.
 
 Usage:  python3 tests/validation/test_localised_titles.py [--strict]
@@ -80,7 +80,7 @@ def scan() -> tuple[set[str], dict[str, str]]:
     # "Articles" is the correct French word, and fr pages were reported as
     # offenders for using it. So a title is excused only when it is one of
     # the listing templates *and* that locale's translation of it is the same
-    # string. A title the pass does not recognise is never excused — that
+    # string. A title the pass does not recognise is never excused: that
     # would quietly pardon the locale home pages, which really are English.
     offenders = {}
     for path, locale, title in localised:
@@ -97,14 +97,14 @@ def scan() -> tuple[set[str], dict[str, str]]:
     return english, offenders
 
 
-_TEMPLATE_SUFFIXES = (" — Editorial pillar", " — Articles by topic")
+_TEMPLATE_SUFFIXES = (": Editorial pillar", ": Articles by topic")
 
 
 def _is_template(title: str) -> bool:
     """Whether the title is one of the four listing templates."""
     return (
         title == "Articles"
-        or re.fullmatch(r"Articles — \d{4}", title) is not None
+        or re.fullmatch(r"Articles: \d{4}", title) is not None
         or title.endswith(_TEMPLATE_SUFFIXES)
     )
 
@@ -143,7 +143,7 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     if not PUBLIC.is_dir():
-        print("localised-titles: no public/ — run after a build", file=sys.stderr)
+        print("localised-titles: no public/, run after a build", file=sys.stderr)
         return 0
 
     _english, offenders = scan()
@@ -155,7 +155,7 @@ def main(argv: list[str] | None = None) -> int:
                         "Locale pages still serving an English <title>. Frozen so the "
                         "backlog is enumerable and cannot grow; closing it is a "
                         "translation job, not a code change. A page that gets a "
-                        "translated title must be removed from this list — the gate "
+                        "translated title must be removed from this list: the gate "
                         "fails on a stale entry, so the set can only shrink."
                     ),
                     "pages": sorted(offenders),
@@ -173,7 +173,7 @@ def main(argv: list[str] | None = None) -> int:
 
     for path in stale:
         print(
-            f"FAIL {path}: now has a localised title — remove it from {FROZEN.name} "
+            f"FAIL {path}: now has a localised title, remove it from {FROZEN.name} "
             f"(run --update-frozen)",
             file=sys.stderr,
         )

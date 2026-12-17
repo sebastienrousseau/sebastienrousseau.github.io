@@ -86,10 +86,10 @@ last_reviewed: "2026-05-24"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Acest articol documentează construcția tehnică a platformei Express Transaction Credits (EXTC) la începutul anului 2018 — în special arhitectura contractului de token construită pe ERC-223, logica de disbursare cu multi-semnătură, primitivele de ordine permanente cu blocare temporală și mecanismul de împrumut instant garantat cu colateral. Este o înregistrare a ceea ce a necesitat designul, ce a rezolvat ERC-223 pe care ERC-20 nu putea și unde rețelele de plată on-chain s-au lovit de constrângerile dure ale Ethereum public în 2018.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Acest articol documentează construcția tehnică a platformei Express Transaction Credits (EXTC) la începutul anului 2018: în special arhitectura contractului de token construită pe ERC-223, logica de disbursare cu multi-semnătură, primitivele de ordine permanente cu blocare temporală și mecanismul de împrumut instant garantat cu colateral. Este o înregistrare a ceea ce a necesitat designul, ce a rezolvat ERC-223 pe care ERC-20 nu putea și unde rețelele de plată on-chain s-au lovit de constrângerile dure ale Ethereum public în 2018.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>De ce ERC-223 în mod specific.</strong> Defectul de pierdere silențioasă al ERC-20 — tokenurile trimise contractelor fără o funcție <code>tokenFallback</code> erau distruse permanent — l-a făcut neadecvat pentru o platformă de plată de producție. ERC-223 a făcut transferurile atomice și reversibile la eșec.</li>
+  <li><strong>De ce ERC-223 în mod specific.</strong> Defectul de pierdere silențioasă al ERC-20, tokenurile trimise contractelor fără o funcție <code>tokenFallback</code> erau distruse permanent, l-a făcut neadecvat pentru o platformă de plată de producție. ERC-223 a făcut transferurile atomice și reversibile la eșec.</li>
   <li><strong>Cele cinci primitive ale contractului.</strong> Contractul Solidity al EXTC a implementat identitatea name/symbol/decimals, ofertă totală fixă, balanță și transfer conform ERC-223, autorizare multi-semnătură pentru disbursări corporative și blocări temporale bazate pe înălțimea blocului pentru ordine permanente.</li>
   <li><strong>Constrângerea de scalare.</strong> Ethereum mainnet în T1 2018 a procesat în medie 15 tranzacții pe secundă la o limită de gaz a blocului de ~8 milioane. Volumul de plăți la orice scară semnificativă ar fi saturat rețeaua.</li>
   <li><strong>Ce a anticipat designul.</strong> Modelul de token cu conformitate integrată, decontarea atomică și regulile programabile de transfer din EXTC au prefigurat decizii de design adoptate ulterior în protocoalele de creditare DeFi, tokenurile de securitate ERC-1400 și arhitecturile pilot CBDC.</li>
@@ -112,7 +112,7 @@ last_reviewed: "2026-05-24"
 
 ## Problema de design: de ce ERC-20 era insuficient
 
-Standardul ERC-20, propus în 2015 și formalizat în Ethereum Improvement Proposal 20, a definit interfața canonică de token fungibil care a alimentat boom-ul ICO din 2017–2018. Cele șase funcții de bază — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve` și `allowance` — erau suficiente pentru emisiunea și schimbul simplu de tokenuri.
+Standardul ERC-20, propus în 2015 și formalizat în Ethereum Improvement Proposal 20, a definit interfața canonică de token fungibil care a alimentat boom-ul ICO din 2017–2018. Cele șase funcții de bază (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve` și `allowance`) erau suficiente pentru emisiunea și schimbul simplu de tokenuri.
 
 Pentru o platformă de plată, totuși, ERC-20 avea un defect critic de producție. Funcția `transfer(address _to, uint256 _value)` muta tokenurile la orice adresă, inclusiv adrese de contracte, fără a declanșa niciun cod în contractul destinatar. Un contract care nu era programat specific să urmărească transferurile ERC-20 primite nu avea nicio modalitate de a le detecta. Tokenurile trimise astfel erau blocate permanent, fără niciun mecanism de recuperare.
 
@@ -122,12 +122,12 @@ Comunitatea Ethereum estima că zeci de milioane de dolari în tokenuri ERC-20 f
 
 ERC-223, propus pe tracker-ul de probleme GitHub Ethereum EIPs, a abordat problema pierderii silențioase schimbând cerințele unui transfer de token. Sub ERC-223, `transfer(address _to, uint256 _value, bytes _data)` verifica dacă adresa destinatară conținea cod de contract. Dacă da, transferul apela `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-Proprietatea critică: dacă contractul destinatar nu implementa `tokenFallback`, întreaga tranzacție de transfer se anula. Niciun token nu părăsea balanța expeditorului. Niciun token nu era blocat. Transferul era atomic — fie se finaliza cu executarea codului destinatarului, fie eșua complet cu starea neschimbată.
+Proprietatea critică: dacă contractul destinatar nu implementa `tokenFallback`, întreaga tranzacție de transfer se anula. Niciun token nu părăsea balanța expeditorului. Niciun token nu era blocat. Transferul era atomic: fie se finaliza cu executarea codului destinatarului, fie eșua complet cu starea neschimbată.
 
 Pentru EXTC, aceasta înseamnă:
 
 - **Plata la smart contracte era sigură prin construcție.** Contractele escrow, portofelele multi-sig și contractele de creditare puteau primi tokenuri EXTC fără niciun risc de pierdere ireversibilă a fondurilor.
-- **Câmpul `_data` permitea metadate bogate de plată.** Sarcina utilă de octeți putea transporta referințe la facturi, coduri de rutare sau atestări de conformitate — informații pe care un simplu transfer ERC-20 nu le putea transmite.
+- **Câmpul `_data` permitea metadate bogate de plată.** Sarcina utilă de octeți putea transporta referințe la facturi, coduri de rutare sau atestări de conformitate: informații pe care un simplu transfer ERC-20 nu le putea transmite.
 - **Costurile de gaz erau marginal mai mari.** Apelarea `tokenFallback` adăuga aproximativ 2.000–5.000 de gaz pe transfer, o cheltuială minoră la prețurile gazului din 2018.
 
 ## Arhitectura contractului EXTC
@@ -146,7 +146,7 @@ Optsprezece zecimale au oferit EXTC o precizie sub un cent, corespunzând granul
 
 ### 2. Ofertă totală fixă
 
-Oferta totală a fost stabilită la implementarea contractului și nu putea fi mărită prin emitere ulterioară. Această alegere de design a făcut EXTC deflaționar: orice tokenuri eliminate permanent din circulație — prin operații de ardere ireversibilă — au redus oferta fără înlocuire. Modelul de ofertă fixă era standard în designurile de tokenuri de plată din 2018, reflectând ipoteza influențată de Bitcoin că presiunea deflationistă era o caracteristică pentru un mijloc de schimb.
+Oferta totală a fost stabilită la implementarea contractului și nu putea fi mărită prin emitere ulterioară. Această alegere de design a făcut EXTC deflaționar: orice tokenuri eliminate permanent din circulație, prin operații de ardere ireversibilă, au redus oferta fără înlocuire. Modelul de ofertă fixă era standard în designurile de tokenuri de plată din 2018, reflectând ipoteza influențată de Bitcoin că presiunea deflationistă era o caracteristică pentru un mijloc de schimb.
 
 ### 3. Balanță și transfer conform ERC-223
 
@@ -164,7 +164,7 @@ Aceasta a eliminat riscul unui singur punct de eșec pentru conturile corporativ
 
 ### 5. Ordine permanente blocate la înălțimea blocului
 
-Plățile recurente — salarii, abonamente, rambursări programate de împrumuturi — necesitau o primitivă de ordin permanent. EXTC a implementat aceasta ca un time-lock: o înregistrare de transfer era stocată în contract cu un parametru `releaseBlock`. Transferul nu putea fi executat până când înălțimea blocului Ethereum nu atingea `releaseBlock`.
+Plățile recurente (salarii, abonamente, rambursări programate de împrumuturi) necesitau o primitivă de ordin permanent. EXTC a implementat aceasta ca un time-lock: o înregistrare de transfer era stocată în contract cu un parametru `releaseBlock`. Transferul nu putea fi executat până când înălțimea blocului Ethereum nu atingea `releaseBlock`.
 
 Înălțimea blocului ca proxy temporal era o alegere pragmatică în 2018. Ethereum viza un interval de bloc de 15 secunde, făcând înălțimea blocului un proxy rezonabil de fiabil pentru ora reală în câteva minute. Marcajele de timp absolute (`block.timestamp`) erau disponibile, dar susceptibile la manipulare de către mineri în fereastra de ±900 de secunde, făcând înălțimea blocului referința mai sigură pentru contractele financiare.
 
@@ -175,7 +175,7 @@ Primitiva de creditare EXTC era componenta cea mai complexă. Designul:
 1. **Împrumutatul blochează colateralul.** Împrumutatul apela `lockCollateral(uint256 _collateralAmount)`, transferând tokenuri EXTC în escrow-ul contractului de creditare prin ERC-223 `tokenFallback`.
 2. **Verificarea raportului împrumut-valoare.** Contractul citea un raport LTV pre-configurat (de ex. 50%) și calcula suma maximă a împrumutului față de colateralul blocat.
 3. **Disbursarea atomică a împrumutului.** Dacă colateralul îndeplinea pragul minim, contractul transfera imediat suma împrumutului la adresa împrumutatului. Fără coadă de subscriere, fără comitet de credit, fără întârziere de decontare.
-4. **Rambursare și eliberare.** La rambursare — principal plus o rată fixă a dobânzii — contractul elibera colateralul înapoi împrumutatului. Nerespectarea rambursării înainte de `releaseBlock` declanșa lichidarea automată: contractul transfera colateralul la adresa desemnată a creditorului.
+4. **Rambursare și eliberare.** La rambursare, principal plus o rată fixă a dobânzii, contractul elibera colateralul înapoi împrumutatului. Nerespectarea rambursării înainte de `releaseBlock` declanșa lichidarea automată: contractul transfera colateralul la adresa desemnată a creditorului.
 
 Întregul flux era aplicat de codul contractului. Niciuna dintre părți nu trebuia să aibă încredere în cealaltă sau să se bazeze pe un intermediar pentru a aplica termenii.
 
@@ -187,7 +187,7 @@ Două constrângeri s-au revelat în practică:
 
 **Costurile de gaz.** La vârful din ianuarie 2018, prețurile gazului Ethereum au atins 50–100 gwei, făcând un singur transfer de token ERC-223 să coste $0,50–$2,00. Pentru micro-plăți sau remitanțe de $10–$50, aceste taxe erau prohibitive.
 
-**Debitul.** Limita de gaz a blocului mainnet Ethereum la începutul anului 2018 era de aproximativ 8 milioane de gaz. Un transfer ERC-223 consuma aproximativ 50.000–80.000 de gaz. Rețeaua putea procesa astfel aproximativ 100–160 de transferuri de tokenuri EXTC pe bloc, sau aproximativ 7–11 pe secundă la intervalul de bloc de 15 secunde. Scala rețelei de plată — sute sau mii de tranzacții pe secundă — nu era realizabilă pe Ethereum public fără infrastructura Layer-2 care nu exista încă în formă de producție.
+**Debitul.** Limita de gaz a blocului mainnet Ethereum la începutul anului 2018 era de aproximativ 8 milioane de gaz. Un transfer ERC-223 consuma aproximativ 50.000–80.000 de gaz. Rețeaua putea procesa astfel aproximativ 100–160 de transferuri de tokenuri EXTC pe bloc, sau aproximativ 7–11 pe secundă la intervalul de bloc de 15 secunde. Scala rețelei de plată, sute sau mii de tranzacții pe secundă, nu era realizabilă pe Ethereum public fără infrastructura Layer-2 care nu exista încă în formă de producție.
 
 Acestea erau constrângeri de infrastructură, nu defecte de design în EXTC. Logica contractului era corectă. Blockchain-ul subiacent nu putea încă susține volumul de plată la scara industriei financiare.
 
@@ -195,13 +195,13 @@ Acestea erau constrângeri de infrastructură, nu defecte de design în EXTC. Lo
 
 Mai multe tipare de design din EXTC au fost validate de dezvoltarea ulterioară:
 
-**Transferul atomic de token cu notificarea destinatarului** — proprietatea de bază ERC-223 — a devenit baza pentru ERC-777 (2019), care a extins modelul de notificare și a fost ulterior incorporat în protocoalele de creditare DeFi. Tiparul `tokenFallback` apare în toată arhitectura modernă DeFi.
+**Transferul atomic de token cu notificarea destinatarului**, proprietatea de bază ERC-223, a devenit baza pentru ERC-777 (2019), care a extins modelul de notificare și a fost ulterior incorporat în protocoalele de creditare DeFi. Tiparul `tokenFallback` apare în toată arhitectura modernă DeFi.
 
-**Autorizarea multi-semnătură pentru disbursările corporative** — tiparul de a necesita mai multe semnături on-chain înainte de execuție — a devenit modelul standard pentru managementul trezoreriei DAO și soluțiile de custodie instituțională. Gnosis Safe, lansat în 2018, a popularizat acest tipar la scară.
+**Autorizarea multi-semnătură pentru disbursările corporative**, tiparul de a necesita mai multe semnături on-chain înainte de execuție, a devenit modelul standard pentru managementul trezoreriei DAO și soluțiile de custodie instituțională. Gnosis Safe, lansat în 2018, a popularizat acest tipar la scară.
 
-**Împrumuturi instant garantate cu colateral fără intermediari** — mecanismul de blocare a colateralului în escrow și eliberarea atomică a veniturilor împrumutului — este designul fundamental al protocoalelor de creditare DeFi precum Compound (2018) și Aave (2020).
+**Împrumuturi instant garantate cu colateral fără intermediari**, mecanismul de blocare a colateralului în escrow și eliberarea atomică a veniturilor împrumutului, este designul fundamental al protocoalelor de creditare DeFi precum Compound (2018) și Aave (2020).
 
-**Blocări temporale la înălțimea blocului pentru plăți programate** — tiparul de codificare a timpului de execuție viitor în contract — apare în contractele de vesting de tokenuri, propunerile de guvernanță amânate și designurile oracolelor de preț mediu ponderat în timp (TWAP) din ecosistemul DeFi.
+**Blocări temporale la înălțimea blocului pentru plăți programate**, tiparul de codificare a timpului de execuție viitor în contract, apare în contractele de vesting de tokenuri, propunerile de guvernanță amânate și designurile oracolelor de preț mediu ponderat în timp (TWAP) din ecosistemul DeFi.
 
 Experimentul EXTC nu a ajuns la scară de producție. Infrastructura necesară pentru a face designul viabil a necesitat încă trei până la cinci ani pentru a se matura. Întrebările de design pe care le-a pus erau cele corecte pentru 2018.
 
@@ -209,7 +209,7 @@ Experimentul EXTC nu a ajuns la scară de producție. Infrastructura necesară p
 
 **De ce ERC-223 nu a fost niciodată adoptat ca standard dominant de token, în ciuda corectării defectului ERC-20?**
 
-ERC-223 impunea contractelor destinatare să implementeze `tokenFallback`, rupând compatibilitatea cu miile de contracte deja implementate pentru tokenuri ERC-20. Ecosistemul ERC-20 existent era prea mare pentru migrare. Propunerile ulterioare — în special ERC-777 și ERC-1363 — au abordat aceeași problemă cu compromisuri diferite de compatibilitate, dar ERC-20 a rămas dominant printr-o combinație de efecte de rețea și introducerea tiparelor de tokenuri ambalate care evitau scenariul pierderii silențioase.
+ERC-223 impunea contractelor destinatare să implementeze `tokenFallback`, rupând compatibilitatea cu miile de contracte deja implementate pentru tokenuri ERC-20. Ecosistemul ERC-20 existent era prea mare pentru migrare. Propunerile ulterioare, în special ERC-777 și ERC-1363, au abordat aceeași problemă cu compromisuri diferite de compatibilitate, dar ERC-20 a rămas dominant printr-o combinație de efecte de rețea și introducerea tiparelor de tokenuri ambalate care evitau scenariul pierderii silențioase.
 
 **Ce s-a întâmplat cu tokenul și platforma EXTC?**
 
@@ -227,7 +227,7 @@ Contractul EXTC a fost scris pentru Solidity 0.4.x, versiunea dominantă la înc
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").
 
 <!-- enrich-start -->

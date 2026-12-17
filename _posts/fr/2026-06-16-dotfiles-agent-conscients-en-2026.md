@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Poste de développeur en lumière tamisée — symbolisant des dotfiles agent-conscients, reproductibles et sécurisés pour serveurs MCP, signature SLSA, secrets age/SOPS et parité multi-shell"
+banner_alt: "Poste de développeur en lumière tamisée : symbolisant des dotfiles agent-conscients, reproductibles et sécurisés pour serveurs MCP, signature SLSA, secrets age/SOPS et parité multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Les dotfiles agent-conscients sont un modèle de poste de développeur sécurisé et reproductible pour l'ère MCP — configuration déclarative via Chezmoi, secrets SOPS/age, provenance SLSA niveau 3, parité multi-shell et bacs à sable bornés pour les agents IA locaux."
+description: "Les dotfiles agent-conscients sont un modèle de poste de développeur sécurisé et reproductible pour l'ère MCP : configuration déclarative via Chezmoi, secrets SOPS/age, provenance SLSA niveau 3, parité multi-shell et bacs à sable bornés pour les agents IA locaux."
 format-detection: "telephone=no"
 hreflang: "fr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles agent-conscients : poste de développeur sécurisé"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Les dotfiles agent-conscients en 2026 traitent le poste de développeur comme une infrastructure de chaîne d'approvisionnement — configuration déclarative gérée par Chezmoi, conscience MCP, versions signées SLSA, secrets age/SOPS, démarrage sous la seconde et parité macOS/Linux/WSL."
+excerpt: "Les dotfiles agent-conscients en 2026 traitent le poste de développeur comme une infrastructure de chaîne d'approvisionnement : configuration déclarative gérée par Chezmoi, conscience MCP, versions signées SLSA, secrets age/SOPS, démarrage sous la seconde et parité macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> Le poste de développeur n'est plus un simple terminal ; c'est un participant actif de la chaîne d'approvisionnement logicielle et une interface directe avec le plan de contrôle IA local. Les assistants IA en terminal et les serveurs <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> exécutent des commandes shell locales, inspectent des dépôts et lisent directement des fichiers de configuration sensibles. <a href="https://github.com/sebastienrousseau/dotfiles">Les Dotfiles de Sebastien Rousseau</a> sont un cadre déclaratif open source qui bâtit des postes sécurisés et reproductibles sur macOS, Linux et Windows Subsystem for Linux (WSL) — intégrant <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> et la provenance de build SLSA niveau 3 pour isoler les secrets en mémoire et borner les chemins d'exécution des modèles IA locaux.</p>
+<p class="post-lead-tldr"><strong>En bref.</strong> Le poste de développeur n'est plus un simple terminal ; c'est un participant actif de la chaîne d'approvisionnement logicielle et une interface directe avec le plan de contrôle IA local. Les assistants IA en terminal et les serveurs <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> exécutent des commandes shell locales, inspectent des dépôts et lisent directement des fichiers de configuration sensibles. <a href="https://github.com/sebastienrousseau/dotfiles">Les Dotfiles de Sebastien Rousseau</a> sont un cadre déclaratif open source qui bâtit des postes sécurisés et reproductibles sur macOS, Linux et Windows Subsystem for Linux (WSL) : intégrant <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> et la provenance de build SLSA niveau 3 pour isoler les secrets en mémoire et borner les chemins d'exécution des modèles IA locaux.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Le poste est une infrastructure de chaîne d'approvisionnement.</strong> La configuration de l'environnement de développement doit être traitée avec la même rigueur déclarative que les déploiements de serveurs de production, en éliminant la dérive manuelle de configuration.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Faire le lien entre configuration déclarative du poste de travail et chaînes d'approvisionnement logicielles sécurisées à l'ère des modèles IA locaux et des outils développeur agentiques.
 
-La référence open source de cet article est [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — configuration déclarative du poste de travail"). Le dépôt se positionne ainsi : dotfiles déclaratifs pour macOS, Linux et WSL, offrant parité multi-shell, démarrage sous la seconde, versions signées SLSA et configuration consciente d'IA/MCP.
+La référence open source de cet article est [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles : configuration déclarative du poste de travail"). Le dépôt se positionne ainsi : dotfiles déclaratifs pour macOS, Linux et WSL, offrant parité multi-shell, démarrage sous la seconde, versions signées SLSA et configuration consciente d'IA/MCP.
 
 ## Pourquoi ce projet open source compte en 2026
 
@@ -135,13 +135,13 @@ La sécurité de l'environnement de développement a basculé radicalement avec 
 
 Si l'environnement local du développeur manque de frontières strictes, ces outils IA autonomes peuvent lire par inadvertance des données personnelles sensibles, faire fuiter des identifiants cloud vers des API LLM publiques, ou exécuter des paquets malveillants pendant des builds automatisés.
 
-Au titre du règlement sur la résilience opérationnelle numérique (DORA) et du cadre de cybersécurité NIST (CSF) 2.0, les institutions financières sont légalement tenues de vérifier la provenance et l'intégrité de sécurité de chaque appareil accédant à la chaîne d'approvisionnement logicielle. Les « ordinateurs portables snowflake » — configurations manuelles, non auditées et dérivantes — ne sont plus conformes aux standards bancaires mondiaux.
+Au titre du règlement sur la résilience opérationnelle numérique (DORA) et du cadre de cybersécurité NIST (CSF) 2.0, les institutions financières sont légalement tenues de vérifier la provenance et l'intégrité de sécurité de chaque appareil accédant à la chaîne d'approvisionnement logicielle. Les « ordinateurs portables snowflake » (configurations manuelles, non auditées et dérivantes) ne sont plus conformes aux standards bancaires mondiaux.
 
 [Les Dotfiles de Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) résolvent ce problème. C'est un cadre open source et déclaratif de gestion du poste de travail qui établit des postes de développeur sécurisés et reproductibles. En imposant une base de configuration standardisée et auditable, le projet délivre un Return on Resilience (RoR) élevé, faisant passer l'onboarding développeur de semaines à heures et protégeant les chaînes d'approvisionnement financières sensibles des vulnérabilités d'endpoint.
 
 ## Le prisme architectural du poste agent-conscient 2026
 
-Le cadre dotfiles fonctionne comme un gestionnaire d'environnement déclaratif et sécurisé — tous les shells, outils et secrets locaux gérés, audités et isolés de façon systématique :
+Le cadre dotfiles fonctionne comme un gestionnaire d'environnement déclaratif et sécurisé : tous les shells, outils et secrets locaux gérés, audités et isolés de façon systématique :
 
 | Couche | Décision de conception | Pourquoi cela compte | Risque en cas de mauvaise gestion |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Pour maintenir une sécurité absolue sur le parc de développement, les Chief I
 
 ## Pourquoi la configuration déclarative est le cœur de la sécurité du poste
 
-Les approches traditionnelles d'installation du poste de développeur sont très manuelles et produisent des « ordinateurs portables snowflake » — des environnements où les configurations dérivent au fil du temps à mesure que les développeurs installent des outils personnalisés, ajustent des variables et modifient des scripts locaux. Cette dérive crée plusieurs vulnérabilités critiques :
+Les approches traditionnelles d'installation du poste de développeur sont très manuelles et produisent des « ordinateurs portables snowflake » : des environnements où les configurations dérivent au fil du temps à mesure que les développeurs installent des outils personnalisés, ajustent des variables et modifient des scripts locaux. Cette dérive crée plusieurs vulnérabilités critiques :
 
 1. **Configurations fantômes non suivies.** Les ordinateurs portables qui dérivent font souvent tourner des paquets logiciels obsolètes et vulnérables, ou des scripts locaux qui contournent les outils de sécurité de l'entreprise.
 2. **Fuite de secrets.** Les développeurs codent fréquemment en dur des clés API, des jetons GitHub ou des identifiants AWS directement dans des scripts en clair ou des profils shell, les rendant hautement vulnérables au vol.
@@ -250,7 +250,7 @@ MCP est un standard ouvert qui permet aux modèles IA d'exécuter en sécurité 
 
 **Quels shells le cadre prend-il en charge ?**
 
-Bash, Zsh, Fish, Nushell et PowerShell — avec parité sur macOS, Linux et WSL, de sorte que le comportement des commandes reste identique quel que soit le terminal ouvert par le développeur.
+Bash, Zsh, Fish, Nushell et PowerShell, avec parité sur macOS, Linux et WSL, de sorte que le comportement des commandes reste identique quel que soit le terminal ouvert par le développeur.
 
 ## Références
 

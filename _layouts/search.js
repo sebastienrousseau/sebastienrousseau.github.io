@@ -2,14 +2,14 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /*
- * On-site search runtime — sebastienrousseau.com
+ * On-site search runtime · sebastienrousseau.com
  * ------------------------------------------------
  * Dependency-free, client-side full-text search over the per-locale
  * `search-index.json` the build already emits (see ADR-0010, DX plan Phase 2).
  *
  * Loaded LAZILY (injected on first Cmd/Ctrl-K, or on the /search page) so it
  * adds 0 to initial LCP on every other page. Same-origin, under the site's
- * hash-strict `script-src 'self'` — no CSP relaxation, no inline handlers.
+ * hash-strict `script-src 'self'`: no CSP relaxation, no inline handlers.
  *
  * Provides:
  *   - a Cmd/Ctrl-K command-palette overlay (role=dialog + role=listbox),
@@ -79,7 +79,7 @@
     // whole tokens; a substring pass (below) recovers those matches.
     return q
       .toLowerCase()
-      .split(/[\s,.;:!?/()"'`’–—\[\]{}<>|]+/)
+      .split(/[\s,.;:!?/()"'`’–\u2014\[\]{}<>|]+/)
       .filter(function (t) {
         return t.length > 0;
       });
@@ -318,7 +318,7 @@
     });
     var n = results.length;
     var tmpl = this.ui.ui.resultsLabel || "Search results";
-    this.setStatus(n + " — " + tmpl);
+    this.setStatus(n + " " + tmpl);
   };
 
   ResultsView.prototype.setStatus = function (text) {

@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Le portefeuille sort en décembre. Les banques suivront un an après.
 
-**Pendant dix ans, les banques ont détenu l'identifiant.** L'établissement émettait l'attestation, exécutait l'authentification, conservait la piste d'audit et décidait de ce que « vérifié » voulait dire. Le règlement européen sur l'identité numérique met fin à cet arrangement sans jamais le dire frontalement. Il impose à chaque État membre de mettre un portefeuille à la disposition de ses citoyens d'ici décembre 2026, et il impose aux banques — désignées par secteur, non par déduction — d'accepter ce portefeuille pour l'authentification forte de l'utilisateur d'ici décembre 2027. Entre ces deux dates s'étend une année où l'attestation existe, où les clients la détiennent, et où l'obligation n'a pas encore mordu. La plupart des établissements traitent cette année comme du mou. C'est la fenêtre de construction.
+**Pendant dix ans, les banques ont détenu l'identifiant.** L'établissement émettait l'attestation, exécutait l'authentification, conservait la piste d'audit et décidait de ce que « vérifié » voulait dire. Le règlement européen sur l'identité numérique met fin à cet arrangement sans jamais le dire frontalement. Il impose à chaque État membre de mettre un portefeuille à la disposition de ses citoyens d'ici décembre 2026, et il impose aux banques (désignées par secteur, non par déduction) d'accepter ce portefeuille pour l'authentification forte de l'utilisateur d'ici décembre 2027. Entre ces deux dates s'étend une année où l'attestation existe, où les clients la détiennent, et où l'obligation n'a pas encore mordu. La plupart des établissements traitent cette année comme du mou. C'est la fenêtre de construction.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Le Regulation (EU) 2024/1183 a réécrit eIDAS. Deux dates comptent : au <strong>24 décembre 2026</strong>, chaque État membre doit fournir au moins un portefeuille européen d'identité numérique, et au <strong>24 décembre 2027</strong>, les grandes et moyennes parties utilisatrices des secteurs listés — banque et services financiers en font partie — doivent l'accepter pour l'authentification forte de l'utilisateur lorsqu'un utilisateur le demande. Le rôle de la banque passe d'émetteur d'attestations à partie utilisatrice enregistrée, et l'enregistrement est une condition juridique préalable, pas une condition technique. L'ingénierie n'a rien de remarquable. Les conséquences en matière de gouvernance, de responsabilité et de vérification d'identité, si.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Le Regulation (EU) 2024/1183 a réécrit eIDAS. Deux dates comptent : au <strong>24 décembre 2026</strong>, chaque État membre doit fournir au moins un portefeuille européen d'identité numérique, et au <strong>24 décembre 2027</strong>, les grandes et moyennes parties utilisatrices des secteurs listés, banque et services financiers en font partie, doivent l'accepter pour l'authentification forte de l'utilisateur lorsqu'un utilisateur le demande. Le rôle de la banque passe d'émetteur d'attestations à partie utilisatrice enregistrée, et l'enregistrement est une condition juridique préalable, pas une condition technique. L'ingénierie n'a rien de remarquable. Les conséquences en matière de gouvernance, de responsabilité et de vérification d'identité, si.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>L'acceptation se joue aux conditions de l'utilisateur.</strong> L'obligation se déclenche sur demande volontaire de l'utilisateur. Une banque ne choisit pas quels clients peuvent présenter un portefeuille, seulement si elle est prête le jour où ils le font.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ce texte est du droit établi, contrairement à l'essentiel du dossier 2026.** Le Regulation (EU) 2024/1183 est en vigueur. Les dates sont fixées dans le texte plutôt qu'en suspens en trilogue, ce qui en fait l'un des rares programmes que l'on peut planifier avec confiance.
 > - **La banque devient partie utilisatrice.** C'est un rôle juridique défini, assorti d'une obligation d'enregistrement. C'est le premier régime d'identité dans lequel une banque doit déclarer formellement, auprès d'un organisme d'enregistrement public, ce qu'elle entend demander à ses clients.
-> - **L'acceptation n'est pas une stratégie d'authentification.** L'obligation consiste à accepter une présentation de portefeuille lorsqu'un utilisateur en propose une. Ce que la banque fait du niveau d'assurance obtenu — et la façon dont elle le concilie avec son propre modèle de risque — lui reste laissé.
+> - **L'acceptation n'est pas une stratégie d'authentification.** L'obligation consiste à accepter une présentation de portefeuille lorsqu'un utilisateur en propose une. Ce que la banque fait du niveau d'assurance obtenu, et la façon dont elle le concilie avec son propre modèle de risque, lui reste laissé.
 > - **Le plus dur commence après la vérification de l'attestation.** Une présentation cryptographiquement valide vous dit que le porteur est bien celui que l'État désigne. Elle ne vous dit pas s'il s'agit de la personne qui a ouvert le compte en 2014.
 
 ## Deux dates, un écart
@@ -117,17 +117,17 @@ Le Regulation (EU) 2024/1183 a modifié le règlement eIDAS d'origine, le Regula
 
 La première pèse sur les États membres. Au **24 décembre 2026**, chacun doit mettre au moins un portefeuille européen d'identité numérique à la disposition de ses citoyens et résidents. C'est une obligation de fourniture : l'État, ou une partie qu'il désigne, fournit le portefeuille, et les personnes physiques ne le paient pas.
 
-La seconde pèse sur les parties utilisatrices. Au **24 décembre 2027**, au titre de l'Article 5f, les grandes et moyennes parties utilisatrices légalement ou contractuellement tenues d'utiliser l'authentification forte de l'utilisateur à des fins d'identification — et qui opèrent dans l'un des secteurs listés, dont la banque et les services financiers — doivent accepter le portefeuille lorsqu'un utilisateur demande volontairement à s'en servir.
+La seconde pèse sur les parties utilisatrices. Au **24 décembre 2027**, au titre de l'Article 5f, les grandes et moyennes parties utilisatrices légalement ou contractuellement tenues d'utiliser l'authentification forte de l'utilisateur à des fins d'identification (et qui opèrent dans l'un des secteurs listés, dont la banque et les services financiers) doivent accepter le portefeuille lorsqu'un utilisateur demande volontairement à s'en servir.
 
 Douze mois séparent ces deux échéances, et l'ordre compte. L'attestation arrive d'abord. L'obligation de l'accepter arrive un an plus tard.
 
-La plupart des plans de programme que j'ai vus s'ancrent sur la date de 2027, ce qui est une lecture raisonnable d'une échéance de conformité et une lecture médiocre du risque réel. À partir de décembre 2026, les clients d'une banque peuvent détenir une attestation d'identité numérique délivrée par l'État que la banque ne sait pas encore consommer. Les concurrents qui le savent s'en serviront — pour des délais d'entrée en relation comptés en secondes plutôt qu'en jours, et pour des parcours de réauthentification qui suppriment purement et simplement le téléversement de documents. L'échéance est en 2027. L'exposition concurrentielle commence en 2026.
+La plupart des plans de programme que j'ai vus s'ancrent sur la date de 2027, ce qui est une lecture raisonnable d'une échéance de conformité et une lecture médiocre du risque réel. À partir de décembre 2026, les clients d'une banque peuvent détenir une attestation d'identité numérique délivrée par l'État que la banque ne sait pas encore consommer. Les concurrents qui le savent s'en serviront : pour des délais d'entrée en relation comptés en secondes plutôt qu'en jours, et pour des parcours de réauthentification qui suppriment purement et simplement le téléversement de documents. L'échéance est en 2027. L'exposition concurrentielle commence en 2026.
 
 ## Partie utilisatrice est un rôle juridique, pas un motif d'intégration
 
 C'est la disposition la plus souvent sautée dans les lectures techniques, et c'est celle dont le délai de mise en œuvre est le plus long.
 
-Au titre de l'Article 5b, une partie qui entend s'appuyer sur les portefeuilles européens d'identité numérique doit s'enregistrer dans l'État membre où elle est établie. L'enregistrement n'est pas une inscription sur un portail développeur. Il identifie l'établissement, consigne l'État membre d'établissement et le numéro d'enregistrement et — c'est décisif — couvre l'usage prévu, y compris les attributs que la partie utilisatrice demandera.
+Au titre de l'Article 5b, une partie qui entend s'appuyer sur les portefeuilles européens d'identité numérique doit s'enregistrer dans l'État membre où elle est établie. L'enregistrement n'est pas une inscription sur un portail développeur. Il identifie l'établissement, consigne l'État membre d'établissement et le numéro d'enregistrement et, c'est décisif, couvre l'usage prévu, y compris les attributs que la partie utilisatrice demandera.
 
 Trois conséquences en découlent, et aucune n'est un problème d'ingénierie.
 
@@ -135,7 +135,7 @@ Trois conséquences en découlent, et aucune n'est un problème d'ingénierie.
 
 **Les évolutions produit acquièrent une dépendance d'enregistrement.** Un nouveau parcours qui exige un attribut hors du périmètre enregistré n'est pas un élément de sprint. Quel que soit le délai administratif constaté dans chaque État membre, ce n'est pas le jour même.
 
-**Les banques multi-juridictionnelles s'enregistrent en plusieurs endroits.** Un établissement implanté dans plusieurs États membres traite avec plusieurs organismes d'enregistrement. Le portefeuille est conçu pour être transfrontalier — un portefeuille allemand fonctionne avec une partie utilisatrice française — mais l'obligation d'enregistrement s'attache à l'établissement, et la structure du groupe détermine le nombre de conversations que cela représente.
+**Les banques multi-juridictionnelles s'enregistrent en plusieurs endroits.** Un établissement implanté dans plusieurs États membres traite avec plusieurs organismes d'enregistrement. Le portefeuille est conçu pour être transfrontalier, un portefeuille allemand fonctionne avec une partie utilisatrice française, mais l'obligation d'enregistrement s'attache à l'établissement, et la structure du groupe détermine le nombre de conversations que cela représente.
 
 ### Tableau 1 : la position de la banque, avant et après
 
@@ -166,7 +166,7 @@ Une présentation de portefeuille apporte l'assurance cryptographique qu'un ense
 
 Elle ne vous dit pas que cette personne est le client qui a ouvert le compte.
 
-Pour l'entrée en relation, la distinction pèse peu — le portefeuille est proche de l'idéal, et une vérification d'identité qui exige aujourd'hui un scan de document, un contrôle de vivacité et une revue manuelle se réduit à une présentation unique. Pour un portefeuille de clients existants, elle pèse énormément. Rattacher une identité numérique délivrée par l'État à un compte ouvert en 2014 sur la foi d'un passeport depuis expiré, sous un nom qui a peut-être changé, est un problème d'appariement d'enregistrements. C'est le même travail de résolution d'entité que l'open finance et les programmes de données clients redécouvrent sans cesse, et il ne devient pas plus facile parce que l'attestation entrante est cryptographiquement excellente.
+Pour l'entrée en relation, la distinction pèse peu : le portefeuille est proche de l'idéal, et une vérification d'identité qui exige aujourd'hui un scan de document, un contrôle de vivacité et une revue manuelle se réduit à une présentation unique. Pour un portefeuille de clients existants, elle pèse énormément. Rattacher une identité numérique délivrée par l'État à un compte ouvert en 2014 sur la foi d'un passeport depuis expiré, sous un nom qui a peut-être changé, est un problème d'appariement d'enregistrements. C'est le même travail de résolution d'entité que l'open finance et les programmes de données clients redécouvrent sans cesse, et il ne devient pas plus facile parce que l'attestation entrante est cryptographiquement excellente.
 
 Les établissements qui traitent l'intégration du portefeuille comme un projet de canal construiront un flux de présentation fonctionnel, puis découvriront que la défaillance intéressante est le taux d'appariement avec leur propre référentiel client. Ce chantier a un long délai de mise en œuvre et ne dépend d'aucun acte d'exécution. Il peut commencer maintenant.
 
@@ -176,7 +176,7 @@ Les établissements qui traitent l'intégration du portefeuille comme un projet 
 |---|---|---|
 | Enregistrement comme partie utilisatrice dans chaque État membre d'établissement | Organisme d'enregistrement opérationnel | Arrêter le périmètre d'attributs que vous déclarerez |
 | Vérification des présentations, gestion des listes de confiance et de la révocation | Oui, pour les tests de bout en bout | Choix du protocole et conception du service |
-| Rattachement d'une identité vérifiée à un dossier client existant | Non | Oui — c'est le chemin critique |
+| Rattachement d'une identité vérifiée à un dossier client existant | Non | Oui : c'est le chemin critique |
 | Conciliation de l'acceptation du portefeuille avec les obligations SCA | Non | Oui |
 | Responsabilité, gestion des incidents et des litiges pour une attestation que vous n'avez pas émise | Non | Oui |
 | Revue de minimisation des attributs sur les parcours existants | Non | Oui |

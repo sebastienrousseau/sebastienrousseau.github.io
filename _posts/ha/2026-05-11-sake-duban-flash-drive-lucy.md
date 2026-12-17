@@ -22,7 +22,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 11, 2026"
-description: "Shekaru goma sha biyu bayan, fim ɗin Lucy na Besson yana karantawa kamar gwajin tunani game da ilimi da ke ƙaura daga jiki zuwa na'ura — LLMs da qubits sun tabbatar da shi a ɓoye."
+description: "Shekaru goma sha biyu bayan, fim ɗin Lucy na Besson yana karantawa kamar gwajin tunani game da ilimi da ke ƙaura daga jiki zuwa na'ura: LLMs da qubits sun tabbatar da shi a ɓoye."
 docs: https://validator.w3.org/feed/docs/rss2.html
 excerpt: "Shekaru goma sha biyu bayan fitowarsa, fim ɗin Luc Besson mai suna *Lucy* yana karantawa kamar gwajin tunani game da abin da ke faruwa lokacin da ilimin ɗan adam ya ƙaura daga na halitta zuwa..."
 format-detection: "telephone=no"

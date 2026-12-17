@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "موظف مكتبي مع مساعد صوتي وحاسوب محمول — رمز لرسائل المدفوعات بين البنوك المهيكلة والقابلة للقراءة آلياً التي تجعلها أتمتة pacs.008 قابلة للبرمجة"
+banner_alt: "موظف مكتبي مع مساعد صوتي وحاسوب محمول: رمز لرسائل المدفوعات بين البنوك المهيكلة والقابلة للقراءة آلياً التي تجعلها أتمتة pacs.008 قابلة للبرمجة"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 مكتبة Python مفتوحة المصدر تُؤتمت توليد رسائل التحويل الائتماني للعميل FI-to-FI وفق ISO 20022 pacs.008 والتحقق منها — عناوين مهيكلة، وتغليف BAH head.001، ومجاميع تحقق BIC/LEI/IBAN، وتتبع UETR عبر OpenTelemetry — مبنية لسقف SWIFT في نوفمبر 2026."
+description: "pacs008 مكتبة Python مفتوحة المصدر تُؤتمت توليد رسائل التحويل الائتماني للعميل FI-to-FI وفق ISO 20022 pacs.008 والتحقق منها: عناوين مهيكلة، وتغليف BAH head.001، ومجاميع تحقق BIC/LEI/IBAN، وتتبع UETR عبر OpenTelemetry: مبنية لسقف SWIFT في نوفمبر 2026."
 format-detection: "telephone=no"
 hreflang: "ar"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "أتمتة pacs.008 لحقبة ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 مجموعة أدوات Python مفتوحة المصدر تجعل رسائل التحويل الائتماني للعميل FI-to-FI وفق ISO 20022 قابلة للبرمجة — عناوين مهيكلة، وتحقق، وتوجيه، وروابط امتثال، وسقف SWIFT في نوفمبر 2026 ضمن الإعدادات الافتراضية."
+excerpt: "pacs008 مجموعة أدوات Python مفتوحة المصدر تجعل رسائل التحويل الائتماني للعميل FI-to-FI وفق ISO 20022 قابلة للبرمجة: عناوين مهيكلة، وتحقق، وتوجيه، وروابط امتثال، وسقف SWIFT في نوفمبر 2026 ضمن الإعدادات الافتراضية."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 ردمُ الهوة بين البيانات المالية القديمة والرسائل المهيكلة بين البنوك عبر مسار Python قابل للتدقيق ومتحقَّق منه وفق المخطط.
 
-المرجع المفتوح المصدر لهذا المقال هو [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — مكتبة Python مفتوحة المصدر"). وُضِع المستودع باعتباره مكتبة Python لأتمتة رسائل XML للتحويل الائتماني للعميل FI-to-FI وفق ISO 20022 pacs.008.
+المرجع المفتوح المصدر لهذا المقال هو [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: مكتبة Python مفتوحة المصدر"). وُضِع المستودع باعتباره مكتبة Python لأتمتة رسائل XML للتحويل الائتماني للعميل FI-to-FI وفق ISO 20022 pacs.008.
 
 ## لماذا يهم هذا المشروع المفتوح المصدر في 2026
 
@@ -204,7 +204,7 @@ site_software: "Static Site Generator, Rust"
 
 ## تصميم مسار محكوم الحدود بين البنوك
 
-ثغرة كبرى في المقاصة بين البنوك هي "توليد الدفعات غير المحكوم" — توليد ملفات دون حلقة تحقق واضحة ومحكومة الحدود. صُمِّم pacs008 ليعمل بوصفه محرك التحقق الجوهري داخل مسار معاملات متعدد المراحل ومضبوط بصرامة.
+ثغرة كبرى في المقاصة بين البنوك هي "توليد الدفعات غير المحكوم": توليد ملفات دون حلقة تحقق واضحة ومحكومة الحدود. صُمِّم pacs008 ليعمل بوصفه محرك التحقق الجوهري داخل مسار معاملات متعدد المراحل ومضبوط بصرامة.
 
 يُظهر التدفق التشغيلي أدناه كيف تمرُّ بيانات المعاملات الخام عبر مسار pacs008 لتوليد ملف pacs.008 آمن تعمياً ومتوافق مع المخطط، مُغلَّف داخل مغلَّف BAH:
 
@@ -299,7 +299,7 @@ graph TD
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="مدفوعات الجملة العالمية في 2026: ISO 20022، وتجديد RTGS، واقتصاديات التشغيل البيني" tabindex="-1"><img alt="خريطة معمارية لمدفوعات الجملة العالمية لعام 2026 تعرض ISO 20022، وتجديد RTGS، والممرات العابرة للحدود، ونوافذ السيولة، وتجارب تسوية DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">مدفوعات الجملة العالمية في 2026: ISO 20022، وتجديد RTGS، واقتصاديات التشغيل البيني</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="الذكاء الاصطناعي كنظام تشغيل للمدفوعات: الاحتيال، والتوجيه، والمرونة، والامتثال في 2026" tabindex="-1"><img alt="رسم تخطيطي لنظام تشغيل المدفوعات بالذكاء الاصطناعي يعرض تقييم الاحتيال، والتوجيه متعدد الشبكات، وتوقُّع السيولة، وبيانات ISO 20022، وفحص الامتثال، وإصلاح الاستثناءات" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">الذكاء الاصطناعي كنظام تشغيل للمدفوعات: الاحتيال، والتوجيه، والمرونة، والامتثال في 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="سقف العنوان المهيكل لـ pacs.008 في نوفمبر 2026: نظرة بستة أشهر" tabindex="-1"><img alt="رسم تخطيطي للعنوان المهيكل وفق ISO 20022 pacs.008 — حقول رسائل المدفوعات العابرة للحدود مع إبراز TwnNm وCtry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">سقف العنوان المهيكل لـ pacs.008 في نوفمبر 2026: نظرة بستة أشهر</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="سقف العنوان المهيكل لـ pacs.008 في نوفمبر 2026: نظرة بستة أشهر" tabindex="-1"><img alt="رسم تخطيطي للعنوان المهيكل وفق ISO 20022 pacs.008: حقول رسائل المدفوعات العابرة للحدود مع إبراز TwnNm وCtry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">سقف العنوان المهيكل لـ pacs.008 في نوفمبر 2026: نظرة بستة أشهر</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometri arsitektural di bawah cahaya dramatis — melambangkan peran NoyaLib sebagai parser YAML Rust yang aman dan menahan beban di balik CI, Kubernetes, MCP, dan konfigurasi layanan keuangan"
+banner_alt: "Geometri arsitektural di bawah cahaya dramatis: melambangkan peran NoyaLib sebagai parser YAML Rust yang aman dan menahan beban di balik CI, Kubernetes, MCP, dan konfigurasi layanan keuangan"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Parser YAML Rust Lebih Aman untuk AI, MCP & Keuangan"
 short_name: "sebastienrousseau"
-subtitle: "Tumpukan YAML Rust yang lebih aman — NoyaLib — mengubah YAML 1.2 dari markup sederhana menjadi bidang kendali konfigurasi yang aman secara kriptografis dan patuh spesifikasi untuk agen AI, MCP, Kubernetes, dan infrastruktur layanan keuangan."
+subtitle: "Tumpukan YAML Rust yang lebih aman, NoyaLib, mengubah YAML 1.2 dari markup sederhana menjadi bidang kendali konfigurasi yang aman secara kriptografis dan patuh spesifikasi untuk agen AI, MCP, Kubernetes, dan infrastruktur layanan keuangan."
 tags: "parser YAML Rust lebih aman, NoyaLib, YAML 1.2, Rust nol-unsafe, JSON Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, infrastruktur keuangan, keamanan rantai pasok"
 theme-color: "0, 83, 191"
 title: "Mengapa YAML Membutuhkan Tumpukan Rust yang Lebih Aman untuk AI, MCP, dan Infrastruktur Keuangan pada 2026"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Parser YAML Rust Lebih Aman untuk AI, MCP & Keuangan"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib adalah tumpukan YAML Rust yang lebih aman — nol blok unsafe, kepatuhan spesifikasi YAML 1.2 406/406, Concrete Syntax Tree lossless, validasi JSON Schema (Draft 2020-12), dan binding MCP/WASM — direkayasa untuk agen AI, Kubernetes, CI/CD, dan bidang kendali konfigurasi di balik infrastruktur keuangan."
+excerpt: "NoyaLib adalah tumpukan YAML Rust yang lebih aman: nol blok unsafe, kepatuhan spesifikasi YAML 1.2 406/406, Concrete Syntax Tree lossless, validasi JSON Schema (Draft 2020-12), dan binding MCP/WASM: direkayasa untuk agen AI, Kubernetes, CI/CD, dan bidang kendali konfigurasi di balik infrastruktur keuangan."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,20 +103,20 @@ site_software: "Static Site Generator, Rust"
 
 # Mengapa YAML Membutuhkan Tumpukan Rust yang Lebih Aman untuk AI, MCP, dan Infrastruktur Keuangan pada 2026
 
-Tumpukan YAML Rust yang lebih aman menjadi penting karena YAML kini menanggung pipeline CI/CD, manifes Kubernetes, aturan [Open Policy Agent](https://www.openpolicyagent.org/), dan registri perkakas Model Context Protocol (MCP) — dan satu parsing yang ambigu dapat mematahkan sistem kliring, salah mengonfigurasi grup keamanan, atau memberikan izin yang salah kepada agen AI lokal. [NoyaLib](https://github.com/sebastienrousseau/noyalib) adalah ekosistem parsing dan validasi [YAML 1.2](https://yaml.org/spec/1.2.2/) berbasis Rust murni, nol-unsafe, yang direkayasa agar infrastruktur tersebut aman secara default.
+Tumpukan YAML Rust yang lebih aman menjadi penting karena YAML kini menanggung pipeline CI/CD, manifes Kubernetes, aturan [Open Policy Agent](https://www.openpolicyagent.org/), dan registri perkakas Model Context Protocol (MCP): dan satu parsing yang ambigu dapat mematahkan sistem kliring, salah mengonfigurasi grup keamanan, atau memberikan izin yang salah kepada agen AI lokal. [NoyaLib](https://github.com/sebastienrousseau/noyalib) adalah ekosistem parsing dan validasi [YAML 1.2](https://yaml.org/spec/1.2.2/) berbasis Rust murni, nol-unsafe, yang direkayasa agar infrastruktur tersebut aman secara default.
 
 ## Jawaban Singkat
 
-**Apa itu NoyaLib dalam satu kalimat?** NoyaLib adalah ekosistem parser dan validasi YAML 1.2 berbasis Rust murni dan sumber terbuka dengan nol kode `unsafe`, kepatuhan spesifikasi 100% di seluruh suite resmi 406 tes YAML, Concrete Syntax Tree lossless, dan validasi [JSON Schema](https://json-schema.org/) waktu-nyata — direkayasa agar konfigurasi agen AI, MCP, Kubernetes, dan infrastruktur keuangan aman secara default.
+**Apa itu NoyaLib dalam satu kalimat?** NoyaLib adalah ekosistem parser dan validasi YAML 1.2 berbasis Rust murni dan sumber terbuka dengan nol kode `unsafe`, kepatuhan spesifikasi 100% di seluruh suite resmi 406 tes YAML, Concrete Syntax Tree lossless, dan validasi [JSON Schema](https://json-schema.org/) waktu-nyata: direkayasa agar konfigurasi agen AI, MCP, Kubernetes, dan infrastruktur keuangan aman secara default.
 
 ## Ringkasan Eksekutif
 
-YAML terlihat sederhana hingga parsing yang ambigu atau pelanggaran skema mematahkan sistem kliring produksi senilai miliaran dolar. Pada 2026, YAML adalah standar de-facto untuk pipeline [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifes [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), aturan [Open Policy Agent](https://www.openpolicyagent.org/), dan registri perkakas Model Context Protocol (MCP). Parser warisan yang tidak transparan — dengan kerentanan memori dan parsing destruktif — adalah risiko keamanan yang tidak dapat diterima. NoyaLib adalah ekosistem YAML 1.2 berbasis Rust murni, nol-unsafe: kepatuhan spesifikasi 100% di seluruh 406 tes suite resmi, Concrete Syntax Tree (CST) lossless yang mempertahankan komentar dan spasi, serta validasi JSON Schema bawaan. Hasilnya adalah YAML yang dibentuk ulang sebagai bidang kendali konfigurasi yang dapat diaudit, aman, dan dapat diakses oleh agen.
+YAML terlihat sederhana hingga parsing yang ambigu atau pelanggaran skema mematahkan sistem kliring produksi senilai miliaran dolar. Pada 2026, YAML adalah standar de-facto untuk pipeline [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifes [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), aturan [Open Policy Agent](https://www.openpolicyagent.org/), dan registri perkakas Model Context Protocol (MCP). Parser warisan yang tidak transparan, dengan kerentanan memori dan parsing destruktif, adalah risiko keamanan yang tidak dapat diterima. NoyaLib adalah ekosistem YAML 1.2 berbasis Rust murni, nol-unsafe: kepatuhan spesifikasi 100% di seluruh 406 tes suite resmi, Concrete Syntax Tree (CST) lossless yang mempertahankan komentar dan spasi, serta validasi JSON Schema bawaan. Hasilnya adalah YAML yang dibentuk ulang sebagai bidang kendali konfigurasi yang dapat diaudit, aman, dan dapat diakses oleh agen.
 
 ## Poin Utama
 
 - **Konfigurasi adalah kode produksi.** Satu berkas YAML yang salah bentuk dapat mengonfigurasi grup keamanan cloud-native atau izin agen AI secara salah. NoyaLib memperlakukan YAML sebagai infrastruktur kritis.
-- **Desain nol-unsafe.** Dibangun seluruhnya dalam Rust aman dengan nol blok `unsafe`, NoyaLib menghilangkan kerentanan keamanan memori — buffer overflow, remote code execution — di lapisan parsing inti.
+- **Desain nol-unsafe.** Dibangun seluruhnya dalam Rust aman dengan nol blok `unsafe`, NoyaLib menghilangkan kerentanan keamanan memori (buffer overflow, remote code execution) di lapisan parsing inti.
 - **Kepatuhan spesifikasi mutlak 406/406.** Memvalidasi struktur konfigurasi secara matematis, menghilangkan ketidaksesuaian parsing dan pergeseran struktural antara lingkungan staging dan produksi.
 - **Concrete Syntax Tree lossless.** Tidak seperti parser warisan yang membuang komentar dan format, NoyaLib mempertahankan spasi dan anotasi, memungkinkan refactoring otomatis bolak-balik yang aman oleh agen AI.
 - **Nilai fidusia tingkat dewan.** Menghubungkan integritas konfigurasi dengan [DORA Pasal 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) dan metrik modal risiko operasional [Basel III](https://www.bis.org/bcbs/publ/d424.htm), secara langsung melindungi manajemen senior dari liabilitas pribadi.
@@ -129,12 +129,12 @@ Pada Juni 2026, infrastruktur TI enterprise sangat terdistribusi dan semakin ter
 
 YAML secara diam-diam telah menjadi bahasa konfigurasi yang menahan beban untuk seluruh tumpukan rekayasa perangkat lunak. Ia membawa alur kerja continuous integration (CI) yang mengompilasi artefak produksi, manifes [Kubernetes](https://kubernetes.io/docs/concepts/overview/) yang mengorkestrasi klaster cloud-native global, dan skema server [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) yang memberikan agen AI lokal izin untuk mengeksekusi operasi lokal.
 
-Parser YAML warisan — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — membawa dua risiko struktural:
+Parser YAML warisan: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): membawa dua risiko struktural:
 
-1. **Kerentanan pemaksaan tipe ("Norway problem").** Parser warisan sering memaksa string tanpa tanda kutip (kode negara `NO` menjadi boolean `false`, `yes`/`no` serupa) — lihat [tag boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html) — menyebabkan kegagalan sistem kritis atau salah konfigurasi keamanan diam-diam.
+1. **Kerentanan pemaksaan tipe ("Norway problem").** Parser warisan sering memaksa string tanpa tanda kutip (kode negara `NO` menjadi boolean `false`, `yes`/`no` serupa): lihat [tag boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html): menyebabkan kegagalan sistem kritis atau salah konfigurasi keamanan diam-diam.
 2. **Eksploitasi keamanan memori.** Parser tidak transparan yang ditulis dalam C/C++ menderita eksploitasi kebocoran memori dan buffer overflow, yang dapat menyebabkan remote code execution (RCE) pada server build inti.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) menyelesaikan tantangan ini. Ia adalah ekosistem parsing dan validasi YAML 1.2 berbasis Rust murni, nol-unsafe. Dengan mencapai kepatuhan spesifikasi mutlak 406/406 dan menegakkan validasi JSON Schema yang ketat langsung selama parsing, NoyaLib memberikan **Return on Resilience (RoR)** yang tinggi — mencegah downtime yang diinduksi konfigurasi dan mengamankan rantai pasok perangkat lunak kelas keuangan.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) menyelesaikan tantangan ini. Ia adalah ekosistem parsing dan validasi YAML 1.2 berbasis Rust murni, nol-unsafe. Dengan mencapai kepatuhan spesifikasi mutlak 406/406 dan menegakkan validasi JSON Schema yang ketat langsung selama parsing, NoyaLib memberikan **Return on Resilience (RoR)** yang tinggi: mencegah downtime yang diinduksi konfigurasi dan mengamankan rantai pasok perangkat lunak kelas keuangan.
 
 ## 02. Lensa Arsitektur NoyaLib 2026
 
@@ -166,12 +166,12 @@ Untuk menjaga keamanan mutlak di seluruh estat pengembangan dan operasi, Chief I
 
 ## 04. Kekeliruan Parsing Konfigurasi yang Tidak Transparan
 
-Kerentanan besar dalam operasi cloud-native adalah *parsing tidak transparan* — menggunakan parser yang membuang metadata struktural (komentar, spasi, urutan dokumen) atau memaksa tipe diam-diam selama kompilasi. Perilaku ini memperkenalkan dua risiko keamanan berat:
+Kerentanan besar dalam operasi cloud-native adalah *parsing tidak transparan*: menggunakan parser yang membuang metadata struktural (komentar, spasi, urutan dokumen) atau memaksa tipe diam-diam selama kompilasi. Perilaku ini memperkenalkan dua risiko keamanan berat:
 
 1. **Refactoring destruktif.** Ketika asisten coding AI atau alat refactoring otomatis memperbarui manifes deployment, parser tradisional membuang komentar dan format pengembang, menghancurkan konteks yang dibutuhkan untuk tinjauan manusia dan forensik pasca-insiden.
 2. **Ketidaksesuaian parsing.** Jika lingkungan staging menggunakan parser berbasis Python dan produksi menjalankan parser berbasis C, perbedaan kecil dalam kepatuhan spesifikasi YAML 1.2 dapat menyebabkan manifes staging yang valid gagal atau berperilaku berbeda di produksi, menciptakan kerentanan keamanan tersembunyi.
 
-**Concrete Syntax Tree (CST) lossless** NoyaLib menyelesaikan ini. Ia mempertahankan setiap spasi, komentar, dan baris dokumen selama loop parse-dan-serialisasi. Asisten AI otomatis dapat mengedit, melakukan refactor, dan men-commit berkas konfigurasi sambil mempertahankan 100% anotasi yang ditulis manusia — jejak audit yang mutlak.
+**Concrete Syntax Tree (CST) lossless** NoyaLib menyelesaikan ini. Ia mempertahankan setiap spasi, komentar, dan baris dokumen selama loop parse-dan-serialisasi. Asisten AI otomatis dapat mengedit, melakukan refactor, dan men-commit berkas konfigurasi sambil mempertahankan 100% anotasi yang ditulis manusia: jejak audit yang mutlak.
 
 ## 05. Merancang Pipeline Konfigurasi AI yang Terbatas
 
@@ -212,11 +212,11 @@ Keamanan konfigurasi dan integritas rantai pasok perangkat lunak adalah priorita
 
 ### Bank yang Penting Secara Sistemik Global (G-SIB)
 
-G-SIB mengelola ribuan microservices dan pipeline deployment di berbagai yurisdiksi. Tantangan utama mereka adalah menjaga konsistensi konfigurasi dan mencegah pergeseran keamanan di seluruh estat cloud-native yang masif. Menstandardisasi pada tumpukan YAML Rust yang lebih aman seperti NoyaLib menjamin bahwa semua manifes Kubernetes, pipeline CI/CD, dan kebijakan keamanan di-parse dan divalidasi di bawah kerangka kerja seragam dan aman-memori — menghilangkan risiko konfigurasi "snowflake" yang tidak diaudit.
+G-SIB mengelola ribuan microservices dan pipeline deployment di berbagai yurisdiksi. Tantangan utama mereka adalah menjaga konsistensi konfigurasi dan mencegah pergeseran keamanan di seluruh estat cloud-native yang masif. Menstandardisasi pada tumpukan YAML Rust yang lebih aman seperti NoyaLib menjamin bahwa semua manifes Kubernetes, pipeline CI/CD, dan kebijakan keamanan di-parse dan divalidasi di bawah kerangka kerja seragam dan aman-memori: menghilangkan risiko konfigurasi "snowflake" yang tidak diaudit.
 
 ### Bank transaksi dan korporasi
 
-Bank transaksi mengoperasikan gerbang pembayaran sensitif dan infrastruktur kliring grosir. Membuktikan keamanan mutlak kode dan konfigurasi yang dideploy ke lingkungan produksi ini adalah tuntutan regulasi yang tidak dapat dinegosiasikan. Mengintegrasikan NoyaLib menjamin rantai pasok perangkat lunak sepenuhnya diaudit, lossless, dan dilindungi dari kerentanan parsing — kontrol yang memetakan dengan rapi ke DORA Pasal 6 dan bagian 6 [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/).
+Bank transaksi mengoperasikan gerbang pembayaran sensitif dan infrastruktur kliring grosir. Membuktikan keamanan mutlak kode dan konfigurasi yang dideploy ke lingkungan produksi ini adalah tuntutan regulasi yang tidak dapat dinegosiasikan. Mengintegrasikan NoyaLib menjamin rantai pasok perangkat lunak sepenuhnya diaudit, lossless, dan dilindungi dari kerentanan parsing: kontrol yang memetakan dengan rapi ke DORA Pasal 6 dan bagian 6 [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/).
 
 ### Bank regional dan kecil
 
@@ -236,16 +236,16 @@ Untuk mengamankan rantai pasok perangkat lunak dan melindungi endpoint dari kere
 ## 09. Pertanyaan yang Sering Diajukan
 
 **Apa itu NoyaLib dan mengapa ia digunakan untuk parsing YAML?**
-NoyaLib adalah parser YAML 1.2 sumber terbuka, berbasis Rust murni, dan nol-unsafe. Ia mencapai kepatuhan spesifikasi 100% di seluruh suite resmi 406 tes, menegakkan validasi [JSON Schema](https://json-schema.org/) yang ketat selama parsing, dan mengekspos binding WASM dan [MCP](https://modelcontextprotocol.io/) — menjadikannya tumpukan YAML Rust yang lebih aman untuk agen AI, Kubernetes, dan infrastruktur keuangan.
+NoyaLib adalah parser YAML 1.2 sumber terbuka, berbasis Rust murni, dan nol-unsafe. Ia mencapai kepatuhan spesifikasi 100% di seluruh suite resmi 406 tes, menegakkan validasi [JSON Schema](https://json-schema.org/) yang ketat selama parsing, dan mengekspos binding WASM dan [MCP](https://modelcontextprotocol.io/): menjadikannya tumpukan YAML Rust yang lebih aman untuk agen AI, Kubernetes, dan infrastruktur keuangan.
 
 **Mengapa desain nol-unsafe penting untuk parsing konfigurasi?**
-Kerentanan keamanan memori — buffer overflow, use-after-free — di dalam parser warisan yang ditulis dalam C/C++ dapat menyebabkan remote code execution pada server build inti. Desain berbasis Rust murni NoyaLib dengan [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) menghilangkan kerentanan ini secara matematis pada waktu kompilasi.
+Kerentanan keamanan memori (buffer overflow, use-after-free) di dalam parser warisan yang ditulis dalam C/C++ dapat menyebabkan remote code execution pada server build inti. Desain berbasis Rust murni NoyaLib dengan [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) menghilangkan kerentanan ini secara matematis pada waktu kompilasi.
 
 **Apa itu Concrete Syntax Tree (CST) lossless dan mengapa penting?**
-Parser tradisional membuang komentar dan format, membuat pengeditan otomatis oleh agen AI menjadi destruktif. Concrete Syntax Tree lossless NoyaLib mempertahankan setiap komentar, spasi, dan baris dokumen — sehingga asisten AI dapat dengan aman mengedit dan merefactor berkas konfigurasi sambil menjaga konteks pengembang, forensik pasca-insiden, dan jejak audit tetap utuh.
+Parser tradisional membuang komentar dan format, membuat pengeditan otomatis oleh agen AI menjadi destruktif. Concrete Syntax Tree lossless NoyaLib mempertahankan setiap komentar, spasi, dan baris dokumen: sehingga asisten AI dapat dengan aman mengedit dan merefactor berkas konfigurasi sambil menjaga konteks pengembang, forensik pasca-insiden, dan jejak audit tetap utuh.
 
 **Bagaimana NoyaLib memetakan ke DORA, BCBS 239, dan Basel III?**
-DORA Pasal 5 menempatkan akuntabilitas risiko TIK pada dewan; BCBS 239 menuntut kendali kualitas data pada pelaporan risiko; Basel III mengenakan beban modal risiko operasional. NoyaLib memasok lapisan parse aman-memori dan tervalidasi skema yang dibutuhkan regulasi tersebut untuk konfigurasi sebagai kode — membuat pemetaan regulasi menjadi sederhana dan beban modal risiko operasional menjadi lebih kecil.
+DORA Pasal 5 menempatkan akuntabilitas risiko TIK pada dewan; BCBS 239 menuntut kendali kualitas data pada pelaporan risiko; Basel III mengenakan beban modal risiko operasional. NoyaLib memasok lapisan parse aman-memori dan tervalidasi skema yang dibutuhkan regulasi tersebut untuk konfigurasi sebagai kode: membuat pemetaan regulasi menjadi sederhana dan beban modal risiko operasional menjadi lebih kecil.
 
 ## 10. Referensi
 

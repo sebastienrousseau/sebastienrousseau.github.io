@@ -8,7 +8,7 @@ reuse one that is already in service, and to bias toward the article's topic
 when hints are given. Both properties were unchecked.
 
 regen_homepage renders the cards on the front page. Its escaping is subtle on
-purpose — frontmatter is hand-authored and sometimes already contains `&amp;`,
+purpose: frontmatter is hand-authored and sometimes already contains `&amp;`,
 so naive html.escape would double-encode it into `&amp;amp;` on the most
 visible page of the site. Nothing tested that.
 """
@@ -45,7 +45,7 @@ def test_newsletter_welcomes_a_broad_audience_in_every_locale() -> None:
 
 
 # ---------------------------------------------------------------------------
-# pick_banner — inventory and usage
+# pick_banner: inventory and usage
 # ---------------------------------------------------------------------------
 
 
@@ -76,7 +76,7 @@ def test_collect_used_banners_scans_every_locale(tmp_path: Path) -> None:
 
 
 # ---------------------------------------------------------------------------
-# pick_banner — scoring and selection
+# pick_banner: scoring and selection
 # ---------------------------------------------------------------------------
 
 
@@ -192,7 +192,7 @@ def test_default_inventory_is_the_sibling_cloudcdn_checkout() -> None:
 
 
 # ---------------------------------------------------------------------------
-# regen_homepage — frontmatter
+# regen_homepage: frontmatter
 # ---------------------------------------------------------------------------
 
 
@@ -224,7 +224,7 @@ def test_parse_minimal_frontmatter_on_a_file_without_frontmatter() -> None:
 
 
 # ---------------------------------------------------------------------------
-# regen_homepage — presentation helpers
+# regen_homepage: presentation helpers
 # ---------------------------------------------------------------------------
 
 
@@ -275,7 +275,7 @@ def test_display_date_is_human_readable() -> None:
 
 
 # ---------------------------------------------------------------------------
-# regen_homepage — escaping, the subtle one
+# regen_homepage: escaping, the subtle one
 # ---------------------------------------------------------------------------
 
 
@@ -298,7 +298,7 @@ def test_esc_escapes_angle_brackets() -> None:
 
 
 # ---------------------------------------------------------------------------
-# regen_homepage — the card
+# regen_homepage: the card
 # ---------------------------------------------------------------------------
 
 

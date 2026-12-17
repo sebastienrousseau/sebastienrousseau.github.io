@@ -1,7 +1,7 @@
 ---
 title: 'Xây dựng nền tảng Express Transaction Credits'
 subtitle: 'Hành trình kỹ thuật từ ý tưởng đến triển khai'
-description: 'Quá trình thiết kế và xây dựng Express Transaction Credits — các quyết định kỹ thuật, các trade-off và bài học rút ra.'
+description: 'Quá trình thiết kế và xây dựng Express Transaction Credits: các quyết định kỹ thuật, các trade-off và bài học rút ra.'
 date: 'February 15, 2018'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -78,4 +78,4 @@ Các giai đoạn tiếp theo gồm: triển khai testnet công khai, kiểm to�
 
 ## Kết luận
 
-Xây dựng Express Transaction Credits là một bài tập trong việc cân bằng các đánh đổi kỹ thuật. Không có giải pháp hoàn hảo — chỉ có những lựa chọn được thông tin phù hợp với các trường hợp sử dụng cụ thể. Đó là bài học áp dụng cho mọi dự án blockchain.
+Xây dựng Express Transaction Credits là một bài tập trong việc cân bằng các đánh đổi kỹ thuật. Không có giải pháp hoàn hảo: chỉ có những lựa chọn được thông tin phù hợp với các trường hợp sử dụng cụ thể. Đó là bài học áp dụng cho mọi dự án blockchain.

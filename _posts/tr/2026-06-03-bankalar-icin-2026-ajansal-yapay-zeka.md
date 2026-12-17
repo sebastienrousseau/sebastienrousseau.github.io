@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "Bankalar için Ajansal Yapay Zekâ İndeksi 2026"
 short_name: "sebastienrousseau"
 subtitle: "Bankacılıkta ajansal yapay zekâ, yapay zekâ problemi kılığına bürünmüş bir mühendislik problemidir. Model değiştirilebilir; OAuth kapsamlı servis hesapları, deterministik anlamsal yönlendirici, Open Policy Agent kapıları, WORM denetim günlüğü ve test edilmiş acil durdurma düğmesi ise değildir."
-excerpt: "Tier-1 bankalarda ajansal yapay zekâ için mühendislik planı: ajanları zekâya göre değil izinlere göre sınıflandırın, her üretim ajanını ilk günden SR 11-7 / SS1/23 modeli olarak değerlendirin ve beş bileşenli kontrol düzlemini — OAuth kapsamlı servis hesapları, deterministik anlamsal yönlendirme, OPA politika kapıları, değiştirilemez WORM denetim günlükleri ve test edilmiş acil durdurma düğmesi — kurarak özerk iş akışlarını denetlenebilir kanıta dönüştürün."
+excerpt: "Tier-1 bankalarda ajansal yapay zekâ için mühendislik planı: ajanları zekâya göre değil izinlere göre sınıflandırın, her üretim ajanını ilk günden SR 11-7 / SS1/23 modeli olarak değerlendirin ve beş bileşenli kontrol düzlemini (OAuth kapsamlı servis hesapları, deterministik anlamsal yönlendirme, OPA politika kapıları, değiştirilemez WORM denetim günlükleri ve test edilmiş acil durdurma düğmesi) kurarak özerk iş akışlarını denetlenebilir kanıta dönüştürün."
 tags: "ajansal yapay zekâ, bankacılık yapay zekâsı, yapay zekâ yönetişimi, özerk iş akışları, model riski, denetlenebilirlik, ISO 20022, DORA, kuantum sonrası kriptografi, AI, open source, cloud native bankacılık, platform mühendisliği, egemen bulut"
 theme-color: "0, 83, 191"
 title: "Bankalar için 2026 Ajansal Yapay Zekâ İndeksi: Özerklik, Yönetişim, Denetlenebilirlik ve İş Etkisinin Ölçülmesi"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Onlara artık sohbet botu demeyin.</strong> Üretim birimi, sıkı araç çağrısı izinleri olan sınırlı bir iş akışıdır. İş, LLM'in içinde değil, iş akışının içinde gerçekleşir.</li>
   <li><strong>OSWorld'ün %66,3 değeri dayanıklılığın tavanıdır.</strong> Stanford HAI'nin kurumsal araç kullanımına en yakın kıyaslaması yapılandırılmış görevlerin üçte birinde hâlâ başarısız oluyor. Agresif döngüde insan dağıtımı savunulabilir; müşteri fonlarına dokunan API'lere karşı denetimsiz çalıştırma savunulamaz.</li>
-  <li><strong>Özerklik Merdiveni Seviye 0'dan Seviye 4'e uzanır.</strong> Seviye 5 — kontrol noktası olmadan kendi kendine orkestrasyon — 2026'da üretim bankacılığında bulunmamalıdır. Bağlı araç çağrıları arasındaki bileşik hata oranı bunu olanaksız kılar.</li>
+  <li><strong>Özerklik Merdiveni Seviye 0'dan Seviye 4'e uzanır.</strong> Seviye 5, kontrol noktası olmadan kendi kendine orkestrasyon, 2026'da üretim bankacılığında bulunmamalıdır. Bağlı araç çağrıları arasındaki bileşik hata oranı bunu olanaksız kılar.</li>
   <li><strong>Ajan Kontrol Düzlemi beş mühendis ürünü bileşendir.</strong> OAuth kapsamlı servis hesapları, deterministik anlamsal yönlendirme (NeMo Guardrails veya muadili), Open Policy Agent kapıları, WORM denetim günlüğü ve test edilmiş acil durdurma düğmesi. Eksik olan her şey bir denetim bulgusudur.</li>
   <li><strong>SR 11-7 ve PRA SS1/23 zaten geçerlidir.</strong> Bir LLM'in model olmadığını savunan bankalar, düzenleyici tartışmayı henüz başlamadan kaybetmiştir.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Bankacılıkta ajansal yapay zekâ artık, yapay zekâ problemi kılığına bürünmüş bir mühendislik problemidir. Model değiştirilebilir; kontrol düzlemi değildir. 2026'nın zorluğu benimseme değildir — Cambridge CCAF bunu zaten %52 olarak ölçüyor — bankanızın bugün çalıştırdığı özerk sistemlerin önümüzdeki çeyrekte bir SR 11-7 incelemesini geçip geçemeyeceğidir. Çoğu geçemez.
+Bankacılıkta ajansal yapay zekâ artık, yapay zekâ problemi kılığına bürünmüş bir mühendislik problemidir. Model değiştirilebilir; kontrol düzlemi değildir. 2026'nın zorluğu benimseme değildir, Cambridge CCAF bunu zaten %52 olarak ölçüyor, bankanızın bugün çalıştırdığı özerk sistemlerin önümüzdeki çeyrekte bir SR 11-7 incelemesini geçip geçemeyeceğidir. Çoğu geçemez.
 
 ---
 
@@ -108,7 +108,7 @@ Bankacılıkta ajansal yapay zekâ artık, yapay zekâ problemi kılığına bü
 >
 > - **Onlara artık sohbet botu demeyin.** Üretim birimi, sıkı araç çağrısı izinleri olan sınırlı bir iş akışıdır. İş, LLM'in içinde değil, iş akışının içinde gerçekleşir.
 > - **OSWorld'ün %66,3 değeri dayanıklılığın tavanıdır.** Stanford HAI'nin kurumsal araç kullanımına en yakın kıyaslaması yapılandırılmış görevlerin üçte birinde hâlâ başarısız oluyor. Bu rakam agresif döngüde insan dağıtımını gerekçelendirir; müşteri parasına dokunan hiçbir şeyde denetimsiz çalıştırmayı gerekçelendirmez.
-> - **Zekâya göre değil, izinlere göre sınıflandırın.** Özerklik Merdiveni Seviye 0'dan (yalnızca okuma yapılan ISDA madde çıkarımı) Seviye 4'e (zorunlu kontrol noktalarıyla çok araçlı ödeme onarımı) uzanır. Seviye 5 — kontrol noktası olmadan kendi kendine orkestre edilen çalıştırma — 2026'da üretim bankacılığında bulunmamalıdır.
+> - **Zekâya göre değil, izinlere göre sınıflandırın.** Özerklik Merdiveni Seviye 0'dan (yalnızca okuma yapılan ISDA madde çıkarımı) Seviye 4'e (zorunlu kontrol noktalarıyla çok araçlı ödeme onarımı) uzanır. Seviye 5, kontrol noktası olmadan kendi kendine orkestre edilen çalıştırma, 2026'da üretim bankacılığında bulunmamalıdır.
 > - **Ajan Kontrol Düzlemi bir politika belgesi değil, beş mühendis ürünü bileşendir.** OAuth kapsamlı servis hesapları, deterministik anlamsal yönlendirme, Open Policy Agent kapıları, WORM denetim günlüğü ve test edilmiş acil durdurma düğmesi. Eksik olan her şey bir bulgudur.
 > - **SR 11-7 ve PRA SS1/23 zaten geçerlidir.** Fed, girdi-çıktı karar verme sistemlerinin tamamının kapsama dahil olduğunu defalarca açıkladı. Bir LLM'in model olmadığını savunan bankalar, düzenleyici tartışmayı henüz başlamadan kaybetmiştir.
 >
@@ -122,7 +122,7 @@ Benimsemenin yanı sıra iki şey değişti.
 
 İlki, düzenleyiciler LLM'leri bir yenilik olarak görmeyi bıraktı. Federal Reserve, [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Model Risk Yönetimi Rehberi") düzenlemesinin, LLM'in dahili olarak model olarak sınıflandırılıp sınıflandırılmadığına bakılmaksızın LLM tabanlı karar vermeye uygulandığını netleştirdi. PRA'nın [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23 Denetim Bildirimi") düzenlemesi de bunları kapsayacak kadar geniş kapsamlıydı. AB Yapay Zekâ Yasası'nın yüksek riskli sınıflandırması, finansal hizmetlerdeki LLM kullanımlarının çoğunu kapsıyor. Geriye "bunun sayılıp sayılmadığından emin değiliz" argümanı kalmadı.
 
-İkincisi, kıyaslama gerçeği yetişti. Stanford HAI'nin 2026 Yapay Zekâ İndeksi, OSWorld'ü — gerçek kurumsal araç kullanımına en yakın mevcut kıyaslama — %66,3 doğrulukta raporluyor ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Teknik Performans bölümü")). Yapılandırılmış görevlerin üçte biri hâlâ başarısız oluyor. Bu rakam, 2026'da özerklik için teknik tavanı belirliyor. HITL denetimi altında sınırlı Seviye-3 dağıtımlarını gerekçelendirecek kadar yüksek; müşteri fonlarına dokunan herhangi bir API'ye karşı denetimsiz çalıştırmayı gerekçelendirecek kadar yüksek değil.
+İkincisi, kıyaslama gerçeği yetişti. Stanford HAI'nin 2026 Yapay Zekâ İndeksi, OSWorld'ü, gerçek kurumsal araç kullanımına en yakın mevcut kıyaslama, %66,3 doğrulukta raporluyor ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Teknik Performans bölümü")). Yapılandırılmış görevlerin üçte biri hâlâ başarısız oluyor. Bu rakam, 2026'da özerklik için teknik tavanı belirliyor. HITL denetimi altında sınırlı Seviye-3 dağıtımlarını gerekçelendirecek kadar yüksek; müşteri fonlarına dokunan herhangi bir API'ye karşı denetimsiz çalıştırmayı gerekçelendirecek kadar yüksek değil.
 
 Bankalar için Ajansal Yapay Zekâ İndeksi, LLM tabanlı karar verme için Basel çerçevesinin sermaye için yaptığını yapmalıdır: "kontrollerimiz var" iddialarını iş akışı başına ölçülebilir, denetlenebilir kanıta dönüştürmelidir.
 
@@ -151,12 +151,12 @@ Bankalar için Ajansal Yapay Zekâ İndeksi, LLM tabanlı karar verme için Base
 
 Ajanları altta yatan modelin ne kadar zeki olduğuna göre değil, ne yapmalarına izin verildiğine göre sınıflandırın. Aynı GPT-5 / Claude 4 / Gemini 3 örneği her kademede oturabilir; farklı olan sarmalayıcıdır.
 
-- **Seviye 0 — Gözlem.** Günlüklere, izlere veya işlemlere yalnızca okuma erişimi. Ajan örüntüleri veya anormallikleri yüzeye çıkarır; hiçbir yere yazma yoktur. Örnek: koridor bazında `pacs.008` ret oranlarındaki sapmayı tespit etmek ve operasyon ekibini uyarmak.
-- **Seviye 1 — Yalnızca okuma çağrımı.** Operasyonel sistemlerden okur; insan tüketimi için yapılandırılmış çıktı üretir. Örnek: bir karşı tarafın ISDA Master Sözleşmesi'nden CSA madde varyasyonlarını çıkarmak ve bankanın standart şablonundan sapmaları işaretlemek. Ajan asla sözleşme deposuna geri yazma yapmaz.
-- **Seviye 2 — İnsan dosyalaması için taslak.** Bir insanın gözden geçirip gönderdiği içerik üretir. Örnek: bir dolandırıcılık sistemi uyarısı, KYC kaydı ve işlem izinden Şüpheli Faaliyet Raporu taslağı hazırlamak; BSA görevlisi okur, gerekirse düzenler ve dosyalar. Kayıt sistemi yalnızca insan tarafından onaylanmış sürümü görür.
-- **Seviye 3 — Sınırlı çalıştırma.** Sarmalayıcı tarafından dayatılan sert, deterministik limitlerle üretim API'si çağırır. Örnek: bir izin listesi politikasıyla dayatılan `max-amount-at-risk: 5000 USD` ile kart dondurma API çağrısı; ajan, Seviye-2 yükseltme olmadan bu eşiğin üzerindeki bakiyelere bağlı bir kartı donduramaz. Limit, kod olarak politika içinde yaşar, istemde değil — istemler bir güvenlik sınırı değildir.
-- **Seviye 4 — Zorunlu kontrol noktalarıyla çok araçlı orkestrasyon.** Sistemler arası bir dizi çalıştırma yapar; her durum geçişi günlüklenir; bir sonraki araç çağrısından önce kontrol noktaları insan onayı gerektirir. Örnek: ödeme onarımı iş akışı — başarısız `pacs.008` mesajını ölü-mektup kuyruğundan çıkar → SWIFT KYC Registry üzerinden doğru alıcıyı ara → düzeltilmiş mesajı oluştur → giden kuyruğa yaz → insan yeniden gönderimi onaylar. Herhangi bir adım şema doğrulayıcıda başarısız olursa, iş akışı durur ve bir istisna vakası oluşturur.
-- **Seviye 5 — Kendi kendine orkestrasyon.** Ajan kontrol noktası onayı olmaksızın planlar ve çalıştırır. **2026'da hiçbir üretim bankacılığı iş akışı Seviye 5'te olmamalıdır.** Bu bir olgunluk değil, dayanıklılık ifadesidir. OSWorld'ün %66,3'ü bağlı API çağrılarında bileşik hale gelir. Her biri %66 olan üç araç çağrısı uçtan uca %29 başarı demektir. Beşi %13'tür. Yapmayın.
+- **Seviye 0: Gözlem.** Günlüklere, izlere veya işlemlere yalnızca okuma erişimi. Ajan örüntüleri veya anormallikleri yüzeye çıkarır; hiçbir yere yazma yoktur. Örnek: koridor bazında `pacs.008` ret oranlarındaki sapmayı tespit etmek ve operasyon ekibini uyarmak.
+- **Seviye 1: Yalnızca okuma çağrımı.** Operasyonel sistemlerden okur; insan tüketimi için yapılandırılmış çıktı üretir. Örnek: bir karşı tarafın ISDA Master Sözleşmesi'nden CSA madde varyasyonlarını çıkarmak ve bankanın standart şablonundan sapmaları işaretlemek. Ajan asla sözleşme deposuna geri yazma yapmaz.
+- **Seviye 2: İnsan dosyalaması için taslak.** Bir insanın gözden geçirip gönderdiği içerik üretir. Örnek: bir dolandırıcılık sistemi uyarısı, KYC kaydı ve işlem izinden Şüpheli Faaliyet Raporu taslağı hazırlamak; BSA görevlisi okur, gerekirse düzenler ve dosyalar. Kayıt sistemi yalnızca insan tarafından onaylanmış sürümü görür.
+- **Seviye 3: Sınırlı çalıştırma.** Sarmalayıcı tarafından dayatılan sert, deterministik limitlerle üretim API'si çağırır. Örnek: bir izin listesi politikasıyla dayatılan `max-amount-at-risk: 5000 USD` ile kart dondurma API çağrısı; ajan, Seviye-2 yükseltme olmadan bu eşiğin üzerindeki bakiyelere bağlı bir kartı donduramaz. Limit, kod olarak politika içinde yaşar, istemde değil: istemler bir güvenlik sınırı değildir.
+- **Seviye 4: Zorunlu kontrol noktalarıyla çok araçlı orkestrasyon.** Sistemler arası bir dizi çalıştırma yapar; her durum geçişi günlüklenir; bir sonraki araç çağrısından önce kontrol noktaları insan onayı gerektirir. Örnek: ödeme onarımı iş akışı, başarısız `pacs.008` mesajını ölü-mektup kuyruğundan çıkar → SWIFT KYC Registry üzerinden doğru alıcıyı ara → düzeltilmiş mesajı oluştur → giden kuyruğa yaz → insan yeniden gönderimi onaylar. Herhangi bir adım şema doğrulayıcıda başarısız olursa, iş akışı durur ve bir istisna vakası oluşturur.
+- **Seviye 5: Kendi kendine orkestrasyon.** Ajan kontrol noktası onayı olmaksızın planlar ve çalıştırır. **2026'da hiçbir üretim bankacılığı iş akışı Seviye 5'te olmamalıdır.** Bu bir olgunluk değil, dayanıklılık ifadesidir. OSWorld'ün %66,3'ü bağlı API çağrılarında bileşik hale gelir. Her biri %66 olan üç araç çağrısı uçtan uca %29 başarı demektir. Beşi %13'tür. Yapmayın.
 
 ## Ajan Kontrol Düzlemi
 
@@ -168,7 +168,7 @@ Her ajan tam olarak bir servis hesabına eşlenir. O hesap, ihtiyaç duyulan min
 
 ### 2. Araç Çağrılarında Deterministik Güvenlik Bariyerleri
 
-Her LLM araç çağrısı, üretim API'sine ulaşmadan **önce** deterministik bir anlamsal yönlendiriciden (NeMo Guardrails, LangChain Guardrails veya muadili) geçer. Yönlendirici niyeti sonlu bir izin listesine göre sınıflandırır; listedeki dışındaki çağrılar reddedilir ve günlüğe alınır. Ardından bir JSON-şema doğrulayıcı yükü kontrol eder — zorunlu alanlar mevcut, dolar tutarları sınırlar içinde, ISO ülke kodları geçerli, alıcı BIC'i bankanın önceden onaylı karşı taraf listesinde. Doğrulayıcı paranoyak olmalıdır: `amount: 0` içeren bir `pacs.008` meşru bir işlem değil, bir model hatasıdır. Yaptırım filtrenizin başlatan müşteri segmenti için önceden onaylamadığı bir ülkeye yapılan havale de öyledir.
+Her LLM araç çağrısı, üretim API'sine ulaşmadan **önce** deterministik bir anlamsal yönlendiriciden (NeMo Guardrails, LangChain Guardrails veya muadili) geçer. Yönlendirici niyeti sonlu bir izin listesine göre sınıflandırır; listedeki dışındaki çağrılar reddedilir ve günlüğe alınır. Ardından bir JSON-şema doğrulayıcı yükü kontrol eder: zorunlu alanlar mevcut, dolar tutarları sınırlar içinde, ISO ülke kodları geçerli, alıcı BIC'i bankanın önceden onaylı karşı taraf listesinde. Doğrulayıcı paranoyak olmalıdır: `amount: 0` içeren bir `pacs.008` meşru bir işlem değil, bir model hatasıdır. Yaptırım filtrenizin başlatan müşteri segmenti için önceden onaylamadığı bir ülkeye yapılan havale de öyledir.
 
 ### 3. Kod olarak Politika
 
@@ -176,7 +176,7 @@ Doğrulayıcı ile API arasında Open Policy Agent (veya muadili) oturur. Politi
 
 ### 4. Denetim Günlüğü
 
-Değiştirilemez WORM depolama — S3 Object Lock, Azure Blob değiştirilemezliği veya defterli bir veritabanı. Her çağrı şunları yakalar: zaman damgası, ajan kimliği, servis hesabı kimliği, sistem-istem hash'i, getirilen bağlam, LLM sağlayıcı artı model artı sürüm, ham LLM çıktısı, ayrıştırılmış araç çağrısı, OPA kararı, API yanıtı, alt-akış etkisi ve geçerli yerlerde onaylayan UID. Kayıtlar yazma anında kriptografik olarak imzalanır. Bu günlük, SR 11-7 ve SS1/23 müfettişlerinin isteyeceği şeydir. Herhangi bir karar için tam iz üretemiyorsanız, model-risk yönetimi altında bir ajanınız yoktur.
+Değiştirilemez WORM depolama: S3 Object Lock, Azure Blob değiştirilemezliği veya defterli bir veritabanı. Her çağrı şunları yakalar: zaman damgası, ajan kimliği, servis hesabı kimliği, sistem-istem hash'i, getirilen bağlam, LLM sağlayıcı artı model artı sürüm, ham LLM çıktısı, ayrıştırılmış araç çağrısı, OPA kararı, API yanıtı, alt-akış etkisi ve geçerli yerlerde onaylayan UID. Kayıtlar yazma anında kriptografik olarak imzalanır. Bu günlük, SR 11-7 ve SS1/23 müfettişlerinin isteyeceği şeydir. Herhangi bir karar için tam iz üretemiyorsanız, model-risk yönetimi altında bir ajanınız yoktur.
 
 ### 5. Acil Durdurma Düğmesi
 
@@ -189,7 +189,7 @@ Bir izin sınıfı içindeki tüm uçuş halindeki ajan çağrılarını 60 sani
 Ajanlara uygulanan üç savunma hattı:
 
 - **Birinci hat (model sahibi).** Ajanın amaçlanan kullanımını, eğitim ve değerlendirme veri köklenmesini, sistem-istem şemasını, araç çağrısı izin listesini ve acil durdurma düğmesi test sonuçlarını belgeler. Üretimde sapma izlemenin sahibidir.
-- **İkinci hat (MRM ekibi).** Ajanı üretim öncesi doğrular. Doğrulama raporu tedarikçi tarafından yayınlanan değerlendirme puanlarını (MMLU, HumanEval, HellaSwag yararlıdır ama yeterli değildir), bankaya özgü değerlendirme puanlarını (operasyonel örneklerden inşa edilmiş kendi ayrı tutulan değerlendirme kümeniz — çoğu bankanın yetersiz yatırım yaptığı iş budur), istem-enjeksiyonu kırmızı-takım sonuçlarını, iş akışının müşteri üzerinde etkisi olduğu yerlerde önyargı ve adillik analizini ve nicelenmiş bir kalıntı-risk beyanını kapsar.
+- **İkinci hat (MRM ekibi).** Ajanı üretim öncesi doğrular. Doğrulama raporu tedarikçi tarafından yayınlanan değerlendirme puanlarını (MMLU, HumanEval, HellaSwag yararlıdır ama yeterli değildir), bankaya özgü değerlendirme puanlarını (operasyonel örneklerden inşa edilmiş kendi ayrı tutulan değerlendirme kümeniz: çoğu bankanın yetersiz yatırım yaptığı iş budur), istem-enjeksiyonu kırmızı-takım sonuçlarını, iş akışının müşteri üzerinde etkisi olduğu yerlerde önyargı ve adillik analizini ve nicelenmiş bir kalıntı-risk beyanını kapsar.
 - **Üçüncü hat (iç denetim).** Kontrol düzlemi kapılarını ve denetim-günlüğü tamlığını üretim kararlarından bir örneğe karşı test eder. 2027 denetim döngüsü 2025'tekinden çok farklı görünecek; şimdiden bütçeleyin.
 
 Sürekli izleme, belirli bir andaki doğrulamadan daha önemlidir. Haftalık yeniden çalıştırılan bankaya özgü değerlendirme paketleri, tedarikçi kıyaslamalarının yüzeye çıkarmayacağı model-güncelleme gerilemelerini yakalar. OpenAI, Anthropic ve Google'ın sürüm temposu sizin doğrulama temponuzdan hızlıdır; ya açığı sürekli değerlendirmeler çalıştırarak siz kapatırsınız, ya da bir müfettiş bulgusuyla sizin için kapatılır.
@@ -200,8 +200,8 @@ Genel verimlilik iddiaları CFO görüşmesini geçemez. Ajanları diğer operas
 
 - **Tamamlanan karar başına maliyet**, başarısız kararların geri alma ve onarım maliyeti dahil. BSA görevlisi süresini %40 azaltan ama %12 yanlış-pozitif dosyalama üreten bir SAR-taslaklama ajanı değer yaratmadı, değer yok etti.
 - **Kaçınılan manuel temaslar**, kontrol düzlemi denetimi ve istisna yönetimi tarafından oluşturulan yeni temasların netine göre sayılır. Amaç insan dikkatini en aza indirmek değil, onu daha yüksek kaldıraçlı kararlara yönlendirmektir.
-- **Geri alma oranı** — ajan tarafından çalıştırılan eylemlerin 24 saat içinde geri alınma yüzdesi. Bir Seviye-3 iş akışında %2'nin üzerindeki geri alma oranı bir dayanıklılık sorunudur. %5'in üzeri bir kontrol düzlemi sorunudur.
-- **Denetim-izi tamlığı** — kararların WORM günlüğünden tam köklenme ile yeniden inşa edilebilir yüzdesi. Seviye-3 ve Seviye-4 iş akışlarında %100 olmalıdır. Daha azı denetimde yüzeye çıkacak bir politika hatasıdır.
+- **Geri alma oranı**: ajan tarafından çalıştırılan eylemlerin 24 saat içinde geri alınma yüzdesi. Bir Seviye-3 iş akışında %2'nin üzerindeki geri alma oranı bir dayanıklılık sorunudur. %5'in üzeri bir kontrol düzlemi sorunudur.
+- **Denetim-izi tamlığı**: kararların WORM günlüğünden tam köklenme ile yeniden inşa edilebilir yüzdesi. Seviye-3 ve Seviye-4 iş akışlarında %100 olmalıdır. Daha azı denetimde yüzeye çıkacak bir politika hatasıdır.
 
 Bir iş akışı daha hızlı ama daha az açıklanabilir hale gelirse, indeks bunu cezalandırmalıdır. Bir düzenleyici sınavda başarısız olmanın en ucuz yolu, verim için optimizasyon yapıp izi kaybetmektir.
 
@@ -217,7 +217,7 @@ En yüksek-ROI iş akışları ödeme onarımı, KYC belge çıkarımı, hazine-
 
 ### Bölgesel Bankalar
 
-Satın alın, inşa etmeyin. Ajan platformu kontrol-düzlemi ilkellerini — OAuth kapsamlama, OPA entegrasyonu, WORM denetim günlüğü, test edilmiş acil durdurma düğmesi — zaten içeren bir tedarikçi seçin ve o platformu MRM çerçevenize karşı doğrulayın. Özel bir kontrol düzlemi inşa etmek, bölgesel ölçekte farklılık yaratmayan çok yıllı bir yatırımdır. Mühendislik kapasitesini bunun yerine iş akışı tasarımına ve operatör UX'ine harcayın.
+Satın alın, inşa etmeyin. Ajan platformu kontrol-düzlemi ilkellerini (OAuth kapsamlama, OPA entegrasyonu, WORM denetim günlüğü, test edilmiş acil durdurma düğmesi) zaten içeren bir tedarikçi seçin ve o platformu MRM çerçevenize karşı doğrulayın. Özel bir kontrol düzlemi inşa etmek, bölgesel ölçekte farklılık yaratmayan çok yıllı bir yatırımdır. Mühendislik kapasitesini bunun yerine iş akışı tasarımına ve operatör UX'ine harcayın.
 
 ### Fintech'ler, ÖHS'ler ve Altyapı Sağlayıcılar
 
@@ -260,9 +260,9 @@ Evet. Federal Reserve, karar verme iş akışlarında kullanılan herhangi bir g
 - Cambridge Alternatif Finans Merkezi, (2026). [Finansal Hizmetlerde Yapay Zekâ 2026 Küresel Raporu ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Finansal Hizmetlerde Yapay Zekâ 2026 Küresel Raporu").
 - Federal Reserve, (2011). [SR 11-7: Model Risk Yönetimi Rehberi ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Model Risk Yönetimi Rehberi").
 - Prudential Regulation Authority, (2023). [Denetim Bildirimi SS1/23: Bankalar için model risk yönetimi ilkeleri ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: Bankalar için model risk yönetimi ilkeleri").
-- Avrupa Komisyonu, (2024). [Tüzük (AB) 2024/1689 — Yapay Zekâ Yasası ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Tüzük (AB) 2024/1689 — AB Yapay Zekâ Yasası").
-- NVIDIA, (2024). [NeMo Guardrails çerçevesi ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — LLM tabanlı sohbet sistemlerine programlanabilir güvenlik bariyerleri ekleyen açık kaynak araç seti").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — bulut-yerli ortamlar için politika tabanlı kontrol").
+- Avrupa Komisyonu, (2024). [Tüzük (AB) 2024/1689: Yapay Zekâ Yasası ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Tüzük (AB) 2024/1689: AB Yapay Zekâ Yasası").
+- NVIDIA, (2024). [NeMo Guardrails çerçevesi ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: LLM tabanlı sohbet sistemlerine programlanabilir güvenlik bariyerleri ekleyen açık kaynak araç seti").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: bulut-yerli ortamlar için politika tabanlı kontrol").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Yazar hakkında"><img alt="Sebastien Rousseau'nun portresi" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Uygulamalı yapay zeka, ödeme altyapısı, tokenleştirilmiş para, ISO 20022, post-kuantum güvenlik, bulut-yerel finansal hizmetler ve düzenlenmiş dijital piyasalar üzerine yazan kıdemli bankacılık teknoloğu.</span><span class="author-credentials">HSBC Ticari ve Yatırım Bankası, PayPal, Barclays, Shazam, AKQA ve Virgin Group'ta 20+ yıl. <a href="/about/index.html">Tam profil</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

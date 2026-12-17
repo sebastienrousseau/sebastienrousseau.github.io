@@ -15,7 +15,7 @@ without flooding sitemaps + hreflang with non-existent URLs.
 
 Reading the JSON glossary
 =========================
-Use ``load_strings(code)`` rather than opening JSON directly — that
+Use ``load_strings(code)`` rather than opening JSON directly: that
 function validates the shape against the English reference and
 raises ``LanguageError`` on missing keys, which is what the CI gate
 ``scripts/test_i18n_strings.py`` relies on.
@@ -67,7 +67,7 @@ class Language:
 
 
 LANGUAGES: tuple[Language, ...] = (
-    # English is the source of truth — always active, always first.
+    # English is the source of truth: always active, always first.
     Language("en", "en-GB", "en_GB", "EN", "English", "🇬🇧", active=True),
     # Active translations. Each ships a complete site under /<code>/.
     # The others were retired on 17 December 2026 (ADR-0015 amendment):
@@ -193,7 +193,7 @@ def load_strings(code: str) -> dict[str, str]:
     ``_comment``) are documentation-only and stripped.
 
     The English file at ``_data/i18n/en/strings.json`` is the canonical
-    reference — every other language must carry the same key set.
+    reference: every other language must carry the same key set.
     Enforce via :mod:`scripts.test_i18n_strings`.
     """
     path = I18N_DIR / code / "strings.json"
@@ -281,7 +281,7 @@ def load_chrome_patches_inline(code: str) -> list[tuple[str, str]]:
     auto-generated portion (from strings.json via
     :func:`build_chrome_patches`) prepended to this inline portion. The
     auto-generated portion comes from key-value swaps in
-    ``strings.json``; this inline portion is the rest — page-specific
+    ``strings.json``; this inline portion is the rest: page-specific
     regex replacements that don't fit the simple key-value shape.
     """
     path = I18N_DIR / code / "chrome_patches.json"
@@ -398,7 +398,7 @@ def playlist_reference() -> dict:
 def load_projects(code: str) -> dict:
     """Load the /projects/ body copy for ``code``.
 
-    Positional arrays keyed by section — see
+    Positional arrays keyed by section: see
     ``build_translations/_projects.py`` for why the English reference is
     read from the built page rather than duplicated here.
     """
@@ -429,7 +429,7 @@ def load_listings(code: str) -> dict:
     """Load the listing-body copy for ``code``.
 
     Mirrors :func:`listings_reference`. ``en`` returns the reference so
-    callers can treat every language uniformly. A missing file raises —
+    callers can treat every language uniformly. A missing file raises:
     the generator falls back to English rather than shipping a
     half-translated listing, and the CI gate fails.
     """
@@ -447,8 +447,8 @@ def load_listings(code: str) -> dict:
 def load_playlists(code: str) -> dict:
     """Load the /playlists/ copy catalogue for ``code``.
 
-    Mirrors the structure of :func:`playlist_reference` — the English
-    source — with every prose string translated. Cards are keyed by
+    Mirrors the structure of :func:`playlist_reference`, the English
+    source, with every prose string translated. Cards are keyed by
     Spotify playlist id and lanes by lane key, so re-ordering the page
     never invalidates a translation. Playlist *names* are proper nouns
     and stay in the catalogue's source module, not here.
@@ -469,7 +469,7 @@ def load_playlists(code: str) -> dict:
 
 def fr_slug(en_slug: str) -> str:
     """Convenience: EN slug → FR slug. Returns input unchanged if no
-    translation is recorded — matches the legacy ``_fr_slugs.fr_slug``
+    translation is recorded: matches the legacy ``_fr_slugs.fr_slug``
     behaviour. Caches the slug map on first call."""
     return _fr_article_map().get(en_slug, en_slug)
 
@@ -482,7 +482,7 @@ def fr_slug(en_slug: str) -> str:
 # tuples derived from ``_data/i18n/<lang>/strings.json``, suitable for
 # pre-pending to the manual ``CHROME_PATCHES`` list in
 # ``scripts/build_translations.py``. Existing manual entries stay in
-# place — the auto-generated patches act as a *backup* source of truth.
+# place: the auto-generated patches act as a *backup* source of truth.
 # When the auto-gen entry fires first, the manual one becomes a harmless
 # no-op (regex won't match the already-translated string).
 #
@@ -535,7 +535,7 @@ _STRINGS_KEY_TO_PATCH: tuple[tuple[str, str], ...] = (
     ("author.fullProfile", "text-a"),
     ("author.alt.portrait", "attr:alt"),
     ("home.cta.startConversation", "text-a"),
-    # Phase 8 — "Read as…" audience path selector (homepage lens).
+    # Phase 8: "Read as…" audience path selector (homepage lens).
     ("home.readAs.heading", "text-span"),
     ("home.readAs.groupLabel", "attr:aria-label"),
     ("home.readAs.announce", "attr:data-announce"),
@@ -552,7 +552,7 @@ def _build_one_patch(kind: str, en_val: str, target_val: str) -> tuple[str, str]
     en_esc = _re.escape(en_val)
     if kind.startswith("attr:"):
         attr = kind.split(":", 1)[1]
-        # Quote-tolerant — the minifier strips quotes on some shells, so
+        # Quote-tolerant: the minifier strips quotes on some shells, so
         # accept both `aria-label="X"` and `aria-label=X`. Anchor with a
         # lookahead so the value isn't eaten past its boundary.
         regex = rf'{attr}="?{en_esc}"?(?=[\s>])'

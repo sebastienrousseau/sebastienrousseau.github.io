@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstraktes Stadtpanorama aus Leiterplatten bei Nacht — visualisiert den Banking-Edge, wo Zero-Copy-Kernel-Transfers, mTLS-Handshakes und JWT-Validierung in einem einzigen statisch gelinkteten Binary zusammentreffen"
+banner_alt: "Abstraktes Stadtpanorama aus Leiterplatten bei Nacht: visualisiert den Banking-Edge, wo Zero-Copy-Kernel-Transfers, mTLS-Handshakes und JWT-Validierung in einem einzigen statisch gelinkteten Binary zusammentreffen"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
@@ -228,14 +228,14 @@ Das folgende Diagramm zeigt den vollständigen Anfragepfad vom Client-Connect bi
 graph TD
     A[Client connection attempt] --> B{mTLS certificate verification}
     B -- Valid certificate --> C{JWT signature and claim validation}
-    B -- Missing or invalid certificate --> X[Connection terminated — no backend allocation]
+    B -- Missing or invalid certificate --> X[Connection terminated: no backend allocation]
     C -- Valid token, claims pass --> D{RBAC permission evaluation}
-    C -- Invalid or expired token --> Y[403 Forbidden — socket-layer rejection]
+    C -- Invalid or expired token --> Y[403 Forbidden: socket-layer rejection]
     D -- Permitted --> E{Pre-serialised mmap cache lookup}
-    D -- Denied --> Z[403 Forbidden — insufficient privileges]
+    D -- Denied --> Z[403 Forbidden: insufficient privileges]
     E -- Cache hit --> F[sendfile zero-copy kernel transfer]
     E -- Cache miss --> G[Origin service fetch and response relay]
-    F --> H[OTLP span emitted — cache hit, protocol, latency]
+    F --> H[OTLP span emitted: cache hit, protocol, latency]
     G --> H
     H --> I[Response delivered to client]
 ```

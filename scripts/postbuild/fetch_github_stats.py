@@ -24,7 +24,7 @@ updated. Stale data is logged but tolerated.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -84,7 +84,7 @@ def fetch_repo(slug: str, token: str | None) -> dict | None:
         with urllib.request.urlopen(req, timeout=10) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        print(f"  ✗ {slug}: HTTP {e.code} — {e.reason}", file=sys.stderr)
+        print(f"  ✗ {slug}: HTTP {e.code}: {e.reason}", file=sys.stderr)
         return None
     except urllib.error.URLError as e:
         print(f"  ✗ {slug}: {e.reason}", file=sys.stderr)
@@ -125,14 +125,14 @@ def load_existing() -> dict[str, dict]:
 def main() -> int:
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
-        print("warn: no GH_TOKEN — unauthenticated, 60 req/hour limit", file=sys.stderr)
+        print("warn: no GH_TOKEN, unauthenticated, 60 req/hour limit", file=sys.stderr)
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     existing = load_existing()
     fresh: dict[str, dict] = {}
     failed: list[str] = []
 
-    # Network-bound — fan out across a thread pool. GH API tolerates 10
+    # Network-bound: fan out across a thread pool. GH API tolerates 10
     # concurrent requests from a single client comfortably; this brings
     # the total runtime down from N × (slowest-round-trip) to roughly
     # one slowest-round-trip.

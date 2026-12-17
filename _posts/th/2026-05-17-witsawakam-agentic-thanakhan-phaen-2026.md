@@ -120,7 +120,7 @@ Financial Conduct Authority ของสหราชอาณาจักรไ�
 | เหมาะกับภาคธนาคารหรือไม่ | ไม่ สำหรับการใช้งานจริง | ใช่ พร้อมการกำกับดูแล | ใช่ พร้อมการกำกับดูแลที่พัฒนาเต็มที่ |
 | เพดานความสามารถ | จำกัดด้วยการพรอมป์ตครั้งเดียว | จำกัดด้วยคุณภาพของข้อกำหนด | จำกัดด้วยคุณภาพของการกำกับวง |
 
-*ที่มา: การสังเคราะห์ความเห็นของ Karpathy (2026), [การวิเคราะห์ SDD ของ Augment Code ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [การวิเคราะห์การพัฒนาที่ขับเคลื่อนด้วยข้อกำหนดของ CGI ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI") และวรรณกรรมวิชาการเรื่องอัตราช่องโหว่ของการสร้างโค้ดโดย LLM (Pearce และคณะ, Yan และคณะ, Fu และคณะ, 2023–2025)*
+*ที่มา: การสังเคราะห์ความเห็นของ Karpathy (2026), [การวิเคราะห์ SDD ของ Augment Code ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [การวิเคราะห์การพัฒนาที่ขับเคลื่อนด้วยข้อกำหนดของ CGI ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI") และวรรณกรรมวิชาการเรื่องอัตราช่องโหว่ของการสร้างโค้ดโดย LLM (Pearce และคณะ, Yan และคณะ, Fu และคณะ, 2023–2025)*
 
 ## การสร้างธนาคารแบบเอเจนต์: มุมมองเชิงสถาปัตยกรรม
 
@@ -259,7 +259,7 @@ HITL (Human-in-the-Loop) หมายถึงเอเจนต์ไม่ส�
 - Sebastien Rousseau, (2026). [เกณฑ์ควอนตัมกำลังขยับอีกครั้ง](https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again/index.html "Quantum Thresholds Are Moving Again").
 - Sebastien Rousseau, (2023). [CRYSTALS-Kyber: อัลกอริทึมพิทักษ์ในยุคควอนตัม](https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html "CRYSTALS-Kyber").
 - Mansurova, M. (2026). [From Vibe Coding to Spec-Driven Development ⧉](https://towardsdatascience.com/from-vibe-coding-to-spec-driven-development/ "From Vibe Coding to Spec-Driven Development"). Towards Data Science.
-- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI"). CGI.
+- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI"). CGI.
 - Augment Code, (2026). [What Is Spec-Driven Development? A Complete Guide ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"). Augment Code.
 - BCMS, (2026). [Spec-Driven Development: The Definitive 2026 Guide ⧉](https://thebcms.com/blog/spec-driven-development "Spec-Driven Development: The Definitive 2026 Guide"). BCMS.
 - Deloitte, (2026). [Managing the new wave of risks from AI agents in banking ⧉](https://www.deloitte.com/us/en/insights/industry/financial-services/agentic-ai-risks-banking.html "Managing the new wave of risks from AI agents in banking"). Deloitte Center for Financial Services.

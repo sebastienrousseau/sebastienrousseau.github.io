@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "Enterprise AI software suite para sa pagbabangko at pagbabayad — Sebastien Rousseau",
+    "title": "Enterprise AI software suite para sa pagbabangko at pagbabayad · Sebastien Rousseau",
     "subtitle": "Ang enterprise AI software suite para sa pagbabangko at pagbabayad mula kay Sebastien Rousseau.",
     "description": "Ang enterprise AI software suite para sa pagbabangko at pagbabayad mula kay Sebastien Rousseau. Tuklasin ang ISO 20022 MCP Suite: mga na-validate na tool para sa mga AI agent sa sarili mong imprastraktura.",
     "keywords": "AI banking software, payment software suite, ISO 20022 MCP, MCP server, mga AI agent sa pagbabangko"
   },
   "research": {
-    "title": "Pananaliksik sa ISO 20022, mga whitepaper at teknikal na pagsusuri — Sebastien Rousseau",
+    "title": "Pananaliksik sa ISO 20022, mga whitepaper at teknikal na pagsusuri · Sebastien Rousseau",
     "subtitle": "Pananaliksik sa ISO 20022, mga whitepaper at teknikal na pagsusuri tungkol sa AI sa pagbabangko, imprastraktura ng pagbabayad at post-quantum na kriptograpiya, mula kay Sebastien Rousseau.",
     "description": "Pananaliksik sa ISO 20022, mga whitepaper at teknikal na pagsusuri tungkol sa AI sa pagbabangko, imprastraktura ng pagbabayad at post-quantum na kriptograpiya, mula kay Sebastien Rousseau.",
     "keywords": "pananaliksik ISO 20022, mga whitepaper, teknikal na pagsusuri, pananaliksik sa AI banking, post-quantum na kriptograpiya"
   },
   "library": {
-    "title": "Aklatan ng developer: mga paksa sa pagbabangko, open source at mga playlist — Sebastien Rousseau",
+    "title": "Aklatan ng developer: mga paksa sa pagbabangko, open source at mga playlist · Sebastien Rousseau",
     "subtitle": "Ang aklatan ng developer ni Sebastien Rousseau: piling mga paksa sa pagbabangko, mga proyektong open source at mga video playlist tungkol sa AI sa pagbabangko, mga pagbabayad na ISO 20022 at post-quantum na seguridad.",
     "description": "Ang aklatan ng developer ni Sebastien Rousseau: piling mga paksa sa pagbabangko, mga proyektong open source at mga video playlist tungkol sa AI sa pagbabangko, mga pagbabayad na ISO 20022 at post-quantum na seguridad.",
     "keywords": "aklatan ng developer, mga paksa sa pagbabangko, mga playlist, open source, ISO 20022"
   },
-  "_comment": "Filipino static-page metadata — DRAFT pending native review. Mirrors EN/FR/DE static_pages.json shape.",
+  "_comment": "Filipino static-page metadata: DRAFT pending native review. Mirrors EN/FR/DE static_pages.json shape.",
   "404": {
-    "title": "404 — Hindi nahanap ang page — Sebastien Rousseau",
+    "title": "404, Hindi nahanap ang page · Sebastien Rousseau",
     "subtitle": "Hindi umiiral ang page na hinahanap mo.",
-    "description": "404 — Hindi nahanap ang page. Bumalik sa home o maghanap sa site.",
+    "description": "404: Hindi nahanap ang page. Bumalik sa home o maghanap sa site.",
     "keywords": "404, error, hindi nahanap ang page, Sebastien Rousseau"
   },
   "about": {
-    "title": "Tungkol sa Akin — Sebastien Rousseau",
+    "title": "Tungkol sa Akin · Sebastien Rousseau",
     "subtitle": "Hinuhubog ang kinabukasan ng banking at financial services sa pamamagitan ng strategic integration ng AI, post-quantum cryptography at blockchain technology.",
     "description": "Si Sebastien Rousseau, senior na lider sa payments at financial services: applied AI, ISO 20022 migration, post-quantum cryptography, at structural transformation ng wholesale payments.",
     "keywords": "Sebastien Rousseau, biography, banking, payments, AI, ISO 20022, post-quantum cryptography, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "Pagiging Accessible — Sebastien Rousseau",
+    "title": "Pagiging Accessible · Sebastien Rousseau",
     "subtitle": "Ang aming pangako sa accessibility ayon sa WCAG standards.",
     "description": "Accessibility statement para sa sebastienrousseau.com. WCAG 2.2 Level AA.",
     "keywords": "accessibility, WCAG, AA, accessible, Sebastien Rousseau"
   },
   "contact": {
-    "title": "Makipag-ugnayan — Sebastien Rousseau",
+    "title": "Makipag-ugnayan · Sebastien Rousseau",
     "subtitle": "Makipag-ugnayan tungkol sa consulting, mga usapan o mga oportunidad ng kolaborasyon.",
     "description": "Professional contact form para kay Sebastien Rousseau: consulting, mga usapan, mga kolaborasyon.",
     "keywords": "contact, Sebastien Rousseau, consulting, mga usapan"
   },
   "made-with-static-site-generator": {
-    "title": "Ginawa sa Static Site Generator — Sebastien Rousseau",
+    "title": "Ginawa sa Static Site Generator · Sebastien Rousseau",
     "subtitle": "Ang site na ito ay ginawa sa Static Site Generator static site generator sa Rust.",
     "description": "Ang site na ito ay ginawa sa Static Site Generator, isang static site generator sa Rust.",
     "keywords": "static site generator, Static Site Generator, Rust"
   },
   "offline": {
-    "title": "Offline ka — Sebastien Rousseau",
+    "title": "Offline ka · Sebastien Rousseau",
     "subtitle": "Walang kasalukuyang koneksyon sa internet.",
     "description": "Offline ka. Tingnan ang iyong koneksyon at subukang muli.",
     "keywords": "offline, walang koneksyon, network error"
   },
   "papers": {
-    "title": "Mga Publikasyon at Pananaliksik — Sebastien Rousseau",
+    "title": "Mga Publikasyon at Pananaliksik · Sebastien Rousseau",
     "subtitle": "Mga white paper at applied research para sa mga senior decision-maker sa payments, AI at post-quantum cryptography.",
     "description": "Mga white paper, peer-reviewed research at industry note tungkol sa wholesale payments, ISO 20022 at post-quantum cryptography.",
     "keywords": "mga white paper, pananaliksik, EPAA, wholesale payments, ISO 20022, post-quantum cryptography"
   },
   "playlists": {
-    "title": "39 playlist para sa pokus at malalim na trabaho — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house at mga ritmo ng Kanlurang Aprika — mahigit 1,700 kanta sa 39 playlist, libre sa Spotify at Apple Music.",
+    "title": "39 playlist para sa pokus at malalim na trabaho · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house at mga ritmo ng Kanlurang Aprika: mahigit 1,700 kanta sa 39 playlist, libre sa Spotify at Apple Music.",
     "description": "39 playlist ng musikang ginawa nang isa-isa para sa pokus at malalim na trabaho: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi at afrobeat. Mahigit 1,700 kanta, libre sa Spotify at Apple Music.",
     "keywords": "playlist para sa pokus, musika para sa malalim na trabaho, playlist sa trabaho, playlist sa pag-aaral, playlist na neo soul, playlist na nu jazz, playlist na jazz funk, playlist na boom bap, playlist na jazz rap, playlist na French touch, playlist na deep house, lo-fi para sa pag-aaral, playlist na afrobeat, playlist na disco house, playlist na downtempo, playlist na trip-hop, mga playlist sa Spotify, mga playlist sa Apple Music, piniling playlist, musika sa pagko-coding"
   },
   "privacy": {
-    "title": "Patakaran sa Privacy — Sebastien Rousseau",
+    "title": "Patakaran sa Privacy · Sebastien Rousseau",
     "subtitle": "Paano namin pinangangasiwaan ang iyong data.",
     "description": "Anong personal na data ang pinoproseso ng site na ito, bakit, sino ang nagpoproseso nito para sa amin, gaano ito katagal itinatago, at ang iyong mga karapatan sa ilalim ng UK GDPR, kabilang ang pagrereklamo sa ICO.",
     "keywords": "abiso sa privacy, UK GDPR, PECR, contact form, Formspree, reCAPTCHA, anonymous na bilang, cookies, local storage, mga karapatan sa data, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "Python, Rust, open source, payments, post-quantum cryptography, AI"
   },
   "tags": {
-    "title": "Mga Tag — Sebastien Rousseau",
+    "title": "Mga Tag · Sebastien Rousseau",
     "subtitle": "Mag-browse ng content ayon sa tag.",
     "description": "Mag-browse ng mga artikulo at proyekto ayon sa tag.",
     "keywords": "mga tag, index, klasipikasyon"
   },
   "terms": {
-    "title": "Mga Tuntunin — Sebastien Rousseau",
+    "title": "Mga Tuntunin · Sebastien Rousseau",
     "subtitle": "Mga tuntunin ng paggamit para sa sebastienrousseau.com.",
     "description": "Mga tuntunin ng paggamit para sa sebastienrousseau.com.",
     "keywords": "mga tuntunin, mga tuntunin ng paggamit, legal"
   },
   "thanks": {
-    "title": "Salamat — Sebastien Rousseau",
+    "title": "Salamat · Sebastien Rousseau",
     "subtitle": "Salamat sa pakikipag-ugnayan.",
     "description": "Salamat. Natanggap na ang iyong mensahe.",
     "keywords": "salamat, kumpirmasyon, contact"
   },
   "topics": {
-    "title": "Mga Paksa — Sebastien Rousseau",
+    "title": "Mga Paksa · Sebastien Rousseau",
     "subtitle": "Mga topic cluster: post-quantum cryptography, ISO 20022, applied AI, Rust, blockchain.",
     "description": "Mag-browse ayon sa paksa: post-quantum cryptography, ISO 20022 at payments, applied AI, Rust at open source, blockchain at digital assets.",
     "keywords": "post-quantum cryptography, ISO 20022, AI, Rust, blockchain"

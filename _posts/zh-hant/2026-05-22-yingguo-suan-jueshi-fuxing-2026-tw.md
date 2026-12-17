@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "英國酸性爵士 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, 英國爵士復興, jazz funk 爵士放克, soul jazz 靈魂爵士, 倫敦爵士演出"
 language: "zh-hant"
-excerpt: "2026年英國酸性爵士復興橫跨廠牌發行、第一波樂手現場演出與音樂節節目——Acid Jazz Records、Bangs & Talbot、The Brand New Heavies、Galliano、James Taylor Quartet 與 Mostly Jazz Funk & Soul Festival 同步活躍。"
+excerpt: "2026年英國酸性爵士復興橫跨廠牌發行、第一波樂手現場演出與音樂節節目：Acid Jazz Records、Bangs & Talbot、The Brand New Heavies、Galliano、James Taylor Quartet 與 Mostly Jazz Funk & Soul Festival 同步活躍。"
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "zh_TW"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026年英國酸爵士復興——Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival及律動主導的英國爵士。"
+item_description: "2026年英國酸爵士復興：Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival及律動主導的英國爵士。"
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026年英國酸性爵士復興——Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival 與律動驅動的英國爵士。"
+twitter_description: "2026年英國酸性爵士復興：Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival 與律動驅動的英國爵士。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年英國的酸性爵士復興並非懷舊情懷，而是一個活躍的生態系統——Acid Jazz Records、第一波樂手、爵士放克音樂節，以及傾向律動的新生代音樂人，正同步在其中運作。</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年英國的酸性爵士復興並非懷舊情懷，而是一個活躍的生態系統：Acid Jazz Records、第一波樂手、爵士放克音樂節，以及傾向律動的新生代音樂人，正同步在其中運作。</p>
 <p class="post-lead-heading"><strong>重點摘要</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>廠牌。</strong> Acid Jazz Records 2026年 Bandcamp 合輯收錄 Matt Berry、Kevin Fingier、The Brand New Heavies、Billy Valentine 與 Mama Terra。</li>
@@ -107,7 +107,7 @@ site_software: "Static Site Generator, Rust"
 > **執行摘要／重點整理**
 >
 > - **Acid Jazz Records 仍是活躍的文化錨點。** 其2026年合輯收錄 Matt Berry、Kevin Fingier、The Brand New Heavies、Billy Valentine 與 Mama Terra（[Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")）。
-> - **Bangs & Talbot 將廠牌的原始語彙重新帶回發行文化。** Presto Music 列出 Bangs & Talbot 的 *Smokin’ Aces* 為2026年1月23日的 Acid Jazz 發行作品，描述其為酸性爵士先驅 Chris Bangs 與鍵盤手 Mick Talbot 攜律動、放克、靈魂及全球融合音色的重聚（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")）。
+> - **Bangs & Talbot 將廠牌的原始語彙重新帶回發行文化。** Presto Music 列出 Bangs & Talbot 的 *Smokin’ Aces* 為2026年1月23日的 Acid Jazz 發行作品，描述其為酸性爵士先驅 Chris Bangs 與鍵盤手 Mick Talbot 攜律動、放克、靈魂及全球融合音色的重聚（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases：2nd January 2026")）。
 > - **The Brand New Heavies 與 Galliano 重返英國觀眾面前。** The Glasshouse 列出 The Brand New Heavies 與特別嘉賓 Galliano 將於2026年3月18日在 Sage One 登台（[The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")）。
 > - **The James Taylor Quartet 仍是哈蒙德管風琴現場演出的重要座標。** Songkick 列出 JTQ 於2026年5月30日在 Ronnie Scott’s 的演出，並描述該樂團是放克酸性爵士的核心，以及 Hammond B3 復甦的重要推手（[Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott’s")）。
 > - **音樂節節目讓爵士放克與靈魂樂保持公眾能見度。** Mostly Jazz Funk & Soul Festival 於2026年7月10至12日在 Moseley Park 舉行，陣容包括 Soul II Soul、Cymande、Jordan Rakei、Jalen Ngonda、Thee Sacred Souls 與 Sampa The Great（[Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")）。
@@ -117,7 +117,7 @@ site_software: "Static Site Generator, Rust"
 
 ## 為何酸性爵士在此刻再度感覺當下
 
-酸性爵士從來都是一種混合體。它承載著爵士和聲、放克節奏、靈魂人聲、嘻哈取樣文化、摩德風格、俱樂部 DJ 邏輯、哈蒙德管風琴的熱度，以及舞池的實用主義。這使它與2026年的現場音樂氛圍格外契合——觀眾渴望音樂造詣，同時也需要肢體的律動。
+酸性爵士從來都是一種混合體。它承載著爵士和聲、放克節奏、靈魂人聲、嘻哈取樣文化、摩德風格、俱樂部 DJ 邏輯、哈蒙德管風琴的熱度，以及舞池的實用主義。這使它與2026年的現場音樂氛圍格外契合：觀眾渴望音樂造詣，同時也需要肢體的律動。
 
 因此，這場復興並非乾淨俐落的回潮，而是一種方法的再啟動：認真對待爵士，但不讓它僵化；認真對待律動，但不讓它流於淺薄；讓俱樂部文化與器樂音樂造詣彼此對話。
 
@@ -131,7 +131,7 @@ Acid Jazz Records 2026年 Bandcamp 合輯 *Totally Wired... A New Collection Fro
 
 ### 二、Bangs & Talbot 確立錄音室層面的意義
 
-Presto Music 特別介紹 Bangs & Talbot 的 *Smokin’ Aces* 為2026年1月23日的 Acid Jazz 發行作品，描述這是 Chris Bangs 與 Mick Talbot 攜律動、放克、靈魂樂及來自歐洲、非洲、亞洲與美洲的融合色彩的重聚之作（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")）。
+Presto Music 特別介紹 Bangs & Talbot 的 *Smokin’ Aces* 為2026年1月23日的 Acid Jazz 發行作品，描述這是 Chris Bangs 與 Mick Talbot 攜律動、放克、靈魂樂及來自歐洲、非洲、亞洲與美洲的融合色彩的重聚之作（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases：2nd January 2026")）。
 
 這一點至關重要，因為酸性爵士的復興需要新的錄音室作品，而不只是週年紀念巡演。*Smokin’ Aces* 這樣的發行告訴聽眾：這種聲音至今仍能被創作、編曲、錄製與策劃。
 
@@ -145,7 +145,7 @@ JTQ 在 Ronnie Scott’s 的演出，代表這場復興的另一個面向。Song
 
 Mostly Jazz Funk & Soul Festival 於2026年7月10至12日在伯明翰 Moseley Park 舉行，陣容包括 Soul II Soul、Cymande、Jordan Rakei、Jalen Ngonda、Thee Sacred Souls、Sampa The Great、Goldie，以及 Fabio & Grooverider 與 Outlook Orchestra（[Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")）。這份節目表呈現出酸性爵士的受眾如何與靈魂樂、放克、配音（dub）、鼓打貝斯（drum and bass）、管弦俱樂部文化及當代英國創作歌曲重疊。
 
-這正是酸性爵士方法論的音樂節版本——拒絕將各種音樂類型分隔在不同的房間裡。
+這正是酸性爵士方法論的音樂節版本：拒絕將各種音樂類型分隔在不同的房間裡。
 
 ## 值得關注的藝人與訊號
 
@@ -163,7 +163,7 @@ JTQ 的哈蒙德管風琴語彙，至今仍是最易辨識的酸性爵士聲音�
 
 ### Bangs & Talbot
 
-Chris Bangs 與 Mick Talbot 承載著深厚的脈絡。*Smokin’ Aces* 的重要性在於，它將酸性爵士框架為一種仍有能力吸收國際影響的創作與製作語言（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")）。
+Chris Bangs 與 Mick Talbot 承載著深厚的脈絡。*Smokin’ Aces* 的重要性在於，它將酸性爵士框架為一種仍有能力吸收國際影響的創作與製作語言（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases：2nd January 2026")）。
 
 ### Mama Terra 與新生代廠牌圈
 
@@ -224,7 +224,7 @@ The Brand New Heavies 與 Galliano 在 The Glasshouse 的演出，以及 The Jam
 ## 參考資料
 
 - Acid Jazz Records，（2026年）。[Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired")。
-- Presto Music，（2026年）。[即將發行的爵士新碟——2026年1月2日 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")。
+- Presto Music，（2026年）。[即將發行的爵士新碟：2026年1月2日 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")。
 - The Glasshouse，（2026年）。[The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies")。
 - Songkick，（2026年）。[The James Taylor Quartet at Ronnie Scott’s Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott’s")。
 - Mostly Jazz Funk & Soul Festival，（2026年）。[Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")。

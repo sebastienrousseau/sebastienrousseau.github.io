@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ontwikkelaarswerkstation in gedempt licht — symbool voor AI-bewuste, reproduceerbare, veilige dotfiles voor MCP-servers, SLSA-ondertekening, age/SOPS-secrets en multi-shell-pariteit"
+banner_alt: "Ontwikkelaarswerkstation in gedempt licht: symbool voor AI-bewuste, reproduceerbare, veilige dotfiles voor MCP-servers, SLSA-ondertekening, age/SOPS-secrets en multi-shell-pariteit"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle rechten voorbehouden."
 date: "June 16, 2026"
-description: "AI-bewuste dotfiles vormen een veilig, reproduceerbaar werkstationmodel voor het MCP-tijdperk — declaratieve configuratie via Chezmoi, SOPS/age-secrets, SLSA Level 3-provenance, multi-shell-pariteit en begrensde sandbox-grenzen voor lokale AI-agents."
+description: "AI-bewuste dotfiles vormen een veilig, reproduceerbaar werkstationmodel voor het MCP-tijdperk: declaratieve configuratie via Chezmoi, SOPS/age-secrets, SLSA Level 3-provenance, multi-shell-pariteit en begrensde sandbox-grenzen voor lokale AI-agents."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "AI-bewuste dotfiles voor een veilig ontwikkelaarswerkstation"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "AI-bewuste dotfiles in 2026 behandelen het ontwikkelaarswerkstation als infrastructuur in de leveringsketen — declaratieve, met chezmoi beheerde configuratie met MCP-bewustzijn, SLSA-ondertekende releases, age/SOPS-secrets, sub-seconde startup en pariteit tussen macOS, Linux en WSL."
+excerpt: "AI-bewuste dotfiles in 2026 behandelen het ontwikkelaarswerkstation als infrastructuur in de leveringsketen: declaratieve, met chezmoi beheerde configuratie met MCP-bewustzijn, SLSA-ondertekende releases, age/SOPS-secrets, sub-seconde startup en pariteit tussen macOS, Linux en WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Het ontwikkelaarswerkstation is geen eindpunt meer; het is een actieve deelnemer in de software-leveringsketen en een directe interface voor het lokale AI-control-plane. Terminalgebaseerde AI-assistenten en <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-servers voeren lokale shell-commando's uit, inspecteren repositories en lezen gevoelige configuratiebestanden rechtstreeks. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> is een declaratief, open-source framework dat veilige, reproduceerbare werkstations bouwt op macOS, Linux en Windows Subsystem for Linux (WSL) — met integratie van <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> en SLSA Level 3-buildprovenance voor geheugenveilige secrets-isolatie en begrensde uitvoeringspaden voor lokale AI-modellen.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Het ontwikkelaarswerkstation is geen eindpunt meer; het is een actieve deelnemer in de software-leveringsketen en een directe interface voor het lokale AI-control-plane. Terminalgebaseerde AI-assistenten en <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-servers voeren lokale shell-commando's uit, inspecteren repositories en lezen gevoelige configuratiebestanden rechtstreeks. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> is een declaratief, open-source framework dat veilige, reproduceerbare werkstations bouwt op macOS, Linux en Windows Subsystem for Linux (WSL): met integratie van <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> en SLSA Level 3-buildprovenance voor geheugenveilige secrets-isolatie en begrensde uitvoeringspaden voor lokale AI-modellen.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Werkstations zijn infrastructuur in de leveringsketen.</strong> Configuraties van ontwikkelmilieus moeten met dezelfde declaratieve striktheid worden behandeld als productie-serverdeployments, zodat handmatige configuratiedrift wordt geëlimineerd.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 De brug slaan tussen declaratieve werkstationconfiguratie en veilige software-leveringsketens in een tijdperk van lokale AI-modellen en agentic ontwikkelaarstools.
 
-Het open-source referentiepunt voor dit artikel is [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — declaratieve werkstationconfiguratie"). De repository wordt gepositioneerd als: declaratieve dotfiles voor macOS, Linux en WSL, met multi-shell-pariteit, sub-seconde startup, SLSA-ondertekende releases en AI/MCP-bewuste configuratie.
+Het open-source referentiepunt voor dit artikel is [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: declaratieve werkstationconfiguratie"). De repository wordt gepositioneerd als: declaratieve dotfiles voor macOS, Linux en WSL, met multi-shell-pariteit, sub-seconde startup, SLSA-ondertekende releases en AI/MCP-bewuste configuratie.
 
 ## Waarom dit open-source project ertoe doet in 2026
 
@@ -135,13 +135,13 @@ De security van het ontwikkelmilieu is radicaal veranderd met de opkomst van ter
 
 Als het lokale milieu van de ontwikkelaar geen strikte grenzen kent, kunnen deze autonome AI-tools onbedoeld gevoelige persoonsgegevens lezen, cloud-credentials lekken naar publieke LLM-API's of kwaadaardige packages uitvoeren tijdens geautomatiseerde builds.
 
-Onder de Digital Operational Resilience Act (DORA) en het NIST Cybersecurity Framework (CSF) 2.0 zijn financiële instellingen wettelijk verplicht om de provenance en beveiligingsintegriteit te verifiëren van elk apparaat dat toegang heeft tot de software-leveringsketen. "Snowflake-laptops" — handmatig geconfigureerde, niet-geaudite, driftende configuraties — voldoen niet langer aan de mondiale bankstandaarden.
+Onder de Digital Operational Resilience Act (DORA) en het NIST Cybersecurity Framework (CSF) 2.0 zijn financiële instellingen wettelijk verplicht om de provenance en beveiligingsintegriteit te verifiëren van elk apparaat dat toegang heeft tot de software-leveringsketen. "Snowflake-laptops" (handmatig geconfigureerde, niet-geaudite, driftende configuraties) voldoen niet langer aan de mondiale bankstandaarden.
 
 [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) lost dit probleem op. Het is een open-source, declaratief framework voor werkstationbeheer dat veilige, reproduceerbare ontwikkelaarswerkstations vestigt. Door een gestandaardiseerde, auditeerbare configuratiebasis af te dwingen, levert het project een hoog Return on Resilience (RoR), reduceert het de onboarding-tijd van ontwikkelaars van weken naar uren en beschermt het gevoelige financiële leveringsketens tegen eindpuntkwetsbaarheden.
 
 ## De architectuurbril voor het AI-bewuste werkstation 2026
 
-Het dotfiles-framework opereert als een veilige, declaratieve milieubeheerder — alle lokale shells, tools en secrets worden systematisch beheerd, geaudit en geïsoleerd:
+Het dotfiles-framework opereert als een veilige, declaratieve milieubeheerder: alle lokale shells, tools en secrets worden systematisch beheerd, geaudit en geïsoleerd:
 
 | Laag | Ontwerpkeuze | Waarom het ertoe doet | Risico bij verkeerde aanpak |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Om absolute security te behouden over de gehele ontwikkelvloot moeten Chief Info
 
 ## Waarom declaratieve configuratie de kern is van werkstationbeveiliging
 
-Traditionele aanpakken voor de setup van ontwikkelaarswerkstations zijn sterk handmatig en resulteren in "snowflake-laptops" — milieus waar configuraties in de loop van de tijd driften omdat ontwikkelaars eigen tools installeren, variabelen aanpassen en lokale scripts wijzigen. Deze drift creëert verschillende kritieke kwetsbaarheden:
+Traditionele aanpakken voor de setup van ontwikkelaarswerkstations zijn sterk handmatig en resulteren in "snowflake-laptops": milieus waar configuraties in de loop van de tijd driften omdat ontwikkelaars eigen tools installeren, variabelen aanpassen en lokale scripts wijzigen. Deze drift creëert verschillende kritieke kwetsbaarheden:
 
 1. **Niet-getraceerde schaduwconfiguraties.** Driftende laptops draaien vaak verouderde, kwetsbare softwarepackages of lokale scripts die zakelijke beveiligingstools omzeilen.
 2. **Secrets-lekken.** Ontwikkelaars hardcoden vaak API-keys, GitHub-tokens of AWS-credentials rechtstreeks in platte-tekst scripts of shellprofielen, waardoor ze zeer kwetsbaar zijn voor diefstal.
@@ -250,7 +250,7 @@ MCP is een open standaard die AI-modellen in staat stelt om veilig lokale tools 
 
 **Welke shells ondersteunt het framework?**
 
-Bash, Zsh, Fish, Nushell en PowerShell — met pariteit op macOS, Linux en WSL, zodat het commandogedrag identiek blijft, ongeacht welke terminal een ontwikkelaar opent.
+Bash, Zsh, Fish, Nushell en PowerShell: met pariteit op macOS, Linux en WSL, zodat het commandogedrag identiek blijft, ongeacht welke terminal een ontwikkelaar opent.
 
 ## Referenties
 

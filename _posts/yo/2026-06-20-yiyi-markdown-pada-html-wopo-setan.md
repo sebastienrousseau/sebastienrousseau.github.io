@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometry ìpilẹ̀ṣẹ̀ labẹ́ ìmọ̀lẹ̀ àkójọpọ̀ — tí ó ṣàfihàn ipa HTML Generator gẹ́gẹ́ bí ẹ̀rọ compile-gated Markdown-sí-HTML fún àgbéjáde tí ó wọ́pọ̀, tí ó ní ọwọ́ SEO, àti ẹni tí wọ́n fi sínú àpótí ìfipamọ́"
+banner_alt: "Geometry ìpilẹ̀ṣẹ̀ labẹ́ ìmọ̀lẹ̀ àkójọpọ̀: tí ó ṣàfihàn ipa HTML Generator gẹ́gẹ́ bí ẹ̀rọ compile-gated Markdown-sí-HTML fún àgbéjáde tí ó wọ́pọ̀, tí ó ní ọwọ́ SEO, àti ẹni tí wọ́n fi sínú àpótí ìfipamọ́"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD — ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
+description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD: ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD — ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
+item_description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD: ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD — ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
+twitter_description: "HTML Generator jẹ́ ìwé-iṣẹ́ Rust tí ó yí Markdown padà sí HTML tí ó ní ibamu WCAG, tí ó ṣetán fún SEO, tí ó kún JSON-LD: ìráàyèsí gẹ́gẹ́ bí kóòdù, ìtìlẹ́yìn MathML àti Mermaid, àti ìṣiṣẹ́ WebAssembly-sandboxed fún àgbéjáde àjọ tí ó ní ààbò."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Àmì Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator jẹ́ ẹ̀rọ-àkójọ Markdown-sí-HTML tí ó jẹ́ Rust funfun tí ó fi WCAG 2.1 AA ṣe dandan ní àkókò kíkọ́, tí ó fi schema-compliant JSON-LD sínú, tí ó ṣe MathML àti Mermaid SVG ní ìbínú, àti tí ó ṣe ìsọ̀ di àpótí ìfipamọ́ nínú WebAssembly sandbox — tí ó yí àgbéjáde àjọ padà sí ìlànà ìdarí compile-gated fún ìráàyèsí, SEO, àti ààbò ICT.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator jẹ́ ẹ̀rọ-àkójọ Markdown-sí-HTML tí ó jẹ́ Rust funfun tí ó fi WCAG 2.1 AA ṣe dandan ní àkókò kíkọ́, tí ó fi schema-compliant JSON-LD sínú, tí ó ṣe MathML àti Mermaid SVG ní ìbínú, àti tí ó ṣe ìsọ̀ di àpótí ìfipamọ́ nínú WebAssembly sandbox: tí ó yí àgbéjáde àjọ padà sí ìlànà ìdarí compile-gated fún ìráàyèsí, SEO, àti ààbò ICT.</p>
 <p class="post-lead-heading"><strong>Àwọn ohun pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìdáhùn kíákíá.</strong> Kí ni HTML Generator ní gbólóhùn kan?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Ní 2026, àwọn akoonu wẹ́ẹ̀bù ni a ń lo gẹ́gẹ́ bí AI ṣe ń wákiri, àwọn ẹ̀rọ àwárí tí LLM ń ṣe àtìlẹ́yìn rẹ̀, àti àwọn ẹ̀rọ Retrieval-Augmented Generation (RAG) tí ó tó iye àwọn ẹ̀dá ènìyàn tí ó ń ka wọn. HTML tí ó papọ̀ tàbí tí ó jẹ́ aṣiṣe ń dáàbò bò ìrí àwọn ẹ̀rọ àwárí, nígbà tí kíkúnà láti ní ibamu pẹ̀lú àwọn òfin àgbáyé tí ó mú ní [European Accessibility Act (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) àti [US ADA Title III](https://www.ada.gov/topics/title-iii/) ti di ojúṣe òfin tí kò sí iyèméjì. [HTML Generator](https://github.com/sebastienrousseau/html-generator) jẹ́ ìwé-iṣẹ́ Rust gíga-ìṣẹ́ tí a ṣe àgbékalẹ̀ láti pa àwọn àáárò wọ̀nyẹn dúró — ní ẹ̀rọ-àkójọ, kì í ṣe nínú àwọn ìtúnṣe lẹ́yìn ìmúlò.
+Ní 2026, àwọn akoonu wẹ́ẹ̀bù ni a ń lo gẹ́gẹ́ bí AI ṣe ń wákiri, àwọn ẹ̀rọ àwárí tí LLM ń ṣe àtìlẹ́yìn rẹ̀, àti àwọn ẹ̀rọ Retrieval-Augmented Generation (RAG) tí ó tó iye àwọn ẹ̀dá ènìyàn tí ó ń ka wọn. HTML tí ó papọ̀ tàbí tí ó jẹ́ aṣiṣe ń dáàbò bò ìrí àwọn ẹ̀rọ àwárí, nígbà tí kíkúnà láti ní ibamu pẹ̀lú àwọn òfin àgbáyé tí ó mú ní [European Accessibility Act (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) àti [US ADA Title III](https://www.ada.gov/topics/title-iii/) ti di ojúṣe òfin tí kò sí iyèméjì. [HTML Generator](https://github.com/sebastienrousseau/html-generator) jẹ́ ìwé-iṣẹ́ Rust gíga-ìṣẹ́ tí a ṣe àgbékalẹ̀ láti pa àwọn àáárò wọ̀nyẹn dúró: ní ẹ̀rọ-àkójọ, kì í ṣe nínú àwọn ìtúnṣe lẹ́yìn ìmúlò.
 
 ## Ìdáhùn kíákíá
 
-**Kí ni HTML Generator ní gbólóhùn kan?** HTML Generator jẹ́ ẹ̀rọ-àkójọ Markdown-sí-HTML open-source, tí ó jẹ́ Rust funfun, tí ó fi [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) ṣe dandan ní àkókò kíkọ́, tí ó ṣe àwọn ami ìlà ètò àti àwọn àfihàn ARIA ní àdásílẹ̀, tí ó fi [JSON-LD](https://json-ld.org/) metadata tí ó ní ibamu schema sínú láti YAML front matter, tí ó ṣe àwọn àwòrán Mermaid àti ìṣirò sí SVG àti MathML tí ó wọ́pọ̀, àti tí ó ṣiṣẹ́ nínú [WebAssembly](https://webassembly.org/) sandbox — tí ó yí àgbéjáde àjọ padà sí ìlànà ìdarí compile-gated, fiduciary-grade.
+**Kí ni HTML Generator ní gbólóhùn kan?** HTML Generator jẹ́ ẹ̀rọ-àkójọ Markdown-sí-HTML open-source, tí ó jẹ́ Rust funfun, tí ó fi [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) ṣe dandan ní àkókò kíkọ́, tí ó ṣe àwọn ami ìlà ètò àti àwọn àfihàn ARIA ní àdásílẹ̀, tí ó fi [JSON-LD](https://json-ld.org/) metadata tí ó ní ibamu schema sínú láti YAML front matter, tí ó ṣe àwọn àwòrán Mermaid àti ìṣirò sí SVG àti MathML tí ó wọ́pọ̀, àti tí ó ṣiṣẹ́ nínú [WebAssembly](https://webassembly.org/) sandbox: tí ó yí àgbéjáde àjọ padà sí ìlànà ìdarí compile-gated, fiduciary-grade.
 
 ## Àkópọ̀ ìpínlẹ̀
 
-Ìṣiṣẹ́ Markdown dàbí ohun tí ó rọrùn. HTML tí ó yẹ fún àgbéjáde jẹ́ ìṣòro ibamu. Ní Okudu 2026, gbogbo ojú-ọnà àjọ — àwọn ẹ̀bùn ìdókòwò, àwọn fáìlì ìtọ́sọ́nà, àkọsílẹ̀ aléṣe, àwọn ìtọ́kasí API, àwọn ohun-ìní tẹẹ — ni àwọn ẹ̀dá ènìyàn àti àwọn ẹ̀rọ ń ṣe ìtúpalẹ̀. Ìtẹ̀síwájú méjì ń pàdé ara wọn lórí gbogbo ojú-ewé: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) àti [ADA Title III](https://www.ada.gov/topics/title-iii/) ti mú ìráàyèsí di ewu òfin ní ìpele bọọ̀dù, nígbà tí ìgbàwọ AI àti àwọn ẹ̀rọ RAG ń san àwọn àbájáde tí ó ní ètò, tí ó ṣe kíkà ẹ̀rọ. Àwọn ìwé-iṣẹ́ Markdown àṣà ń ṣe HTML papọ̀ tí ó kúnfailẹ̀ àwọn ẹnu-ọ̀nà méjì. HTML Generator ń wo ìgbéjáde ìwé gẹ́gẹ́ bí ẹ̀rọ compile-gated: Ìfọwọ́sí WCAG jẹ́ aṣiṣe àkókò kíkọ́, JSON-LD wá láti YAML front matter láìsí àmì ọwọ́, MathML àti Mermaid ń ṣe ìfihàn tí ó wọ́pọ̀, àti gbogbo ẹ̀rọ náà ń gba gbé gẹ́gẹ́ bí fojú WebAssembly kí ìsọ̀ di àpótí ìfipamọ́ ti àwọn ìwé tí kò ní ìgbẹ̀kẹ̀lé dúró sínú.
+Ìṣiṣẹ́ Markdown dàbí ohun tí ó rọrùn. HTML tí ó yẹ fún àgbéjáde jẹ́ ìṣòro ibamu. Ní Okudu 2026, gbogbo ojú-ọnà àjọ (àwọn ẹ̀bùn ìdókòwò, àwọn fáìlì ìtọ́sọ́nà, àkọsílẹ̀ aléṣe, àwọn ìtọ́kasí API, àwọn ohun-ìní tẹẹ) ni àwọn ẹ̀dá ènìyàn àti àwọn ẹ̀rọ ń ṣe ìtúpalẹ̀. Ìtẹ̀síwájú méjì ń pàdé ara wọn lórí gbogbo ojú-ewé: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) àti [ADA Title III](https://www.ada.gov/topics/title-iii/) ti mú ìráàyèsí di ewu òfin ní ìpele bọọ̀dù, nígbà tí ìgbàwọ AI àti àwọn ẹ̀rọ RAG ń san àwọn àbájáde tí ó ní ètò, tí ó ṣe kíkà ẹ̀rọ. Àwọn ìwé-iṣẹ́ Markdown àṣà ń ṣe HTML papọ̀ tí ó kúnfailẹ̀ àwọn ẹnu-ọ̀nà méjì. HTML Generator ń wo ìgbéjáde ìwé gẹ́gẹ́ bí ẹ̀rọ compile-gated: Ìfọwọ́sí WCAG jẹ́ aṣiṣe àkókò kíkọ́, JSON-LD wá láti YAML front matter láìsí àmì ọwọ́, MathML àti Mermaid ń ṣe ìfihàn tí ó wọ́pọ̀, àti gbogbo ẹ̀rọ náà ń gba gbé gẹ́gẹ́ bí fojú WebAssembly kí ìsọ̀ di àpótí ìfipamọ́ ti àwọn ìwé tí kò ní ìgbẹ̀kẹ̀lé dúró sínú.
 
 ## Àwọn ohun pàtàkì
 
-- **Ìráàyèsí-gẹ́gẹ́-bí-kóòdù jẹ́ ìpìlẹ̀ tuntun.** EAA fi àṣẹ ìráàyèsí fún àwọn iṣẹ́ oníbára oníbára. HTML Generator ń ṣe ìyẹ̀wò igi ìwé ní àkókò kíkọ́, tí ó ṣe àwọn ami ìlà ètò àti àwọn àfihàn ARIA ní àdásílẹ̀ — ìtúnṣe díẹ̀ lẹ́yìn ìmúlò, ìsowópọ̀ ìtúnṣe díẹ̀, kò sí ọ̀rọ̀ àwòrán tí kò sí tí ó ń gbé lọ sí ìṣèdásẹ̀.
+- **Ìráàyèsí-gẹ́gẹ́-bí-kóòdù jẹ́ ìpìlẹ̀ tuntun.** EAA fi àṣẹ ìráàyèsí fún àwọn iṣẹ́ oníbára oníbára. HTML Generator ń ṣe ìyẹ̀wò igi ìwé ní àkókò kíkọ́, tí ó ṣe àwọn ami ìlà ètò àti àwọn àfihàn ARIA ní àdásílẹ̀: ìtúnṣe díẹ̀ lẹ́yìn ìmúlò, ìsowópọ̀ ìtúnṣe díẹ̀, kò sí ọ̀rọ̀ àwòrán tí kò sí tí ó ń gbé lọ sí ìṣèdásẹ̀.
 - **Àdàkọ tí ó ní ètò fún ìwárí AI.** Àwárí tuntun àti RAG gbára lé metadata tí ó ṣe kíkà ẹ̀rọ. Ẹ̀rọ-àkójọ ń ṣe ìtúpalẹ̀ YAML front matter àti tí ó fi [JSON-LD tí ó ní ibamu Schema.org](https://schema.org/) sínú orí ìwé ní tààrà, tí ó mú akoonu di ìtumọ̀ pé àwọn [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters), àti àwọn alatakun tí LLM ń ṣe àtìlẹ́yìn rẹ̀ le ní oye.
-- **Ìṣeyọri akoonu ìmọ̀-ẹ̀rọ.** Àgbéjáde ìmọ̀-ẹ̀rọ kì í ṣe ọ̀rọ̀ papọ̀. HTML Generator ń ṣe àkójọ àwọn àfikún ìṣirò Markdown gọ́gọ́ sí [MathML](https://www.w3.org/Math/) tí ó wọ́pọ̀, àti tí ó ṣe àwọn àwòrán [Mermaid.js](https://mermaid.js.org/) sí SVG tí ó fèsì — àwọn méjì tí wọ́n ń pa ìgbẹ̀kẹ̀lé ètò WCAG-compliant mọ́ dípò ìdọ̀ti sí àwọn àwòrán tí kò ní ìmọ̀.
-- **Ìsọ̀ di àpótí ìfipamọ́ WebAssembly.** Ìsọ̀ Markdown tí kò ní ìgbẹ̀kẹ̀lé jẹ́ ewu ààbò. Nípa fojú [WASM](https://webassembly.org/), HTML Generator ń ṣiṣẹ́ nínú sandbox tí ó ya sọ́tọ̀ tí ó ń dáàbò bò ìṣẹ̀dá kóòdù lásán àti tí ó ń dáàbò bò ẹ̀rọ gbé — tí ó ń ṣe ìrẹ́pọ̀ tóótọ́ pẹ̀lú àwọn ojúṣe ààbò ICT [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **Ìṣeyọri akoonu ìmọ̀-ẹ̀rọ.** Àgbéjáde ìmọ̀-ẹ̀rọ kì í ṣe ọ̀rọ̀ papọ̀. HTML Generator ń ṣe àkójọ àwọn àfikún ìṣirò Markdown gọ́gọ́ sí [MathML](https://www.w3.org/Math/) tí ó wọ́pọ̀, àti tí ó ṣe àwọn àwòrán [Mermaid.js](https://mermaid.js.org/) sí SVG tí ó fèsì: àwọn méjì tí wọ́n ń pa ìgbẹ̀kẹ̀lé ètò WCAG-compliant mọ́ dípò ìdọ̀ti sí àwọn àwòrán tí kò ní ìmọ̀.
+- **Ìsọ̀ di àpótí ìfipamọ́ WebAssembly.** Ìsọ̀ Markdown tí kò ní ìgbẹ̀kẹ̀lé jẹ́ ewu ààbò. Nípa fojú [WASM](https://webassembly.org/), HTML Generator ń ṣiṣẹ́ nínú sandbox tí ó ya sọ́tọ̀ tí ó ń dáàbò bò ìṣẹ̀dá kóòdù lásán àti tí ó ń dáàbò bò ẹ̀rọ gbé: tí ó ń ṣe ìrẹ́pọ̀ tóótọ́ pẹ̀lú àwọn ojúṣe ààbò ICT [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **Ìdáàbò fídúṣierì fún àwọn bọọ̀dù.** Kíkúnà ìmọ̀-ẹ̀rọ ti gba yàrá ìjókòó bọọ̀dù. Ìsọ̀di àbáwọlé lórí ẹ̀rọ-àkójọ HTML compile-gated ń dáàbò bò àwọn olùdarí àti ìjóba gíga láti ewu ara ẹni òfin àti ìtọ́sọ́nà labẹ̀ DORA, EAA, àti ADA Title III.
 
 **Kíkà tí ó jọmọ:** [Idi tí YAML Nílò Ọ̀nà Rust Tí Ó Ní Ààbò Jù Fún AI, MCP, àti Àkọsílẹ̀ Ìnáwó ní 2026](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Static Site Generator Tí Ó Ní Ààbò Gẹ́gẹ́ bí Ìpìlẹ̀ Fún Àgbéjáde Àkókò AI ní 2026, [CloudCDN: Ètò Open-Source Fún Ẹ̀gbẹ́ AI-Native ní 2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Ní 2026, àwọn akoonu wẹ́ẹ̀bù ni a ń lo gẹ́gẹ́ bí AI ṣe ń w
 
 Àwọn ohun-ìní wẹ́ẹ̀bù àjọ, àwọn ìkàwé àkọsílẹ̀, àti àwọn ilé-ìwé ìrànlọ́wọ́ ọjà jẹ́ àwọn ojú-ọnà oníbára oníbára tó ṣe pàtàkì. Wọ́n wà nísinsìnyí labẹ̀ ìtẹ̀síwájú méjì tí ó lágbára, tí ó papọ̀.
 
-Èkíní ni **ìgbàwọ àti ìrí AI**. Akoonu ń ní ìtúpalẹ̀ díẹ̀díẹ̀ nípa àwọn àwòṣe ède ńlá àti àwọn ẹ̀rọ Retrieval-Augmented Generation. HTML papọ̀ tàbí tí ó jẹ́ aṣiṣe ń dáàmu ìsọ̀ alatakun, tí ó fi akoonu àjọ àti àkọsílẹ̀ silẹ̀ tí kò ṣe àfihàn fún àwọn àpẹẹrẹ àwárí tuntun — pẹ̀lú [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), títé àwárí [ChatGPT](https://chat.openai.com/), àti àwọn aṣòfin RAG àjọ.
+Èkíní ni **ìgbàwọ àti ìrí AI**. Akoonu ń ní ìtúpalẹ̀ díẹ̀díẹ̀ nípa àwọn àwòṣe ède ńlá àti àwọn ẹ̀rọ Retrieval-Augmented Generation. HTML papọ̀ tàbí tí ó jẹ́ aṣiṣe ń dáàmu ìsọ̀ alatakun, tí ó fi akoonu àjọ àti àkọsílẹ̀ silẹ̀ tí kò ṣe àfihàn fún àwọn àpẹẹrẹ àwárí tuntun: pẹ̀lú [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), títé àwárí [ChatGPT](https://chat.openai.com/), àti àwọn aṣòfin RAG àjọ.
 
 Èkejì ni **òfin ìráàyèsí àgbáyé tí ó gbóná**. Labẹ̀ [European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (tí ó wọ́ ní pípé láti Okudu 2025) àti [US ADA Title III](https://www.ada.gov/topics/title-iii/), àwọn ẹ̀rọ àgbéjáde àjọ gbọdọ̀ ṣe ìdánilójú ìráàyèsí oníbára kíkún. Kíkúnà láti pàdé [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) kì í ṣe àṣìṣe ìmọ̀ẹ̀rọ mọ́; o jẹ́ ojúṣe àjọ àti ìtọ́sọ́nà tí ó ti ṣe àwọn ìgbékalẹ̀ àwọn mílíọ̀nù dọ́là.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) ń tọka sí àwọn ìtẹ̀síwájú méjì ní tààrà. O jẹ́ ìwé-iṣẹ́ Rust tí ó ní ìfúnniilẹ̀ tí a ṣe àgbékalẹ̀ láti yí Markdown padà sí HTML tí ó wọ́pọ̀, tí ó ṣetán fún SEO, tí ó ní ètò. Nípa wíwo ìgbéjáde ìwé gẹ́gẹ́ bí ẹ̀rọ compile-gated, ẹ̀rọ náà ń pèsè **Return on Resilience (RoR)** gíga — tí ó ń dáàbò bò àwọn balẹ̀ ìnáwó láti ìgbéjọ́ ìráàyèsí nígbà tí ó ń ṣàyọ ìrípadà àwọn ẹ̀rọ àwárí AI.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) ń tọka sí àwọn ìtẹ̀síwájú méjì ní tààrà. O jẹ́ ìwé-iṣẹ́ Rust tí ó ní ìfúnniilẹ̀ tí a ṣe àgbékalẹ̀ láti yí Markdown padà sí HTML tí ó wọ́pọ̀, tí ó ṣetán fún SEO, tí ó ní ètò. Nípa wíwo ìgbéjáde ìwé gẹ́gẹ́ bí ẹ̀rọ compile-gated, ẹ̀rọ náà ń pèsè **Return on Resilience (RoR)** gíga: tí ó ń dáàbò bò àwọn balẹ̀ ìnáwó láti ìgbéjọ́ ìráàyèsí nígbà tí ó ń ṣàyọ ìrípadà àwọn ẹ̀rọ àwárí AI.
 
 ## 02. Ojú Ìwò Àkójọ HTML Generator 2026
 
@@ -183,7 +183,7 @@ HTML papọ̀ mọ́ ìṣoro mẹ́ta ní àbọ̀.
 2. **Ètò tábìlì tí ó ṣókùnfà.** Àwọn tábìlì Markdown àṣà ṣọwọ́ ni a ṣe ìfihàn pẹ̀lú àwọn àfihàn `<th>` scope àti `<tbody>` tí ó tọ́ tí a nílò fún ìsọ̀ tí ó wọ́pọ̀.
 3. **Metadata tí ó ṣe kíkà ẹ̀rọ.** HTML àṣà kò ní àwọn ohun ìmúlò JSON-LD tí àwọn ẹ̀rọ àwárí AI tuntun àti àwọn ẹ̀rọ RAG gbára lé.
 
-HTML Generator ń yanjú èyí nípasẹ̀ ìsọ̀ Markdown sínú **Abstract Syntax Tree (AST)**. Ẹ̀rọ náà ń ṣe ìyẹ̀wò ìgbékalẹ̀ ìwé kí ó tó gbé HTML jáde, tí ó ṣe fọwọ́sí ìpele orí, tí ó fi àwọn àfihàn ARIA tó yẹ sínú, àti tí ó jẹ́rìí pé gbogbo ohun-ìní àgbéjáde gbe ọ̀rọ̀ ìyípadà — tí ó yí ìráàyèsí padà láti ìdánwò ọwọ́ sí àbójútó àkókò-kíkọ́ tí a ṣe ìdánilójú.
+HTML Generator ń yanjú èyí nípasẹ̀ ìsọ̀ Markdown sínú **Abstract Syntax Tree (AST)**. Ẹ̀rọ náà ń ṣe ìyẹ̀wò ìgbékalẹ̀ ìwé kí ó tó gbé HTML jáde, tí ó ṣe fọwọ́sí ìpele orí, tí ó fi àwọn àfihàn ARIA tó yẹ sínú, àti tí ó jẹ́rìí pé gbogbo ohun-ìní àgbéjáde gbe ọ̀rọ̀ ìyípadà: tí ó yí ìráàyèsí padà láti ìdánwò ọwọ́ sí àbójútó àkókò-kíkọ́ tí a ṣe ìdánilójú.
 
 ## 05. Àgbékalẹ̀ Ẹ̀rọ Kíkọ́ Ìráàyèsí-gẹ́gẹ́ bí-Kóòdù
 
@@ -223,19 +223,19 @@ graph TD
 
 Ibamu ìráàyèsí àti ààbò-wẹ́ẹ̀bù tuntun jẹ́ ìṣòro ìjókòó bọọ̀dù tí kò ní àwọn ìpàdàbọ̀. Ìjóba gíga gbọdọ̀ sún mọ́ àkọsílẹ̀ ìpìlẹ̀ àgbéjáde nípasẹ̀ ojú-ọwọ́ ewu òfin, ìdáàbò ìnáwó, àti ìfihàn ìtọ́sọ́nà.
 
-- **European Accessibility Act (EAA).** Ń fi àṣẹ ibamu tí ó ní ìgbẹ̀kẹ̀lé òfin tààrà lórí àwọn ẹ̀bùn oníbára ojú-àwùjọ àkọ́kọ́ àti ti àdáni. Kíkúnà ìmọ̀tẹ̀lẹ̀ le ṣe àwọn ìjìyà ìnáwó tó le, ìgbéjọ́ àjọ, àti yiyọ lẹ́sẹ̀kẹ́sẹ̀ ohun-ìní láti ọjà EU. Nípa ṣíṣe ìdásọ̀pọ̀ ìráàyèsí-gẹ́gẹ́ bí-kóòdù, àwọn bọọ̀dù le ṣe ìjẹ́ṣírí pé kóòdù tí kò ní ibamu kò le gbé — tí ó yí ìtúnṣe àtayé padà sí àgádagodo òfin ìgbékalẹ̀.
+- **European Accessibility Act (EAA).** Ń fi àṣẹ ibamu tí ó ní ìgbẹ̀kẹ̀lé òfin tààrà lórí àwọn ẹ̀bùn oníbára ojú-àwùjọ àkọ́kọ́ àti ti àdáni. Kíkúnà ìmọ̀tẹ̀lẹ̀ le ṣe àwọn ìjìyà ìnáwó tó le, ìgbéjọ́ àjọ, àti yiyọ lẹ́sẹ̀kẹ́sẹ̀ ohun-ìní láti ọjà EU. Nípa ṣíṣe ìdásọ̀pọ̀ ìráàyèsí-gẹ́gẹ́ bí-kóòdù, àwọn bọọ̀dù le ṣe ìjẹ́ṣírí pé kóòdù tí kò ní ibamu kò le gbé: tí ó yí ìtúnṣe àtayé padà sí àgádagodo òfin ìgbékalẹ̀.
 - **DORA Article 6 (Àwọn Àyíká ICT Tí Ó Ní Ààbò).** Ń fi àwọn òfin tí ó gbóná ṣe dandan fún ààbò àyíká ICT. Nípa ṣíṣe ìya sọ́tọ̀ ìkọ́ Markdown sínú WebAssembly sandbox, àwọn àjọ ṣe ìdánilójú pé ìsọ̀ àkọsílẹ̀ tí oníbára gbé sókè tàbí àwọn ìfunni alájọṣepọ̀ kò le ṣafihàn àwọn sáfá gbé sí ìṣẹ̀dá kóòdù lásán, tí ó ń dáàbò bò àwọn ẹ̀bùn àjà bèkéle.
-- **Ìdinku iye ìdàgbàsókè nínú àwọn ìyẹ̀wò ibamu.** Ibamu ìráàyèsí àṣà gbára lé àwọn ìyẹ̀wò lẹ́yìn-ìmúlò gbọrọ, olóore — ẹgbẹẹgbẹ̀rún dọ́là lọ́dọọdún fún aaye kọ̀ọ̀kan. Ìmúlò fọwọ́sí WCAG gẹ́gẹ́ bí ìdẹ́kùn àkókò-kíkọ́ ń pa àwọn iye àtayé wọ̀nyẹn kúrò, tí ó ń yí ìsowópọ̀ ibamu láti ìdáàbò sí ìdásílẹ̀.
+- **Ìdinku iye ìdàgbàsókè nínú àwọn ìyẹ̀wò ibamu.** Ibamu ìráàyèsí àṣà gbára lé àwọn ìyẹ̀wò lẹ́yìn-ìmúlò gbọrọ, olóore: ẹgbẹẹgbẹ̀rún dọ́là lọ́dọọdún fún aaye kọ̀ọ̀kan. Ìmúlò fọwọ́sí WCAG gẹ́gẹ́ bí ìdẹ́kùn àkókò-kíkọ́ ń pa àwọn iye àtayé wọ̀nyẹn kúrò, tí ó ń yí ìsowópọ̀ ibamu láti ìdáàbò sí ìdásílẹ̀.
 
 ## 07. Ohun Tí Èyí Túmọ̀ sí Nípasẹ̀ Àwa Àjà / Irú Àjọ
 
 ### Àwọn Àjà Tí Ó Pàtàkì Lágbára Lágbára (G-SIBs)
 
-G-SIBs ń ṣiṣẹ́ àwọn ohun-ìní ojú-àwùjọ ọlọrọ, ọlọ́-ọ̀pọ̀-èdè tí ó ń tẹ̀jáde ẹgbẹẹgbẹ̀rún àwọn iṣẹ́ ìwádìí, àwọn ìṣípò ìtọ́sọ́nà, àti àwọn ìwé-ìfihàn ìdókòwò kọjá àwọn àgbègbè ọlọ́-ọ̀pọ̀. Ìdojúkọ wọn jẹ́ ìwọ̀n àti àbáwọlé ọlọ́-ọ̀pọ̀-èdè. Fojú WebAssembly HTML Generator àti ẹ̀rọ Rust gíga-ìgbéjáde gba àwọn ìkàwé ìwádìí àgbáyé, ṣíṣe àgbéjáde, àti ìmúlò ní àkókò bẹẹnu díẹ̀ — láìsí ìdẹ̀dẹ ìfihàn tàbí ìdàwò ìráàyèsí.
+G-SIBs ń ṣiṣẹ́ àwọn ohun-ìní ojú-àwùjọ ọlọrọ, ọlọ́-ọ̀pọ̀-èdè tí ó ń tẹ̀jáde ẹgbẹẹgbẹ̀rún àwọn iṣẹ́ ìwádìí, àwọn ìṣípò ìtọ́sọ́nà, àti àwọn ìwé-ìfihàn ìdókòwò kọjá àwọn àgbègbè ọlọ́-ọ̀pọ̀. Ìdojúkọ wọn jẹ́ ìwọ̀n àti àbáwọlé ọlọ́-ọ̀pọ̀-èdè. Fojú WebAssembly HTML Generator àti ẹ̀rọ Rust gíga-ìgbéjáde gba àwọn ìkàwé ìwádìí àgbáyé, ṣíṣe àgbéjáde, àti ìmúlò ní àkókò bẹẹnu díẹ̀: láìsí ìdẹ̀dẹ ìfihàn tàbí ìdàwò ìráàyèsí.
 
 ### Àwọn Àjà Ìṣòwò àti Àjọ
 
-Fún àwọn àjà ìṣòwò, àwọn ẹ̀bùn oníbára, àwọn ilé-iṣẹ́ àkọsílẹ̀, àti àwọn ìtọ́sọ́nà API olùdàgbàsókè jẹ́ àwọn ojú-ọnà oníbára tó ṣe pàtàkì. Ìkọ́ àwọn ohun-ìní wọ̀nyẹn nípasẹ̀ HTML Generator túmọ̀ sí pé àwọn ìfunni oníbára kò ní ìfihàn XSS, kò sí àwọn àfojúsọ́nà jíjọjà àkónyínú, àti kò sí àwọn àáárò ìráàyèsí — tí ó ń pa ìgbẹ̀kẹ̀lé àjọ mọ́ àti ìdinku ojú ìgbéjọ́.
+Fún àwọn àjà ìṣòwò, àwọn ẹ̀bùn oníbára, àwọn ilé-iṣẹ́ àkọsílẹ̀, àti àwọn ìtọ́sọ́nà API olùdàgbàsókè jẹ́ àwọn ojú-ọnà oníbára tó ṣe pàtàkì. Ìkọ́ àwọn ohun-ìní wọ̀nyẹn nípasẹ̀ HTML Generator túmọ̀ sí pé àwọn ìfunni oníbára kò ní ìfihàn XSS, kò sí àwọn àfojúsọ́nà jíjọjà àkónyínú, àti kò sí àwọn àáárò ìráàyèsí: tí ó ń pa ìgbẹ̀kẹ̀lé àjọ mọ́ àti ìdinku ojú ìgbéjọ́.
 
 ### Àwọn Àjà Àdúgbò àti Fintechs
 
@@ -243,7 +243,7 @@ Fún àwọn àjà ìṣòwò, àwọn ẹ̀bùn oníbára, àwọn ilé-iṣẹ
 
 ## 08. Ètò Ọ̀nà Àkọsílẹ̀ Àgbéjáde
 
-Àwọn ohun-ìní wẹ́ẹ̀bù ojú-àwùjọ àjọ jẹ́ ẹ̀yà pàtàkì ti ìdúró ìṣiṣẹ́. Gbígbára lé àwọn ẹ̀rọ wẹ́ẹ̀bù tí ó lọ́ra, tí ó le dojú ìgbésẹ̀ ti àkónyínú, tí o ní ìfunni oríṣi-ọjà ìpíkúlẹ̀ — tàbí àwọn ohun-ìní aláìdánilójú tí kò sí àmì — jẹ́ ewu iṣẹ́ tí kò ṣe ìyọ̀.
+Àwọn ohun-ìní wẹ́ẹ̀bù ojú-àwùjọ àjọ jẹ́ ẹ̀yà pàtàkì ti ìdúró ìṣiṣẹ́. Gbígbára lé àwọn ẹ̀rọ wẹ́ẹ̀bù tí ó lọ́ra, tí ó le dojú ìgbésẹ̀ ti àkónyínú, tí o ní ìfunni oríṣi-ọjà ìpíkúlẹ̀, tàbí àwọn ohun-ìní aláìdánilójú tí kò sí àmì, jẹ́ ewu iṣẹ́ tí kò ṣe ìyọ̀.
 
 Láti dáàbò bò àwọn ojú-ọnà oníbára oníbára àti dáàbò bò àwọn balẹ̀ ìnáwó láti ìgbéjọ́ ìráàyèsí, àwọn olùdarí ìmọ̀-ẹ̀rọ àti ààbò gíga gbọdọ̀ ṣe ètò tí ó ṣókùnfà.
 
@@ -256,15 +256,15 @@ Láti dáàbò bò àwọn ojú-ọnà oníbára oníbára àti dáàbò bò àw
 
 **Báwo ni HTML Generator ṣe fi WCAG ṣe dandan?**
 
-Ó ń ṣe ìsọ̀ Abstract Syntax Tree HTML tí a ṣe ní àkókò kíkọ́, tí ó ń ṣe ìyẹ̀wò ìwé lòdì àwọn òfin [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Tí òfin kan bá lọ lòdì — àmì alt tí kò sí, fífo orí, ìdarí fọ́ọ̀mù tí kò ní àmì — ẹ̀rọ-àkójọ dáàdúró kíkọ́, tí ó tọ́ ìráàyèsí gẹ́gẹ́ bí àbójútó àkókò-kíkọ́ dípò ìṣẹ́ ìdánwò lẹ́yìn-ìmúlò.
+Ó ń ṣe ìsọ̀ Abstract Syntax Tree HTML tí a ṣe ní àkókò kíkọ́, tí ó ń ṣe ìyẹ̀wò ìwé lòdì àwọn òfin [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Tí òfin kan bá lọ lòdì (àmì alt tí kò sí, fífo orí, ìdarí fọ́ọ̀mù tí kò ní àmì) ẹ̀rọ-àkójọ dáàdúró kíkọ́, tí ó tọ́ ìráàyèsí gẹ́gẹ́ bí àbójútó àkókò-kíkọ́ dípò ìṣẹ́ ìdánwò lẹ́yìn-ìmúlò.
 
 **Idi tí ìya sọ́tọ̀ WebAssembly ṣe pàtàkì?**
 
-[WebAssembly](https://webassembly.org/) gba ẹ̀rọ ìsọ̀ Markdown láyè láti ṣiṣẹ́ nínú sandbox tí ó ya sọ́tọ̀, tí a yàlà láti sáfá gbé. Kódà nígbà tí olùṣe ìpalára kan gbe ìwé Markdown tí a kọ láti lo àwọn àìpé àtúpalẹ̀ sókè, ìṣiṣẹ́ ti di àpò — tí ó ń dáàbò bò àwọn ẹ̀rọ gbé àti ó ń pàdé àwọn ojúṣe ààbò ICT DORA Article 6.
+[WebAssembly](https://webassembly.org/) gba ẹ̀rọ ìsọ̀ Markdown láyè láti ṣiṣẹ́ nínú sandbox tí ó ya sọ́tọ̀, tí a yàlà láti sáfá gbé. Kódà nígbà tí olùṣe ìpalára kan gbe ìwé Markdown tí a kọ láti lo àwọn àìpé àtúpalẹ̀ sókè, ìṣiṣẹ́ ti di àpò: tí ó ń dáàbò bò àwọn ẹ̀rọ gbé àti ó ń pàdé àwọn ojúṣe ààbò ICT DORA Article 6.
 
 **Báwo ni JSON-LD ṣe ṣàǹfàní ìrí àwárí ní 2026?**
 
-[JSON-LD](https://json-ld.org/) pèsè metadata tí ó ní ètò, tí ó ṣe kíkà ẹ̀rọ nínú orí ìwé. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), àwọn alatakun Bing, àti àwọn aṣòfin àwárí tí LLM ń ṣe àtìlẹ́yìn rẹ̀ ṣe ìdámọ̀ àkọ̀wé, ìgbọ̀wọ́, ọjọ́ ìtẹ̀jáde, àti ọ̀rọ̀ ètò ní ìgbà díẹ̀ — tí ó ń fò ìàáfin àṣemáṣe HTML àṣà àti ìdàgbàsókè ojú ìrí nínú ìwárí tí AI ń ṣe.
+[JSON-LD](https://json-ld.org/) pèsè metadata tí ó ní ètò, tí ó ṣe kíkà ẹ̀rọ nínú orí ìwé. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), àwọn alatakun Bing, àti àwọn aṣòfin àwárí tí LLM ń ṣe àtìlẹ́yìn rẹ̀ ṣe ìdámọ̀ àkọ̀wé, ìgbọ̀wọ́, ọjọ́ ìtẹ̀jáde, àti ọ̀rọ̀ ètò ní ìgbà díẹ̀: tí ó ń fò ìàáfin àṣemáṣe HTML àṣà àti ìdàgbàsókè ojú ìrí nínú ìwárí tí AI ń ṣe.
 
 **Tani olùgba fún HTML Generator?**
 

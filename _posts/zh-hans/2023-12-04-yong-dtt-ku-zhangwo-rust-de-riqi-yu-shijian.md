@@ -1,6 +1,6 @@
 ---
 title: "用 DTT 库掌握 Rust 中的日期与时间"
-subtitle: "DateTime（DTT）是一个用于解析、验证、操作和格式化日期与时间的 Rust 库——高精度、广泛功能"
+subtitle: "DateTime（DTT）是一个用于解析、验证、操作和格式化日期与时间的 Rust 库：高精度、广泛功能"
 description: "DateTime（DTT）是一个高精度的 Rust 日期与时间库，简化时区、解析、验证与格式化等操作。"
 date: "December 4, 2023"
 language: "zh-Hans"

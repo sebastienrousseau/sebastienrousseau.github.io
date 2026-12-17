@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Một mạng lưới sổ cái phân tán trừu tượng kết tinh thành một xương sống kiểm toán được chứng nhận — minh họa sự chuyển đổi từ kiểm toán hồi cố dựa trên thực thể sang bảo đảm blockchain liên tục, có thể xác minh bằng mật mã cho ngân hàng bán buôn"
+banner_alt: "Một mạng lưới sổ cái phân tán trừu tượng kết tinh thành một xương sống kiểm toán được chứng nhận: minh họa sự chuyển đổi từ kiểm toán hồi cố dựa trên thực thể sang bảo đảm blockchain liên tục, có thể xác minh bằng mật mã cho ngân hàng bán buôn"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Từ bằng chứng đến sự thật: blockchain được chứng nhận và niềm tin ngân hàng"
 short_name: "sebastienrousseau"
-subtitle: "Vì sao bảo đảm sổ cái có thể chứng nhận — chứ không chỉ tính bất biến — sẽ định hình niềm tin thể chế năm 2026: chấm điểm quản trị, tính toàn vẹn đồng thuận, mật mã, hợp đồng thông minh và khả năng quan sát theo DORA, ISO/IEC TC 307 và PFMI của CPMI-IOSCO."
+subtitle: "Vì sao bảo đảm sổ cái có thể chứng nhận, chứ không chỉ tính bất biến, sẽ định hình niềm tin thể chế năm 2026: chấm điểm quản trị, tính toàn vẹn đồng thuận, mật mã, hợp đồng thông minh và khả năng quan sát theo DORA, ISO/IEC TC 307 và PFMI của CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Từ bằng chứng đến sự thật: vì sao blockchain được chứng nhận sẽ định hình kỷ nguyên tiếp theo của niềm tin ngân hàng"
@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## Tóm tắt chiến lược (điều cốt yếu)
 
-Ngân hàng bán buôn và các giao dịch toàn cầu năm 2026 đang ở một bước ngoặt lịch sử. Khi dịch vụ tài chính chuyển sang các mạng thanh toán bù trừ kỹ thuật số nguyên bản, thời gian thực, và khi trí tuệ nhân tạo đưa vào tính bất định xác suất, các mô hình bảo đảm truyền thống — tương tự và hồi cố (như kiểm toán tĩnh dựa trên thực thể) — không còn đáp ứng được các yêu cầu hiện đại về quản lý rủi ro và nghĩa vụ ủy thác.
+Ngân hàng bán buôn và các giao dịch toàn cầu năm 2026 đang ở một bước ngoặt lịch sử. Khi dịch vụ tài chính chuyển sang các mạng thanh toán bù trừ kỹ thuật số nguyên bản, thời gian thực, và khi trí tuệ nhân tạo đưa vào tính bất định xác suất, các mô hình bảo đảm truyền thống, tương tự và hồi cố (như kiểm toán tĩnh dựa trên thực thể), không còn đáp ứng được các yêu cầu hiện đại về quản lý rủi ro và nghĩa vụ ủy thác.
 
 Ủy ban Kỹ thuật ISO/IEC TC 307 đã thiết lập một nền tảng chuẩn hóa cho công nghệ sổ cái phân tán. Tuy nhiên, việc áp dụng thực sự ở cấp tổ chức đòi hỏi chuyển từ hướng dẫn mô tả sang bảo đảm blockchain mang tính quy định, có thể chứng nhận độc lập. Bằng cách chấm điểm quản trị sổ cái, tính toàn vẹn của đồng thuận, an toàn hợp đồng thông minh và sự linh hoạt mật mã theo một Mô hình Trưởng thành Năng lực (CMM) năm cấp nghiêm ngặt, các ngân hàng có thể chuyển từ những giả định rời rạc, riêng của từng nhà cung cấp sang một sự thật tài chính có thể chứng nhận, có thể được hội đồng quản trị kiểm toán.
 
@@ -156,7 +156,7 @@ Dựa vào đồng thuận sổ cái chưa được chứng nhận trong khi ch�
 | **Tiến độ ISO/IEC TC 307** | Chuyển từ báo cáo kỹ thuật ISO/TR sang các sơ đồ chứng nhận chính thức | Thiết lập khung chuẩn hóa đầu tiên để chứng nhận động cơ sổ cái phân tán | **ISO/IEC JTC 1 / SC 44** (Công nghệ sổ cái phân tán) |
 | **Giai đoạn nguyên mẫu Dự án Agorá** | Hơn 40 ngân hàng thương mại tham gia; thử nghiệm sổ cái hợp nhất cho tiền gửi token hóa | Chuyển thanh toán bù trừ xuyên biên giới từ nhắn tin (SWIFT) sang thanh toán token hóa nguyên tử | **Trung tâm Đổi mới của Ngân hàng Thanh toán Quốc tế (BIS)** |
 | **Kiểm toán bên thứ ba DORA Điều 30** | 100% nhà cung cấp nút và máy chủ hạ tầng được kiểm toán theo tiêu chí an toàn | Loại bỏ "nút xác thực bóng tối"; bắt buộc minh bạch chuỗi cung ứng toàn diện | **Các Cơ quan Giám sát châu Âu (ESA)** |
-| **ISO/IEC 42001 (quản trị AI)** | Log mô hình và huấn luyện AI được làm cho bất biến bằng mật mã trên chuỗi | Sử dụng blockchain làm sổ đăng ký bằng chứng bất biến ("xương sống kiểm toán") cho học máy | **ISO/IEC 42001:2023** (Công nghệ thông tin — Trí tuệ nhân tạo) |
+| **ISO/IEC 42001 (quản trị AI)** | Log mô hình và huấn luyện AI được làm cho bất biến bằng mật mã trên chuỗi | Sử dụng blockchain làm sổ đăng ký bằng chứng bất biến ("xương sống kiểm toán") cho học máy | **ISO/IEC 42001:2023** (Công nghệ thông tin, Trí tuệ nhân tạo) |
 | **Đủ vốn Basel III** | Giảm đệm vốn cho rủi ro vận hành dựa trên việc giảm độ phức tạp đã được ghi nhận | Các khung rủi ro vận hành chuẩn hóa ghi nhận trực tiếp khả năng phục hồi đã xác minh của sổ cái | **Ủy ban Basel về Giám sát Ngân hàng (BCBS)** |
 
 ## 05. "Xương sống kiểm toán" của AI: trí tuệ xác suất trên hạ tầng tất định
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 Để điều hướng thành công quá trình chuyển từ niềm tin tổ chức sang niềm tin hạ tầng, lãnh đạo ngân hàng và các nhà quản lý cấp cao nên thực thi ngay bốn chỉ thị then chốt:
 
-1. **Bắt buộc kiểm toán sổ cái trong quản lý rủi ro doanh nghiệp (ERM)**: áp dụng một chính sách theo đó không nền tảng sổ cái phân tán nào — riêng tư, công cộng hay liên minh — được triển khai cho các chức năng quan trọng hoặc thiết yếu (CIF) mà chưa được kiểm toán theo **kiến trúc Chỉ số Blockchain Được chứng nhận** năm lớp (tối thiểu CMM Cấp 3).  
+1. **Bắt buộc kiểm toán sổ cái trong quản lý rủi ro doanh nghiệp (ERM)**: áp dụng một chính sách theo đó không nền tảng sổ cái phân tán nào (riêng tư, công cộng hay liên minh) được triển khai cho các chức năng quan trọng hoặc thiết yếu (CIF) mà chưa được kiểm toán theo **kiến trúc Chỉ số Blockchain Được chứng nhận** năm lớp (tối thiểu CMM Cấp 3).  
 2. **Tích hợp blockchain làm xương sống bằng chứng AI theo ISO 42001**: chỉ đạo Giám đốc Rủi ro và Kiến trúc sư AI trưởng tích hợp tất cả các mô hình học máy có tác động cao với một blockchain được chứng nhận, tạo ra một sổ đăng ký kiểm toán chống giả mạo về phiên bản mô hình, trọng số, đầu vào và quyết định.  
 3. **Kiểm toán chuỗi cung ứng nút xác thực (DORA Điều 30)**: yêu cầu bộ phận mua sắm kiểm toán tất cả các bên thứ ba lưu trữ nút xác thực hoặc quản lý lưu trữ đám mây cho các mạng DLT, áp đặt các chuẩn an ninh mạng và khả năng phục hồi vận hành như đối với các nút đám mây nội bộ của ngân hàng.  
 4. **Căn chỉnh kiến trúc sổ cái với CPMI-IOSCO và BCBS 239**: chỉ đạo đội kỹ thuật nền tảng căn chỉnh telemetry đầu ra của sổ cái trực tiếp với các yêu cầu báo cáo dữ liệu **BCBS 239**, và bảo đảm các tham số đồng thuận và tính chung cuộc của thanh toán tuân thủ nghiêm ngặt **Nguyên tắc 8 và 9 của CPMI-IOSCO**.
@@ -230,8 +230,8 @@ Blockchain công cộng có thể được chứng nhận cho mục đích ngân
 
 * Ủy ban Basel về Giám sát Ngân hàng (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Ngân hàng Thanh toán Quốc tế. Có tại: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures và Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Ngân hàng Thanh toán Quốc tế. Có tại: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Cơ quan Ngân hàng châu Âu (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Có tại: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Cơ quan Ngân hàng châu Âu (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Có tại: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Nghị viện châu Âu và Hội đồng Liên minh châu Âu, 2022. *Quy định (EU) 2022/2554 về khả năng phục hồi vận hành số cho khu vực tài chính (DORA)*. Brussels: Công báo của Liên minh châu Âu. Có tại: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Ủy ban Kỹ thuật ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Ủy ban Kỹ thuật ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Có tại: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

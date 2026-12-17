@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Wallet Zai Iso a Disamba. Bankuna Za Su Karbe Shi Bayan Shekara Guda.
 
-**Shekaru goma ke nan bankuna ke mallakar login.** Cibiyar ce ke fitar da credential, ke gudanar da tantancewa, ke rike audit trail kuma ke yanke shawarar ma'anar "an tabbatar". European Digital Identity Regulation ya kawo karshen wannan tsari ba tare da ya taba fadin haka kai tsaye ba. Yana bukatar kowace kasa mamba ta samar wa 'yan kasa wallet kafin Disamba 2026, kuma yana bukatar bankuna — an ambace su bisa fanni, ba bisa hasashe ba — su karbi wannan wallet don strong user authentication kafin Disamba 2027. Tsakanin wadannan kwanaki biyu akwai shekara guda inda credential ke nan, abokan ciniki suna dauke da shi, amma wajibcin bai fara aiki ba. Yawancin cibiyoyi suna daukar wannan shekarar a matsayin sarari. Ita ce lokacin gina abin.
+**Shekaru goma ke nan bankuna ke mallakar login.** Cibiyar ce ke fitar da credential, ke gudanar da tantancewa, ke rike audit trail kuma ke yanke shawarar ma'anar "an tabbatar". European Digital Identity Regulation ya kawo karshen wannan tsari ba tare da ya taba fadin haka kai tsaye ba. Yana bukatar kowace kasa mamba ta samar wa 'yan kasa wallet kafin Disamba 2026, kuma yana bukatar bankuna (an ambace su bisa fanni, ba bisa hasashe ba) su karbi wannan wallet don strong user authentication kafin Disamba 2027. Tsakanin wadannan kwanaki biyu akwai shekara guda inda credential ke nan, abokan ciniki suna dauke da shi, amma wajibcin bai fara aiki ba. Yawancin cibiyoyi suna daukar wannan shekarar a matsayin sarari. Ita ce lokacin gina abin.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 ya sake rubuta eIDAS. Kwanaki biyu ne suka fi muhimmanci: kafin <strong>24 Disamba 2026</strong> dole kowace kasa mamba ta samar da akalla European Digital Identity Wallet guda daya, kuma kafin <strong>24 Disamba 2027</strong> dole manyan da matsakaitan relying party a fannonin da aka lissafa — banki da hidimomin kudi cikinsu — su karbe shi don strong user authentication idan mai amfani ya nema. Matsayin banki ya sauya daga mai fitar da credential zuwa rijistaccen relying party, kuma rijista sharadi ne na doka, ba na fasaha ba. Aikin injiniya ba abin mamaki ba ne. Sakamakon shugabanci, alhaki da tabbatar da shaida shi ne abin mamaki.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 ya sake rubuta eIDAS. Kwanaki biyu ne suka fi muhimmanci: kafin <strong>24 Disamba 2026</strong> dole kowace kasa mamba ta samar da akalla European Digital Identity Wallet guda daya, kuma kafin <strong>24 Disamba 2027</strong> dole manyan da matsakaitan relying party a fannonin da aka lissafa, banki da hidimomin kudi cikinsu, su karbe shi don strong user authentication idan mai amfani ya nema. Matsayin banki ya sauya daga mai fitar da credential zuwa rijistaccen relying party, kuma rijista sharadi ne na doka, ba na fasaha ba. Aikin injiniya ba abin mamaki ba ne. Sakamakon shugabanci, alhaki da tabbatar da shaida shi ne abin mamaki.</p>
 <p class="post-lead-heading"><strong>Muhimman abubuwan da za a dauka</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Karba na kan sharadin mai amfani ne.</strong> Wajibcin yana farawa ne bisa neman mai amfani da radin kansa. Banki ba shi da ikon zabar wanda zai iya gabatar da wallet, sai dai ko yana shirye lokacin da suka yi haka.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Wannan doka ce da aka tabbatar, ba kamar yawancin fayilolin 2026 ba.** Regulation (EU) 2024/1183 na aiki. Kwanakin suna cikin rubutun da aka amince da shi, ba a cikin shawarar da ake tattaunawa ba, wanda ya sa ya zama daya daga cikin 'yan shirye-shiryen da za a iya tsara wa da tabbaci.
 > - **Banki ya zama relying party.** Wannan matsayi ne na doka da aka bayyana wanda ke dauke da wajibcin rijista. Shi ne tsarin shaida na farko inda dole banki ya bayyana, ga hukumar rijista ta jama'a, abin da yake son nema daga abokan ciniki.
-> - **Karba ba dabarar tantancewa ba ce.** Wajibcin shi ne a karbi gabatarwar wallet idan mai amfani ya bayar. Abin da banki zai yi da tabbacin da ya samu — da yadda zai daidaita shi da nasa tsarin hadari — an bar shi ga banki.
+> - **Karba ba dabarar tantancewa ba ce.** Wajibcin shi ne a karbi gabatarwar wallet idan mai amfani ya bayar. Abin da banki zai yi da tabbacin da ya samu, da yadda zai daidaita shi da nasa tsarin hadari, an bar shi ga banki.
 > - **Bangaren da ya fi wahala shi ne abin da ke faruwa bayan an tabbatar da credential.** Gabatarwa mai inganci na fasahar boye-boye yana gaya maka mai rike shi shi ne wanda kasa ta ce. Ba ya gaya maka cewa shi ne wanda ya bude asusun a 2014.
 
 ## Kwanaki Biyu, Gibi Daya
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 ya gyara asalin eIDAS Regulation, wato Regulation (EU)
 
 Na farko ya rataya kan kasashe mambobi. Kafin **24 Disamba 2026**, dole kowanne ya samar da akalla European Digital Identity Wallet guda daya ga 'yan kasarsa da mazauna. Wajibcin samarwa ne: kasa, ko wani bangaren da ta nada, shi ke samar da wallet, kuma ba a caji mutane na halitta.
 
-Na biyu ya rataya kan relying party. Kafin **24 Disamba 2027**, a karkashin Article 5f, dole manyan da matsakaitan relying party da doka ko kwangila ke bukatar su yi amfani da strong user authentication don ganewa — kuma suna aiki a daya daga cikin fannonin da aka lissafa, wanda ya hada da banki da hidimomin kudi — su karbi wallet idan mai amfani ya nemi amfani da shi da radin kansa.
+Na biyu ya rataya kan relying party. Kafin **24 Disamba 2027**, a karkashin Article 5f, dole manyan da matsakaitan relying party da doka ko kwangila ke bukatar su yi amfani da strong user authentication don ganewa (kuma suna aiki a daya daga cikin fannonin da aka lissafa, wanda ya hada da banki da hidimomin kudi) su karbi wallet idan mai amfani ya nemi amfani da shi da radin kansa.
 
 Wata goma sha biyu ne tsakanin su, kuma tsarin yana da muhimmanci. Credential ya fara zuwa. Wajibcin karbarsa ya zo bayan shekara guda.
 
-Yawancin shirye-shiryen da na gani sun kafu kan kwanan wata na 2027, wanda karatu ne mai ma'ana na wa'adin bin doka amma mara kyau na ainihin hadarin. Daga Disamba 2026 zuwa gaba, abokan cinikin banki za su iya rike credential na shaidar dijital da kasa ta bayar wanda banki bai iya karantawa ba tukuna. Masu fafatawa da ke iya yin haka za su yi amfani da shi — don onboarding da ake aunawa da dakiku maimakon kwanaki, da kuma sake tantancewa da ke tsallake dora takardu gaba daya. Wa'adin shi ne 2027. Hadarin fafatawa yana farawa ne a 2026.
+Yawancin shirye-shiryen da na gani sun kafu kan kwanan wata na 2027, wanda karatu ne mai ma'ana na wa'adin bin doka amma mara kyau na ainihin hadarin. Daga Disamba 2026 zuwa gaba, abokan cinikin banki za su iya rike credential na shaidar dijital da kasa ta bayar wanda banki bai iya karantawa ba tukuna. Masu fafatawa da ke iya yin haka za su yi amfani da shi: don onboarding da ake aunawa da dakiku maimakon kwanaki, da kuma sake tantancewa da ke tsallake dora takardu gaba daya. Wa'adin shi ne 2027. Hadarin fafatawa yana farawa ne a 2026.
 
 ## Relying Party Matsayi ne na Doka, Ba Salon Hadewa Ba
 
 Wannan ita ce ka'idar da aka fi tsallakewa a karatun fasaha, kuma ita ce ke bukatar shirye-shirye mafi tsawo.
 
-A karkashin Article 5b, bangaren da ke son dogara ga European Digital Identity Wallets dole ya yi rijista a kasar mamba inda aka kafa shi. Rijista ba shiga shafin masu shirye-shirye ba ne. Tana gane cibiyar, tana rubuta kasar mamba da aka kafa ta da lambar rijista, kuma — muhimmanci — tana rufe amfanin da aka nufa, ciki har da siffofin da relying party zai nema.
+A karkashin Article 5b, bangaren da ke son dogara ga European Digital Identity Wallets dole ya yi rijista a kasar mamba inda aka kafa shi. Rijista ba shiga shafin masu shirye-shirye ba ne. Tana gane cibiyar, tana rubuta kasar mamba da aka kafa ta da lambar rijista, kuma, muhimmanci, tana rufe amfanin da aka nufa, ciki har da siffofin da relying party zai nema.
 
 Sakamako uku ke biyowa, kuma babu daya daga cikinsu da ke matsalar injiniya.
 
@@ -135,7 +135,7 @@ Sakamako uku ke biyowa, kuma babu daya daga cikinsu da ke matsalar injiniya.
 
 **Sauyin samfuri ya samu dogaro kan rijista.** Sabuwar hanya da ke bukatar siffa a wajen iyakar da aka yi rijista da ita ba abu ne na sprint ba. Ko me ne ne saurin gudanarwar da ya bayyana a kowace kasa mamba, ba rana daya ba ce.
 
-**Bankunan da ke da hukumomi da yawa suna yin rijista a wurare fiye da guda.** Cibiyar da aka kafa a kasashe mambobi da dama za ta yi mu'amala da hukumomin rijista da dama. An tsara wallet don ya zama na kan iyaka — wallet na Jamus yana aiki da relying party na Faransa — amma wajibcin rijista yana rataya ne kan wurin kafuwa, kuma tsarin kungiya shi ke tantance yawan tattaunawar.
+**Bankunan da ke da hukumomi da yawa suna yin rijista a wurare fiye da guda.** Cibiyar da aka kafa a kasashe mambobi da dama za ta yi mu'amala da hukumomin rijista da dama. An tsara wallet don ya zama na kan iyaka, wallet na Jamus yana aiki da relying party na Faransa, amma wajibcin rijista yana rataya ne kan wurin kafuwa, kuma tsarin kungiya shi ke tantance yawan tattaunawar.
 
 ### Tebur 1: Inda banki ke tsaye kafin da bayan
 
@@ -166,7 +166,7 @@ Gabatarwar wallet tana ba da tabbacin fasahar boye-boye cewa hukuma abin dogaro 
 
 Ba ta gaya maka cewa wannan mutumin shi ne abokin cinikin da ya bude asusun ba.
 
-Ga onboarding, wannan bambancin ba shi da matukar muhimmanci — wallet ya kusa zama cikakke, kuma tabbatar da shaida da a yanzu ke bukatar dubawar takarda, gwajin rai da bita da hannu ya tattaru zuwa gabatarwa guda daya. Ga littafin abokan ciniki da ke akwai, yana da matukar muhimmanci. Hade shaidar dijital da kasa ta bayar da asusun da aka bude a 2014 bisa fasfo da ya kare, karkashin suna da wataƙila ya sauya, matsalar hade bayanai ce. Ita ce aikin entity resolution guda da open finance da shirye-shiryen bayanan abokan ciniki ke ci gaba da sake ganowa, kuma ba ya sauka saboda credential mai shigowa yana da kyawun fasahar boye-boye.
+Ga onboarding, wannan bambancin ba shi da matukar muhimmanci: wallet ya kusa zama cikakke, kuma tabbatar da shaida da a yanzu ke bukatar dubawar takarda, gwajin rai da bita da hannu ya tattaru zuwa gabatarwa guda daya. Ga littafin abokan ciniki da ke akwai, yana da matukar muhimmanci. Hade shaidar dijital da kasa ta bayar da asusun da aka bude a 2014 bisa fasfo da ya kare, karkashin suna da wataƙila ya sauya, matsalar hade bayanai ce. Ita ce aikin entity resolution guda da open finance da shirye-shiryen bayanan abokan ciniki ke ci gaba da sake ganowa, kuma ba ya sauka saboda credential mai shigowa yana da kyawun fasahar boye-boye.
 
 Cibiyoyin da ke daukar hadewar wallet a matsayin aikin tashar za su gina hanyar gabatarwa mai aiki sannan su gano cewa gazawar da ta fi ban sha'awa ita ce match rate bisa nasu customer master. Wannan aikin yana da doguwar shiri kuma ba shi da dogaro kan wani implementing act. Za a iya fara shi yanzu.
 
@@ -176,7 +176,7 @@ Cibiyoyin da ke daukar hadewar wallet a matsayin aikin tashar za su gina hanyar 
 |---|---|---|
 | Rijistar relying party a kowace kasa mamba da aka kafa | Hukumar rijista tana aiki | Yanke shawarar iyakar siffofin da za a bayyana |
 | Tabbatar da gabatarwa, trust list da sarrafa sokewa | Eh, don gwajin karshe zuwa karshe | Zabin ka'ida da tsarin hidima |
-| Hade shaidar da aka tabbatar da bayanan abokin ciniki da ke akwai | A'a | Eh — wannan shi ne mafi tsawo |
+| Hade shaidar da aka tabbatar da bayanan abokin ciniki da ke akwai | A'a | Eh: wannan shi ne mafi tsawo |
 | Daidaita karbar wallet da wajiban SCA | A'a | Eh |
 | Alhaki, hatsari da warware takaddama kan credential da ba ka fitar ba | A'a | Eh |
 | Bitar rage siffofi a hanyoyin da ke akwai | A'a | Eh |

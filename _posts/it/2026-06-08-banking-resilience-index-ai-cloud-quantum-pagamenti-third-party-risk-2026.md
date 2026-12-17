@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Fotografia architettonica astratta come chiave visiva dell'Indice di resilienza bancaria 2026 — combina rischio AI, concentrazione cloud, sicurezza quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche in un'unica scorecard di resilienza operativa"
+banner_alt: "Fotografia architettonica astratta come chiave visiva dell'Indice di resilienza bancaria 2026: combina rischio AI, concentrazione cloud, sicurezza quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche in un'unica scorecard di resilienza operativa"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "L'indice di resilienza bancaria 2026"
 short_name: "sebastienrousseau"
 subtitle: "La resilienza operativa abbraccia oggi sistemi AI, piattaforme cloud, dipendenze crittografiche, rail di pagamento e fornitori terzi; alle banche serve un indice combinato."
 tags: "resilienza bancaria, DORA, rischio AI, concentrazione cloud, rischio quantistico, resilienza dei pagamenti"
-excerpt: "Un indice di resilienza bancaria 2026 — combina rischio AI, concentrazione cloud, migrazione quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche in un'unica scorecard di resilienza operativa che consiglio e vigilanza possano leggere insieme."
+excerpt: "Un indice di resilienza bancaria 2026: combina rischio AI, concentrazione cloud, migrazione quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche in un'unica scorecard di resilienza operativa che consiglio e vigilanza possano leggere insieme."
 theme-color: "0, 83, 191"
 title: "L'indice di resilienza bancaria 2026: AI, cloud, quantistica, pagamenti e rischio di concentrazione delle terze parti"
 url: "https://sebastienrousseau.com/it/2026-06-08-banking-resilience-index-ai-cloud-quantum-pagamenti-third-party-risk-2026"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
-<p class="post-lead-tldr"><strong>In sintesi.</strong> Un indice di resilienza bancaria 2026 — rischio AI, concentrazione cloud, migrazione quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche misurati insieme, non come cinque silos di conformità separati.</p>
+<p class="post-lead-tldr"><strong>In sintesi.</strong> Un indice di resilienza bancaria 2026: rischio AI, concentrazione cloud, migrazione quantum-safe, continuità dei pagamenti e dipendenza dalle terze parti critiche misurati insieme, non come cinque silos di conformità separati.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>La resilienza non è più per dominio.</strong> AI, cloud, crittografia, pagamenti e terze parti formano un'unica superficie di guasto interdipendente — l'indice misura il sistema, non le parti.</li>
+  <li><strong>La resilienza non è più per dominio.</strong> AI, cloud, crittografia, pagamenti e terze parti formano un'unica superficie di guasto interdipendente: l'indice misura il sistema, non le parti.</li>
   <li><strong>Al consiglio serve un'unica scorecard.</strong> RTO, RPO, evidenze di ripristino, freschezza dei test di uscita e metriche di concentrazione confluiscono in un unico quadro che il comitato per il controllo interno può leggere in una sola seduta.</li>
-  <li><strong>DORA è il quadro regolamentare vincolante.</strong> Registro ICT, piani di uscita, TLPT e limiti di concentrazione sulle terze parti definiscono cosa significhi "pronti" nell'UE — e la vigilanza chiede ora prove, non narrativa.</li>
+  <li><strong>DORA è il quadro regolamentare vincolante.</strong> Registro ICT, piani di uscita, TLPT e limiti di concentrazione sulle terze parti definiscono cosa significhi "pronti" nell'UE: e la vigilanza chiede ora prove, non narrativa.</li>
   <li><strong>La migrazione quantum-safe è una metrica di resilienza operativa, non di sicurezza.</strong> I dati a lunga vita esposti oggi falliscono il test di resilienza di domani.</li>
   <li><strong>La concentrazione sulle terze parti è ora sistemica.</strong> Dipendenze da un singolo hyperscaler, un singolo PSP o un singolo fornitore di LLM si traducono in singoli punti di guasto sulla scorecard di resilienza.</li>
 </ul>

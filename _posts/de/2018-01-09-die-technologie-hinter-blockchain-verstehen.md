@@ -1,6 +1,6 @@
 ---
 title: "Die Technologie hinter Blockchain verstehen"
-subtitle: "Eine Kryptowährung auf Ethereum aufbauen — Schritt für Schritt"
+subtitle: "Eine Kryptowährung auf Ethereum aufbauen: Schritt für Schritt"
 description: "Eine Kryptowährung auf der Ethereum-Blockchain entwickeln: ein umfassender Leitfaden zur Blockchain-Entwicklung, Tokenisierung und Implementierung einer Kryptowährung."
 date: "January 9, 2018"
 language: "de"

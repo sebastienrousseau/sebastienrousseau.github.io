@@ -25,13 +25,13 @@ keywords: 'Static Site Generator, SSG, Rust, bộ tạo trang tĩnh, hiệu năn
 
 ### Vì sao một SSG khác
 
-Có hàng chục SSG đã tồn tại — Jekyll, Hugo, Eleventy, Next.js, Gatsby. Hầu hết đều có vấn đề: phụ thuộc nặng nề, builds chậm hoặc thiếu SEO tích hợp. Static Site Generator được sinh ra từ mong muốn có một công cụ làm tốt một việc: tạo các trang tĩnh nhanh chóng và sạch sẽ.
+Có hàng chục SSG đã tồn tại: Jekyll, Hugo, Eleventy, Next.js, Gatsby. Hầu hết đều có vấn đề: phụ thuộc nặng nề, builds chậm hoặc thiếu SEO tích hợp. Static Site Generator được sinh ra từ mong muốn có một công cụ làm tốt một việc: tạo các trang tĩnh nhanh chóng và sạch sẽ.
 
 ## Triết lý
 
 ### Tên gọi
 
-*Static Site Generator* (職人) trong tiếng Nhật có nghĩa là "thợ thủ công" — một người dành cuộc đời để hoàn thiện một nghề. Tên gọi phản ánh triết lý: làm một việc, làm tốt.
+*Static Site Generator* (職人) trong tiếng Nhật có nghĩa là "thợ thủ công": một người dành cuộc đời để hoàn thiện một nghề. Tên gọi phản ánh triết lý: làm một việc, làm tốt.
 
 ## Tính năng
 
@@ -87,4 +87,4 @@ Static Site Generator được phát hành theo giấy phép Apache-2.0. Mã ngu
 
 ## Kết luận
 
-Static Site Generator không cố gắng làm mọi thứ. Nó cố gắng làm tốt một việc: tạo các trang tĩnh nhanh, sạch và thân thiện với SEO. Đó là triết lý *Static Site Generator* — sự thuần thục thông qua sự tập trung.
+Static Site Generator không cố gắng làm mọi thứ. Nó cố gắng làm tốt một việc: tạo các trang tĩnh nhanh, sạch và thân thiện với SEO. Đó là triết lý *Static Site Generator*: sự thuần thục thông qua sự tập trung.

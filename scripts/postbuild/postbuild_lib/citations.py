@@ -4,7 +4,7 @@
 """Per-page citation furniture: citation graph JSON-LD, cite popovers, and the
 visible sources list. Split from article_furniture (Phase 4.1). Imports the
 shared article-metadata helper + a few regexes from article_furniture
-(one-directional — article_furniture does not import this module).
+(one-directional: article_furniture does not import this module).
 """
 
 from __future__ import annotations
@@ -126,7 +126,7 @@ def inject_cite_popover(html: str) -> str:
     from the <pre>. BlogPosting pages only; idempotent.
 
     Idempotency gates on the ``id="cite-popover"`` anchor rather than
-    the class — `inject_syndication_panel` runs first and also uses
+    the class: `inject_syndication_panel` runs first and also uses
     ``class="cite-popover"`` for shared FT styling (with
     ``id="syndicate-popover"``). Without the ID-based gate, the
     syndicate-popover's class match short-circuits this injector and
@@ -146,7 +146,7 @@ def inject_cite_popover(html: str) -> str:
     formats = _citation_blocks(title, url, date_pub)
     labels = _labels(html)
     copy_label = _esc(labels.get("Cite.copy", "Copy"))
-    # Meta header — title + description give the reader context before
+    # Meta header: title + description give the reader context before
     # they commit to a citation format. Description comes from the
     # canonical <meta name="description"> the article already carries.
     desc_m = DESCRIPTION_RE.search(html)
@@ -156,7 +156,7 @@ def inject_cite_popover(html: str) -> str:
     # An <h3> here under the article's body <h2>s would still parse,
     # but inside a closed <details> the screen-reader heading tree
     # gets confusing. Use a <p class="cite-title"> with strong text
-    # — same visual weight, no heading-skip claim.
+    # same visual weight, no heading-skip claim.
     meta_block = (
         f'<header class="cite-meta">'
         f'<p class="cite-title"><strong>{_esc(title)}</strong></p>'
@@ -170,7 +170,7 @@ def inject_cite_popover(html: str) -> str:
             f'<div class="cite-format"><p class="cite-format-label">{_esc(name)}</p>'
             f'<pre id="{target_id}">{_esc(body)}</pre>'
             f'<button type="button" class="copy-btn" data-copy="#{target_id}" '
-            f'aria-label="{_esc(name, quote=True)} — {copy_label}">{copy_label}</button>'
+            f'aria-label="{_esc(name, quote=True)}: {copy_label}">{copy_label}</button>'
             f"</div>"
         )
     popover = (
@@ -226,7 +226,7 @@ def inject_citations(html: str) -> str:
     citation graphs from this property to build provenance chains.
 
     The array is *replaced*, not appended to. This pass runs over pages
-    that may already carry one — postbuild is re-run over a built tree by
+    that may already carry one: postbuild is re-run over a built tree by
     the builder smoke tests, and by anyone re-running ./build.sh without
     a clean public/. Inserting unconditionally added a second copy of the
     key every time: a dated article went 9 -> 10 -> 11 -> 12 arrays across

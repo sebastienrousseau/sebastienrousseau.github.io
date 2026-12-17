@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "Indeks AI Agentik untuk Bank 2026"
 short_name: "sebastienrousseau"
 subtitle: "AI agentik di perbankan adalah masalah rekayasa yang menyamar sebagai masalah AI. Modelnya dapat dipertukarkan; akun layanan ber-scope OAuth, router semantik deterministik, gerbang Open Policy Agent, log audit WORM, dan sakelar darurat yang telah teruji tidak dapat dipertukarkan."
-excerpt: "Cetak biru rekayasa untuk AI agentik di bank tier-1: klasifikasikan berdasarkan izin bukan kecerdasan, perlakukan setiap agen produksi sebagai model SR 11-7 / SS1/23 sejak hari pertama, dan bangun control plane lima komponen — akun layanan ber-scope OAuth, perutean semantik deterministik, gerbang kebijakan OPA, log audit WORM yang tidak dapat diubah, dan sakelar darurat yang telah teruji — yang mengubah alur kerja otonom menjadi bukti yang dapat diaudit."
+excerpt: "Cetak biru rekayasa untuk AI agentik di bank tier-1: klasifikasikan berdasarkan izin bukan kecerdasan, perlakukan setiap agen produksi sebagai model SR 11-7 / SS1/23 sejak hari pertama, dan bangun control plane lima komponen (akun layanan ber-scope OAuth, perutean semantik deterministik, gerbang kebijakan OPA, log audit WORM yang tidak dapat diubah, dan sakelar darurat yang telah teruji) yang mengubah alur kerja otonom menjadi bukti yang dapat diaudit."
 tags: "AI agentik, AI perbankan, tata kelola AI, alur kerja otonom, risiko model, auditabilitas, ISO 20022, DORA, kriptografi pasca-kuantum, AI, open source, perbankan cloud native, rekayasa platform, sovereign cloud"
 theme-color: "0, 83, 191"
 title: "Indeks AI Agentik untuk Bank di 2026: Mengukur Otonomi, Tata Kelola, Auditabilitas, dan Dampak Bisnis"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Berhenti menyebutnya chatbot.</strong> Unit produksinya adalah alur kerja terbatas dengan izin panggilan alat yang ketat. Pekerjaannya terjadi di dalam alur kerja, bukan di dalam LLM.</li>
   <li><strong>OSWorld di 66,3% adalah batas atas keandalan.</strong> Tolok ukur Stanford HAI yang paling dekat dengan penggunaan alat di tingkat perusahaan masih gagal pada satu dari tiga tugas terstruktur. Penerapan agresif dengan manusia dalam loop dapat didukung; eksekusi tanpa pengawasan terhadap API dana nasabah tidak dapat didukung.</li>
-  <li><strong>Tangga Otonomi berjalan dari Level 0 hingga Level 4.</strong> Level 5 — orkestrasi mandiri tanpa pos pemeriksaan — seharusnya tidak ada di perbankan produksi pada 2026. Tingkat kegagalan majemuk lintas panggilan alat yang terhubung membuatnya mustahil.</li>
+  <li><strong>Tangga Otonomi berjalan dari Level 0 hingga Level 4.</strong> Level 5, orkestrasi mandiri tanpa pos pemeriksaan, seharusnya tidak ada di perbankan produksi pada 2026. Tingkat kegagalan majemuk lintas panggilan alat yang terhubung membuatnya mustahil.</li>
   <li><strong>Agent Control Plane terdiri dari lima komponen rekayasa.</strong> Akun layanan ber-scope OAuth, perutean semantik deterministik (NeMo Guardrails atau setara), gerbang Open Policy Agent, log audit WORM, dan sakelar darurat yang telah teruji. Yang hilang akan menjadi temuan audit.</li>
   <li><strong>SR 11-7 dan PRA SS1/23 sudah berlaku.</strong> Bank yang berargumen bahwa LLM bukan model telah kalah dalam perdebatan regulasi sebelum perdebatan itu dimulai.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-AI agentik di perbankan kini adalah masalah rekayasa yang menyamar sebagai masalah AI. Modelnya dapat dipertukarkan; control plane-nya tidak. Tantangan untuk 2026 bukanlah adopsi — Cambridge CCAF menempatkan angka itu sudah di 52% — melainkan apakah sistem otonom yang dijalankan bank Anda hari ini dapat lulus pemeriksaan SR 11-7 kuartal depan. Sebagian besar tidak akan lulus.
+AI agentik di perbankan kini adalah masalah rekayasa yang menyamar sebagai masalah AI. Modelnya dapat dipertukarkan; control plane-nya tidak. Tantangan untuk 2026 bukanlah adopsi, Cambridge CCAF menempatkan angka itu sudah di 52%, melainkan apakah sistem otonom yang dijalankan bank Anda hari ini dapat lulus pemeriksaan SR 11-7 kuartal depan. Sebagian besar tidak akan lulus.
 
 ---
 
@@ -108,7 +108,7 @@ AI agentik di perbankan kini adalah masalah rekayasa yang menyamar sebagai masal
 >
 > - **Berhenti menyebutnya chatbot.** Unit produksinya adalah alur kerja terbatas dengan izin panggilan alat yang ketat. Pekerjaannya terjadi di dalam alur kerja, bukan di dalam LLM.
 > - **OSWorld di 66,3% adalah batas atas keandalan.** Tolok ukur Stanford HAI yang paling dekat dengan penggunaan alat di tingkat perusahaan masih gagal pada satu dari tiga tugas terstruktur. Angka itu membenarkan penerapan agresif dengan manusia dalam loop; angka itu tidak membenarkan eksekusi tanpa pengawasan terhadap apa pun yang menyentuh uang nasabah.
-> - **Klasifikasikan berdasarkan izin, bukan kecerdasan.** Tangga Otonomi berjalan dari Level 0 (ekstraksi klausul ISDA hanya-baca) hingga Level 4 (perbaikan pembayaran multi-alat dengan pos pemeriksaan wajib). Level 5 — eksekusi yang mengorkestrasi dirinya sendiri tanpa pos pemeriksaan — seharusnya tidak ada di perbankan produksi pada 2026.
+> - **Klasifikasikan berdasarkan izin, bukan kecerdasan.** Tangga Otonomi berjalan dari Level 0 (ekstraksi klausul ISDA hanya-baca) hingga Level 4 (perbaikan pembayaran multi-alat dengan pos pemeriksaan wajib). Level 5, eksekusi yang mengorkestrasi dirinya sendiri tanpa pos pemeriksaan, seharusnya tidak ada di perbankan produksi pada 2026.
 > - **Agent Control Plane terdiri dari lima komponen rekayasa, bukan dokumen kebijakan.** Akun layanan ber-scope OAuth, perutean semantik deterministik, gerbang Open Policy Agent, log audit WORM, dan sakelar darurat yang telah teruji. Yang hilang akan menjadi temuan.
 > - **SR 11-7 dan PRA SS1/23 sudah berlaku.** The Fed berulang kali menegaskan bahwa setiap sistem pengambilan keputusan input-ke-output termasuk dalam cakupan. Bank yang berargumen bahwa LLM bukan model telah kalah dalam perdebatan regulasi sebelum perdebatan itu dimulai.
 >
@@ -122,7 +122,7 @@ Dua hal bergeser bersamaan dengan adopsi.
 
 Pertama, regulator berhenti memperlakukan LLM sebagai sesuatu yang baru. Federal Reserve telah menegaskan bahwa [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Panduan tentang Manajemen Risiko Model") berlaku untuk pengambilan keputusan berbasis LLM terlepas apakah LLM tersebut secara internal diklasifikasikan sebagai model. [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "Pernyataan Pengawasan SS1/23") dari PRA selalu cukup luas untuk menjangkaunya. Klasifikasi risiko tinggi dalam EU AI Act mencakup sebagian besar penggunaan LLM di jasa keuangan. Tidak ada lagi argumen "kami tidak yakin apakah ini termasuk".
 
-Kedua, realitas tolok ukur menyusul. AI Index 2026 dari Stanford HAI melaporkan OSWorld — tolok ukur paling dekat yang tersedia dengan penggunaan alat di tingkat perusahaan — pada akurasi 66,3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Bab Kinerja Teknis")). Satu dari tiga tugas terstruktur masih gagal. Angka itu menetapkan batas atas teknis untuk otonomi pada 2026. Cukup tinggi untuk membenarkan penerapan Level-3 terbatas di bawah pengawasan HITL; tidak cukup tinggi untuk membenarkan eksekusi tanpa pengawasan terhadap API apa pun yang menyentuh dana nasabah.
+Kedua, realitas tolok ukur menyusul. AI Index 2026 dari Stanford HAI melaporkan OSWorld, tolok ukur paling dekat yang tersedia dengan penggunaan alat di tingkat perusahaan, pada akurasi 66,3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Bab Kinerja Teknis")). Satu dari tiga tugas terstruktur masih gagal. Angka itu menetapkan batas atas teknis untuk otonomi pada 2026. Cukup tinggi untuk membenarkan penerapan Level-3 terbatas di bawah pengawasan HITL; tidak cukup tinggi untuk membenarkan eksekusi tanpa pengawasan terhadap API apa pun yang menyentuh dana nasabah.
 
 Indeks AI Agentik untuk bank perlu melakukan untuk pengambilan keputusan berbasis LLM apa yang dilakukan kerangka Basel untuk permodalan: mengubah klaim "kami punya kontrol" menjadi bukti yang dapat diukur dan diaudit per alur kerja.
 
@@ -151,12 +151,12 @@ Indeks AI Agentik untuk bank perlu melakukan untuk pengambilan keputusan berbasi
 
 Klasifikasikan agen berdasarkan apa yang diizinkan untuk dilakukannya, bukan seberapa cerdas model di baliknya. Instans GPT-5 / Claude 4 / Gemini 3 yang sama dapat duduk di setiap tingkat; pembungkusnya yang berbeda.
 
-- **Level 0 — Mengamati.** Akses hanya-baca ke log, jejak, atau transaksi. Agen menampilkan pola atau anomali; tidak ada penulisan di mana pun. Contoh: mendeteksi penyimpangan dalam tingkat penolakan `pacs.008` berdasarkan koridor dan memperingatkan tim operasi.
-- **Level 1 — Pengambilan hanya-baca.** Membaca dari sistem operasional; menghasilkan output terstruktur untuk konsumsi manusia. Contoh: mengekstraksi variasi klausul CSA dari ISDA Master Agreement dari pihak lawan dan menandai penyimpangan dari template standar bank. Agen tidak pernah menulis kembali ke penyimpanan kontrak.
-- **Level 2 — Draf untuk pengajuan manusia.** Menghasilkan konten yang ditinjau dan diajukan oleh manusia. Contoh: membuat draf Suspicious Activity Report dari peringatan sistem penipuan ditambah catatan KYC ditambah jejak transaksi; petugas BSA membaca, mengedit jika perlu, dan mengajukan. Sistem pencatatan hanya melihat versi yang disetujui manusia.
-- **Level 3 — Eksekusi terbatas.** Memanggil API produksi dengan batas yang tegas dan deterministik yang ditegakkan oleh pembungkus. Contoh: panggilan API pembekuan kartu dengan `max-amount-at-risk: 5000 USD` yang ditegakkan oleh kebijakan daftar izin; agen tidak dapat membekukan kartu yang terkait dengan saldo di atas ambang itu tanpa eskalasi Level-2. Batasnya berada dalam kebijakan sebagai kode, bukan dalam prompt — prompt bukan batas keamanan.
-- **Level 4 — Orkestrasi multi-alat dengan pos pemeriksaan wajib.** Menjalankan urutan lintas sistem; setiap transisi keadaan dicatat; pos pemeriksaan memerlukan persetujuan manusia sebelum panggilan alat berikutnya. Contoh: alur kerja perbaikan pembayaran — ekstrak `pacs.008` yang gagal dari dead-letter queue → cari penerima yang benar melalui SWIFT KYC Registry → buat pesan yang dikoreksi → tulis ke antrean keluar → manusia menyetujui pengiriman ulang. Jika ada langkah yang gagal di validator schema, alur kerja berhenti dan membuat kasus pengecualian.
-- **Level 5 — Orkestrasi mandiri.** Agen merencanakan dan mengeksekusi tanpa persetujuan pos pemeriksaan. **Tidak ada alur kerja perbankan produksi yang seharusnya berada di Level 5 pada 2026.** Ini bukan pernyataan kematangan; ini pernyataan keandalan. OSWorld di 66,3% terus bertambah lintas panggilan API yang terhubung. Tiga panggilan alat masing-masing 66% adalah 29% sukses ujung-ke-ujung. Lima adalah 13%. Jangan lakukan.
+- **Level 0: Mengamati.** Akses hanya-baca ke log, jejak, atau transaksi. Agen menampilkan pola atau anomali; tidak ada penulisan di mana pun. Contoh: mendeteksi penyimpangan dalam tingkat penolakan `pacs.008` berdasarkan koridor dan memperingatkan tim operasi.
+- **Level 1: Pengambilan hanya-baca.** Membaca dari sistem operasional; menghasilkan output terstruktur untuk konsumsi manusia. Contoh: mengekstraksi variasi klausul CSA dari ISDA Master Agreement dari pihak lawan dan menandai penyimpangan dari template standar bank. Agen tidak pernah menulis kembali ke penyimpanan kontrak.
+- **Level 2: Draf untuk pengajuan manusia.** Menghasilkan konten yang ditinjau dan diajukan oleh manusia. Contoh: membuat draf Suspicious Activity Report dari peringatan sistem penipuan ditambah catatan KYC ditambah jejak transaksi; petugas BSA membaca, mengedit jika perlu, dan mengajukan. Sistem pencatatan hanya melihat versi yang disetujui manusia.
+- **Level 3: Eksekusi terbatas.** Memanggil API produksi dengan batas yang tegas dan deterministik yang ditegakkan oleh pembungkus. Contoh: panggilan API pembekuan kartu dengan `max-amount-at-risk: 5000 USD` yang ditegakkan oleh kebijakan daftar izin; agen tidak dapat membekukan kartu yang terkait dengan saldo di atas ambang itu tanpa eskalasi Level-2. Batasnya berada dalam kebijakan sebagai kode, bukan dalam prompt: prompt bukan batas keamanan.
+- **Level 4: Orkestrasi multi-alat dengan pos pemeriksaan wajib.** Menjalankan urutan lintas sistem; setiap transisi keadaan dicatat; pos pemeriksaan memerlukan persetujuan manusia sebelum panggilan alat berikutnya. Contoh: alur kerja perbaikan pembayaran, ekstrak `pacs.008` yang gagal dari dead-letter queue → cari penerima yang benar melalui SWIFT KYC Registry → buat pesan yang dikoreksi → tulis ke antrean keluar → manusia menyetujui pengiriman ulang. Jika ada langkah yang gagal di validator schema, alur kerja berhenti dan membuat kasus pengecualian.
+- **Level 5: Orkestrasi mandiri.** Agen merencanakan dan mengeksekusi tanpa persetujuan pos pemeriksaan. **Tidak ada alur kerja perbankan produksi yang seharusnya berada di Level 5 pada 2026.** Ini bukan pernyataan kematangan; ini pernyataan keandalan. OSWorld di 66,3% terus bertambah lintas panggilan API yang terhubung. Tiga panggilan alat masing-masing 66% adalah 29% sukses ujung-ke-ujung. Lima adalah 13%. Jangan lakukan.
 
 ## Agent Control Plane
 
@@ -168,7 +168,7 @@ Setiap agen dipetakan ke tepat satu akun layanan. Akun itu memegang token OAuth 
 
 ### 2. Batas Pengaman Deterministik pada Panggilan Alat
 
-Setiap panggilan alat LLM melewati router semantik deterministik (NeMo Guardrails, LangChain Guardrails, atau setara) **sebelum** panggilan mencapai API produksi. Router mengklasifikasikan niat terhadap daftar izin terbatas; panggilan di luar daftar ditolak dan dicatat. Kemudian validator JSON-schema memeriksa payload — kolom wajib ada, jumlah dolar dalam batas, kode negara ISO valid, BIC penerima ada di daftar pihak lawan yang disetujui bank. Validator harus paranoid: `pacs.008` dengan `amount: 0` adalah kegagalan model, bukan transaksi yang sah. Begitu pula transfer ke negara yang belum disetujui oleh filter sanksi Anda untuk segmen nasabah asal.
+Setiap panggilan alat LLM melewati router semantik deterministik (NeMo Guardrails, LangChain Guardrails, atau setara) **sebelum** panggilan mencapai API produksi. Router mengklasifikasikan niat terhadap daftar izin terbatas; panggilan di luar daftar ditolak dan dicatat. Kemudian validator JSON-schema memeriksa payload: kolom wajib ada, jumlah dolar dalam batas, kode negara ISO valid, BIC penerima ada di daftar pihak lawan yang disetujui bank. Validator harus paranoid: `pacs.008` dengan `amount: 0` adalah kegagalan model, bukan transaksi yang sah. Begitu pula transfer ke negara yang belum disetujui oleh filter sanksi Anda untuk segmen nasabah asal.
 
 ### 3. Kebijakan sebagai Kode
 
@@ -176,7 +176,7 @@ Open Policy Agent (atau setara) berada di antara validator dan API. Kebijakan di
 
 ### 4. Logging Audit
 
-Penyimpanan WORM yang tidak dapat diubah — S3 Object Lock, imutabilitas Azure Blob, atau basis data berbasis ledger. Setiap invokasi merekam: timestamp, ID agen, ID akun layanan, hash prompt sistem, konteks yang diambil, penyedia LLM plus model plus versi, output LLM mentah, panggilan alat yang diurai, keputusan OPA, respons API, efek hilir, dan UID penyetuju jika berlaku. Catatan ditandatangani secara kriptografis saat ditulis. Log audit inilah yang akan diminta oleh pemeriksa SR 11-7 dan SS1/23. Jika Anda tidak dapat menghasilkan jejak lengkap untuk keputusan tertentu, Anda tidak punya agen yang dikelola dengan risiko model.
+Penyimpanan WORM yang tidak dapat diubah: S3 Object Lock, imutabilitas Azure Blob, atau basis data berbasis ledger. Setiap invokasi merekam: timestamp, ID agen, ID akun layanan, hash prompt sistem, konteks yang diambil, penyedia LLM plus model plus versi, output LLM mentah, panggilan alat yang diurai, keputusan OPA, respons API, efek hilir, dan UID penyetuju jika berlaku. Catatan ditandatangani secara kriptografis saat ditulis. Log audit inilah yang akan diminta oleh pemeriksa SR 11-7 dan SS1/23. Jika Anda tidak dapat menghasilkan jejak lengkap untuk keputusan tertentu, Anda tidak punya agen yang dikelola dengan risiko model.
 
 ### 5. Sakelar Darurat
 
@@ -189,7 +189,7 @@ Bank yang berargumen "LLM bukan model menurut SR 11-7" sudah kalah. Federal Rese
 Tiga lini pertahanan, diterapkan pada agen:
 
 - **Lini pertama (pemilik model).** Mendokumentasikan tujuan penggunaan agen, garis keturunan data pelatihan dan evaluasi, schema prompt sistem, daftar izin panggilan alat, hasil pengujian sakelar darurat. Memiliki tanggung jawab atas pemantauan penyimpangan di produksi.
-- **Lini kedua (tim MRM).** Memvalidasi agen sebelum produksi. Laporan validasi mencakup skor evaluasi yang dirilis vendor (MMLU, HumanEval, HellaSwag berguna tetapi tidak cukup), skor evaluasi spesifik bank (set evaluasi held-out milik Anda sendiri yang dibangun dari contoh operasional — pekerjaan ini paling kurang diinvestasikan oleh sebagian besar bank), hasil red-team injeksi prompt, analisis bias dan keadilan jika alur kerja berdampak pada nasabah, dan pernyataan risiko residual yang dikuantifikasi.
+- **Lini kedua (tim MRM).** Memvalidasi agen sebelum produksi. Laporan validasi mencakup skor evaluasi yang dirilis vendor (MMLU, HumanEval, HellaSwag berguna tetapi tidak cukup), skor evaluasi spesifik bank (set evaluasi held-out milik Anda sendiri yang dibangun dari contoh operasional: pekerjaan ini paling kurang diinvestasikan oleh sebagian besar bank), hasil red-team injeksi prompt, analisis bias dan keadilan jika alur kerja berdampak pada nasabah, dan pernyataan risiko residual yang dikuantifikasi.
 - **Lini ketiga (audit internal).** Menguji gerbang control plane dan kelengkapan log audit terhadap sampel keputusan produksi. Siklus audit 2027 akan sangat berbeda dari yang 2025; anggarkan untuk itu sekarang.
 
 Pemantauan berkelanjutan lebih penting daripada validasi titik waktu. Suite evaluasi spesifik bank yang dijalankan ulang mingguan akan menangkap regresi pembaruan model yang tidak akan muncul di tolok ukur vendor. Irama rilis OpenAI, Anthropic, dan Google lebih cepat daripada irama validasi Anda; entah celah itu ditutup dengan Anda menjalankan evaluasi berkelanjutan, atau celah itu ditutup oleh temuan pemeriksa untuk Anda.
@@ -200,8 +200,8 @@ Klaim produktivitas generik tidak akan bertahan dalam percakapan dengan CFO. Uku
 
 - **Biaya per keputusan yang selesai**, termasuk biaya pembalikan dan perbaikan dari keputusan yang gagal. Agen pembuat draf SAR yang memangkas waktu petugas BSA sebesar 40% tetapi menghasilkan 12% pengajuan positif palsu telah menghancurkan nilai, bukan menciptakannya.
 - **Sentuhan manual yang dihindari**, dihitung bersih dari sentuhan baru yang dibuat oleh pengawasan control plane dan penanganan pengecualian. Tujuannya bukan meminimalkan perhatian manusia; tujuannya adalah mengalihkannya ke keputusan dengan leverage lebih tinggi.
-- **Tingkat pembalikan** — persentase tindakan yang dieksekusi agen yang dibatalkan dalam 24 jam. Tingkat pembalikan di atas 2% pada alur kerja Level-3 adalah masalah keandalan. Di atas 5% adalah masalah control plane.
-- **Kelengkapan jejak audit** — persentase keputusan dengan asal-usul lengkap yang dapat direkonstruksi dari log audit WORM. Harus 100% pada alur kerja Level-3 dan Level-4. Apa pun yang kurang adalah kegagalan kebijakan yang akan muncul dalam audit.
+- **Tingkat pembalikan**: persentase tindakan yang dieksekusi agen yang dibatalkan dalam 24 jam. Tingkat pembalikan di atas 2% pada alur kerja Level-3 adalah masalah keandalan. Di atas 5% adalah masalah control plane.
+- **Kelengkapan jejak audit**: persentase keputusan dengan asal-usul lengkap yang dapat direkonstruksi dari log audit WORM. Harus 100% pada alur kerja Level-3 dan Level-4. Apa pun yang kurang adalah kegagalan kebijakan yang akan muncul dalam audit.
 
 Jika alur kerja menjadi lebih cepat tetapi kurang dapat dijelaskan, indeks perlu menghukumnya. Cara termurah untuk gagal dalam ujian regulasi adalah mengoptimalkan throughput dan kehilangan jejak.
 
@@ -217,7 +217,7 @@ Alur kerja dengan ROI tertinggi adalah perbaikan pembayaran, ekstraksi dokumen K
 
 ### Bank Daerah
 
-Beli, jangan bangun. Pilih vendor yang platform agennya sudah memiliki primitif control plane — scope OAuth, integrasi OPA, log audit WORM, sakelar darurat yang teruji — dan validasi platform itu terhadap kerangka MRM Anda. Membangun control plane kustom adalah investasi multi-tahun yang tidak membedakan di skala regional. Belanjakan kapasitas rekayasa pada desain alur kerja dan UX operator sebagai gantinya.
+Beli, jangan bangun. Pilih vendor yang platform agennya sudah memiliki primitif control plane (scope OAuth, integrasi OPA, log audit WORM, sakelar darurat yang teruji) dan validasi platform itu terhadap kerangka MRM Anda. Membangun control plane kustom adalah investasi multi-tahun yang tidak membedakan di skala regional. Belanjakan kapasitas rekayasa pada desain alur kerja dan UX operator sebagai gantinya.
 
 ### Fintech, PSP, dan Penyedia Infrastruktur
 
@@ -260,9 +260,9 @@ Empat angka per alur kerja: tingkat otonomi, kelengkapan jejak audit, tingkat pe
 - Cambridge Centre for Alternative Finance, (2026). [Laporan Global AI di Jasa Keuangan 2026 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Laporan Global AI di Jasa Keuangan 2026").
 - Federal Reserve, (2011). [SR 11-7: Panduan tentang Manajemen Risiko Model ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Panduan tentang Manajemen Risiko Model").
 - Prudential Regulation Authority, (2023). [Pernyataan Pengawasan SS1/23: Prinsip manajemen risiko model untuk bank ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: Prinsip manajemen risiko model untuk bank").
-- European Commission, (2024). [Regulasi (EU) 2024/1689 — AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Regulasi (EU) 2024/1689 — EU AI Act").
-- NVIDIA, (2024). [Kerangka NeMo Guardrails ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — toolkit sumber terbuka untuk menambahkan batas pengaman yang dapat diprogram ke sistem percakapan berbasis LLM").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — kontrol berbasis kebijakan untuk lingkungan cloud-native").
+- European Commission, (2024). [Regulasi (EU) 2024/1689: AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Regulasi (EU) 2024/1689: EU AI Act").
+- NVIDIA, (2024). [Kerangka NeMo Guardrails ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: toolkit sumber terbuka untuk menambahkan batas pengaman yang dapat diprogram ke sistem percakapan berbasis LLM").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: kontrol berbasis kebijakan untuk lingkungan cloud-native").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Tentang penulis"><img alt="Potret Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Teknolog perbankan senior yang menulis tentang AI terapan, infrastruktur pembayaran, uang tertokenisasi, ISO 20022, keamanan pasca-kuantum, layanan keuangan cloud-native, dan pasar digital teregulasi.</span><span class="author-credentials">Lebih dari 20 tahun pengalaman di HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profil lengkap</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

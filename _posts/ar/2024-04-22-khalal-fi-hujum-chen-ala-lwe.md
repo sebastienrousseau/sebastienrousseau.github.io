@@ -7,7 +7,7 @@ date: "Apr 22, 2024"
 language: "ar"
 locale: "ar_SA"
 banner: "https://cloudcdn.pro/stocks/images/digital-nodes.webp"
-banner_alt: "صورة مُولَّدة باستخدام MidJourney — شبكة من العُقَد الرقمية بألوان حمراء وزرقاء."
+banner_alt: "صورة مُولَّدة باستخدام MidJourney: شبكة من العُقَد الرقمية بألوان حمراء وزرقاء."
 keywords: "التشفير ما بعد الكمومي, NIST, توحيد PQC القياسي, Yilei Chen, الخوارزمية الكمومية, التشفير القائم على الشبكات, مسألة LWE, CRYSTALS-KYBER, CRYSTALS-Dilithium, التشفير المقاوم للكمومية"
 ---
 

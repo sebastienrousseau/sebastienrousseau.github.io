@@ -1,5 +1,5 @@
 {
-  "_comment": "Czech topic-cluster titles + ledes — DRAFT pending native review.",
+  "_comment": "Czech topic-cluster titles + ledes: DRAFT pending native review.",
   "post-quantum-cryptography": {
     "title": "Postkvantová kryptografie",
     "lede": "Kryptografie založená na mřížkách, standardy NIST PQC, kvantově odolné platby a hrozba „sklízej teď, dešifruj později“. Výzkumné poznámky, open-source knihovny a migrační příručky pro bezpečnostní týmy finančních služeb."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "Aplikovaná AI v bankovnictví",
-    "lede": "Generativní AI, multimodální LLM, hlas a modely řeči — a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí."
+    "lede": "Generativní AI, multimodální LLM, hlas a modely řeči: a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí."
   },
   "rust-open-source": {
     "title": "Open source a vývojářské nástroje",

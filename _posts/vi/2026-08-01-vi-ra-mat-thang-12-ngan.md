@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Ví ra mắt tháng 12. Ngân hàng phải chấp nhận sau đó một năm.
 
-**Suốt một thập kỷ, ngân hàng nắm quyền sở hữu phần đăng nhập.** Tổ chức phát hành chứng danh, vận hành khâu xác thực, giữ nhật ký kiểm toán và tự quyết định thế nào là "đã xác minh". Quy định Danh tính Số châu Âu chấm dứt thu xếp đó mà không cần nói thẳng ra một lần nào. Nó buộc mọi quốc gia thành viên phải cung cấp ví cho công dân trước tháng 12 năm 2026, và buộc các ngân hàng — được nêu đích danh theo ngành, không phải suy diễn — phải chấp nhận ví đó cho mục đích xác thực người dùng mạnh trước tháng 12 năm 2027. Giữa hai mốc ấy là một năm mà chứng danh đã tồn tại, khách hàng đã cầm trong tay, còn nghĩa vụ thì chưa có hiệu lực. Phần lớn tổ chức đang coi năm đó là thời gian dôi dư. Đó là cửa sổ để xây dựng.
+**Suốt một thập kỷ, ngân hàng nắm quyền sở hữu phần đăng nhập.** Tổ chức phát hành chứng danh, vận hành khâu xác thực, giữ nhật ký kiểm toán và tự quyết định thế nào là "đã xác minh". Quy định Danh tính Số châu Âu chấm dứt thu xếp đó mà không cần nói thẳng ra một lần nào. Nó buộc mọi quốc gia thành viên phải cung cấp ví cho công dân trước tháng 12 năm 2026, và buộc các ngân hàng (được nêu đích danh theo ngành, không phải suy diễn) phải chấp nhận ví đó cho mục đích xác thực người dùng mạnh trước tháng 12 năm 2027. Giữa hai mốc ấy là một năm mà chứng danh đã tồn tại, khách hàng đã cầm trong tay, còn nghĩa vụ thì chưa có hiệu lực. Phần lớn tổ chức đang coi năm đó là thời gian dôi dư. Đó là cửa sổ để xây dựng.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm tắt nhanh.</strong> Regulation (EU) 2024/1183 đã viết lại eIDAS. Hai mốc thời gian đáng lưu ý: trước <strong>24 tháng 12 năm 2026</strong>, mỗi quốc gia thành viên phải cung cấp ít nhất một Ví Danh tính Số châu Âu, và trước <strong>24 tháng 12 năm 2027</strong>, các bên tin cậy quy mô lớn và vừa thuộc những ngành được liệt kê — trong đó có ngân hàng và dịch vụ tài chính — phải chấp nhận ví này cho mục đích xác thực người dùng mạnh khi người dùng yêu cầu. Vai trò của ngân hàng chuyển từ tổ chức phát hành chứng danh sang bên tin cậy đã đăng ký, và việc đăng ký là điều kiện tiên quyết về pháp lý, không phải về kỹ thuật. Phần kỹ thuật không có gì đặc biệt. Hệ quả về quản trị, trách nhiệm pháp lý và định danh thì có.</p>
+<p class="post-lead-tldr"><strong>Tóm tắt nhanh.</strong> Regulation (EU) 2024/1183 đã viết lại eIDAS. Hai mốc thời gian đáng lưu ý: trước <strong>24 tháng 12 năm 2026</strong>, mỗi quốc gia thành viên phải cung cấp ít nhất một Ví Danh tính Số châu Âu, và trước <strong>24 tháng 12 năm 2027</strong>, các bên tin cậy quy mô lớn và vừa thuộc những ngành được liệt kê, trong đó có ngân hàng và dịch vụ tài chính, phải chấp nhận ví này cho mục đích xác thực người dùng mạnh khi người dùng yêu cầu. Vai trò của ngân hàng chuyển từ tổ chức phát hành chứng danh sang bên tin cậy đã đăng ký, và việc đăng ký là điều kiện tiên quyết về pháp lý, không phải về kỹ thuật. Phần kỹ thuật không có gì đặc biệt. Hệ quả về quản trị, trách nhiệm pháp lý và định danh thì có.</p>
 <p class="post-lead-heading"><strong>Những điểm chính</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Việc chấp nhận diễn ra theo điều kiện của người dùng.</strong> Nghĩa vụ phát sinh khi người dùng tự nguyện yêu cầu. Ngân hàng không được chọn khách hàng nào được xuất trình ví, chỉ được quyết định mình đã sẵn sàng hay chưa khi điều đó xảy ra.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Đây là luật đã chốt, khác với phần lớn hồ sơ năm 2026.** Regulation (EU) 2024/1183 đã có hiệu lực. Các mốc thời gian nằm cố định trong văn bản chứ không treo lơ lửng trong đàm phán ba bên, và điều đó khiến đây là một trong số ít chương trình có thể lập kế hoạch với sự tự tin.
 > - **Ngân hàng trở thành bên tin cậy.** Đó là một vai trò pháp lý được định nghĩa, kèm theo nghĩa vụ đăng ký. Đây là chế độ danh tính đầu tiên mà ngân hàng phải chính thức khai báo với một cơ quan đăng ký công về những gì mình định hỏi khách hàng.
-> - **Chấp nhận không phải là chiến lược xác thực.** Nghĩa vụ là chấp nhận một lần xuất trình ví khi người dùng đưa ra. Ngân hàng làm gì với mức bảo đảm thu được — và đối chiếu nó với mô hình rủi ro riêng ra sao — là việc của ngân hàng.
+> - **Chấp nhận không phải là chiến lược xác thực.** Nghĩa vụ là chấp nhận một lần xuất trình ví khi người dùng đưa ra. Ngân hàng làm gì với mức bảo đảm thu được, và đối chiếu nó với mô hình rủi ro riêng ra sao, là việc của ngân hàng.
 > - **Phần khó nằm ở những gì xảy ra sau khi chứng danh được xác minh.** Một lần xuất trình hợp lệ về mặt mật mã cho bạn biết người cầm ví đúng là người mà nhà nước xác nhận. Nó không cho bạn biết đó có phải là người đã mở tài khoản năm 2014 hay không.
 
 ## Hai mốc thời gian, một khoảng trống
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 sửa đổi Quy định eIDAS gốc, Regulation (EU) 
 
 Nghĩa vụ thứ nhất thuộc về các quốc gia thành viên. Trước **24 tháng 12 năm 2026**, mỗi nước phải cung cấp ít nhất một Ví Danh tính Số châu Âu cho công dân và cư dân của mình. Đó là nghĩa vụ cung ứng: nhà nước, hoặc một bên do nhà nước chỉ định, cung cấp ví, và thể nhân không phải trả phí.
 
-Nghĩa vụ thứ hai thuộc về các bên tin cậy. Trước **24 tháng 12 năm 2027**, theo Article 5f, các bên tin cậy quy mô lớn và vừa bị pháp luật hoặc hợp đồng yêu cầu sử dụng xác thực người dùng mạnh để định danh — và hoạt động trong một trong những ngành được liệt kê, bao gồm ngân hàng và dịch vụ tài chính — phải chấp nhận ví khi người dùng tự nguyện đề nghị dùng nó.
+Nghĩa vụ thứ hai thuộc về các bên tin cậy. Trước **24 tháng 12 năm 2027**, theo Article 5f, các bên tin cậy quy mô lớn và vừa bị pháp luật hoặc hợp đồng yêu cầu sử dụng xác thực người dùng mạnh để định danh (và hoạt động trong một trong những ngành được liệt kê, bao gồm ngân hàng và dịch vụ tài chính) phải chấp nhận ví khi người dùng tự nguyện đề nghị dùng nó.
 
 Hai mốc cách nhau mười hai tháng, và thứ tự có ý nghĩa. Chứng danh đến trước. Nghĩa vụ chấp nhận nó đến sau một năm.
 
-Phần lớn kế hoạch chương trình tôi từng thấy đều neo vào mốc 2027, một cách đọc hợp lý với hạn chót tuân thủ nhưng kém cỏi với rủi ro thực tế. Từ tháng 12 năm 2026 trở đi, khách hàng của một ngân hàng có thể cầm chứng danh danh tính số do nhà nước cấp mà ngân hàng chưa xử lý được. Đối thủ nào làm được sẽ tận dụng — cho thời gian thiết lập quan hệ khách hàng tính bằng giây thay vì bằng ngày, và cho các hành trình xác thực lại bỏ hẳn khâu tải tài liệu lên. Hạn chót là 2027. Rủi ro cạnh tranh bắt đầu từ 2026.
+Phần lớn kế hoạch chương trình tôi từng thấy đều neo vào mốc 2027, một cách đọc hợp lý với hạn chót tuân thủ nhưng kém cỏi với rủi ro thực tế. Từ tháng 12 năm 2026 trở đi, khách hàng của một ngân hàng có thể cầm chứng danh danh tính số do nhà nước cấp mà ngân hàng chưa xử lý được. Đối thủ nào làm được sẽ tận dụng: cho thời gian thiết lập quan hệ khách hàng tính bằng giây thay vì bằng ngày, và cho các hành trình xác thực lại bỏ hẳn khâu tải tài liệu lên. Hạn chót là 2027. Rủi ro cạnh tranh bắt đầu từ 2026.
 
 ## Bên tin cậy là một vai trò pháp lý, không phải một mẫu tích hợp
 
 Đây là điều khoản hay bị bỏ qua nhất trong các bản đọc thiên về kỹ thuật, và cũng là điều khoản có thời gian chuẩn bị dài nhất.
 
-Theo Article 5b, bên có ý định dựa vào Ví Danh tính Số châu Âu phải đăng ký tại quốc gia thành viên nơi mình được thành lập. Đăng ký không phải là việc tạo tài khoản trên cổng dành cho lập trình viên. Nó xác định tổ chức, ghi nhận quốc gia thành viên nơi thành lập và số đăng ký, và — điểm mấu chốt — bao gồm cả mục đích sử dụng dự kiến, kể cả những thuộc tính mà bên tin cậy sẽ yêu cầu.
+Theo Article 5b, bên có ý định dựa vào Ví Danh tính Số châu Âu phải đăng ký tại quốc gia thành viên nơi mình được thành lập. Đăng ký không phải là việc tạo tài khoản trên cổng dành cho lập trình viên. Nó xác định tổ chức, ghi nhận quốc gia thành viên nơi thành lập và số đăng ký, và, điểm mấu chốt, bao gồm cả mục đích sử dụng dự kiến, kể cả những thuộc tính mà bên tin cậy sẽ yêu cầu.
 
 Ba hệ quả nảy sinh, và không hệ quả nào là bài toán kỹ thuật.
 
@@ -135,7 +135,7 @@ Ba hệ quả nảy sinh, và không hệ quả nào là bài toán kỹ thuật
 
 **Thay đổi sản phẩm phát sinh phụ thuộc vào đăng ký.** Một hành trình mới cần thuộc tính nằm ngoài phạm vi đã đăng ký không phải là hạng mục trong một sprint. Dù thời gian xử lý hành chính ở mỗi quốc gia thành viên hóa ra là bao lâu, chắc chắn không phải trong ngày.
 
-**Ngân hàng đa quốc gia phải đăng ký ở nhiều nơi.** Tổ chức thành lập tại nhiều quốc gia thành viên sẽ làm việc với nhiều cơ quan đăng ký. Ví được thiết kế để dùng xuyên biên giới — ví của Đức hoạt động với bên tin cậy của Pháp — nhưng nghĩa vụ đăng ký gắn với nơi thành lập, và cấu trúc tập đoàn quyết định số lượng cuộc trao đổi phải thực hiện.
+**Ngân hàng đa quốc gia phải đăng ký ở nhiều nơi.** Tổ chức thành lập tại nhiều quốc gia thành viên sẽ làm việc với nhiều cơ quan đăng ký. Ví được thiết kế để dùng xuyên biên giới, ví của Đức hoạt động với bên tin cậy của Pháp, nhưng nghĩa vụ đăng ký gắn với nơi thành lập, và cấu trúc tập đoàn quyết định số lượng cuộc trao đổi phải thực hiện.
 
 ### Bảng 1: Vị trí của ngân hàng trước và sau
 
@@ -166,7 +166,7 @@ Một lần xuất trình ví mang lại bảo đảm mật mã rằng một t�
 
 Nó không cho bạn biết người này là khách hàng đã mở tài khoản.
 
-Với khâu thiết lập quan hệ khách hàng, khác biệt đó không quan trọng lắm — ví gần như lý tưởng, và việc định danh vốn cần quét tài liệu, kiểm tra sự sống và một vòng rà soát thủ công nay gói gọn vào một lần xuất trình. Với tệp khách hàng hiện hữu, khác biệt đó cực kỳ quan trọng. Gắn một danh tính số do nhà nước cấp vào tài khoản mở năm 2014 dựa trên hộ chiếu nay đã hết hạn, dưới một cái tên có thể đã thay đổi, là bài toán liên kết bản ghi. Đó chính là công việc phân giải thực thể mà các chương trình tài chính mở và dữ liệu khách hàng cứ liên tục khám phá lại, và nó không dễ hơn chỉ vì chứng danh đầu vào xuất sắc về mặt mật mã.
+Với khâu thiết lập quan hệ khách hàng, khác biệt đó không quan trọng lắm: ví gần như lý tưởng, và việc định danh vốn cần quét tài liệu, kiểm tra sự sống và một vòng rà soát thủ công nay gói gọn vào một lần xuất trình. Với tệp khách hàng hiện hữu, khác biệt đó cực kỳ quan trọng. Gắn một danh tính số do nhà nước cấp vào tài khoản mở năm 2014 dựa trên hộ chiếu nay đã hết hạn, dưới một cái tên có thể đã thay đổi, là bài toán liên kết bản ghi. Đó chính là công việc phân giải thực thể mà các chương trình tài chính mở và dữ liệu khách hàng cứ liên tục khám phá lại, và nó không dễ hơn chỉ vì chứng danh đầu vào xuất sắc về mặt mật mã.
 
 Tổ chức nào coi việc tích hợp ví là dự án kênh sẽ dựng được một luồng xuất trình chạy tốt rồi mới phát hiện rằng thất bại đáng chú ý nằm ở tỷ lệ khớp với dữ liệu khách hàng gốc của chính mình. Công việc đó cần thời gian chuẩn bị dài và không phụ thuộc vào bất kỳ văn bản thi hành nào. Nó có thể bắt đầu ngay bây giờ.
 
@@ -176,7 +176,7 @@ Tổ chức nào coi việc tích hợp ví là dự án kênh sẽ dựng đư�
 |---|---|---|
 | Đăng ký bên tin cậy tại từng quốc gia thành viên nơi thành lập | Cần cơ quan đăng ký vận hành | Quyết định phạm vi thuộc tính sẽ khai báo |
 | Xác minh xuất trình, xử lý danh sách tin cậy và thu hồi | Có, để kiểm thử đầu cuối | Chọn giao thức và thiết kế dịch vụ |
-| Gắn một danh tính đã xác minh vào hồ sơ khách hàng hiện hữu | Không | Có — đây là hạng mục dài nhất |
+| Gắn một danh tính đã xác minh vào hồ sơ khách hàng hiện hữu | Không | Có: đây là hạng mục dài nhất |
 | Dung hòa việc chấp nhận ví với nghĩa vụ SCA | Không | Có |
 | Trách nhiệm pháp lý, xử lý sự cố và tranh chấp cho chứng danh bạn không phát hành | Không | Có |
 | Rà soát tối thiểu hóa thuộc tính trên các hành trình hiện có | Không | Có |

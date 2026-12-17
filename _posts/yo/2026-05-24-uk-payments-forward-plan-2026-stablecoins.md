@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK Payments Forward Plan 2026, stablecoins UK, àwọn ìfowópamọ́ tókènì UK, ẹnu-ọ̀nà bankì FCA, ìṣọ̀kan PSR FCA, ìsanwó AI agent UK, Wholesale Digital Markets Champion, Chris Woolard, ìṣàkóso iṣẹ́-ìsanwó"
 language: "yo"
-excerpt: "UK Payments Forward Plan àti àkójọpọ̀ ìlànà April 2026 ṣe àlàyé àwòṣe ìṣọ̀kan kan fún ìsanwó ìbílẹ̀, stablecoins, àwọn ìfowópamọ́ tókènì, ẹnu-ọ̀nà bankì, àti ìsanwó alábòójútó. Ìbéèrè ìṣẹ̀ètò fún àwọn báńkì ni ìbáwí ìgbékalẹ̀: àwọn dátà, ọ̀nà, ìdarí, ojúṣe, àti ìṣàn iṣẹ́ oníbàárà wo ni ó yẹ kí ó wà papọ̀ — àti bí a ṣe lè jẹ́rìí ìpalọ́gun náà fún àwọn alábòójútó."
+excerpt: "UK Payments Forward Plan àti àkójọpọ̀ ìlànà April 2026 ṣe àlàyé àwòṣe ìṣọ̀kan kan fún ìsanwó ìbílẹ̀, stablecoins, àwọn ìfowópamọ́ tókènì, ẹnu-ọ̀nà bankì, àti ìsanwó alábòójútó. Ìbéèrè ìṣẹ̀ètò fún àwọn báńkì ni ìbáwí ìgbékalẹ̀: àwọn dátà, ọ̀nà, ìdarí, ojúṣe, àti ìṣàn iṣẹ́ oníbàárà wo ni ó yẹ kí ó wà papọ̀, àti bí a ṣe lè jẹ́rìí ìpalọ́gun náà fún àwọn alábòójútó."
 last_reviewed: "2026-05-24"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-st
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwòkọ ìlànà ìsanwó UK 2026 — stablecoins, àwọn ìfowópamọ́ tókènì, Ẹnu-Ọ̀nà Bankì, ìsanwó AI agent, ìṣọ̀kan PSR/FCA, àti ipa Wholesale Digital Markets Champion."
+item_description: "Àwòkọ ìlànà ìsanwó UK 2026: stablecoins, àwọn ìfowópamọ́ tókènì, Ẹnu-Ọ̀nà Bankì, ìsanwó AI agent, ìṣọ̀kan PSR/FCA, àti ipa Wholesale Digital Markets Champion."
 item_guid: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/rss.xml"
 item_pub_date: "Sun, 24 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àwòkọ ìlànà ìsanwó UK 2026 — stablecoins, àwọn ìfowópamọ́ tókènì, Ẹnu-Ọ̀nà Bankì, ìsanwó AI agent, ìṣọ̀kan PSR/FCA, àti ipa Wholesale Digital Markets Champion."
+twitter_description: "Àwòkọ ìlànà ìsanwó UK 2026: stablecoins, àwọn ìfowópamọ́ tókènì, Ẹnu-Ọ̀nà Bankì, ìsanwó AI agent, ìṣọ̀kan PSR/FCA, àti ipa Wholesale Digital Markets Champion."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> UK Payments Forward Plan àti àkójọpọ̀ ìlànà April 2026 ṣe àlàyé agbègbè ìṣàkóso (regulatory perimeter) kan ṣoṣo fún ìsanwó ìbílẹ̀, stablecoins, àwọn ìfowópamọ́ tókènì (tokenised deposits), ẹnu-ọ̀nà bankì (open banking), àti ìsanwó alábòójútó (agentic payments). Ìbéèrè ìṣẹ̀ètò fún àwọn báńkì UK ti yí padà láti "ọjà wo ni a ó tú jáde" sí "àwòṣe ìgbékalẹ̀ wo ni a ó pa lápapọ̀" — pípa ìlànà, ọjà, dátà, ìyàn ọ̀nà (rail), ìdarí ewu, àti ẹ̀rí mọ́ àwòṣe iṣẹ́ kan tí àwọn alábòójútó lè bójú tó tí àwọn oníbàárà sì lè lò. Àwọn ilé-iṣẹ́ tí yóò borí ni àwọn tí ó gba ìpinnu nípa ìwà ẹ̀tàn alààyè, owó tó ń sàn (liquidity), ìbámu, ìpinnu owó (settlement), àti ewu iṣẹ́ gẹ́gẹ́ bí ìbéèrè ìgbékalẹ̀ kan.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> UK Payments Forward Plan àti àkójọpọ̀ ìlànà April 2026 ṣe àlàyé agbègbè ìṣàkóso (regulatory perimeter) kan ṣoṣo fún ìsanwó ìbílẹ̀, stablecoins, àwọn ìfowópamọ́ tókènì (tokenised deposits), ẹnu-ọ̀nà bankì (open banking), àti ìsanwó alábòójútó (agentic payments). Ìbéèrè ìṣẹ̀ètò fún àwọn báńkì UK ti yí padà láti "ọjà wo ni a ó tú jáde" sí "àwòṣe ìgbékalẹ̀ wo ni a ó pa lápapọ̀": pípa ìlànà, ọjà, dátà, ìyàn ọ̀nà (rail), ìdarí ewu, àti ẹ̀rí mọ́ àwòṣe iṣẹ́ kan tí àwọn alábòójútó lè bójú tó tí àwọn oníbàárà sì lè lò. Àwọn ilé-iṣẹ́ tí yóò borí ni àwọn tí ó gba ìpinnu nípa ìwà ẹ̀tàn alààyè, owó tó ń sàn (liquidity), ìbámu, ìpinnu owó (settlement), àti ewu iṣẹ́ gẹ́gẹ́ bí ìbéèrè ìgbékalẹ̀ kan.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Ìlànà ìsanwó jẹ́ ìṣẹ̀ètò, kì í ṣe ìròyìn ọjà.</strong> Forward Plan dì ìsanwó pọ̀ mọ́ àwòṣe iṣẹ́, ìfaradà, iye oníbàárà, àti ẹ̀rí ìṣàkóso — kì í ṣe ìtújáde ọjà tóóró.</li>
-  <li><strong>Ìlànà ìgbékalẹ̀ jẹ́ agbègbè ìṣàkóso kan ṣoṣo.</strong> Stablecoins, àwọn ìfowópamọ́ tókènì, ìsanwó alábòójútó, ẹnu-ọ̀nà bankì, àti àwọn ọ̀nà ìbílẹ̀ gbọ́dọ̀ jókòó nínú ìdarí, àyẹ̀wò, àti ìgbékalẹ̀ ojúṣe kan náà — kì í ṣe nínú àwọn sandbox tí ó pínyà.</li>
+  <li><strong>Ìlànà ìsanwó jẹ́ ìṣẹ̀ètò, kì í ṣe ìròyìn ọjà.</strong> Forward Plan dì ìsanwó pọ̀ mọ́ àwòṣe iṣẹ́, ìfaradà, iye oníbàárà, àti ẹ̀rí ìṣàkóso: kì í ṣe ìtújáde ọjà tóóró.</li>
+  <li><strong>Ìlànà ìgbékalẹ̀ jẹ́ agbègbè ìṣàkóso kan ṣoṣo.</strong> Stablecoins, àwọn ìfowópamọ́ tókènì, ìsanwó alábòójútó, ẹnu-ọ̀nà bankì, àti àwọn ọ̀nà ìbílẹ̀ gbọ́dọ̀ jókòó nínú ìdarí, àyẹ̀wò, àti ìgbékalẹ̀ ojúṣe kan náà: kì í ṣe nínú àwọn sandbox tí ó pínyà.</li>
   <li><strong>Àwòṣe ìdarí gbọ́dọ̀ jẹ́ alààyè.</strong> Ìpinnu lórí ìwà ẹ̀tàn, owó tó ń sàn, ìbámu, ìpinnu owó, àti ewu iṣẹ́ gbọ́dọ̀ sáré ní ìyára ìṣàn iṣẹ́, kì í ṣe lẹ́yìn ọ̀rọ̀.</li>
   <li><strong>Ọjà-ìwà dátà di àǹfààní ìṣòwò.</strong> Dátà tí a ṣètò, àyíká ìṣòwò, ìwé àyẹ̀wò, àti àwọn àmì ìdánimọ̀ ni ìpìlẹ̀ fún aládàáṣe àti ìpìlẹ̀ tí àwọn oníbàárà ń san fún ní àfikún.</li>
-  <li><strong>Pínpín jẹ́ ọ̀tá.</strong> Àwọn ìdánwò tí ó pínyà fún ọ̀nà / tókènì / àpẹẹrẹ AI kọ̀ọ̀kan ń ṣẹ̀dá ewu iṣẹ́ ọdún mẹ́wàá tó ń bọ̀ — àwòṣe tí yóò borí ni ìpalọ́gun pẹ̀lú ọrọ̀-ajé tí a lè wọ̀n.</li>
+  <li><strong>Pínpín jẹ́ ọ̀tá.</strong> Àwọn ìdánwò tí ó pínyà fún ọ̀nà / tókènì / àpẹẹrẹ AI kọ̀ọ̀kan ń ṣẹ̀dá ewu iṣẹ́ ọdún mẹ́wàá tó ń bọ̀: àwòṣe tí yóò borí ni ìpalọ́gun pẹ̀lú ọrọ̀-ajé tí a lè wọ̀n.</li>
 </ul>
 </aside>
 <!-- lead-end -->

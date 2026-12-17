@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "קומפוזיציה אווירית מערכתית של אלסיו סוג'טי המרמזת על מערכות שלובות — האסתטיקה שנבחרה ללוח מחוונים ברמת דירקטוריון של מדד תשתיות הבנקאות 2026"
+banner_alt: "קומפוזיציה אווירית מערכתית של אלסיו סוג'טי המרמזת על מערכות שלובות: האסתטיקה שנבחרה ללוח מחוונים ברמת דירקטוריון של מדד תשתיות הבנקאות 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "תשתיות הבנקאות ב-2026 הגיעו לנקודה שבה הן זקוקות למדד, לא לעוד רשימת מגמות. מסגרת בהשראת Stanford AI Index למדידת מוכנות הבנק בבינה אוטונומית, אבטחה עמידת קוונטים, חוסן ענן-מקורי ותשלומים סיטונאיים — כמערכת תפעולית אחת."
+excerpt: "תשתיות הבנקאות ב-2026 הגיעו לנקודה שבה הן זקוקות למדד, לא לעוד רשימת מגמות. מסגרת בהשראת Stanford AI Index למדידת מוכנות הבנק בבינה אוטונומית, אבטחה עמידת קוונטים, חוסן ענן-מקורי ותשלומים סיטונאיים: כמערכת תפעולית אחת."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-  <p class="post-lead-tldr"><strong>על מה המאמר הזה:</strong> מסגרת בסגנון Stanford AI Index למדידת מוכנות הבנק בארבעת תחומי התשתית של 2026 הנעים כיום יחד — בינה אוטונומית, קריפטוגרפיה פוסט-קוונטית, חוסן ענן-מקורי ותשלומים סיטונאיים — לצד חמשת מדדי הדירקטוריון ההופכים את המסגרת ליכולת תפעולית.</p>
+  <p class="post-lead-tldr"><strong>על מה המאמר הזה:</strong> מסגרת בסגנון Stanford AI Index למדידת מוכנות הבנק בארבעת תחומי התשתית של 2026 הנעים כיום יחד (בינה אוטונומית, קריפטוגרפיה פוסט-קוונטית, חוסן ענן-מקורי ותשלומים סיטונאיים) לצד חמשת מדדי הדירקטוריון ההופכים את המסגרת ליכולת תפעולית.</p>
   <p class="post-lead-takeaways"><strong>למי מיועד המאמר:</strong> מנהלי טכנולוגיות בבנקים, ראשי הנדסה, מנהלי סיכונים וחוסן ראשיים, ראשי תשלומים, ראשי הנדסת קריפטוגרפיה, חברי דירקטוריון עם פיקוח טכנולוגי והרגולטורים (PRA, ECB, FCA, OCC) המפקחים עליהם.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ site_software: "Static Site Generator, Rust"
 >
 ---
 
-![לוח מחוונים ברמת דירקטוריון של מדד תשתיות הבנקאות 2026 המציג ארבעה תחומי מוכנות — בינה אוטונומית, קריפטוגרפיה פוסט-קוונטית, חוסן ענן-מקורי ותשלומים סיטונאיים — נמדדים זה לצד זה מול מודל תפעולי יחיד](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![לוח מחוונים ברמת דירקטוריון של מדד תשתיות הבנקאות 2026 המציג ארבעה תחומי מוכנות (בינה אוטונומית, קריפטוגרפיה פוסט-קוונטית, חוסן ענן-מקורי ותשלומים סיטונאיים) נמדדים זה לצד זה מול מודל תפעולי יחיד](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## מדוע 2026 היא שנת המדד הזה
 

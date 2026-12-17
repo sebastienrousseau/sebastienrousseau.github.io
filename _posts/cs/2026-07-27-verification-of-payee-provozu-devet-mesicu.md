@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee v provozu: devět měsíců částečných shod, hromadných souborů a neoceněné odpovědnosti
 
-**Ověřování příjemce platby přestalo být produktem v den, kdy se stalo povinností.** Od 9. října 2025 musí každý poskytovatel platebních služeb v členském státě eurozóny nabízet Verification of Payee u úhrad, a to bezplatně, podle nařízení Regulation (EU) 2024/886. Samotná kontrola není složitá: porovnat zadané jméno se jménem vedeným k účtu a odpovědět. Obtížné se ukázalo být všechno kolem — pětisekundový rozpočet na odpověď, prostřední odpověď, která není ani ano, ani ne, firemní soubory, které je nutné rozebrat, než je lze zkontrolovat, a hranice odpovědnosti, kterou nařízení i pravidla schématu odmítají nakreslit.
+**Ověřování příjemce platby přestalo být produktem v den, kdy se stalo povinností.** Od 9. října 2025 musí každý poskytovatel platebních služeb v členském státě eurozóny nabízet Verification of Payee u úhrad, a to bezplatně, podle nařízení Regulation (EU) 2024/886. Samotná kontrola není složitá: porovnat zadané jméno se jménem vedeným k účtu a odpovědět. Obtížné se ukázalo být všechno kolem: pětisekundový rozpočet na odpověď, prostřední odpověď, která není ani ano, ani ne, firemní soubory, které je nutné rozebrat, než je lze zkontrolovat, a hranice odpovědnosti, kterou nařízení i pravidla schématu odmítají nakreslit.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Je to infrastruktura, ne funkce.</strong> Article 5c nařízení Regulation (EU) 2024/886 vyžaduje službu bezplatně a vztahuje se na všechny úhrady SEPA v rozsahu působnosti, nejen na okamžité. Není žádná prémiová úroveň, kterou by šlo prodat.</li>
   <li><strong>Nejtěžší je prostřední odpověď.</strong> Shoda a Bez shody jsou provozně jednoduché. „Částečná shoda“ přenechává úsudek plátci a návrh té jediné obrazovky rozhoduje, zda kontrola funguje, nebo zda si ji uživatelé odnaučí brát vážně.</li>
-  <li><strong>Hromadné soubory rozbily model.</strong> Firemní soubor není jedna platba. Musí být rozložen na jednotlivé dotazy, z nichž každý dostane odpověď uvnitř pětisekundového stropu schématu. Proto dává nařízení nespotřebitelům možnost odmítnutí služby — a proto je dnes toto odmítnutí skutečným kontrolním bodem.</li>
+  <li><strong>Hromadné soubory rozbily model.</strong> Firemní soubor není jedna platba. Musí být rozložen na jednotlivé dotazy, z nichž každý dostane odpověď uvnitř pětisekundového stropu schématu. Proto dává nařízení nespotřebitelům možnost odmítnutí služby: a proto je dnes toto odmítnutí skutečným kontrolním bodem.</li>
   <li><strong>Odpovědnost se přesunula, aniž by byla přeceněna.</strong> Pravidla schématu definují odpovědi, nikoli důsledky. Banka, která varovala, a plátce, který pokračoval, se dnes přou o hranici, kterou přesně nestanoví ani smlouva, ani nařízení.</li>
 </ul>
 <p class="post-lead-related"><strong>Související čtení:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentní platby v bankovnictví: souhlas, odpovědnost a nové platební UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Multi-kolejnicová banka v roce 2026</a>.</p>
@@ -118,26 +118,26 @@ Je **bezplatná pro plátce**. Article 5c nedává prostor pro prémiovou úrove
 
 Není **omezena na okamžité platby**. Přestože nástroj přišel uvnitř Instant Payments Regulation, povinnost ověřovat se váže na úhrady v rozsahu působnosti obecně, včetně standardních úhrad SEPA. Instituce, které svůj program vymezily pouze na SCT Inst, objevily podstatně větší integrační plochu, než plánovaly.
 
-Je **časově ohraničená**. Schéma European Payments Council stanoví strop pět sekund na to, aby dotazující PSP získal odpověď, s podstatně rychlejším cílem v běžném provozu. To číslo není cíl úrovně služby, který si banka vyjedná interně. Je to podmínka schématu a všechno před ní — UX iniciace platby, časové limity kanálů, politika opakování, zpracování souborů — se do ní musí vejít.
+Je **časově ohraničená**. Schéma European Payments Council stanoví strop pět sekund na to, aby dotazující PSP získal odpověď, s podstatně rychlejším cílem v běžném provozu. To číslo není cíl úrovně služby, který si banka vyjedná interně. Je to podmínka schématu a všechno před ní (UX iniciace platby, časové limity kanálů, politika opakování, zpracování souborů) se do ní musí vejít.
 
 Důsledek je strukturální. Ověřování se stalo sdílenou infrastrukturou s pevným rozpočtem latence a bez výnosové položky. Je to náklad na provozování platebního účtu.
 
 ## Co schéma ve skutečnosti vyžaduje
 
-Schéma EPC definuje výměnu zpráv a hlavně slovník odpovědi. Dotazující PSP se ptá; odpovídající PSP — ten, který vede účet za daným IBAN — odpovídá klasifikací, nikoli plným jménem majitele účtu.
+Schéma EPC definuje výměnu zpráv a hlavně slovník odpovědi. Dotazující PSP se ptá; odpovídající PSP (ten, který vede účet za daným IBAN) odpovídá klasifikací, nikoli plným jménem majitele účtu.
 
 ### Tabulka 1: Typy odpovědí a k čemu každá z nich zavazuje
 
 | Odpověď | Co znamená | Co vidí plátce | Co musí PSP umět doložit |
 | ---- | ---- | ---- | ---- |
 | **Shoda** | Zadané jméno odpovídá jménu vedenému k účtu | Pokračování bez tření | Že kontrola proběhla a odpověď byla zaznamenána |
-| **Částečná shoda** | Jména si blízce, ale ne přesně odpovídají — zkratka, obchodní název, přehozené prvky | Varování a v návrhu schématu i skutečně vedené jméno, aby plátce mohl rozhodnout | Přesný zobrazený řetězec, časové razítko a následnou volbu plátce |
+| **Částečná shoda** | Jména si blízce, ale ne přesně odpovídají: zkratka, obchodní název, přehozené prvky | Varování a v návrhu schématu i skutečně vedené jméno, aby plátce mohl rozhodnout | Přesný zobrazený řetězec, časové razítko a následnou volbu plátce |
 | **Bez shody** | Jméno účtu neodpovídá | Výslovné varování před autorizací | Obsah varování a případné ignorování varování |
 | **Ověření není možné** | Žádná odpověď uvnitř okna, nebo odpovídající strana dotaz nedokáže obsloužit | Neutrální sdělení, že kontrolu nebylo možné dokončit | Proč selhala a že byl plátce informován |
 
-Čtvrtý řádek je ten, který většina programů poddimenzovala. Vypršení časového limitu není interní chyba, kterou lze spolknout. Je to výsledek definovaný schématem s povinným sdělením a nastane — při incidentech odpovídajícího PSP, při degradaci RVM nebo prostou kolísavostí sítě blízko stropu.
+Čtvrtý řádek je ten, který většina programů poddimenzovala. Vypršení časového limitu není interní chyba, kterou lze spolknout. Je to výsledek definovaný schématem s povinným sdělením a nastane: při incidentech odpovídajícího PSP, při degradaci RVM nebo prostou kolísavostí sítě blízko stropu.
 
-Interoperabilitu řeší **Routing and/or Verification Mechanisms**. PSP se může připojit k protistranám přes RVM místo toho, aby budoval bilaterální dosažitelnost ke každé instituci v SEPA, a RVM musí projít kvalifikačním procesem EPC. Architektonicky to bylo správné rozhodnutí — alternativou je nepostavitelná síť vazeb —, ale vkládá koncentrovanou třetí stranu do autorizační cesty regulované platební služby. To patří do registru informací podle DORA a do analýzy koncentračního rizika, nejen do dodavatelské složky.
+Interoperabilitu řeší **Routing and/or Verification Mechanisms**. PSP se může připojit k protistranám přes RVM místo toho, aby budoval bilaterální dosažitelnost ke každé instituci v SEPA, a RVM musí projít kvalifikačním procesem EPC. Architektonicky to bylo správné rozhodnutí, alternativou je nepostavitelná síť vazeb, ale vkládá koncentrovanou třetí stranu do autorizační cesty regulované platební služby. To patří do registru informací podle DORA a do analýzy koncentračního rizika, nejen do dodavatelské složky.
 
 ## Částečná shoda je celý ten problém
 
@@ -153,19 +153,19 @@ Dvě konstrukční rozhodnutí podstatně mění výsledek.
 
 **Udělejte z ignorování varování vědomý a zaznamenaný krok.** Rozhodnutí plátce po varování je nejdůležitější artefakt, který interakce vyprodukuje. Určuje, kdo ponese ztrátu. Má to být výslovný úkon zachycený spolu s přesným řetězcem, který byl zobrazen, ne implicitní důsledek kliknutí na stejné tlačítko jako vždycky.
 
-**Pak měřte to, na čem skutečně záleží.** Ne počet vydaných varování, ale podíl ignorovaných — a mezi nimi kolik jich bylo později rozporováno. Vysoká míra ignorování u pravých plateb znamená, že porovnávání je příliš přísné. Vysoká míra sporů mezi ignorovanými varováními znamená, že varování nikdo nečte.
+**Pak měřte to, na čem skutečně záleží.** Ne počet vydaných varování, ale podíl ignorovaných: a mezi nimi kolik jich bylo později rozporováno. Vysoká míra ignorování u pravých plateb znamená, že porovnávání je příliš přísné. Vysoká míra sporů mezi ignorovanými varováními znamená, že varování nikdo nečte.
 
 ## Hromadné soubory rozbily model a kontrolou se stalo odmítnutí služby
 
 Retailové jednotlivé platby nikdy nebyly ten těžký případ. Firemní platební soubory ano.
 
-Firemní klient odešle platební soubor — obvykle `pain.001` — obsahující stovky nebo tisíce úhrad. Ověřování nepracuje se soubory. Pracuje s příjemci platby. Banka proto musí hromadný soubor rozložit, vydat dotaz na každý řádek a posbírat odpovědi, každou pod stejným pětisekundovým stropem, než lze soubor uvolnit. Vlastní upřesnění schématu k poskytování služby u hromadných souborů existují právě proto, že z textu nařízení to zřejmé nebylo.
+Firemní klient odešle platební soubor: obvykle `pain.001`: obsahující stovky nebo tisíce úhrad. Ověřování nepracuje se soubory. Pracuje s příjemci platby. Banka proto musí hromadný soubor rozložit, vydat dotaz na každý řádek a posbírat odpovědi, každou pod stejným pětisekundovým stropem, než lze soubor uvolnit. Vlastní upřesnění schématu k poskytování služby u hromadných souborů existují právě proto, že z textu nařízení to zřejmé nebylo.
 
 Nařízení ten tlak předvídalo. Uživatelé platebních služeb, kteří nejsou spotřebiteli, mohou odmítnout službu ověření při předávání více platebních příkazů v balíku a mohou se do ní vrátit. To jediné ustanovení dnes nese nepoměrně velkou část provozní zátěže a zaslouží si být pojednáno jako kontrola, ne jako pohodlí.
 
 Pro týmy firemního bankovnictví z toho plynou dva důsledky.
 
-Odmítnutí služby je **riziková volba učiněná jednou a zděděná tisíckrát**. Treasurer, který se u hromadného odesílání ověřování vzdá, odebral kontrolu proti podvodu každé platbě v každém budoucím souboru, dokud se rozhodnutí znovu neotevře. Mělo by mít revizní kadenci změny mandátu, s určeným vlastníkem, platností a pravidelným novým potvrzením — ne být zaškrtávacím políčkem nastaveným při onboardingu a už nikdy nespatřeným.
+Odmítnutí služby je **riziková volba učiněná jednou a zděděná tisíckrát**. Treasurer, který se u hromadného odesílání ověřování vzdá, odebral kontrolu proti podvodu každé platbě v každém budoucím souboru, dokud se rozhodnutí znovu neotevře. Mělo by mít revizní kadenci změny mandátu, s určeným vlastníkem, platností a pravidelným novým potvrzením: ne být zaškrtávacím políčkem nastaveným při onboardingu a už nikdy nespatřeným.
 
 **Lepší odpověď leží výše v procesu.** Ověřování při odeslání souboru je špatné místo v životním cyklu: příjemce byl do ERP nebo treasury systému založen o týdny dříve a právě tam napáchá podvržené číslo účtu škodu. Ověřování při zakládání příjemce a při každé následné změně bankovního spojení přesouvá kontrolu do okamžiku změny, zcela odebírá tlak latence z platebního běhu a produkuje výrazně menší objem kontrol proti výrazně hodnotnějšímu rozhodnutí. Banky, které firemním klientům nabízejí ověřování na úrovni příjemce jako stálou službu, řeší skutečný problém; banky, které ověřují jen při odeslání, řeší termín.
 
@@ -175,7 +175,7 @@ Schéma definuje odpovědi. Nedefinuje důsledky. V té mezeře se odehrají spo
 
 Vezměme si sled, který je dnes rutinní. Banka vydá varování o částečné shodě. Plátce pokračuje. Peníze skončí u podvodníka. Banka splnila svou povinnost přesně a umí to doložit. Plátce tvrdí, že varování bylo nejednoznačné a že mu nikdo neřekl, co konkrétně bylo špatně.
 
-Obě pozice jsou obhajitelné, a v tom je problém. Nařízení ukládá službu poskytovat a tam, kde ji PSP neposkytne, počítá s důsledky za vzniklou ztrátu. Neřeší případ, kdy služba fungovala, varování bylo zobrazeno a člověk rozhodl špatně. Vyřeší to národní implementace, rozhodnutí finančních ombudsmanů a časem judikatura — napříč členskými státy nerovnoměrně.
+Obě pozice jsou obhajitelné, a v tom je problém. Nařízení ukládá službu poskytovat a tam, kde ji PSP neposkytne, počítá s důsledky za vzniklou ztrátu. Neřeší případ, kdy služba fungovala, varování bylo zobrazeno a člověk rozhodl špatně. Vyřeší to národní implementace, rozhodnutí finančních ombudsmanů a časem judikatura: napříč členskými státy nerovnoměrně.
 
 Pro instituce, které ten výsledek raději utvářejí, než aby jej přijímaly, z toho plynou tři věci.
 
@@ -196,7 +196,7 @@ Pro instituce, které už jsou v provozu, je dnešní prací konsolidace, nikoli
 5. **Znovu potvrzujte každé hromadné odmítnutí služby.** Dejte mu platnost. Určete vlastníka. Udělejte z obnovení rozhodnutí, a ne nepřítomnost rozhodnutí.
 6. **Připravte se na tranši mimo eurozónu.** Poskytovatelé mimo eurozónu spadají do působnosti podle pozdějšího harmonogramu sahajícího do roku 2027. Instituce působící v obou by měly stavět jednu schopnost, ne dvě.
 
-Nařízení odebralo volbu, zda ověřovat. Zbývá čistě otázka, jak dobře — a rozdíl mezi implementací, která snižuje podvody, a implementací, která jen uspokojí auditora, je vidět na třech místech: na obrazovce s částečnou shodou, v registru hromadných odmítnutí služby a v důkazní stopě za ignorovaným varováním.
+Nařízení odebralo volbu, zda ověřovat. Zbývá čistě otázka, jak dobře: a rozdíl mezi implementací, která snižuje podvody, a implementací, která jen uspokojí auditora, je vidět na třech místech: na obrazovce s částečnou shodou, v registru hromadných odmítnutí služby a v důkazní stopě za ignorovaným varováním.
 
 ## Často kladené otázky
 
@@ -204,7 +204,7 @@ Nařízení odebralo volbu, zda ověřovat. Zbývá čistě otázka, jak dobře 
 Ne. Přestože byl požadavek zaveden prostřednictvím Instant Payments Regulation, povinnost ověřovat se váže na úhrady v rozsahu působnosti obecně, včetně standardních úhrad SEPA, nejen na SCT Inst. Programy vymezené pouze na okamžité platby integrační plochu podcenily.
 
 **Může si banka za Verification of Payee účtovat poplatek?**  
-Za službu vyžadovanou v Article 5c plátci ne — nařízení ji vyžaduje bezplatně. Navazující služby nad rámec povinnosti, jako je ověřování příjemců při zakládání nebo při změně bankovního spojení u firemních klientů, stojí mimo toto omezení a právě tam legitimně existuje komerční nabídka.
+Za službu vyžadovanou v Article 5c plátci ne: nařízení ji vyžaduje bezplatně. Navazující služby nad rámec povinnosti, jako je ověřování příjemců při zakládání nebo při změně bankovního spojení u firemních klientů, stojí mimo toto omezení a právě tam legitimně existuje komerční nabídka.
 
 **Co se stane, když odpovídající instituce neodpoví včas?**  
 Schéma stanoví maximálně pět sekund na to, aby dotazující PSP získal odpověď. Vypršení limitu vytvoří výsledek „ověření není možné“, což je definovaný výsledek, o kterém musí být plátce informován, ne interní chyba k potlačení. Každá instituce musí pro každý kanál rozhodnout, zda ten výsledek blokuje, varuje, nebo pouští dál.
@@ -221,6 +221,6 @@ Ne automaticky a ne jednotně. Nařízení ukládá službu poskytovat; neřeš�
 * Evropská centrální banka, 2026\. *Instant Payments Regulation*. Frankfurt nad Mohanem: Evropská centrální banka. Dostupné z: [Evropská centrální banka, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "Evropská centrální banka, 2026.").  
 * Evropská komise, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brusel: Generální ředitelství pro finanční stabilitu, finanční služby a unii kapitálových trhů. Dostupné z: [Evropská komise, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "Evropská komise, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brusel: EPC. Dostupné z: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brusel: EPC. Dostupné z: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brusel: EPC. Dostupné z: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brusel: EPC. Dostupné z: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brusel: EPC. Dostupné z: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

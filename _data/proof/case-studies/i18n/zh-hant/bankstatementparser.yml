@@ -1,7 +1,7 @@
 slug: bankstatementparser
-title: "BankStatementParser — 為企業財資打造的統一交易情報"
+title: "BankStatementParser：為企業財資打造的統一交易情報"
 banner: "https://cloudcdn.pro/stocks/images/ryoji-iwata-a-qsFZimp1M.webp"
-banner_alt: "夜幕下的現代化金融辦公室——象徵 CAMT、MT940、OFX 及 CSV 銀行對帳單格式之間的統一交易情報"
+banner_alt: "夜幕下的現代化金融辦公室：象徵 CAMT、MT940、OFX 及 CSV 銀行對帳單格式之間的統一交易情報"
 category: "Payments"
 category_slug: "payments"
 kicker: "CAMT · MT940 · OFX · TREASURY"
@@ -23,7 +23,7 @@ outcome_highlights:
 pull_quote: >
   「經 schema 驗證的 CAMT / MT940 / PAIN.001 解析器，掃描 PDF
   的 OCR 備援機制，具決定論性的欄位映射，以及達 SR 11-7
-  等級的稽核證據——每一個轉換步驟均完整記錄並可重現。」
+  等級的稽核證據：每一個轉換步驟均完整記錄並可重現。」
 
 problem: >
   企業財資團隊每日須從數十家銀行接收 CAMT、PAIN.001、MT940、
@@ -45,7 +45,7 @@ rigour:
   - metric: "標準化目標"
     value: "單一統一交易紀錄 schema"
   - metric: "稽核軌跡"
-    value: "逐欄位來源追溯——每一筆資料皆記錄原始格式與解析器版本"
+    value: "逐欄位來源追溯：每一筆資料皆記錄原始格式與解析器版本"
   - metric: "授權條款"
     value: "Apache-2.0 / MIT"
 

@@ -1,7 +1,7 @@
 slug: kyberlib
-title: "KyberLib — production-grade ML-KEM in Rust"
+title: "KyberLib: production-grade ML-KEM in Rust"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp"
-banner_alt: "Quantum-safe cryptographic key exchange — symbolising the FIPS 203 ML-KEM migration in banking"
+banner_alt: "Quantum-safe cryptographic key exchange: symbolising the FIPS 203 ML-KEM migration in banking"
 category: "Post-quantum cryptography"
 category_slug: "post-quantum-cryptography"
 kicker: "FIPS 203 · ML-KEM · BANKING MIGRATION"
@@ -23,14 +23,14 @@ outcome_highlights:
     label: "QGram (Quantum2pi) post-quantum messenger"
 
 pull_quote: >
-  "Evaluated by Qtonic Quantum Lab — independent post-quantum cryptography
-  registry — and adopted by QGram (Quantum2pi) for end-to-end-encrypted
+  "Evaluated by Qtonic Quantum Lab, independent post-quantum cryptography
+  registry, and adopted by QGram (Quantum2pi) for end-to-end-encrypted
   messaging. Both verifiable without going through me."
 
 problem: >
   Banks face a November 14, 2026 SWIFT structured-address cutover and
   a longer NIST post-quantum migration window. Existing PQC implementations
-  ship as policy papers, lab code, or proprietary HSM black boxes — none
+  ship as policy papers, lab code, or proprietary HSM black boxes: none
   of which a payments architect can read, test, or sign.
 
 what_i_built: >
@@ -46,7 +46,7 @@ rigour:
   - metric: "Hybrid handshake support"
     value: "Classical TLS + ML-KEM-768 X25519MLKEM768 mode"
   - metric: "Compilation"
-    value: "no_std — embeds in HSMs, secure enclaves, embedded targets"
+    value: "no_std: embeds in HSMs, secure enclaves, embedded targets"
   - metric: "Crypto-agility"
     value: "Abstraction boundaries enable algorithm swap without API change"
   - metric: "License"
@@ -56,8 +56,8 @@ validation:
   - "Cited in EPAA Quantum-Safe Payments white paper (September 2025)"
   - "Featured in the 2026-06-12 article: KyberLib and the Post-Quantum Banking Migration"
   - "Aligned to NIST FIPS 203 / 204 / 205 publication track"
-  - "Evaluated by Qtonic Quantum Lab — independent post-quantum cryptography evaluation registry, ~182 PQC libraries assessed (top 44%, no vendor pay-for-inclusion)"
-  - "Adopted by QGram (Quantum2pi) — a post-quantum end-to-end-encrypted peer-to-peer messenger that uses KyberLib for message encryption (verifiable at f6s.com/software/qgram)"
+  - "Evaluated by Qtonic Quantum Lab: independent post-quantum cryptography evaluation registry, ~182 PQC libraries assessed (top 44%, no vendor pay-for-inclusion)"
+  - "Adopted by QGram (Quantum2pi): a post-quantum end-to-end-encrypted peer-to-peer messenger that uses KyberLib for message encryption (verifiable at f6s.com/software/qgram)"
 
 standards:
   - "FIPS 203 (ML-KEM)"

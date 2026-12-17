@@ -4,7 +4,7 @@ topic_clusters: "rust-open-source"
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Glowing data-centre rack stack at night — symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on"
+banner_alt: "Glowing data-centre rack stack at night: symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
+description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
+item_description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -81,14 +81,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
+twitter_description: "CloudCDN turns the CDN into a cryptographically secure, agent-controllable edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, DORA-ready evidence."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Open-Source AI-Native Edge Blueprint"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN is an open-source blueprint for the AI-native edge — a zero-trust MCP gateway with 42 tools, atomic Durable Objects rate limiting, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, and 3,185 tests at 100% coverage, mapped to DORA, BCBS 239, and Basel III."
+excerpt: "CloudCDN is an open-source blueprint for the AI-native edge: a zero-trust MCP gateway with 42 tools, atomic Durable Objects rate limiting, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, and 3,185 tests at 100% coverage, mapped to DORA, BCBS 239, and Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -109,11 +109,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Enterprise technology in 2026 is defined by the convergence of globally distributed serverless execution and agentic AI. Standard CDNs — built for static file caching and basic traffic routing — are structurally obsolete in an era of active, real-time data orchestration. CloudCDN is an open-source blueprint that repurposes the edge into an active control plane: serverless runtimes, stateful coordination through Cloudflare Durable Objects, and a zero-trust Model Context Protocol (MCP) gateway that lets autonomous AI agents operate web infrastructure inside bounded, cryptographically secured operational envelopes.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Enterprise technology in 2026 is defined by the convergence of globally distributed serverless execution and agentic AI. Standard CDNs, built for static file caching and basic traffic routing, are structurally obsolete in an era of active, real-time data orchestration. CloudCDN is an open-source blueprint that repurposes the edge into an active control plane: serverless runtimes, stateful coordination through Cloudflare Durable Objects, and a zero-trust Model Context Protocol (MCP) gateway that lets autonomous AI agents operate web infrastructure inside bounded, cryptographically secured operational envelopes.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>From static cache to bounded control plane.</strong> CloudCDN moves the operational boundary to the edge, converting CDN nodes into active policy gates that execute sub-millisecond security, routing, and access-control decisions.</li>
-  <li><strong>Stateful edge coordination.</strong> Cloudflare Durable Objects enforce atomic, real-time rate limiting and state coordination globally — no distributed race conditions, no systemic quota abuse across edge regions.</li>
+  <li><strong>Stateful edge coordination.</strong> Cloudflare Durable Objects enforce atomic, real-time rate limiting and state coordination globally: no distributed race conditions, no systemic quota abuse across edge regions.</li>
   <li><strong>Safe agentic infrastructure management via MCP.</strong> A zero-trust gateway exposes 42 specialised MCP tools, letting AI agents inspect, configure, and operate infrastructure under cryptographically signed bounds.</li>
   <li><strong>Supply-chain security as a pipeline deliverable.</strong> SLSA Level 3 build provenance via Sigstore/Cosign and 3,185 unit tests at 100% coverage on every release.</li>
   <li><strong>Board-level evidence, not dashboards.</strong> Edge telemetry maps directly to DORA Article 5 board accountability, BCBS 239 risk reporting, and Basel III operational-risk capital rules.</li>
@@ -134,7 +134,7 @@ The open-source reference point for this article is [cloudcdn.pro ⧉](https://g
 > - **Durable Objects make rate limiting atomic.** Real-time, globally consistent quota enforcement closes the race-condition window that eventually consistent limiters leave open to attackers and malfunctioning agents.
 > - **Agents operate infrastructure through 42 bounded MCP tools.** Every invocation is validated against WebAuthn passkeys, signed payloads, and OPA policy before anything executes.
 > - **The supply chain is part of the product.** SLSA Level 3 provenance via Sigstore/Cosign cryptographically links every release to its audited source.
-> - **Telemetry is compliance evidence.** Edge operations map to DORA Article 5, BCBS 239, and Basel III operational-risk capital — directly, not through after-the-fact reporting.
+> - **Telemetry is compliance evidence.** Edge operations map to DORA Article 5, BCBS 239, and Basel III operational-risk capital: directly, not through after-the-fact reporting.
 >
 ---
 
@@ -142,7 +142,7 @@ The open-source reference point for this article is [cloudcdn.pro ⧉](https://g
 
 Enterprise IT in 2026 has moved from static infrastructure provisioning to real-time, event-driven data orchestration. Two market forces drive the shift.
 
-The first is the proliferation of agentic AI. Autonomous models and software agents now carry out complex operational tasks — automated threat mitigation, routing decisions, real-time ledger balancing. They do not use dashboards. They call tools.
+The first is the proliferation of agentic AI. Autonomous models and software agents now carry out complex operational tasks: automated threat mitigation, routing decisions, real-time ledger balancing. They do not use dashboards. They call tools.
 
 The second is the active enforcement of the [Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector"). Banking institutions can no longer rely on opaque, proprietary third-party CDNs. Regulators demand complete visibility into the software supply chain, verifiable exit capability, and unalterable cryptographic audit trails.
 
@@ -216,28 +216,28 @@ For Chief Information Security Officers, opaque proprietary CDNs present a compo
 
 CloudCDN replaces that asymmetry with a fully auditable, open-source trust model built on three mechanisms:
 
-1. **Mathematical build provenance.** Under SLSA Level 3, every release is cryptographically linked to its open-source GitHub repository. A CISO can verify — mathematically, not contractually — that the binary running on Cloudflare's global edge nodes contains exactly the audited source code.
+1. **Mathematical build provenance.** Under SLSA Level 3, every release is cryptographically linked to its open-source GitHub repository. A CISO can verify (mathematically, not contractually) that the binary running on Cloudflare's global edge nodes contains exactly the audited source code.
 2. **Continuous, public security audits.** The codebase is subjected to automated scans, public vulnerability disclosure, and peer-reviewed code audits. Obscurity is not a control; review is.
-3. **No vendor lock-in (DORA Article 28).** DORA requires banks to prove a clear, tested exit strategy from critical third-party providers. Because CloudCDN is open source and built on standard serverless primitives, institutions can migrate edge configurations from Cloudflare to other serverless runtimes or private Kubernetes clusters — and evidence that capability to the regulator.
+3. **No vendor lock-in (DORA Article 28).** DORA requires banks to prove a clear, tested exit strategy from critical third-party providers. Because CloudCDN is open source and built on standard serverless primitives, institutions can migrate edge configurations from Cloudflare to other serverless runtimes or private Kubernetes clusters, and evidence that capability to the regulator.
 
 ## The Bank-Grade Edge Pattern
 
 CloudCDN is engineered to meet the compliance standards of the global financial sector, mapping technical edge operations directly to the frameworks supervisors actually examine:
 
 - **Model risk management ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / UK PRA SS1/23).** Autonomous models executing operational tasks fall under model-risk governance. CloudCDN's MCP gateway treats agentic tools as quantitative models: strict policy bounds, real-time logging, and mandatory human-in-the-loop overrides for high-impact actions.
-- **BCBS 239 (risk data aggregation).** By capturing, tagging, and structuring transaction data at the edge, operational metrics are generated in real time — matching BCBS 239 requirements for data integrity, timeliness, and regulatory traceability.
+- **BCBS 239 (risk data aggregation).** By capturing, tagging, and structuring transaction data at the edge, operational metrics are generated in real time: matching BCBS 239 requirements for data integrity, timeliness, and regulatory traceability.
 - **DORA Article 5 (board accountability).** The board bears ultimate personal liability for operational resilience. CloudCDN translates edge telemetry into quantified, verifiable evidence that non-technical directors can take into a personal-liability audit.
-- **Basel III operational-risk capital.** Banks hold regulatory capital against operational risk. Automated DR failover and SLSA Level 3 provenance reduce the institution's operational risk profile — preserving capital on the balance sheet, not just satisfying an audit.
+- **Basel III operational-risk capital.** Banks hold regulatory capital against operational risk. Automated DR failover and SLSA Level 3 provenance reduce the institution's operational risk profile: preserving capital on the balance sheet, not just satisfying an audit.
 
 ## What This Means by Bank Type
 
 ### Global Systemically Important Banks (G-SIBs)
 
-G-SIBs run massive transaction volumes across multiple jurisdictions. The priority is replacing fragmented legacy perimeter controls with a single, unified edge plane. Deploying the CloudCDN pattern lets a G-SIB standardise security policies, API gateways, and agentic governance globally — and generate DORA-compliant evidence pipelines as a by-product of operation rather than a quarterly scramble.
+G-SIBs run massive transaction volumes across multiple jurisdictions. The priority is replacing fragmented legacy perimeter controls with a single, unified edge plane. Deploying the CloudCDN pattern lets a G-SIB standardise security policies, API gateways, and agentic governance globally, and generate DORA-compliant evidence pipelines as a by-product of operation rather than a quarterly scramble.
 
 ### Transaction and Corporate Banks
 
-For transaction banks, the client-facing product is a bundle of execution speed, security, and data transparency. The CloudCDN pattern lets these banks expose secure API dashboards and real-time cash-tracking services to corporate treasurers — a resilient edge posture that defends enterprise deposits.
+For transaction banks, the client-facing product is a bundle of execution speed, security, and data transparency. The CloudCDN pattern lets these banks expose secure API dashboards and real-time cash-tracking services to corporate treasurers: a resilient edge posture that defends enterprise deposits.
 
 ### Regional and Smaller Banks
 
@@ -249,7 +249,7 @@ Operational resilience is no longer an invisible back-office IT metric; it is a 
 
 The roadmap for senior technology leaders is short:
 
-1. **Mandate evidence as a product.** Budget for automated, self-documenting pipelines at the edge — evidence generated by operation, not assembled for the auditor.
+1. **Mandate evidence as a product.** Budget for automated, self-documenting pipelines at the edge: evidence generated by operation, not assembled for the auditor.
 2. **Move to stateful edge control.** Take rate limiting, WAF, and identity verification off centralised servers and onto atomic edge primitives.
 3. **Establish cryptographic agentic bounds.** Enforce zero-trust MCP gateways with passkey and OPA validation for every automated tool invocation.
 4. **Require open-source build audits.** Make SLSA Level 3 build provenance a condition of deployment, not an aspiration.
@@ -266,11 +266,11 @@ Traditional distributed rate limiters rely on eventual consistency, which leaves
 
 **What makes CloudCDN AI-native?**
 
-Its MCP-controlled operations and agent-aware control model. Infrastructure is operated through 42 governed tools with cryptographic identity and policy bounds — designed for autonomous workflows, not only human dashboards.
+Its MCP-controlled operations and agent-aware control model. Infrastructure is operated through 42 governed tools with cryptographic identity and policy bounds: designed for autonomous workflows, not only human dashboards.
 
 **Does open-source code increase the risk of zero-day exploits?**
 
-No. Proprietary, closed-source CDNs rely on security through obscurity. CloudCDN's codebase is continuously subjected to automated testing, public peer review, and SLSA Level 3 validation — a verifiably higher trust threshold.
+No. Proprietary, closed-source CDNs rely on security through obscurity. CloudCDN's codebase is continuously subjected to automated testing, public peer review, and SLSA Level 3 validation: a verifiably higher trust threshold.
 
 ## References
 
@@ -287,9 +287,9 @@ No. Proprietary, closed-source CDNs rely on security through obscurity. CloudCDN
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026" class="related-media" aria-label="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026" tabindex="-1"><img alt="Architectural geometry under dramatic light — symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a></h3><p><time datetime="2026-06-18">2026-06-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk — symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026" class="related-media" aria-label="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026" tabindex="-1"><img alt="Architectural geometry under dramatic light: symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a></h3><p><time datetime="2026-06-18">2026-06-18</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk, symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

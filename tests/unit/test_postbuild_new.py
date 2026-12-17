@@ -3,7 +3,7 @@
 
 """Unit tests for the postbuild passes added in the
 "100% compliance with WAVE / axe / Lighthouse / WebPageTest / GTmetrix"
-PR — JS+CSS minification, theme-init inlining, LCP preload, extended
+PR: JS+CSS minification, theme-init inlining, LCP preload, extended
 SRI patching, and the inline-script CSP hash collection.
 
 Each test exercises one function in isolation. The integration smoke
@@ -22,7 +22,7 @@ import postbuild_transforms as _pt
 import pytest
 
 # ---------------------------------------------------------------------------
-# _minify_one — JS asset minification helper
+# _minify_one: JS asset minification helper
 # ---------------------------------------------------------------------------
 
 
@@ -69,7 +69,7 @@ def test_minify_one_returns_zero_on_invalid_utf8(tmp_path: Path):
 
 
 # ---------------------------------------------------------------------------
-# _minify_css — CSS asset minification helper
+# _minify_css: CSS asset minification helper
 # ---------------------------------------------------------------------------
 
 
@@ -91,7 +91,7 @@ def test_minify_css_idempotent_on_already_minified_with_trailing_newline(tmp_pat
 
 
 def test_minify_css_stamps_trailing_newline_when_missing(tmp_path: Path):
-    """Same as the JS case — pin \\n so SRI ≡ wire."""
+    """Same as the JS case: pin \\n so SRI ≡ wire."""
     p = tmp_path / "x.css"
     p.write_text("body{color:red}", encoding="utf-8")
     before, after = pa._minify_css(p)
@@ -110,7 +110,7 @@ def test_minify_css_handles_invalid_utf8(tmp_path: Path):
 
 
 # ---------------------------------------------------------------------------
-# _gather_js_targets / _gather_css_targets — file discovery
+# _gather_js_targets / _gather_css_targets: file discovery
 # ---------------------------------------------------------------------------
 
 
@@ -144,7 +144,7 @@ def test_gather_css_targets_finds_all_css(tmp_path: Path, monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# fix_sri — _csp/* and top-level fingerprinted asset SRI stamping
+# fix_sri: _csp/* and top-level fingerprinted asset SRI stamping
 # ---------------------------------------------------------------------------
 
 
@@ -176,7 +176,7 @@ def test_candidate_digests_emits_both_primary_and_appended_token():
     parts = out.split(" ")
     assert len(parts) == 2
     assert all(p.startswith("sha256-") for p in parts)
-    # Tokens must be distinct — adding a newline must change the hash.
+    # Tokens must be distinct: adding a newline must change the hash.
     assert parts[0] != parts[1]
 
 
@@ -269,7 +269,7 @@ def test_fix_sri_handles_self_closing_link(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# inline_theme_init — replaces <script src="/theme-init.js"> with an inline
+# inline_theme_init: replaces <script src="/theme-init.js"> with an inline
 # minified bootstrap.
 # ---------------------------------------------------------------------------
 
@@ -306,7 +306,7 @@ def test_inline_theme_init_no_op_when_minified_body_empty(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# inject_lcp_preload — auto-inject `<link rel=preload as=image>` for the
+# inject_lcp_preload: auto-inject `<link rel=preload as=image>` for the
 # first non-lazy <img>.
 # ---------------------------------------------------------------------------
 
@@ -325,7 +325,7 @@ def test_inject_lcp_preload_injects_for_first_eager_image():
 
 
 def test_inject_lcp_preload_no_op_when_preload_already_matches_img():
-    """Existing preload already pointing at the first <img> src — no
+    """Existing preload already pointing at the first <img> src: no
     rewrite needed."""
     html = (
         '<head><link rel="preload" as="image" href="/y.webp"></head>'
@@ -338,7 +338,7 @@ def test_inject_lcp_preload_no_op_when_preload_already_matches_img():
 
 def test_inject_lcp_preload_realigns_existing_preload_to_first_img():
     """The layout may emit a preload that doesn't quite match the
-    URL the <img> ends up with (different transform width, etc.) —
+    URL the <img> ends up with (different transform width, etc.):
     inject_lcp_preload rewrites the preload's href so the browser
     can actually use it."""
     html = (
@@ -353,7 +353,7 @@ def test_inject_lcp_preload_realigns_existing_preload_to_first_img():
 
 
 def test_inject_lcp_preload_skips_first_image_when_lazy():
-    """If the first <img> is loading=lazy, it isn't an LCP candidate —
+    """If the first <img> is loading=lazy, it isn't an LCP candidate:
     skip rather than preload an off-screen asset."""
     html = '<head><title>x</title></head><body><img loading="lazy" src="/below-fold.webp"></body>'
     out, n = pb.inject_lcp_preload(html)
@@ -375,7 +375,7 @@ def test_inject_lcp_preload_skips_pages_with_no_img():
 
 
 # ---------------------------------------------------------------------------
-# inject_jsonld_hashes — CSP script-src sha256 token injection
+# inject_jsonld_hashes: CSP script-src sha256 token injection
 # ---------------------------------------------------------------------------
 
 
@@ -408,7 +408,7 @@ def test_inject_jsonld_hashes_covers_speculation_rules():
 
 
 def test_inject_jsonld_hashes_covers_bare_inline_scripts():
-    """The inlined theme-init bootstrap has no type/src — it must still
+    """The inlined theme-init bootstrap has no type/src: it must still
     pick up a sha256 token in CSP."""
     body = '(function(){var s="x"}());'
     hash_ = _b64(body)
@@ -452,7 +452,7 @@ def test_inject_jsonld_hashes_dedups_identical_bodies():
 
 
 # ---------------------------------------------------------------------------
-# THEME_INIT_MINIFIED — sanity that module-init actually ran rjsmin
+# THEME_INIT_MINIFIED: sanity that module-init actually ran rjsmin
 # ---------------------------------------------------------------------------
 
 
@@ -469,7 +469,7 @@ def test_theme_init_minified_is_smaller_than_source():
 
 
 # ---------------------------------------------------------------------------
-# Bulk minify helpers — module-init exposes _bulk_minify_js + _bulk_minify_css
+# Bulk minify helpers: module-init exposes _bulk_minify_js + _bulk_minify_css
 # so a test can drive the count/before/after accumulators against a
 # synthetic PUBLIC tree.
 # ---------------------------------------------------------------------------
@@ -483,7 +483,7 @@ def test_bulk_minify_js_counts_files_that_changed(tmp_path: Path, monkeypatch):
     (tmp_path / "b.js").write_text("function b(){return 2}", encoding="utf-8")  # no nl
     (tmp_path / "c.js").write_text("function c(){return 3}\n", encoding="utf-8")  # mini + nl
     count, before, after = pa._bulk_minify_js()
-    # a.js (minified), b.js (newline-stamped) — c.js is left alone.
+    # a.js (minified), b.js (newline-stamped): c.js is left alone.
     assert count == 2
     assert before > 0 and after > 0
 
@@ -499,7 +499,7 @@ def test_bulk_minify_css_counts_files_that_changed(tmp_path: Path, monkeypatch):
     (tmp_path / "b.css").write_text("body{margin:0}", encoding="utf-8")  # no nl
     (tmp_path / "c.css").write_text("body{margin:0}\n", encoding="utf-8")  # mini + nl
     count, before, after = pa._bulk_minify_css()
-    # a.css (minified), b.css (newline-stamped) — c.css is left alone.
+    # a.css (minified), b.css (newline-stamped): c.css is left alone.
     assert count == 2
     assert before > 0 and after > 0
 
@@ -510,7 +510,7 @@ def test_bulk_minify_css_returns_zero_on_empty_public(tmp_path: Path, monkeypatc
 
 
 # ---------------------------------------------------------------------------
-# wrap_cdn_images_in_transform — CloudCDN responsive-variant rewriting pass
+# wrap_cdn_images_in_transform: CloudCDN responsive-variant rewriting pass
 #
 # CDN policy change on 2026-06-23 closed /api/transform to public traffic
 # (returns 401). Public pages now use pre-generated variants named
@@ -598,7 +598,7 @@ def test_wrap_cdn_images_tiny_widths_snap_to_320_variant():
 
 
 def test_wrap_cdn_images_handles_unquoted_attrs():
-    """SSG's minifier emits unquoted attribute values for short tokens —
+    """SSG's minifier emits unquoted attribute values for short tokens:
     the regex must handle src=/foo without quotes."""
     html = "<img src=https://cloudcdn.pro/stocks/images/foo.webp width=600>"
     out, n = pb.wrap_cdn_images_in_transform(html)
@@ -623,7 +623,7 @@ def test_wrap_cdn_images_skips_tag_with_no_src():
 
 def test_wrap_cdn_images_handles_jpg_and_png_extensions():
     """Non-webp paths under /stocks/images/ don't have webp variants under
-    the same naming convention. Fall back to the bare CDN URL — strictly
+    the same naming convention. Fall back to the bare CDN URL: strictly
     better than a 404 and matches the CDN policy."""
     html = (
         '<img src="https://cloudcdn.pro/stocks/images/a.jpg" width="300">'
@@ -653,7 +653,7 @@ def test_build_cdn_transform_url_idempotent_on_existing_variant():
 
 
 def test_build_cdn_transform_url_falls_through_for_non_stocks_paths():
-    """`/clients/*` paths (logos) don't have pre-gen variants — they pass
+    """`/clients/*` paths (logos) don't have pre-gen variants: they pass
     through as the bare CDN URL."""
     out = pa._build_cdn_transform_url("/clients/v1/logos/akqa.webp", 400, 80)
     assert out == "https://cloudcdn.pro/clients/v1/logos/akqa.webp"
@@ -661,7 +661,7 @@ def test_build_cdn_transform_url_falls_through_for_non_stocks_paths():
 
 def test_wrap_cdn_images_also_rewrites_preload_link_href():
     """``<link rel="preload" as="image" href="...">`` carrying a bare
-    CDN URL is rewritten the same way as `<img>` srcs — points at the
+    CDN URL is rewritten the same way as `<img>` srcs: points at the
     pre-gen variant equivalent."""
     html = (
         '<link rel="preload" as="image" '
@@ -771,7 +771,7 @@ def test_align_existing_preload_returns_unchanged_when_subn_fails(monkeypatch):
 
 def test_link_attr_href_returns_none_when_match_groups_empty(monkeypatch):
     """``_link_attr_href`` bails to None when both capture groups are
-    empty — a regex theoretically can match the attr name but produce
+    empty: a regex theoretically can match the attr name but produce
     no value."""
 
     class _FakeMatch:
@@ -787,7 +787,7 @@ def test_link_attr_href_returns_none_when_match_groups_empty(monkeypatch):
 
 
 def test_link_attr_href_returns_none_when_search_returns_none():
-    """No href attribute present at all — search() returns None
+    """No href attribute present at all: search() returns None
     (postbuild.py:438)."""
     assert pa._link_attr_href('rel="preload" as="image"') is None
 
@@ -845,7 +845,7 @@ def test_wrap_cdn_images_returns_unchanged_when_src_sub_fails(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# strip_redundant_link_titles — WAVE alert remediation
+# strip_redundant_link_titles: WAVE alert remediation
 # ---------------------------------------------------------------------------
 
 
@@ -894,7 +894,7 @@ def test_strip_skips_empty_title():
 
 
 def test_strip_skips_anchor_with_no_inner_text_match_form():
-    """Anchors with nested HTML (e.g. <a><img></a>) are skipped — the
+    """Anchors with nested HTML (e.g. <a><img></a>) are skipped: the
     visible-text comparison would lie."""
     html = '<a href="/x" title="alt"><img alt="alt"></a>'
     _out, n = pb.strip_redundant_link_titles(html)

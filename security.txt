@@ -1,4 +1,4 @@
-# Root-level mirror of /.well-known/security.txt — security scanners
+# Root-level mirror of /.well-known/security.txt: security scanners
 # look in both locations. The canonical RFC 9116 file lives at the
 # /.well-known/ path; this copy is a discoverability convenience.
 

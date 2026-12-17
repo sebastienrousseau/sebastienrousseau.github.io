@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Cận cảnh terminal của lập trình viên cuộn đầu ra trình biên dịch Rust — kỷ luật hữu hình của một nền tảng mật mã an toàn bộ nhớ, có thể kiểm toán, bên dưới một điền sản xác thực ngân hàng doanh nghiệp"
+banner_alt: "Cận cảnh terminal của lập trình viên cuộn đầu ra trình biên dịch Rust: kỷ luật hữu hình của một nền tảng mật mã an toàn bộ nhớ, có thể kiểm toán, bên dưới một điền sản xác thực ngân hàng doanh nghiệp"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 22, 2026"
-description: "hsh — khuôn khổ mật mã thuần Rust cho ngân hàng tier-1 di trú băm kế thừa sang Argon2id với zero downtime, peppering HSM và tuân thủ DORA."
+description: "hsh: khuôn khổ mật mã thuần Rust cho ngân hàng tier-1 di trú băm kế thừa sang Argon2id với zero downtime, peppering HSM và tuân thủ DORA."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Quản trị mật mã zero-downtime trong Rust cho ngân hàng"
 short_name: "sebastienrousseau"
-subtitle: "Một khuôn khổ mật mã thuần Rust cho phép ngân hàng nâng cấp mật khẩu kế thừa sang Argon2id với khoá liên động HSM — và ý nghĩa của nó với tuân thủ DORA và Basel III."
+subtitle: "Một khuôn khổ mật mã thuần Rust cho phép ngân hàng nâng cấp mật khẩu kế thừa sang Argon2id với khoá liên động HSM: và ý nghĩa của nó với tuân thủ DORA và Basel III."
 tags: "hsh, Rust, ngân hàng, mật mã, Argon2id, HSM, DORA, Basel-III, bảo mật, mã nguồn mở, khả năng chống chịu vận hành"
 theme-color: "0, 83, 191"
 title: "Bảo mật quản lý mật khẩu trong ngân hàng doanh nghiệp: băm đa thuật toán và nâng cấp với hsh"
@@ -47,7 +47,7 @@ viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 atom_link: "https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026/rss.xml"
 category: "Technology"
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "hsh — khuôn khổ mật mã thuần Rust cho ngân hàng tier-1 di trú băm kế thừa sang Argon2id với zero downtime, peppering HSM và tuân thủ DORA."
+item_description: "hsh: khuôn khổ mật mã thuần Rust cho ngân hàng tier-1 di trú băm kế thừa sang Argon2id với zero downtime, peppering HSM và tuân thủ DORA."
 item_pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
 item_title: "Bảo mật quản lý mật khẩu trong ngân hàng doanh nghiệp: băm đa thuật toán và nâng cấp với hsh"
 pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
@@ -108,13 +108,13 @@ twitter_image_alt: "Chân dung đen trắng của Sebastien Rousseau"
 </aside>
 <!-- lead-end -->
 
-> **Tóm tắt cho lãnh đạo.** Xác thực ngân hàng được xây dựng theo mô hình mối đe doạ năm 2018 không còn phù hợp với mục đích sử dụng dưới chế độ pháp lý năm 2026. Bẻ khoá tăng tốc bằng GPU, mật độ ASIC và chân trời hậu lượng tử đang đến gần đã làm sụp đổ biên độ an toàn của PBKDF2 và scrypt tham số sớm; DORA Điều 5 đã biến sự phân huỷ đó thành một nghĩa vụ pháp lý có trách nhiệm giải trình ở cấp hội đồng quản trị. hsh, một khuôn khổ thuần Rust mã nguồn mở, giải quyết vấn đề ở ba lớp song song: một bộ điều phối `verify_and_upgrade` băm lại thông tin xác thực đã lưu sang các tham số Argon2id hiện hành ở mỗi lần đăng nhập thành công mà không cần cửa sổ bảo trì; một lớp peppering có khoá liên động HSM hoặc KMS làm cho riêng một sự cố rò rỉ cơ sở dữ liệu không đem lại gì có thể bẻ khoá; và một chuỗi cung ứng an toàn bộ nhớ loại bỏ bề mặt tấn công của giao diện hàm ngoại vốn có trong các thư viện mật mã hậu thuẫn bởi C. Kết quả là một nền tảng thoả mãn DORA, kỷ luật rủi ro vận hành Basel III, trách nhiệm giải trình nhà quản lý cấp cao SM&CR và chân trời di trú hậu lượng tử NIST IR 8547 — mà không cần chương trình đặt lại hàng loạt vốn thường được yêu cầu trong lịch sử để nâng cấp một điền sản xác thực.
+> **Tóm tắt cho lãnh đạo.** Xác thực ngân hàng được xây dựng theo mô hình mối đe doạ năm 2018 không còn phù hợp với mục đích sử dụng dưới chế độ pháp lý năm 2026. Bẻ khoá tăng tốc bằng GPU, mật độ ASIC và chân trời hậu lượng tử đang đến gần đã làm sụp đổ biên độ an toàn của PBKDF2 và scrypt tham số sớm; DORA Điều 5 đã biến sự phân huỷ đó thành một nghĩa vụ pháp lý có trách nhiệm giải trình ở cấp hội đồng quản trị. hsh, một khuôn khổ thuần Rust mã nguồn mở, giải quyết vấn đề ở ba lớp song song: một bộ điều phối `verify_and_upgrade` băm lại thông tin xác thực đã lưu sang các tham số Argon2id hiện hành ở mỗi lần đăng nhập thành công mà không cần cửa sổ bảo trì; một lớp peppering có khoá liên động HSM hoặc KMS làm cho riêng một sự cố rò rỉ cơ sở dữ liệu không đem lại gì có thể bẻ khoá; và một chuỗi cung ứng an toàn bộ nhớ loại bỏ bề mặt tấn công của giao diện hàm ngoại vốn có trong các thư viện mật mã hậu thuẫn bởi C. Kết quả là một nền tảng thoả mãn DORA, kỷ luật rủi ro vận hành Basel III, trách nhiệm giải trình nhà quản lý cấp cao SM&CR và chân trời di trú hậu lượng tử NIST IR 8547: mà không cần chương trình đặt lại hàng loạt vốn thường được yêu cầu trong lịch sử để nâng cấp một điền sản xác thực.
 
-Phần lớn xác thực ngân hàng doanh nghiệp vẫn dựa trên lớp mật khẩu được tôi luyện theo mô hình mối đe doạ năm 2018. Phần cứng phá vỡ nó đã đi tiếp. Khi các trang trại GPU mở rộng quy mô và các máy tính lượng tử liên quan về mặt mật mã (CRQC) đang đến gần, băm kế thừa — PBKDF2, scrypt thời kỳ đầu — phân huỷ theo từng giờ tính toán mà kẻ tấn công bỏ ra trên hàng đợi bẻ khoá ngoại tuyến. Sự phân huỷ là âm thầm: không có gì trong cơ sở dữ liệu sản xuất nói cho bạn biết rằng băm vốn mạnh ngày hôm qua đã không còn mạnh nữa.
+Phần lớn xác thực ngân hàng doanh nghiệp vẫn dựa trên lớp mật khẩu được tôi luyện theo mô hình mối đe doạ năm 2018. Phần cứng phá vỡ nó đã đi tiếp. Khi các trang trại GPU mở rộng quy mô và các máy tính lượng tử liên quan về mặt mật mã (CRQC) đang đến gần, băm kế thừa (PBKDF2, scrypt thời kỳ đầu) phân huỷ theo từng giờ tính toán mà kẻ tấn công bỏ ra trên hàng đợi bẻ khoá ngoại tuyến. Sự phân huỷ là âm thầm: không có gì trong cơ sở dữ liệu sản xuất nói cho bạn biết rằng băm vốn mạnh ngày hôm qua đã không còn mạnh nữa.
 
-Theo [Đạo luật Khả năng chống chịu vận hành kỹ thuật số (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Quy định (EU) 2022/2554 — Đạo luật Khả năng chống chịu vận hành kỹ thuật số"), việc để lại các tài sản mật mã kế thừa, chưa được xoay vòng trong sản xuất không còn là nợ kỹ thuật. Đó là trách nhiệm pháp lý có tên.
+Theo [Đạo luật Khả năng chống chịu vận hành kỹ thuật số (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Quy định (EU) 2022/2554: Đạo luật Khả năng chống chịu vận hành kỹ thuật số"), việc để lại các tài sản mật mã kế thừa, chưa được xoay vòng trong sản xuất không còn là nợ kỹ thuật. Đó là trách nhiệm pháp lý có tên.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — khuôn khổ băm mật khẩu thuần Rust") đóng khoảng cách đó. Là một khuôn khổ thuần Rust, nó quản lý nhiều định dạng băm song song và nâng cấp các thông tin xác thực yếu ngay trong khi các phiên đăng nhập đang hoạt động. Hạ tầng xác thực thẳng hàng với các yêu cầu khả năng chống chịu 2026 mà không cần một cửa sổ bảo trì, không cần một lần đặt lại bắt buộc, không một giây thời gian chết.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: khuôn khổ băm mật khẩu thuần Rust") đóng khoảng cách đó. Là một khuôn khổ thuần Rust, nó quản lý nhiều định dạng băm song song và nâng cấp các thông tin xác thực yếu ngay trong khi các phiên đăng nhập đang hoạt động. Hạ tầng xác thực thẳng hàng với các yêu cầu khả năng chống chịu 2026 mà không cần một cửa sổ bảo trì, không cần một lần đặt lại bắt buộc, không một giây thời gian chết.
 
 ## 01. Vấn đề mục nát mật mã trong ngân hàng
 
@@ -122,19 +122,19 @@ Theo [Đạo luật Khả năng chống chịu vận hành kỹ thuật số (DO
 
 **Khoảng cách tăng tốc ASIC/GPU.** Các thuật toán như PBKDF2 được thiết kế để tốn kém tính toán đối với CPU. Ngày nay, kẻ tấn công sử dụng GPU song song hoá cao để thực thi các đợt tấn công từ điển ngoại tuyến. Một băm kế thừa được tạo năm 2018 yếu hơn rất nhiều trước một đối thủ năm 2026.
 
-**Rủi ro di trú big-bang.** Khi một CISO quyết định nâng cấp từ PBKDF2 lên một thuật toán memory-hard như Argon2id, họ không thể đảo ngược các băm để mã hoá lại. Các giải pháp truyền thống — buộc đặt lại mật khẩu cho hàng triệu người dùng — gây ma sát khách hàng khổng lồ và rủi ro vận hành.
+**Rủi ro di trú big-bang.** Khi một CISO quyết định nâng cấp từ PBKDF2 lên một thuật toán memory-hard như Argon2id, họ không thể đảo ngược các băm để mã hoá lại. Các giải pháp truyền thống, buộc đặt lại mật khẩu cho hàng triệu người dùng, gây ma sát khách hàng khổng lồ và rủi ro vận hành.
 
 **Chuỗi cung ứng thư viện C.** Trong lịch sử, phần mềm trung gian ngân hàng đã dựa vào các thư viện như `argonautica` hoặc các binding C thô cho băm. Các thư viện này mang một rủi ro chuỗi cung ứng ẩn: một lần tràn bộ đệm bộ nhớ duy nhất trong module xác thực có thể dẫn tới thực thi mã từ xa (RCE) ở lớp đặc quyền nhất của stack ngân hàng.
 
-### So sánh thuật toán — kháng phần cứng và bề mặt tinh chỉnh
+### So sánh thuật toán: kháng phần cứng và bề mặt tinh chỉnh
 
 Ba thuật toán mà một ngân hàng thực tế gặp phải trong một kho di trú khác nhau ít về lựa chọn nguyên hàm mật mã và nhiều hơn về cách chúng già đi dưới áp lực phần cứng. Bảng dưới đây tóm tắt tư thế thực tiễn.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | No | Low — vectorises on GPU; sub-millisecond per guess on commodity hardware. | Iteration count only. | Legacy. Acceptable only as a verify-side fallback during migration. |
-| **scrypt** | Yes (modest) | Medium — memory cost defeats simple GPU farms; ASIC-amortisable at scale. | `N` (CPU/memory), `r` (block size), `p` (parallelism). | Deprecated for greenfield. Active in migration corpora. |
-| **Argon2id** | Yes (high) | High — memory- and time-hard; resists side-channel and TMTO attacks. | Memory cost (`m`), time cost (`t`), parallelism (`p`), secret (pepper). | Recommended default. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
+| **PBKDF2** | No | Low: vectorises on GPU; sub-millisecond per guess on commodity hardware. | Iteration count only. | Legacy. Acceptable only as a verify-side fallback during migration. |
+| **scrypt** | Yes (modest) | Medium: memory cost defeats simple GPU farms; ASIC-amortisable at scale. | `N` (CPU/memory), `r` (block size), `p` (parallelism). | Deprecated for greenfield. Active in migration corpora. |
+| **Argon2id** | Yes (high) | High: memory- and time-hard; resists side-channel and TMTO attacks. | Memory cost (`m`), time cost (`t`), parallelism (`p`), secret (pepper). | Recommended default. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
 
 Kết luận cho kế hoạch di trú rất hẹp: PBKDF2 là một trạng thái *bên xác minh*, không phải một đích đến *bên ghi*. Mỗi lần đăng nhập thành công trên một bản ghi PBKDF2 nên tạo ra một bản ghi Argon2id trên đường ra.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Mẫu triển khai — điều phối `verify_and_upgrade`
+### Mẫu triển khai: điều phối `verify_and_upgrade`
 
 Bề mặt tích hợp bên trong một dịch vụ xác thực rất nhỏ. Đường mã kế thừa vẫn ở lại như một dự phòng; đường mã mới là bộ điều phối.
 
@@ -214,9 +214,9 @@ Ba thuộc tính quan trọng:
 
 - **Nhận biết trạng thái.** `verify_and_upgrade` kiểm tra tiền tố chuỗi PHC. Nếu dấu thuật toán là kế thừa, khuôn khổ kích hoạt việc băm lại tự động theo chính sách Argon2id đã cấu hình. Không có phân nhánh trong mã gọi.
 - **Tính nguyên tử.** Việc băm lại chỉ xảy ra sau khi xác minh kế thừa thành công, bên trong cùng một sự kiện xác thực. Không có công việc lô riêng biệt, không có cửa sổ di trú đã lên lịch, và không có di trú khối phá huỷ để hoàn nguyên.
-- **Bền vững hoá.** Biến thể `UpgradeResult::Upgraded` mang chuỗi PHC mới. Ứng dụng bền vững hoá nó qua cùng đường dữ liệu đã tồn tại cho bản ghi kế thừa — không có bề mặt ghi song song, không có giao thức ghi hai pha.
+- **Bền vững hoá.** Biến thể `UpgradeResult::Upgraded` mang chuỗi PHC mới. Ứng dụng bền vững hoá nó qua cùng đường dữ liệu đã tồn tại cho bản ghi kế thừa: không có bề mặt ghi song song, không có giao thức ghi hai pha.
 
-**Chế độ thất bại.** Nếu việc ghi cơ sở dữ liệu thất bại hoặc KMS tạm thời không thể truy cập trong quá trình ghi nâng cấp, phiên vẫn thành công đối với băm kế thừa và bản ghi vẫn ở thuật toán cũ. Lần đăng nhập thành công kế tiếp thử lại việc nâng cấp. Không có trạng thái di trú nửa chừng và không có thất bại nhìn thấy được đối với người dùng — di trú đơn điệu xuyên suốt các sự kiện đăng nhập, và chi phí cho mỗi bản ghi của một nâng cấp thất bại đúng bằng một lần thử lại bổ sung ở lần đăng nhập kế tiếp.
+**Chế độ thất bại.** Nếu việc ghi cơ sở dữ liệu thất bại hoặc KMS tạm thời không thể truy cập trong quá trình ghi nâng cấp, phiên vẫn thành công đối với băm kế thừa và bản ghi vẫn ở thuật toán cũ. Lần đăng nhập thành công kế tiếp thử lại việc nâng cấp. Không có trạng thái di trú nửa chừng và không có thất bại nhìn thấy được đối với người dùng: di trú đơn điệu xuyên suốt các sự kiện đăng nhập, và chi phí cho mỗi bản ghi của một nâng cấp thất bại đúng bằng một lần thử lại bổ sung ở lần đăng nhập kế tiếp.
 
 ## 04. Băm peppered qua khoá liên động HSM / KMS
 
@@ -224,7 +224,7 @@ Băm mật khẩu tiêu chuẩn bảo vệ chống lại rò rỉ cơ sở dữ 
 
 hsh giới thiệu một lớp bảo mật "peppered" mạnh mẽ. Bằng cách tích hợp với Hardware Security Module (HSM) hoặc các dịch vụ quản lý khoá (KMS) cloud-native, kết quả Argon2id cuối cùng được bao bọc về mặt mật mã bằng một khoá entropy cao không bao giờ rời khỏi ranh giới phần cứng an toàn. Nếu cơ sở dữ liệu người dùng bị trích xuất, kẻ tấn công chỉ sở hữu các blob đã mã hoá. Họ không thể bắt đầu bẻ khoá mật khẩu mà không đồng thời xâm nhập hạ tầng HSM cách ly vật lý của ngân hàng.
 
-Sơ đồ kiến trúc dưới đây vẽ lại đường đi của bí mật. Pepper không bao giờ rơi vào cơ sở dữ liệu; cơ sở dữ liệu không bao giờ giữ bất cứ thứ gì có thể giải quyết được một mình. Hai kho có thể thất bại độc lập — hệ thống chỉ mất tính bảo mật nếu cả hai cùng thất bại.
+Sơ đồ kiến trúc dưới đây vẽ lại đường đi của bí mật. Pepper không bao giờ rơi vào cơ sở dữ liệu; cơ sở dữ liệu không bao giờ giữ bất cứ thứ gì có thể giải quyết được một mình. Hai kho có thể thất bại độc lập: hệ thống chỉ mất tính bảo mật nếu cả hai cùng thất bại.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Mẫu triển khai — Argon2id peppered được HSM hậu thuẫn
+### Mẫu triển khai: Argon2id peppered được HSM hậu thuẫn
 
 Pepper được lấy từ HSM tại thời điểm yêu cầu, không phải từ một tệp cấu hình. `Argon2::new_with_secret` tiêu thụ nó qua tham số secret của thuật toán, không phải qua nối chuỗi.
 
@@ -289,7 +289,7 @@ Ba hệ quả thẳng hàng với DORA xuất phát từ hình thái này:
 
 - **Xoay vòng khoá như một vấn đề quản lý khoá.** Pepper sống đằng sau ranh giới HSM/KMS, không phải trong cơ sở dữ liệu. Xoay vòng trở thành một thay đổi quản lý khoá, không phải một chiến dịch băm lại trên toàn bộ điền sản người dùng. Các băm mới ràng buộc với phiên bản pepper hiện hành; các băm cũ xác minh dưới phiên bản đã ràng buộc của chúng cho đến khi chúng nâng cấp một cách tự nhiên.
 - **Phân tách nhiệm vụ.** Định danh dịch vụ đọc pepper phải có thể kiểm toán và có đặc quyền tối thiểu. Một sự cố trích xuất toàn bộ cơ sở dữ liệu mà không có quyền HSM tương ứng không đem lại gì có thể bẻ khoá. Một sự cố tổn hại quyền HSM mà không có cơ sở dữ liệu không đem lại gì có thể giải quyết. Bán kính tác động của bất kỳ thất bại đơn lẻ nào đều bị giới hạn.
-- **Tránh lỗi length-extension và nối chuỗi.** Sử dụng tham số secret của Argon2 thay vì nối chuỗi loại bỏ cả một lớp cạm bẫy mật mã — length-extension, nối UTF-8 sai kiểu, lỗi thứ tự salt/pepper — khỏi bề mặt triển khai.
+- **Tránh lỗi length-extension và nối chuỗi.** Sử dụng tham số secret của Argon2 thay vì nối chuỗi loại bỏ cả một lớp cạm bẫy mật mã (length-extension, nối UTF-8 sai kiểu, lỗi thứ tự salt/pepper) khỏi bề mặt triển khai.
 
 ## 05. Thẳng hàng pháp lý: DORA, Basel III và SM&CR
 
@@ -303,7 +303,7 @@ Ba hệ quả thẳng hàng với DORA xuất phát từ hình thái này:
 Thư viện là mã nguồn mở, có tài liệu hoá và sử dụng Argon2id qua cùng crate `argon2` làm nền tảng cho hệ sinh thái băm mật khẩu RustCrypto. Việc tier-1 áp dụng tuân theo trách nhiệm thẩm định riêng của ngân hàng: rà soát mã nguồn độc lập, chứng thực bản dựng tái lập, ghim cây phụ thuộc, kiểm thử tích hợp với nhà cung cấp HSM và phê duyệt từ Rủi ro vận hành. hsh cung cấp nền tảng; ngân hàng chứng nhận việc triển khai.
 
 **`verify_and_upgrade` tránh rủi ro di trú hàng loạt như thế nào?**
-Bộ xác minh kiểm tra chuỗi PHC tại thời điểm phân tích, chạy thuật toán kế thừa để xác thực mật khẩu và — nếu thuật toán hoặc tập tham số đã lưu thấp hơn ngưỡng hiện hành — băm lại văn bản gốc dưới Argon2id với pepper HSM đã ràng buộc và ghi lại chuỗi PHC mới một cách nguyên tử. Người dùng trải nghiệm một lần đăng nhập bình thường. Điền sản được củng cố thêm một bản ghi cho mỗi lần xác thực thành công. Không có chiến dịch đặt lại, không có cửa sổ bảo trì, không có sự kiện rủi ro vận hành.
+Bộ xác minh kiểm tra chuỗi PHC tại thời điểm phân tích, chạy thuật toán kế thừa để xác thực mật khẩu và, nếu thuật toán hoặc tập tham số đã lưu thấp hơn ngưỡng hiện hành, băm lại văn bản gốc dưới Argon2id với pepper HSM đã ràng buộc và ghi lại chuỗi PHC mới một cách nguyên tử. Người dùng trải nghiệm một lần đăng nhập bình thường. Điền sản được củng cố thêm một bản ghi cho mỗi lần xác thực thành công. Không có chiến dịch đặt lại, không có cửa sổ bảo trì, không có sự kiện rủi ro vận hành.
 
 **Điều gì xảy ra với các tài khoản không hoạt động không bao giờ đăng nhập?**
 Các bản ghi không bao giờ xác thực sẽ không bao giờ được băm lại. Ngân hàng giải quyết vấn đề này bằng hai chính sách bổ sung: một ngưỡng không hoạt động có tài liệu hoá (thường là 18–24 tháng) sau đó tài khoản được xoay vòng quản trị dưới một chiến dịch đặt lại có kiểm soát, và một lần chạy băm lại tổng hợp trong quá trình bảo trì theo lịch cho các tài khoản thuộc các nhóm xác định (giá trị cao, đặc quyền cao, được quản lý). Cả hai đều là chính sách, không phải hành vi thư viện; hsh ghi quyết định điều phối trong telemetry kiểm toán để chủ sở hữu vận hành có thể chứng minh độ phủ.
@@ -312,25 +312,25 @@ Các bản ghi không bao giờ xác thực sẽ không bao giờ được băm 
 Cùng HSM ký các thông điệp thanh toán và xoay vòng các khoá KMS đã có trên đường. Rủi ro giống hệt tư thế hiện tại của ngân hàng; hsh kế thừa nó hơn là giới thiệu nó. Các biện pháp giảm thiểu là tiêu chuẩn: các cặp HSM HA, các vùng KMS hot-spare, lấy pepper theo phạm vi yêu cầu với dự phòng circuit-breaker về chế độ chỉ đọc và một runbook vận hành rõ ràng cho tình huống HSM không khả dụng. Pepper là tham số secret của `argon2`, được tiêu thụ trong tiến trình và bị xoá khỏi bộ nhớ sau khi sử dụng.
 
 **hsh đứng ở đâu so với di trú hậu lượng tử?**
-hsh là một khuôn khổ băm mật khẩu và bí mật, không phải nguyên hàm bao đóng khoá hoặc chữ ký. Quá trình chuyển đổi PQC được tài liệu hoá trong [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Chuyển đổi sang các tiêu chuẩn mật mã hậu lượng tử") nhắm vào việc thiết lập khoá (ML-KEM, FIPS 203) và chữ ký (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Lớp băm mà hsh bao phủ phần lớn trực giao với di trú đó. Hai lớp hội tụ ở cấp độ nền tảng — cả hai đều muốn một chuỗi cung ứng mật mã an toàn bộ nhớ, có thể kiểm toán, có thể tái lập bản dựng — đó chính xác là tư thế mà hsh cho phép ngày hôm nay.
+hsh là một khuôn khổ băm mật khẩu và bí mật, không phải nguyên hàm bao đóng khoá hoặc chữ ký. Quá trình chuyển đổi PQC được tài liệu hoá trong [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Chuyển đổi sang các tiêu chuẩn mật mã hậu lượng tử") nhắm vào việc thiết lập khoá (ML-KEM, FIPS 203) và chữ ký (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Lớp băm mà hsh bao phủ phần lớn trực giao với di trú đó. Hai lớp hội tụ ở cấp độ nền tảng (cả hai đều muốn một chuỗi cung ứng mật mã an toàn bộ nhớ, có thể kiểm toán, có thể tái lập bản dựng) đó chính xác là tư thế mà hsh cho phép ngày hôm nay.
 
 ## Kết luận
 
-Băm mật khẩu kiểu deploy-and-forget đã kết thúc. DORA đã chuyển sự thụ động mật mã từ nợ kỹ thuật thành trách nhiệm pháp lý có tên, và đường cong phần cứng dốc hơn mỗi năm. Đóng góp của hsh không phải là một thuật toán mạnh hơn — Argon2id đã có sẵn nhiều năm. Đóng góp là cỗ máy vận hành để di trú sang nó mà không lên lịch thời gian chết, không buộc đặt lại người dùng, và không tin tưởng các lớp FFI dựa trên C với đường xác thực của ngân hàng.
+Băm mật khẩu kiểu deploy-and-forget đã kết thúc. DORA đã chuyển sự thụ động mật mã từ nợ kỹ thuật thành trách nhiệm pháp lý có tên, và đường cong phần cứng dốc hơn mỗi năm. Đóng góp của hsh không phải là một thuật toán mạnh hơn: Argon2id đã có sẵn nhiều năm. Đóng góp là cỗ máy vận hành để di trú sang nó mà không lên lịch thời gian chết, không buộc đặt lại người dùng, và không tin tưởng các lớp FFI dựa trên C với đường xác thực của ngân hàng.
 
-[Mã nguồn hsh](https://github.com/sebastienrousseau/hsh "hsh — khuôn khổ băm mật khẩu thuần Rust, giấy phép kép MIT và Apache 2.0") có sẵn theo giấy phép kép MIT và Apache 2.0.
+[Mã nguồn hsh](https://github.com/sebastienrousseau/hsh "hsh: khuôn khổ băm mật khẩu thuần Rust, giấy phép kép MIT và Apache 2.0") có sẵn theo giấy phép kép MIT và Apache 2.0.
 
 ## Tài liệu tham khảo
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Có sẵn tại: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Có sẵn tại: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Có sẵn tại: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Có sẵn tại: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Có sẵn tại: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Có sẵn tại: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Có sẵn tại: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Có sẵn tại: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Có sẵn tại: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

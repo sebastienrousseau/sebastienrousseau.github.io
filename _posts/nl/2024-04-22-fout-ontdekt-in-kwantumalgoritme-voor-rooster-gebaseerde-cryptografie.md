@@ -1,6 +1,6 @@
 ---
 title: "Fout ontdekt in kwantumalgoritme voor rooster-gebaseerde cryptografie"
-subtitle: "De rooster-gebaseerde cryptografie is voorlopig veilig — maar de les is duidelijk"
+subtitle: "De rooster-gebaseerde cryptografie is voorlopig veilig: maar de les is duidelijk"
 description: "In Yilei Chens kwantumalgoritme voor het oplossen van LWE is een fout gevonden, die rooster-gebaseerde cryptografie tijdelijk veilig stelt."
 date: "April 22, 2024"
 language: "nl-NL"

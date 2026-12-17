@@ -1,5 +1,5 @@
 {
-  "_comment": "Hindi (hi) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Hindi (hi) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">जनरेटिव AI, मल्टीमॉडल LLMs, वॉइस और स्पीच मॉडल — और ये किस तरह से शीर्ष-स्तरीय संस्थानों में बैंकिंग-संचालन, ग्राहक-सेवा और उत्पाद-इंजीनियरिंग को पुनर्निर्मित कर रहे हैं।</p>"
+      "<p class=\"newsroom-excerpt\">जनरेटिव AI, मल्टीमॉडल LLMs, वॉइस और स्पीच मॉडल: और ये किस तरह से शीर्ष-स्तरीय संस्थानों में बैंकिंग-संचालन, ग्राहक-सेवा और उत्पाद-इंजीनियरिंग को पुनर्निर्मित कर रहे हैं।</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">पूर्ण-होमोमॉर्फिक एन्क्रिप्शन किस तरह बैंकिंग और वित्तीय-सेवाओं में डेटा-सुरक्षा में क्रांति लाता है और क्वांटम-युग के ख़तरों के विरुद्ध गोपनीयता की रक्षा करता है।<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">मल्टीमॉडल विशाल भाषा मॉडलों पर Apple के MM1 शोध-पत्र का विश्लेषण — आर्किटेक्चर, पूर्व-प्रशिक्षण रणनीतियाँ और उभरती क्षमताएँ।<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">मल्टीमॉडल विशाल भाषा मॉडलों पर Apple के MM1 शोध-पत्र का विश्लेषण: आर्किटेक्चर, पूर्व-प्रशिक्षण रणनीतियाँ और उभरती क्षमताएँ।<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -179,7 +179,7 @@
     ],
     [
       ">How CRYSTALS-Kyber, the NIST-selected quantum-resistant key-encapsulation mechanism, is reshaping cryptography for the quantum era\\.<",
-      ">CRYSTALS-Kyber — NIST द्वारा चयनित क्वांटम-प्रतिरोधी कुंजी-समावेशन तंत्र — किस तरह क्वांटम-युग हेतु क्रिप्टोग्राफी को नया रूप दे रहा है।<"
+      ">CRYSTALS-Kyber, NIST द्वारा चयनित क्वांटम-प्रतिरोधी कुंजी-समावेशन तंत्र, किस तरह क्वांटम-युग हेतु क्रिप्टोग्राफी को नया रूप दे रहा है।<"
     ],
     [
       ">What kind of research and papers do you publish\\?</summary>",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>आप किस प्रकार के शोध और प्रकाशन छापते हैं\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>दो धाराएँ साथ चलती हैं। <strong>उद्योग श्वेत-पत्र</strong>, जो Emerging Payments Association Asia (EPAA) जैसे संगठनों के लिए तैयार किए जाते हैं, भुगतान-अवसंरचना के संरचनात्मक रूपांतरणों की पड़ताल करते हैं — हाल ही में क्रिप्टोग्राफिक-दृष्टि से प्रासंगिक क्वांटम कंप्यूटिंग का थोक एवं वास्तविक-समय निपटान-रेल पर प्रभाव। <strong>व्यावहारिक शोध-रिपोर्ट</strong> ठोस तकनीकी विषयों को लेती हैं (उदाहरण के लिए: Apple Silicon पर Whisper + Metal Performance Shaders के साथ वास्तविक-समय वाणी-पहचान) और व्यक्तिगत-ख़रीद PDF के रूप में प्रकाशित होती हैं।</p></section>"
+      "\\1<section class=\"qa-a\"><p>दो धाराएँ साथ चलती हैं। <strong>उद्योग श्वेत-पत्र</strong>, जो Emerging Payments Association Asia (EPAA) जैसे संगठनों के लिए तैयार किए जाते हैं, भुगतान-अवसंरचना के संरचनात्मक रूपांतरणों की पड़ताल करते हैं: हाल ही में क्रिप्टोग्राफिक-दृष्टि से प्रासंगिक क्वांटम कंप्यूटिंग का थोक एवं वास्तविक-समय निपटान-रेल पर प्रभाव। <strong>व्यावहारिक शोध-रिपोर्ट</strong> ठोस तकनीकी विषयों को लेती हैं (उदाहरण के लिए: Apple Silicon पर Whisper + Metal Performance Shaders के साथ वास्तविक-समय वाणी-पहचान) और व्यक्तिगत-ख़रीद PDF के रूप में प्रकाशित होती हैं।</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">क्वांटम कंप्यूटिंग वित्तीय-सेवाओं की क्रिप्टोग्राफिक नींव को ख़तरे में डालती है। भुगतान — वास्तविक-समय से लेकर सीमा-पार निपटान तक — उन सुरक्षा-व्यवस्थाओं पर निर्भर हैं जिन्हें क्वांटम कंप्यूटिंग अंततः अप्रचलित कर देगी। यह EPAA श्वेत-पत्र बताता है कि उद्योग को अभी कार्यवाही क्यों करनी चाहिए।"
+      ">क्वांटम कंप्यूटिंग वित्तीय-सेवाओं की क्रिप्टोग्राफिक नींव को ख़तरे में डालती है। भुगतान, वास्तविक-समय से लेकर सीमा-पार निपटान तक, उन सुरक्षा-व्यवस्थाओं पर निर्भर हैं जिन्हें क्वांटम कंप्यूटिंग अंततः अप्रचलित कर देगी। यह EPAA श्वेत-पत्र बताता है कि उद्योग को अभी कार्यवाही क्यों करनी चाहिए।"
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>क्या मैं कोई अध्ययन सौंप सकता हूँ या आपको किसी सम्मेलन में बुला सकता हूँ\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>हाँ — केस-दर-केस, पूर्व-चयन के साथ। सौंपे जाने वाले कार्य थोक भुगतान, ISO 20022 माइग्रेशन, वित्तीय-सेवाओं हेतु पोस्ट-क्वांटम क्रिप्टोग्राफी और बैंकिंग में व्यावहारिक AI से संबंधित होते हैं। उद्योग-सम्मेलनों, केंद्रीय-बैंक मंचों और नियामक गोलमेज़ों में वक्तव्य केस-दर-केस तय किए जाते हैं। कृपया विषय, श्रोता-वर्ग और कैलेंडर के साथ <a href=\"/hi/sampark/\">संपर्क-फ़ॉर्म</a> का उपयोग करें।</p></section>"
+      "\\1<section class=\"qa-a\"><p>हाँ: केस-दर-केस, पूर्व-चयन के साथ। सौंपे जाने वाले कार्य थोक भुगतान, ISO 20022 माइग्रेशन, वित्तीय-सेवाओं हेतु पोस्ट-क्वांटम क्रिप्टोग्राफी और बैंकिंग में व्यावहारिक AI से संबंधित होते हैं। उद्योग-सम्मेलनों, केंद्रीय-बैंक मंचों और नियामक गोलमेज़ों में वक्तव्य केस-दर-केस तय किए जाते हैं। कृपया विषय, श्रोता-वर्ग और कैलेंडर के साथ <a href=\"/hi/sampark/\">संपर्क-फ़ॉर्म</a> का उपयोग करें।</p></section>"
     ],
     [
       "(<summary[^>]*>नए प्रकाशनों की जानकारी कैसे रखें\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>नए लेखों और शोध-नोट्स की प्राथमिक घोषणा साइट के <a href=\"/hi/rss.xml\">RSS फ़ीड</a> और <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> न्यूज़लेटर पर होती है, जो पोस्ट-क्वांटम क्रिप्टोग्राफी, केंद्रीय-बैंक नीति और प्रमुख भुगतान-योजनाओं के माइग्रेशन-मार्ग को कवर करता है। कोई स्पैम नहीं — केवल नवीनताएँ।</p></section>"
+      "\\1<section class=\"qa-a\"><p>नए लेखों और शोध-नोट्स की प्राथमिक घोषणा साइट के <a href=\"/hi/rss.xml\">RSS फ़ीड</a> और <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> न्यूज़लेटर पर होती है, जो पोस्ट-क्वांटम क्रिप्टोग्राफी, केंद्रीय-बैंक नीति और प्रमुख भुगतान-योजनाओं के माइग्रेशन-मार्ग को कवर करता है। कोई स्पैम नहीं: केवल नवीनताएँ।</p></section>"
     ],
     [
       "(<summary[^>]*>क्या ये परियोजनाएँ उत्पादन के लिए तैयार हैं\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

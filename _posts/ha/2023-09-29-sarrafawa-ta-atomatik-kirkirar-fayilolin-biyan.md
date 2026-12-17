@@ -88,7 +88,7 @@ site_last_updated: "2023-09-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "pain001 ɗakin karatu ne na Python na open-source da ke samar da ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML daga CSV ko SQLite, yana tantance output da XSD schema, kuma yana lissafa CtrlSum da NbOfTxs ta atomatik — tare da goyon bayan SEPA SCT da CBPR+."
+excerpt: "pain001 ɗakin karatu ne na Python na open-source da ke samar da ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML daga CSV ko SQLite, yana tantance output da XSD schema, kuma yana lissafa CtrlSum da NbOfTxs ta atomatik: tare da goyon bayan SEPA SCT da CBPR+."
 last_reviewed: "2026-05-24"
 ---
 
@@ -109,12 +109,12 @@ last_reviewed: "2026-05-24"
 > **Takaitaccen bayani / mahimman bayanai**
 >
 > - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) shi ne structured XML message format da ake amfani da shi don fara credit transfer a ƙarƙashin SEPA (EPC SCT rulebook) da CBPR+ (standard ɗin SWIFT na cross-border messaging, wajibi ga correspondent banks daga Nuwamba 2025).
-> - **[pain001 ⧉][00]** yana karanta payment data daga CSV ko SQLite, yana map rows zuwa hierarchy na pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), sannan yana render XML file mai bin ƙa'ida ta templated generator — layuka uku na Python daga data zuwa validated XML.
+> - **[pain001 ⧉][00]** yana karanta payment data daga CSV ko SQLite, yana map rows zuwa hierarchy na pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), sannan yana render XML file mai bin ƙa'ida ta templated generator: layuka uku na Python daga data zuwa validated XML.
 > - **XSD validation** yana gudana a kan kowane generated file kafin a rubuta output; library ɗin yana ɗaga descriptive exception da ke nuna failing element, cardinality ko type mismatch, don haka ana kama kuskure yayin generation maimakon lokacin bank submission.
-> - **CtrlSum da NbOfTxs** ana lissafa su daga transaction set, ba a shigar da su da hannu ba — yana kawar da mafi yawan dalilin rejection na payment file a SEPA da CBPR+ processing gateways.
+> - **CtrlSum da NbOfTxs** ana lissafa su daga transaction set, ba a shigar da su da hannu ba: yana kawar da mafi yawan dalilin rejection na payment file a SEPA da CBPR+ processing gateways.
 > - Ana goyon bayan **SEPA Credit Transfer** (EUR, a cikin yankin SEPA) da **CBPR+** (cross-border, multi-currency) ta `message_type` parameter, tare da kula da field-level validation differences a ciki.
 
-[**pain001 ⧉**][00] ɗakin karatu ne na Python na open-source don samar da ISO 20022 payment initiation files. Yana karanta payment data daga structured input (CSV ko SQLite), yana tantance data, yana render pain.001.001.09 XML document mai bin ƙa'ida, sannan yana tantance output da ISO 20022 XSD schema — duk a function call guda.
+[**pain001 ⧉**][00] ɗakin karatu ne na Python na open-source don samar da ISO 20022 payment initiation files. Yana karanta payment data daga structured input (CSV ko SQLite), yana tantance data, yana render pain.001.001.09 XML document mai bin ƙa'ida, sannan yana tantance output da ISO 20022 XSD schema: duk a function call guda.
 
 Wannan labarin yana bayyana tsarin ISO 20022 pain.001 message, yadda pain001 ke map input data zuwa message elements, validation pipeline, da zaɓuɓɓukan configuration na SEPA da CBPR+.
 
@@ -122,7 +122,7 @@ Wannan labarin yana bayyana tsarin ISO 20022 pain.001 message, yadda pain001 ke 
 
 Saƙon ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) yana da matakai uku:
 
-**GrpHdr** (Group Header) — ɗaya a kowane fayil:
+**GrpHdr** (Group Header): ɗaya a kowane fayil:
 
 | Element | Bayani | Misali |
 |---|---|---|
@@ -132,18 +132,18 @@ Saƙon ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) yana da mata
 | `CtrlSum` | Jimlar duk instructed amounts | `15000.00` |
 | `InitgPty/Nm` | Sunan initiating party | `Acme Corp` |
 
-**PmtInf** (Payment Information) — ɗaya ko fiye a kowane fayil; yana tara transactions bisa debtor account da payment date:
+**PmtInf** (Payment Information): ɗaya ko fiye a kowane fayil; yana tara transactions bisa debtor account da payment date:
 
 | Element | Bayani |
 |---|---|
 | `PmtInfId` | Payment information identifier |
-| `PmtMtd` | Payment method — koyaushe `TRF` ne don credit transfer |
+| `PmtMtd` | Payment method: koyaushe `TRF` ne don credit transfer |
 | `ReqdExctnDt/Dt` | Requested execution date |
 | `Dbtr/Nm` | Sunan debtor (sender) |
 | `DbtrAcct/Id/IBAN` | Debtor IBAN |
 | `DbtrAgt/FinInstnId/BICFI` | Debtor bank BIC |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — ɗaya ko fiye a kowane PmtInf block:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): ɗaya ko fiye a kowane PmtInf block:
 
 | Element | Bayani |
 |---|---|
@@ -252,7 +252,7 @@ CBPR+ compliance ya zama wajibi ga SWIFT correspondent banking a Nuwamba 2023 do
 ## Tambayoyin da ake yawan yi
 
 **Menene bambanci tsakanin pain.001 da pain.008?**
-pain.001 (CustomerCreditTransferInitiation) yana fara credit transfer — bankin sender yana debit account ɗin sender kuma yana credit receiver. pain.008 (CustomerDirectDebitInitiation) yana fara direct debit — bankin creditor yana karɓar kuɗi daga debtor. Library ɗin pain001 yana samar da pain.001 files kaɗai.
+pain.001 (CustomerCreditTransferInitiation) yana fara credit transfer: bankin sender yana debit account ɗin sender kuma yana credit receiver. pain.008 (CustomerDirectDebitInitiation) yana fara direct debit: bankin creditor yana karɓar kuɗi daga debtor. Library ɗin pain001 yana samar da pain.001 files kaɗai.
 
 **Wane ISO 20022 version pain001 yake nufi?**
 Primary target shi ne pain.001.001.09, version da ake buƙata ga CBPR+ kuma EPC ta wajabta ga sabbin SEPA implementations. Library ɗin yana kuma support pain.001.001.03 (legacy SEPA version) ta `payment_initiation_message_type` parameter ga ƙungiyoyin da har yanzu suke amfani da tsofaffin bank interfaces.
@@ -266,9 +266,9 @@ pain001 yana ɗaga `pain001.exceptions.ValidationError` tare da lxml validation 
 ## Manazarta
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

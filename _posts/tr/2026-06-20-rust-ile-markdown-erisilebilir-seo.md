@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Yapısal ışık altında mimari geometri — HTML Generator'ın erişilebilir, SEO'ya hazır, sandbox ortamında yayımlama altyapısı için derleme kapılı bir Markdown'dan HTML'e dönüşüm hattı olarak rolünü simgeler"
+banner_alt: "Yapısal ışık altında mimari geometri: HTML Generator'ın erişilebilir, SEO'ya hazır, sandbox ortamında yayımlama altyapısı için derleme kapılı bir Markdown'dan HTML'e dönüşüm hattı olarak rolünü simgeler"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir — erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
+description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir: erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir — erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
+item_description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir: erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir — erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
+twitter_description: "HTML Generator, Markdown'ı WCAG uyumlu, SEO'ya hazır, JSON-LD zenginleştirilmiş HTML'e dönüştüren bir Rust kütüphanesidir: erişilebilirlik-as-code, MathML ve Mermaid desteği ile güvenli kurumsal yayımlama için WebAssembly sandbox ortamı."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau Logosu"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> HTML Generator, derleme aşamasında WCAG 2.1 AA standartlarını zorunlu kılan, şema uyumlu JSON-LD enjekte eden, MathML ve Mermaid SVG'yi yerel olarak işleyen ve ayrıştırmayı bir WebAssembly sandbox ortamında yalıtan, saf Rust ile yazılmış bir Markdown'dan HTML'e derleyicisidir — yayımlamayı erişilebilirlik, SEO ve BİT güvenliği için derleme kapılı bir kontrol düzlemine dönüştürür.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> HTML Generator, derleme aşamasında WCAG 2.1 AA standartlarını zorunlu kılan, şema uyumlu JSON-LD enjekte eden, MathML ve Mermaid SVG'yi yerel olarak işleyen ve ayrıştırmayı bir WebAssembly sandbox ortamında yalıtan, saf Rust ile yazılmış bir Markdown'dan HTML'e derleyicisidir: yayımlamayı erişilebilirlik, SEO ve BİT güvenliği için derleme kapılı bir kontrol düzlemine dönüştürür.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Hızlı yanıt.</strong> HTML Generator tek cümlede nedir?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-2026'da web içeriği, insan okuyucular kadar AI arama tarayıcıları, LLM destekli arama motorları ve Retrieval-Augmented Generation (RAG) hatları tarafından da tüketilmektedir. Düz veya hatalı biçimlendirilmiş HTML, makine tarafından keşfedilebilirliği zayıflatırken [Avrupa Erişilebilirlik Yasası (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ve [ABD ADA Title III](https://www.ada.gov/topics/title-iii/) gibi katı küresel düzenlemelere uyumsuzluk artık tartışmasız bir hukuki yükümlülüktür. [HTML Generator](https://github.com/sebastienrousseau/html-generator), bu açıkları kapatmak için tasarlanmış yüksek performanslı bir Rust kütüphanesidir — derleme aşamasında müdahale eder, dağıtım sonrası yamalar beklemez.
+2026'da web içeriği, insan okuyucular kadar AI arama tarayıcıları, LLM destekli arama motorları ve Retrieval-Augmented Generation (RAG) hatları tarafından da tüketilmektedir. Düz veya hatalı biçimlendirilmiş HTML, makine tarafından keşfedilebilirliği zayıflatırken [Avrupa Erişilebilirlik Yasası (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ve [ABD ADA Title III](https://www.ada.gov/topics/title-iii/) gibi katı küresel düzenlemelere uyumsuzluk artık tartışmasız bir hukuki yükümlülüktür. [HTML Generator](https://github.com/sebastienrousseau/html-generator), bu açıkları kapatmak için tasarlanmış yüksek performanslı bir Rust kütüphanesidir: derleme aşamasında müdahale eder, dağıtım sonrası yamalar beklemez.
 
 ## Hızlı yanıt
 
-**HTML Generator tek cümlede nedir?** HTML Generator, derleme aşamasında [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) standartlarını zorunlu kılan, anlamsal yer işaretleri ve ARIA özniteliklerini otomatik olarak oluşturan, YAML ön maddesinden şema uyumlu [JSON-LD](https://json-ld.org/) meta verisi enjekte eden, Mermaid diyagramlarını ve matematik formüllerini erişilebilir SVG ve MathML'e işleyen ve bir [WebAssembly](https://webassembly.org/) sandbox ortamında çalışan açık kaynaklı, saf Rust Markdown'dan HTML'e derleyicisidir — kurumsal yayımlamayı derleme kapılı, fiduciary kalitesinde bir kontrol düzlemine dönüştürür.
+**HTML Generator tek cümlede nedir?** HTML Generator, derleme aşamasında [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) standartlarını zorunlu kılan, anlamsal yer işaretleri ve ARIA özniteliklerini otomatik olarak oluşturan, YAML ön maddesinden şema uyumlu [JSON-LD](https://json-ld.org/) meta verisi enjekte eden, Mermaid diyagramlarını ve matematik formüllerini erişilebilir SVG ve MathML'e işleyen ve bir [WebAssembly](https://webassembly.org/) sandbox ortamında çalışan açık kaynaklı, saf Rust Markdown'dan HTML'e derleyicisidir: kurumsal yayımlamayı derleme kapılı, fiduciary kalitesinde bir kontrol düzlemine dönüştürür.
 
 ## Yönetici özeti
 
-Markdown işleme yüzeysel görünür. Yayımlama kalitesinde HTML elde etmek bir uyum sorunudur. Haziran 2026 itibarıyla her kurumsal temas noktası — yatırımcı ilişkileri portalları, düzenleyici başvurular, müşteri dokümantasyonu, API referansları, pazarlama varlıkları — hem insanlar hem de makineler tarafından ayrıştırılmaktadır. Her sayfada iki baskı çarpışır: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ve [ADA Title III](https://www.ada.gov/topics/title-iii/) erişilebilirliği yönetim kurulu düzeyinde hukuki bir risk haline getirirken, AI ingestion ve RAG hatları yapılandırılmış, makinece okunabilir çıktıyı ödüllendirir. Standart Markdown kütüphaneleri her iki kapıyı da geçemeyen düz HTML üretir. HTML Generator, belge üretimini derleme kapılı bir hat olarak ele alır: WCAG doğrulama bir derleme hatasıdır, JSON-LD YAML ön maddesinden otomatik olarak gelir, MathML ve Mermaid erişilebilir biçimde işlenir ve motor bir WebAssembly hedefi olarak paketlenir; böylece güvenilmeyen belgelerin ayrıştırılması ana sistemden yalıtılır.
+Markdown işleme yüzeysel görünür. Yayımlama kalitesinde HTML elde etmek bir uyum sorunudur. Haziran 2026 itibarıyla her kurumsal temas noktası (yatırımcı ilişkileri portalları, düzenleyici başvurular, müşteri dokümantasyonu, API referansları, pazarlama varlıkları) hem insanlar hem de makineler tarafından ayrıştırılmaktadır. Her sayfada iki baskı çarpışır: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ve [ADA Title III](https://www.ada.gov/topics/title-iii/) erişilebilirliği yönetim kurulu düzeyinde hukuki bir risk haline getirirken, AI ingestion ve RAG hatları yapılandırılmış, makinece okunabilir çıktıyı ödüllendirir. Standart Markdown kütüphaneleri her iki kapıyı da geçemeyen düz HTML üretir. HTML Generator, belge üretimini derleme kapılı bir hat olarak ele alır: WCAG doğrulama bir derleme hatasıdır, JSON-LD YAML ön maddesinden otomatik olarak gelir, MathML ve Mermaid erişilebilir biçimde işlenir ve motor bir WebAssembly hedefi olarak paketlenir; böylece güvenilmeyen belgelerin ayrıştırılması ana sistemden yalıtılır.
 
 ## Temel çıkarımlar
 
-- **Erişilebilirlik-as-code yeni temel standarttır.** EAA, tüketici dijital hizmetleri için erişilebilirliği zorunlu kılar. HTML Generator, derleme aşamasında belge ağacını değerlendirerek anlamsal yer işaretleri ve ARIA özniteliklerini otomatik üretir — daha az dağıtım sonrası düzeltme, daha az iyileştirme bütçesi, üretime gönderilen eksik alt metin yok.
-- **AI keşfi için yapılandırılmış veri.** Modern arama ve RAG, makinece okunabilir meta veriye bağlıdır. Derleyici YAML ön maddesini ayrıştırır ve [Schema.org uyumlu JSON-LD](https://schema.org/) verilerini doğrudan belge başlığına enjekte eder — içeriği [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) ve LLM destekli tarayıcılar tarafından tam yorumlanabilir kılar.
-- **Teknik içerik mükemmeliyeti.** Teknik yayımcılık düz metin değildir. HTML Generator, ham Markdown matematik uzantılarını erişilebilir [MathML](https://www.w3.org/Math/)'e derler ve [Mermaid.js](https://mermaid.js.org/) diyagramlarını duyarlı SVG'ye dönüştürür — her ikisi de opak görsellere indirgenmek yerine WCAG uyumlu yapıyı korur.
-- **WebAssembly sandbox ortamı.** Güvenilmeyen Markdown'ı ayrıştırmak bir güvenlik riskidir. [WASM](https://webassembly.org/) hedefleyerek HTML Generator, rastgele kod yürütmeyi engelleyen ve ana sistemi koruyan yalıtılmış bir sandbox ortamında çalışır — [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) BİT güvenlik yükümlülüklerini doğrudan karşılar.
+- **Erişilebilirlik-as-code yeni temel standarttır.** EAA, tüketici dijital hizmetleri için erişilebilirliği zorunlu kılar. HTML Generator, derleme aşamasında belge ağacını değerlendirerek anlamsal yer işaretleri ve ARIA özniteliklerini otomatik üretir: daha az dağıtım sonrası düzeltme, daha az iyileştirme bütçesi, üretime gönderilen eksik alt metin yok.
+- **AI keşfi için yapılandırılmış veri.** Modern arama ve RAG, makinece okunabilir meta veriye bağlıdır. Derleyici YAML ön maddesini ayrıştırır ve [Schema.org uyumlu JSON-LD](https://schema.org/) verilerini doğrudan belge başlığına enjekte eder: içeriği [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) ve LLM destekli tarayıcılar tarafından tam yorumlanabilir kılar.
+- **Teknik içerik mükemmeliyeti.** Teknik yayımcılık düz metin değildir. HTML Generator, ham Markdown matematik uzantılarını erişilebilir [MathML](https://www.w3.org/Math/)'e derler ve [Mermaid.js](https://mermaid.js.org/) diyagramlarını duyarlı SVG'ye dönüştürür: her ikisi de opak görsellere indirgenmek yerine WCAG uyumlu yapıyı korur.
+- **WebAssembly sandbox ortamı.** Güvenilmeyen Markdown'ı ayrıştırmak bir güvenlik riskidir. [WASM](https://webassembly.org/) hedefleyerek HTML Generator, rastgele kod yürütmeyi engelleyen ve ana sistemi koruyan yalıtılmış bir sandbox ortamında çalışır: [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) BİT güvenlik yükümlülüklerini doğrudan karşılar.
 - **Yönetim kurulları için fiduciary koruma.** Teknik uyumsuzluk yönetim kurulu gündemine taşındı. Derleme kapılı bir HTML motorunu standartlaştırmak, yöneticileri ve üst yönetimi DORA, EAA ve ADA Title III kapsamındaki kişisel hukuki ve düzenleyici riskten korur.
 
 **İlgili okumalar:** [2026'da YAML Neden AI, MCP ve Finansal Altyapı için Daha Güvenli Bir Rust Yığınına İhtiyaç Duyuyor](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), 2026'da AI Çağı Yayımcılığı için Varsayılan Güvenli Static Site Generator, [CloudCDN: 2026'da AI'ya Özgü Edge için Açık Kaynak Planı](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Markdown işleme yüzeysel görünür. Yayımlama kalitesinde HTML elde etmek bi
 
 Kurumsal web varlıkları, dokümantasyon kütüphaneleri ve ürün yardım merkezleri kritik dijital temas noktalarıdır. Artık iki yoğun, iç içe geçmiş baskıya maruz kalmaktadır.
 
-Birincisi **AI ile ingestion ve keşfedilebilirlik**. İçerik giderek daha fazla büyük dil modelleri ve Retrieval-Augmented Generation hatları tarafından işlenmektedir. Düz veya hatalı biçimlendirilmiş HTML, tarayıcı ayrıştırmasını karıştırarak kurumsal araştırmaları ve dokümantasyonu modern arama paradigmalarında görünmez bırakır — buna [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/) taraması ve kurumsal RAG ajanları dahildir.
+Birincisi **AI ile ingestion ve keşfedilebilirlik**. İçerik giderek daha fazla büyük dil modelleri ve Retrieval-Augmented Generation hatları tarafından işlenmektedir. Düz veya hatalı biçimlendirilmiş HTML, tarayıcı ayrıştırmasını karıştırarak kurumsal araştırmaları ve dokümantasyonu modern arama paradigmalarında görünmez bırakır: buna [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/) taraması ve kurumsal RAG ajanları dahildir.
 
 İkincisi **katı küresel erişilebilirlik mevzuatı**. [Avrupa Erişilebilirlik Yasası](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (Haziran 2025'ten itibaren tam olarak yürürlükte) ve [ABD ADA Title III](https://www.ada.gov/topics/title-iii/) kapsamında kurumsal yayım platformları eksiksiz dijital erişilebilirliği garanti etmek zorundadır. [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) gerekliliklerini karşılamamak artık bir mühendislik ihmali değil; milyonlarca dolar anlaşmayla sonuçlanan hukuki ve düzenleyici bir yükümlülüktür.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) her iki baskıyı doğrudan ele alır. Markdown'ı erişilebilir, SEO'ya hazır, yapılandırılmış HTML'e dönüştürmek için tasarlanmış iş parçacığı güvenli bir Rust kütüphanesidir. Belge üretimini derleme kapılı bir hat olarak ele alarak motor yüksek bir **Dayanıklılık Getirisi (Return on Resilience - RoR)** sağlar — erişilebilirlik davalarından bilançoları korurken AI keşfi için makine okunabilirliğini en üst düzeye çıkarır.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) her iki baskıyı doğrudan ele alır. Markdown'ı erişilebilir, SEO'ya hazır, yapılandırılmış HTML'e dönüştürmek için tasarlanmış iş parçacığı güvenli bir Rust kütüphanesidir. Belge üretimini derleme kapılı bir hat olarak ele alarak motor yüksek bir **Dayanıklılık Getirisi (Return on Resilience - RoR)** sağlar: erişilebilirlik davalarından bilançoları korurken AI keşfi için makine okunabilirliğini en üst düzeye çıkarır.
 
 ## 02. HTML Generator 2026 Mimari Perspektifi
 
@@ -183,7 +183,7 @@ Düz HTML'de tipik olarak üç şey eksiktir.
 2. **Açık tablo semantiği.** Standart Markdown tabloları, erişilebilir ayrıştırma için gereken doğru `<th>` kapsamı ve `<tbody>` öznitelikleriyle nadiren işlenir.
 3. **Makinece okunabilir meta veri.** Standart HTML, modern AI arama platformlarının ve RAG ingestion sistemlerinin bağımlı olduğu JSON-LD kancalarından yoksundur.
 
-HTML Generator, Markdown'ı bir **Soyut Sözdizimi Ağacı (AST)** olarak ayrıştırarak bu sorunu çözer. Motor HTML yaymadan önce belge yapısını değerlendirir, başlık iç içe geçişini doğrular, uygun ARIA özniteliklerini enjekte eder ve her medya varlığının alternatif metin taşıdığını öne sürer — erişilebilirliği manuel bir denetimden garantili bir derleme zamanı değişmezine dönüştürür.
+HTML Generator, Markdown'ı bir **Soyut Sözdizimi Ağacı (AST)** olarak ayrıştırarak bu sorunu çözer. Motor HTML yaymadan önce belge yapısını değerlendirir, başlık iç içe geçişini doğrular, uygun ARIA özniteliklerini enjekte eder ve her medya varlığının alternatif metin taşıdığını öne sürer: erişilebilirliği manuel bir denetimden garantili bir derleme zamanı değişmezine dönüştürür.
 
 ## 05. Erişilebilirlik-as-Code Derleme Hattı Tasarımı
 
@@ -223,8 +223,8 @@ graph TD
 
 Modern erişilebilirlik ve web güvenliği uyumu müzakere edilemez yönetim kurulu konularıdır. Üst yönetim, yayım altyapısına hukuki risk, finansal koruma ve düzenleyici maruziyet perspektifinden yaklaşmak zorundadır.
 
-- **Avrupa Erişilebilirlik Yasası (EAA).** Kamuya açık ve özel dijital portallara doğrudan, hukuken bağlayıcı uyum yükümlülükleri getirir. Uyumsuzluk ağır mali cezalara, hukuki davalara ve varlığın AB pazarından anında çekilmesine yol açabilir. Erişilebilirlik-as-code entegre ederek yönetim kurulları, uyumsuz kodun asla gönderilemeyeceğini onaylayabilir — reaktif iyileştirmeyi yapısal bir hukuki kalkan olarak dönüştürür.
-- **DORA Article 6 (Güvenli BİT Ortamları).** BİT ortamı güvenliği için katı kurallar koyar. Markdown derlemesini bir WebAssembly sandbox içinde yalıtarak kuruluşlar, müşteri tarafından yüklenen belgelerin veya iş ortağı akışlarının ayrıştırılmasının ana sunucuları rastgele kod yürütmeye maruz bırakmayacağını — kritik bankacılık portallarını koruyarak — güvence altına alır.
+- **Avrupa Erişilebilirlik Yasası (EAA).** Kamuya açık ve özel dijital portallara doğrudan, hukuken bağlayıcı uyum yükümlülükleri getirir. Uyumsuzluk ağır mali cezalara, hukuki davalara ve varlığın AB pazarından anında çekilmesine yol açabilir. Erişilebilirlik-as-code entegre ederek yönetim kurulları, uyumsuz kodun asla gönderilemeyeceğini onaylayabilir: reaktif iyileştirmeyi yapısal bir hukuki kalkan olarak dönüştürür.
+- **DORA Article 6 (Güvenli BİT Ortamları).** BİT ortamı güvenliği için katı kurallar koyar. Markdown derlemesini bir WebAssembly sandbox içinde yalıtarak kuruluşlar, müşteri tarafından yüklenen belgelerin veya iş ortağı akışlarının ayrıştırılmasının ana sunucuları rastgele kod yürütmeye maruz bırakmayacağını, kritik bankacılık portallarını koruyarak, güvence altına alır.
 - **Uyum denetimlerinde maliyet azaltma.** Geleneksel erişilebilirlik uyumu, her site için yıllık on binlerce dolarlık pahalı, geriye dönük dağıtım sonrası denetimlere dayanır. WCAG doğrulamayı derleme zamanı blok olarak uygulamak bu geriye dönük maliyetleri ortadan kaldırır ve uyum bütçesini savunmadan inovasyona kaydırır.
 
 ## 07. Banka / Kurumsal Türe Göre Anlamı
@@ -235,7 +235,7 @@ G-SIB'ler, birden fazla yetki alanında binlerce araştırma raporu, düzenleyic
 
 ### İşlem ve Kurumsal Bankalar
 
-İşlem bankaları için müşteri portalları, dokümantasyon merkezleri ve geliştirici API rehberleri kritik dijital temas noktalarıdır. Bu varlıkları HTML Generator ile derlemek, müşteriye dönük kanalların XSS maruziyeti, bağımlılık ele geçirme vektörleri ve erişilebilirlik açıklarından yoksun olduğu anlamına gelir — kurumsal güveni korur ve dava yüzeyini azaltır.
+İşlem bankaları için müşteri portalları, dokümantasyon merkezleri ve geliştirici API rehberleri kritik dijital temas noktalarıdır. Bu varlıkları HTML Generator ile derlemek, müşteriye dönük kanalların XSS maruziyeti, bağımlılık ele geçirme vektörleri ve erişilebilirlik açıklarından yoksun olduğu anlamına gelir: kurumsal güveni korur ve dava yüzeyini azaltır.
 
 ### Bölgesel Bankalar ve Fintechler
 
@@ -243,7 +243,7 @@ Bölgesel bankalar ve çevik fintechler, G-SIB mühendislik bütçeleri olmadan 
 
 ## 08. Yayım Altyapısı Yol Haritası
 
-Kurumsal kamuya açık web varlıkları operasyonel dayanıklılığın temel bir bileşenidir. Yavaş, dinamik olarak savunmasız, veritabanı destekli web motorlarına — veya imzasız statik varlıklara — bağımlı kalmak kabul edilemez bir iş riskidir.
+Kurumsal kamuya açık web varlıkları operasyonel dayanıklılığın temel bir bileşenidir. Yavaş, dinamik olarak savunmasız, veritabanı destekli web motorlarına, veya imzasız statik varlıklara, bağımlı kalmak kabul edilemez bir iş riskidir.
 
 Kamuya açık dijital temas noktalarını güvence altına almak ve bilançoları erişilebilirlik davalarından korumak için üst düzey teknoloji ve güvenlik yöneticilerinin net bir yol haritası uygulaması gerekir.
 
@@ -256,15 +256,15 @@ Kamuya açık dijital temas noktalarını güvence altına almak ve bilançolar�
 
 **HTML Generator erişilebilirliği nasıl zorunlu kılar?**
 
-Derleme aşamasında üretilen HTML Soyut Sözdizimi Ağacı'nı ayrıştırır ve belgeyi [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) kurallarına karşı değerlendirir. Bir kural ihlal edilirse — eksik bir alt özniteliği, başlık atlaması, etiketlenmemiş bir form denetimi — derleyici derlemeyi durdurur ve erişilebilirliği dağıtım sonrası denetim görevi yerine derleme zamanı değişmezi olarak ele alır.
+Derleme aşamasında üretilen HTML Soyut Sözdizimi Ağacı'nı ayrıştırır ve belgeyi [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) kurallarına karşı değerlendirir. Bir kural ihlal edilirse (eksik bir alt özniteliği, başlık atlaması, etiketlenmemiş bir form denetimi) derleyici derlemeyi durdurur ve erişilebilirliği dağıtım sonrası denetim görevi yerine derleme zamanı değişmezi olarak ele alır.
 
 **WebAssembly yalıtımı neden önemlidir?**
 
-[WebAssembly](https://webassembly.org/), Markdown ayrıştırma motorunun ana sunucudan ayrılmış yalıtılmış bir sandbox ortamında çalışmasına olanak tanır. Düşmanca bir aktör, ayrıştırıcı güvenlik açıklarından yararlanmak için hazırlanmış bir Markdown belgesi yüklesе dahi yürütme tuzaklanır — ana sistemleri korur ve DORA Article 6 BİT güvenlik yükümlülüklerini karşılar.
+[WebAssembly](https://webassembly.org/), Markdown ayrıştırma motorunun ana sunucudan ayrılmış yalıtılmış bir sandbox ortamında çalışmasına olanak tanır. Düşmanca bir aktör, ayrıştırıcı güvenlik açıklarından yararlanmak için hazırlanmış bir Markdown belgesi yüklesе dahi yürütme tuzaklanır: ana sistemleri korur ve DORA Article 6 BİT güvenlik yükümlülüklerini karşılar.
 
 **JSON-LD 2026'da arama keşfedilebilirliğine nasıl fayda sağlar?**
 
-[JSON-LD](https://json-ld.org/), belge başlığında yapılandırılmış, makinece okunabilir meta veri sağlar. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), Bing tarayıcıları ve LLM destekli arama ajanları yazar, lisans, yayım tarihi ve anlamsal bağlamı derhal tanımlar — standart HTML'nin belirsizliğini aşarak AI güdümlü keşifte yüzey alanını artırır.
+[JSON-LD](https://json-ld.org/), belge başlığında yapılandırılmış, makinece okunabilir meta veri sağlar. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), Bing tarayıcıları ve LLM destekli arama ajanları yazar, lisans, yayım tarihi ve anlamsal bağlamı derhal tanımlar: standart HTML'nin belirsizliğini aşarak AI güdümlü keşifte yüzey alanını artırır.
 
 **HTML Generator'ın hedef kitlesi kimdir?**
 

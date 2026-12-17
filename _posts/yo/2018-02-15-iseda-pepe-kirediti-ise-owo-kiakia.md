@@ -86,10 +86,10 @@ last_reviewed: "2026-05-24"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Àpilẹ̀ yìí ń ṣàkọsílẹ̀ ikọ́ àṣà imọ̀ ẹ̀rọ ti ìpèlẹ̀ Express Transaction Credits (EXTC) ní ìbẹ̀rẹ̀ ọdún 2018 — ní pàtàkì ẹ̀dá ọba àdéhùn token tí a ṣe lé ERC-223, ìrọ̀lẹ̀ àgbékalẹ̀ ìsanwó pẹ̀lú àwọn ibuwọlu lọ́pọ̀lọpọ̀, àwọn ẹ̀yọ ìpẹṣẹ tí a tiipa pẹ̀lú àkókò, àti ẹ̀rọ àyárayára ìyáwó-ìfọkànsín tí a ṣe lé àwọn ohun ìṣèdájú. Ó jẹ́ àkọsílẹ̀ ohun tí ìpilẹ̀ṣẹ̀ nílò, ohun tí ERC-223 yanjú tí ERC-20 kò lè yanjú, àti ibiti àwọn nẹ́tíwọ́kì ìsanwó lórí ẹwọn ti dojúkọ àwọn ìdíwọ̀ líle ti Ethereum gbangba ní ọdún 2018.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Àpilẹ̀ yìí ń ṣàkọsílẹ̀ ikọ́ àṣà imọ̀ ẹ̀rọ ti ìpèlẹ̀ Express Transaction Credits (EXTC) ní ìbẹ̀rẹ̀ ọdún 2018: ní pàtàkì ẹ̀dá ọba àdéhùn token tí a ṣe lé ERC-223, ìrọ̀lẹ̀ àgbékalẹ̀ ìsanwó pẹ̀lú àwọn ibuwọlu lọ́pọ̀lọpọ̀, àwọn ẹ̀yọ ìpẹṣẹ tí a tiipa pẹ̀lú àkókò, àti ẹ̀rọ àyárayára ìyáwó-ìfọkànsín tí a ṣe lé àwọn ohun ìṣèdájú. Ó jẹ́ àkọsílẹ̀ ohun tí ìpilẹ̀ṣẹ̀ nílò, ohun tí ERC-223 yanjú tí ERC-20 kò lè yanjú, àti ibiti àwọn nẹ́tíwọ́kì ìsanwó lórí ẹwọn ti dojúkọ àwọn ìdíwọ̀ líle ti Ethereum gbangba ní ọdún 2018.</p>
 <p class="post-lead-heading"><strong>Àwọn ohun tí a kọ</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Ìdí tí a fi yan ERC-223 ní pàtàkì.</strong> Àìpé ìpadánù àìdákẹ́ ti ERC-20 — àwọn token tí a rán sí àwọn àdéhùn láìsí ìṣẹ́ <code>tokenFallback</code> ni a pa run títí láé — jẹ́ kí ó má bára mu fún ìpèlẹ̀ ìsanwó ní ìmúdájú. ERC-223 mú kí àwọn gbígbé jẹ́ àdúnfọ̀ àti tí a lè yí padà nígbà tí ó kùnà.</li>
+  <li><strong>Ìdí tí a fi yan ERC-223 ní pàtàkì.</strong> Àìpé ìpadánù àìdákẹ́ ti ERC-20, àwọn token tí a rán sí àwọn àdéhùn láìsí ìṣẹ́ <code>tokenFallback</code> ni a pa run títí láé, jẹ́ kí ó má bára mu fún ìpèlẹ̀ ìsanwó ní ìmúdájú. ERC-223 mú kí àwọn gbígbé jẹ́ àdúnfọ̀ àti tí a lè yí padà nígbà tí ó kùnà.</li>
   <li><strong>Àwọn ipilẹ̀ àdéhùn márùn-ún.</strong> Àdéhùn Solidity ti EXTC mú àwọn ìṣẹ́ orúkọ/àmì/iye ìdọ̀tí, ipò gbogbo rẹ̀ tí a dúró ṣinṣin, ìdọ̀gbà àti gbígbé tí ó bá ERC-223 mu, àṣẹ pẹ̀lú àwọn ibuwọlu lọ́pọ̀lọpọ̀ fún àwọn ìsanwó àjọ, àti àwọn tiipa àkókò bí gíga títẹ̀ àwọn ìpẹṣẹ tí a dúró ṣinṣin.</li>
   <li><strong>Ìdíwọ̀ ìgbékalẹ̀.</strong> Ethereum mainnet ní Q1 2018 ní àpẹẹrẹ àwọn iṣowo 15 ní ìṣẹ́jú kan ní ìdíwọ̀ gas block ti ~8 miliọnu. Iye ìsanwó ní ìwọ̀n tí ó pọ̀ yóò ti tún nẹ́tíwọ́kì náà.</li>
   <li><strong>Ohun tí ìpilẹ̀ṣẹ̀ rò tẹ́lẹ̀.</strong> Àwòràwọ̀ token tí a fi ìfaramọ̀ sínú, ìpari iṣowo àdúnfọ̀, àti àwọn òfin gbígbé tí a lè ṣe ètò nínú EXTC ṣapẹẹrẹ àwọn ìpinnu ìpilẹ̀ṣẹ̀ tí a gba nigbamii nínú àwọn ìlànà ìfẹnifẹ̀ DeFi, àwọn token aabo ERC-1400, àti àwọn àpilẹ̀ ẹ̀rọ àmúdájú CBDC.</li>
@@ -112,7 +112,7 @@ last_reviewed: "2026-05-24"
 
 ## Ìṣòro Ìpilẹ̀ṣẹ̀: Ìdí Tí ERC-20 Kò Tó
 
-Ìwọ̀n ERC-20, tí a dábàá ní 2015 àti tí a ṣe àṣẹ nínú Ethereum Improvement Proposal 20, ṣàpejuwe ìdí ìṣiṣẹ́ token tí a lè pàárọ̀ tí ó ṣe agbára rírọ̀ ICO 2017–2018. Àwọn iṣẹ́ pàtàkì mẹ́fà rẹ̀ — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, àti `allowance` — tó fún ìfún token tí ó rọrùn àti pàáàrọ̀.
+Ìwọ̀n ERC-20, tí a dábàá ní 2015 àti tí a ṣe àṣẹ nínú Ethereum Improvement Proposal 20, ṣàpejuwe ìdí ìṣiṣẹ́ token tí a lè pàárọ̀ tí ó ṣe agbára rírọ̀ ICO 2017–2018. Àwọn iṣẹ́ pàtàkì mẹ́fà rẹ̀ (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, àti `allowance`) tó fún ìfún token tí ó rọrùn àti pàáàrọ̀.
 
 Síbẹ̀síbẹ̀, fún ìpèlẹ̀ ìsanwó, ERC-20 ní àìpé pàtàkì ní ìmúdájú. Ìṣẹ́ `transfer(address _to, uint256 _value)` gbé àwọn token sí àdírẹ́sì èyíkéyíí, pẹ̀lú àwọn àdírẹ́sì àdéhùn, láìdá koodu kankan nínú àdéhùn tí ó gba. Àdéhùn tí a kò ṣe ètò rẹ̀ ní pàtàkì láti tọpasẹ àwọn gbígbé ERC-20 tí ó wọlé kò ní ọ̀nà láti ṣàwárí wọn. Àwọn token tí a rán bẹ́ẹ̀ di dídánimọ̀ títí láé, láìsí ọ̀nà ìgba àpadà.
 
@@ -122,12 +122,12 @@ Síbẹ̀síbẹ̀, fún ìpèlẹ̀ ìsanwó, ERC-20 ní àìpé pàtàkì ní 
 
 ERC-223, tí a dábàá lé Ethereum EIPs GitHub issue tracker, dojúkọ ìṣòro ìpadánù àìdákẹ́ nípasẹ̀ yíyipada ohun tí a béèrè pé gbígbé token gbọdọ̀ ṣe. Lábẹ́ ERC-223, `transfer(address _to, uint256 _value, bytes _data)` ṣàyẹ̀wò bóyá àdírẹ́sì olùgbà ní koodu àdéhùn. Bí ó bá ní, gbígbé náà pè `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-Àbùdá pàtàkì: tí àdéhùn olùgbà kò bá mú `tokenFallback` wé, gbogbo iṣowo gbígbé yí padà. Kò sí token kankan tí ó fi ìdọ̀gbà olùrán sílẹ̀. Kò sí token kankan tí ó di dídánimọ̀. Gbígbé jẹ́ àdúnfọ̀ — ó parí pẹ̀lú koodu olùgbà tí ó ń ṣiṣẹ́, tàbí ó kùnà pátápátá pẹ̀lú ipò tí kò yípada.
+Àbùdá pàtàkì: tí àdéhùn olùgbà kò bá mú `tokenFallback` wé, gbogbo iṣowo gbígbé yí padà. Kò sí token kankan tí ó fi ìdọ̀gbà olùrán sílẹ̀. Kò sí token kankan tí ó di dídánimọ̀. Gbígbé jẹ́ àdúnfọ̀: ó parí pẹ̀lú koodu olùgbà tí ó ń ṣiṣẹ́, tàbí ó kùnà pátápátá pẹ̀lú ipò tí kò yípada.
 
 Fún EXTC, èyí túmọ̀ sí:
 
 - **Ìsanwó sí àwọn àdéhùn ọlọ́gbọ́n jẹ́ ìrírọ̀ nípa ikọ́.** Àwọn àdéhùn escrow, àwọn àpamọ́wọ tí o ní ibuwọlu lọ́pọ̀lọpọ̀, àti àwọn àdéhùn ìyáwó lè gba àwọn token EXTC láìsí ewu kankan pé owó náà yóò pàdánù àìpadàbọ̀.
-- **Fíèlì `_data` gbé ìsọfúnni ìsanwó ọlọ́rọ̀ sinú.** Ẹrù bytes lè gbé àwọn ìtọ́kasí ìwé ìsọwọ́sọwọ́, àwọn koodu ìdarí, tàbí àwọn ìjẹ́rìísí ìfaramọ̀ — ìsọfúnni tí gbígbé ERC-20 tí ó rọrùn kò lè sọ.
+- **Fíèlì `_data` gbé ìsọfúnni ìsanwó ọlọ́rọ̀ sinú.** Ẹrù bytes lè gbé àwọn ìtọ́kasí ìwé ìsọwọ́sọwọ́, àwọn koodu ìdarí, tàbí àwọn ìjẹ́rìísí ìfaramọ̀: ìsọfúnni tí gbígbé ERC-20 tí ó rọrùn kò lè sọ.
 - **Àwọn iye gas ga díẹ̀.** Pípe `tokenFallback` ṣàfikún nǹkan bí 2,000–5,000 gas fún gbígbé kọ̀ọ̀kan, iye kékèré ní àwọn iye gas 2018.
 
 ## Ẹ̀dá Àdéhùn EXTC
@@ -146,7 +146,7 @@ Iye ìdọ̀tí ẹgbẹ̀rún mẹ́ẹ̀ẹ́dógún fún EXTC ìdọ̀tí ìp
 
 ### 2. Ipò Gbogbo Tí A Dúró Ṣinṣin
 
-A ṣeto ipò gbogbo rẹ̀ ní ìgbà tí a gbé àdéhùn jọ àti a kò lè ṣàfikún rẹ̀ nípasẹ̀ àwọn tí a tẹ̀ tẹ̀lẹ̀. Yíyàn ìpilẹ̀ṣẹ̀ yìí mú kí EXTC jẹ́ àhesẹ̀-iye: token èyíkéyíí tí a yọ kúrò nínú ìtàkùrọsọ títí láé — nípasẹ̀ àwọn iṣẹ́ ìjó tí a kò lè yí padà — dín ipò kù láìsí rípò. Àwòràwọ̀ ipò tí a dúró ṣinṣin jẹ́ ìwọ̀n nínú àwọn ìpilẹ̀ṣẹ̀ token ìsanwó 2018, tí ó ṣàfihàn àbájáde tí Bitcoin nípa rẹ̀ pé ìtẹ̀síwájú àhesẹ̀-iye jẹ́ ẹ̀yà fún ọ̀nà pàáàrọ̀.
+A ṣeto ipò gbogbo rẹ̀ ní ìgbà tí a gbé àdéhùn jọ àti a kò lè ṣàfikún rẹ̀ nípasẹ̀ àwọn tí a tẹ̀ tẹ̀lẹ̀. Yíyàn ìpilẹ̀ṣẹ̀ yìí mú kí EXTC jẹ́ àhesẹ̀-iye: token èyíkéyíí tí a yọ kúrò nínú ìtàkùrọsọ títí láé, nípasẹ̀ àwọn iṣẹ́ ìjó tí a kò lè yí padà, dín ipò kù láìsí rípò. Àwòràwọ̀ ipò tí a dúró ṣinṣin jẹ́ ìwọ̀n nínú àwọn ìpilẹ̀ṣẹ̀ token ìsanwó 2018, tí ó ṣàfihàn àbájáde tí Bitcoin nípa rẹ̀ pé ìtẹ̀síwájú àhesẹ̀-iye jẹ́ ẹ̀yà fún ọ̀nà pàáàrọ̀.
 
 ### 3. Ìdọ̀gbà Àti Gbígbé Tí Ó Bá ERC-223 Mu
 
@@ -164,7 +164,7 @@ A ṣeto ipò gbogbo rẹ̀ ní ìgbà tí a gbé àdéhùn jọ àti a kò lè 
 
 ### 5. Àwọn Ìpẹṣẹ Tí A Tiipa Akókò Bí Gíga Títẹ̀
 
-Àwọn ìsanwó tí ó tún wáyé — àwọn oṣó, ìforúkọsílẹ̀, àwọn ìpadà ìyáwó tí a ṣe ètò — béèrè ipilẹ̀ ìpẹṣẹ tí a dúró ṣinṣin. EXTC mú èyí wé gẹ́gẹ́ bí tiipa-àkókò: a tọ́jú àkọsílẹ̀ gbígbé nínú àdéhùn pẹ̀lú àmúye `releaseBlock`. Gbígbé kò lè ṣiṣẹ́ títí tí gíga títẹ̀ Ethereum bá dé `releaseBlock`.
+Àwọn ìsanwó tí ó tún wáyé (àwọn oṣó, ìforúkọsílẹ̀, àwọn ìpadà ìyáwó tí a ṣe ètò) béèrè ipilẹ̀ ìpẹṣẹ tí a dúró ṣinṣin. EXTC mú èyí wé gẹ́gẹ́ bí tiipa-àkókò: a tọ́jú àkọsílẹ̀ gbígbé nínú àdéhùn pẹ̀lú àmúye `releaseBlock`. Gbígbé kò lè ṣiṣẹ́ títí tí gíga títẹ̀ Ethereum bá dé `releaseBlock`.
 
 Gíga títẹ̀ gẹ́gẹ́ bí aṣojú àkókò jẹ́ yíyàn tí ó wúlò ní 2018. Ethereum ṣe àfojúsùn ìwọ̀n block ìṣẹ́jú 15, tí ó mú kí gíga títẹ̀ jẹ́ aṣojú tí a lè gbára lé fún àkókò agogo-ogiri ní ìwọ̀n ìṣẹ́jú díẹ̀. Àwọn àmúye àkókò pato (`block.timestamp`) wà síbẹ̀ síbẹ̀ wọ́n ṣeéṣe wéwèé látọ̀wọ̀ àwọn agbẹ̀ nínu fèrèsé ±900-ìṣẹ́jú, tí ó mú kí gíga títẹ̀ jẹ́ ìtọ́kasi tó ní aabo fún àwọn àdéhùn iṣọ̀wọ́.
 
@@ -175,7 +175,7 @@ Ipilẹ̀ ìyáwó EXTC jẹ́ ẹ̀ya tí ó ní ìpéye jùlọ̀. Ìpilẹ̀�
 1. **Ayanwó tiipa ohun ìṣèdájú.** Ayanwó pè `lockCollateral(uint256 _collateralAmount)`, tí ó gbé àwọn token EXTC sí escrow àdéhùn ìyáwó nípasẹ̀ ERC-223 `tokenFallback`.
 2. **Ṣàyẹ̀wò àwọn iwọ̀n ìyáwó-sí-iye.** Àdéhùn kàwé LTV ratio tí a ṣe ìṣòro tẹ́lẹ̀ (fún àpẹẹrẹ 50%) àti sọ iye ìyáwó tí ó pọ̀jù lé ohun ìṣèdájú tí a tiipa.
 3. **Àgbékalẹ̀ ìyáwó àdúnfọ̀.** Bí ohun ìṣèdájú bá pàdé ìdíwọ̀ ìpele ìpilẹ̀, àdéhùn náà gbe iye ìyáwó sí àdírẹ́sì ayanwó lẹ́sẹ̀kẹsẹ̀. Kò sí ìtòpẹlẹ ìdánilójú, kò sí ìgbìmọ̀ kirẹditi, kò sí ìdádúró ìpari.
-4. **Ìpadàbọ̀ àti ìmọ̀ sílẹ̀.** Nígbà tí a padà bọ̀ — ọ̀rọ̀ ìpilẹ̀ àti iye orí tí a dúró ṣinṣin — àdéhùn náà tún ṣe ohun ìṣèdájú padà fún ayanwó. Àìpadàbọ̀ kí `releaseBlock` ṣe mú ìmọ̀ sílẹ̀ ìtọpa: àdéhùn gbé ohun ìṣèdájú sí àdírẹ́sì tí olùyáwó yàn.
+4. **Ìpadàbọ̀ àti ìmọ̀ sílẹ̀.** Nígbà tí a padà bọ̀, ọ̀rọ̀ ìpilẹ̀ àti iye orí tí a dúró ṣinṣin, àdéhùn náà tún ṣe ohun ìṣèdájú padà fún ayanwó. Àìpadàbọ̀ kí `releaseBlock` ṣe mú ìmọ̀ sílẹ̀ ìtọpa: àdéhùn gbé ohun ìṣèdájú sí àdírẹ́sì tí olùyáwó yàn.
 
 A ṣe gbogbo ìlànà náà nípasẹ̀ koodu àdéhùn. Kò sí ẹgbẹ́ kankan tí ó nílò láti gbẹ́kẹ̀lé ẹlòmíràn tàbí láti gbára lé aṣojú láti ṣe àgbékalẹ̀ àwọn àlùmọ́ní.
 
@@ -187,7 +187,7 @@ A ṣe gbogbo ìlànà náà nípasẹ̀ koodu àdéhùn. Kò sí ẹgbẹ́ kan
 
 **Àwọn iye gas.** Ní gíga Jánnúárì 2018, àwọn iye gas Ethereum dé 50–100 gwei, tí ó mú kí gbígbé token ERC-223 ẹyọkan jẹ́ $0.50–$2.00. Fún ìfowópamọ́ kékeré tàbí ìfipamọ́-owo ti $10–$50, àwọn ọ̀yà wọ̀nyẹn jẹ́ tí ó pọ̀jù.
 
-**Iye ìmúdájú.** Ìdíwọ̀ gas block Ethereum mainnet ní ìbẹ̀rẹ̀ 2018 jẹ́ nǹkan bí 8 miliọnu gas. Gbígbé ERC-223 jẹ́ nǹkan bí 50,000–80,000 gas. Nẹ́tíwọ́kì náà lè ṣe àkóónú nǹkan bí 100–160 gbígbé token EXTC fún block kan, tàbí nǹkan bí 7–11 fún ìṣẹ́jú kan ní ìwọ̀n block ìṣẹ́jú 15. Ìwọ̀n nẹ́tíwọ́kì ìsanwó — ọ̀ọ́dúnrún tàbí ẹgbẹẹgbẹ̀rún àwọn iṣowo fún ìṣẹ́jú kan — kò ṣeéṣe lé Ethereum gbangba láìsí àwọn àwọ̀kọ̀ Layer-2 tí kò tíì wà ní ìpele ìmúdájú.
+**Iye ìmúdájú.** Ìdíwọ̀ gas block Ethereum mainnet ní ìbẹ̀rẹ̀ 2018 jẹ́ nǹkan bí 8 miliọnu gas. Gbígbé ERC-223 jẹ́ nǹkan bí 50,000–80,000 gas. Nẹ́tíwọ́kì náà lè ṣe àkóónú nǹkan bí 100–160 gbígbé token EXTC fún block kan, tàbí nǹkan bí 7–11 fún ìṣẹ́jú kan ní ìwọ̀n block ìṣẹ́jú 15. Ìwọ̀n nẹ́tíwọ́kì ìsanwó, ọ̀ọ́dúnrún tàbí ẹgbẹẹgbẹ̀rún àwọn iṣowo fún ìṣẹ́jú kan, kò ṣeéṣe lé Ethereum gbangba láìsí àwọn àwọ̀kọ̀ Layer-2 tí kò tíì wà ní ìpele ìmúdájú.
 
 Àwọn wọ̀nyí jẹ́ àwọn ìdíwọ̀ àwọ̀kọ̀, kì í ṣe àwọn àìpé ìpilẹ̀ṣẹ̀ nínú EXTC. Ìrọ̀lẹ̀ àdéhùn jẹ́ tó. Blockchain tó wà ní abẹ kò lè ṣe àtìlẹyìn iye ìsanwó ní ìwọ̀n ile-iṣẹ́ iṣọ̀wọ́ tó.
 
@@ -195,13 +195,13 @@ A ṣe gbogbo ìlànà náà nípasẹ̀ koodu àdéhùn. Kò sí ẹgbẹ́ kan
 
 A fọwọ́ sí àwọn àwòràwọ̀ ìpilẹ̀ṣẹ̀ díẹ̀ láti EXTC nípasẹ̀ ìdàgbàsókè tó tẹ̀lé:
 
-**Gbígbé token àdúnfọ̀ pẹ̀lú ìkíló olùgbà** — àbùdá ERC-223 pàtàkì — di ipilẹ̀ fún ERC-777 (2019), tí ó gbòòrò ẹ̀dá ìkíló àti tí a ṣàgbékalẹ̀ rẹ̀ nígbẹ̀yìngbẹ́yín nínú àwọn ìlànà ìyáwó DeFi. Àwòràwọ̀ `tokenFallback` fara hàn níbi gbogbo nínú ẹ̀dá DeFi ìgbàlódé.
+**Gbígbé token àdúnfọ̀ pẹ̀lú ìkíló olùgbà**, àbùdá ERC-223 pàtàkì, di ipilẹ̀ fún ERC-777 (2019), tí ó gbòòrò ẹ̀dá ìkíló àti tí a ṣàgbékalẹ̀ rẹ̀ nígbẹ̀yìngbẹ́yín nínú àwọn ìlànà ìyáwó DeFi. Àwòràwọ̀ `tokenFallback` fara hàn níbi gbogbo nínú ẹ̀dá DeFi ìgbàlódé.
 
-**Ìfọwọ́sí pẹ̀lú ibuwọlu lọ́pọ̀lọpọ̀ fún àwọn ìsanwó àjọ** — àwòràwọ̀ tí ó béèrè fún àwọn ibuwọlu lọ́pọ̀lọpọ̀ lórí-ẹwọn kí a tó ṣiṣẹ́ — di àwòràwọ̀ ìwọ̀n fún ìṣàkóso ìpamọ́ DAO àti àwọn ojútùú ìtọ́jú ìpílẹ̀. Gnosis Safe, tí a ṣe ìmọ̀ sílẹ̀ rẹ̀ ní 2018, jẹ́ olókìkí àwòràwọ̀ yìí ní ìwọ̀n ńlá.
+**Ìfọwọ́sí pẹ̀lú ibuwọlu lọ́pọ̀lọpọ̀ fún àwọn ìsanwó àjọ**, àwòràwọ̀ tí ó béèrè fún àwọn ibuwọlu lọ́pọ̀lọpọ̀ lórí-ẹwọn kí a tó ṣiṣẹ́, di àwòràwọ̀ ìwọ̀n fún ìṣàkóso ìpamọ́ DAO àti àwọn ojútùú ìtọ́jú ìpílẹ̀. Gnosis Safe, tí a ṣe ìmọ̀ sílẹ̀ rẹ̀ ní 2018, jẹ́ olókìkí àwòràwọ̀ yìí ní ìwọ̀n ńlá.
 
-**Àwọn ìyáwó àyárayára tí a ṣe lé ohun ìṣèdájú láìsí aṣojú** — ẹ̀rọ tíipa ohun ìṣèdájú nínú escrow àti ìtúsílẹ̀ àwọn èrè ìyáwó àdúnfọ̀ — jẹ́ ìpilẹ̀ṣẹ̀ ìpilẹ̀ ti àwọn ìlànà ìyáwó DeFi bíi Compound (2018) àti Aave (2020).
+**Àwọn ìyáwó àyárayára tí a ṣe lé ohun ìṣèdájú láìsí aṣojú**, ẹ̀rọ tíipa ohun ìṣèdájú nínú escrow àti ìtúsílẹ̀ àwọn èrè ìyáwó àdúnfọ̀, jẹ́ ìpilẹ̀ṣẹ̀ ìpilẹ̀ ti àwọn ìlànà ìyáwó DeFi bíi Compound (2018) àti Aave (2020).
 
-**Àwọn tiipa àkókò bí gíga títẹ̀ fún àwọn ìsanwó tí a ṣe ètò** — àwòràwọ̀ tí ó ṣàgbékalẹ̀ ìgbà ìṣiṣẹ́ ọjọ́ iwájú nínú àdéhùn — fara hàn nínú àwọn àdéhùn vesting token, àwọn dábàá ìjọba tí a dádúró, àti àwọn ìpilẹ̀ṣẹ̀ oracle iye àgbékalẹ̀-àkókò (TWAP) ní gbogbo àgbègbè DeFi.
+**Àwọn tiipa àkókò bí gíga títẹ̀ fún àwọn ìsanwó tí a ṣe ètò**, àwòràwọ̀ tí ó ṣàgbékalẹ̀ ìgbà ìṣiṣẹ́ ọjọ́ iwájú nínú àdéhùn, fara hàn nínú àwọn àdéhùn vesting token, àwọn dábàá ìjọba tí a dádúró, àti àwọn ìpilẹ̀ṣẹ̀ oracle iye àgbékalẹ̀-àkókò (TWAP) ní gbogbo àgbègbè DeFi.
 
 Ìdánwò EXTC kò dé ìwọ̀n ìmúdájú. Àwọn àwọ̀kọ̀ tí a béèrè láti mú ìpilẹ̀ṣẹ̀ jẹ́ àṣeyọrí gba ọdún mẹ́ta sí márùn-ún síi láti dàgbà. Àwọn ìbéèrè ìpilẹ̀ṣẹ̀ tí ó béèrè jẹ́ tí ó tọ fún 2018.
 
@@ -209,7 +209,7 @@ A fọwọ́ sí àwọn àwòràwọ̀ ìpilẹ̀ṣẹ̀ díẹ̀ láti EXTC n
 
 **Ìdí tí a fi máa kò gba ERC-223 gẹ́gẹ́ bí ìwọ̀n token tó bori bí ó tilẹ̀ ṣe ṣàtúnṣe àìpé ERC-20?**
 
-ERC-223 béèrè pé àwọn àdéhùn olùgbà gbọdọ̀ mú `tokenFallback` wé, tí ó fọ ìbáramu ẹ̀yìn pẹ̀lú ẹgbẹẹgbẹ̀rún àwọn àdéhùn tí a ṣe gba tẹ́lẹ̀ fún àwọn token ERC-20. Àgbègbè ERC-20 tó wà jẹ́ ńlá jùlọ̀ fún ìkópa. Àwọn dábàá tó tẹ̀ léyìn — ní pàtàkì ERC-777 àti ERC-1363 — dojúkọ ìṣòro kanna pẹ̀lú àwọn àdéhùn ìbáramu tó yàtọ̀, síbẹ̀ síbẹ̀ ERC-20 dúró gẹ́gẹ́ bí ọba nípasẹ̀ àpapọ̀ àwọn ipa nẹ́tíwọ́kì àti ìmọ̀ sílẹ̀ àwọn àwòràwọ̀ token tí a fi aṣọ bora tí ó yẹra fún ìṣẹ̀lẹ̀ ìpadánù àìdákẹ́.
+ERC-223 béèrè pé àwọn àdéhùn olùgbà gbọdọ̀ mú `tokenFallback` wé, tí ó fọ ìbáramu ẹ̀yìn pẹ̀lú ẹgbẹẹgbẹ̀rún àwọn àdéhùn tí a ṣe gba tẹ́lẹ̀ fún àwọn token ERC-20. Àgbègbè ERC-20 tó wà jẹ́ ńlá jùlọ̀ fún ìkópa. Àwọn dábàá tó tẹ̀ léyìn, ní pàtàkì ERC-777 àti ERC-1363, dojúkọ ìṣòro kanna pẹ̀lú àwọn àdéhùn ìbáramu tó yàtọ̀, síbẹ̀ síbẹ̀ ERC-20 dúró gẹ́gẹ́ bí ọba nípasẹ̀ àpapọ̀ àwọn ipa nẹ́tíwọ́kì àti ìmọ̀ sílẹ̀ àwọn àwòràwọ̀ token tí a fi aṣọ bora tí ó yẹra fún ìṣẹ̀lẹ̀ ìpadánù àìdákẹ́.
 
 **Ohun tí ó ṣẹlẹ̀ sí token àti ìpèlẹ̀ EXTC?**
 
@@ -227,7 +227,7 @@ A kọ àdéhùn EXTC fún Solidity 0.4.x, ẹ̀dà tó bori ní ìbẹ̀rẹ̀ 
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").
 
 <!-- enrich-start -->

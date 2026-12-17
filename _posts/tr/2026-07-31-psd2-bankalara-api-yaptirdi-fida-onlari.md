@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA, daha fazla uç noktası olan bir PSD2 değil. Şema üyeliği, ücretlendirilen erişim ve çok daha geniş kapsam açık finansı bankaların katılmak zorunda olduğu bir pazara çeviriyor — ve şartlar şu anda yazılıyor."
+twitter_description: "FiDA, daha fazla uç noktası olan bir PSD2 değil. Şema üyeliği, ücretlendirilen erişim ve çok daha geniş kapsam açık finansı bankaların katılmak zorunda olduğu bir pazara çeviriyor: ve şartlar şu anda yazılıyor."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau Logosu"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 Bankalara API Yaptırdı. FiDA Onları Bir Pazara Sokuyor.
 
-**PSD2 altında bir banka tek başına uyum sağlayabiliyordu.** Uç noktayı kur, spesifikasyonu yayımla, erişilebilirlik hedefini tuttur, bitti. Avrupa Komisyonu'nun Finansal Veri Erişimi (Financial Data Access) önerisi bu seçeneği ortadan kaldırıyor. Uyum artık bir Finansal Veri Paylaşım Şeması üzerinden işliyor — veri sahipleri, veri kullanıcıları ve müşteri temsilcileri arasında müzakere edilen bir çerçeve anlaşması — ve hiçbir kurum böyle bir şemayı tek başına kuramaz. Teknik iş, işin küçük yarısı. Büyük yarısı kapsam, standartlar, sorumluluk ve fiyat üzerine ticari bir müzakere; ve o müzakere, bankaların çoğu nihai metni beklerken şimdi yürüyor.
+**PSD2 altında bir banka tek başına uyum sağlayabiliyordu.** Uç noktayı kur, spesifikasyonu yayımla, erişilebilirlik hedefini tuttur, bitti. Avrupa Komisyonu'nun Finansal Veri Erişimi (Financial Data Access) önerisi bu seçeneği ortadan kaldırıyor. Uyum artık bir Finansal Veri Paylaşım Şeması üzerinden işliyor (veri sahipleri, veri kullanıcıları ve müşteri temsilcileri arasında müzakere edilen bir çerçeve anlaşması) ve hiçbir kurum böyle bir şemayı tek başına kuramaz. Teknik iş, işin küçük yarısı. Büyük yarısı kapsam, standartlar, sorumluluk ve fiyat üzerine ticari bir müzakere; ve o müzakere, bankaların çoğu nihai metni beklerken şimdi yürüyor.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> FiDA, daha fazla uç noktası olan bir PSD2 değil. Üç yapısal kopuş uyumun anlamını değiştiriyor: erişim, tek başınıza kurduğunuz bir arayüzle değil, katılmak zorunda olduğunuz bir şemayla yönetiliyor; veri sahipleri makul ücretlendirme talep edebiliyor, dolayısıyla erişim ücretsiz bir görev olmaktan çıkıp fiyatlı bir ürüne dönüşüyor; ve kapsam konut kredilerine, tasarruflara, yatırımlara, emekliliğe ve hayat dışı sigortaya — yani bankaların gerçekten kazandığı ürünlere — uzanıyor. Metin hâlâ üçlü müzakerede, ancak standartları belirleyecek şemalar şimdiden tasarlanıyor; kaldıraç da tam olarak orada.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> FiDA, daha fazla uç noktası olan bir PSD2 değil. Üç yapısal kopuş uyumun anlamını değiştiriyor: erişim, tek başınıza kurduğunuz bir arayüzle değil, katılmak zorunda olduğunuz bir şemayla yönetiliyor; veri sahipleri makul ücretlendirme talep edebiliyor, dolayısıyla erişim ücretsiz bir görev olmaktan çıkıp fiyatlı bir ürüne dönüşüyor; ve kapsam konut kredilerine, tasarruflara, yatırımlara, emekliliğe ve hayat dışı sigortaya, yani bankaların gerçekten kazandığı ürünlere, uzanıyor. Metin hâlâ üçlü müzakerede, ancak standartları belirleyecek şemalar şimdiden tasarlanıyor; kaldıraç da tam olarak orada.</p>
 <p class="post-lead-heading"><strong>Öne çıkanlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Tek taraflı uyum mümkün değil.</strong> Finansal veri paylaşım şeması; standartları, arayüz gerekliliklerini, sorumluluk dağılımını ve uyuşmazlık çözümünü kapsayan çok taraflı bir çerçeve anlaşmasıdır. Uyumun yolu üyelikten geçer.</li>
   <li><strong>Veri erişiminin bir fiyatı oluyor.</strong> PSD2'nin ücretsiz ödeme hesabı erişiminin aksine öneri, veri sahiplerine veriyi kullanılabilir kılmanın maliyetine bağlı makul bir ücretlendirme imkânı tanıyor. Bu, bankaların çoğunda bulunmayan bir fiyatlama yetkinliği.</li>
-  <li><strong>Kapsam kârlı ürünlere uzanıyor.</strong> Konut kredileri, krediler, tasarruflar, yatırımlar, kripto varlıklar, emeklilik ve hayat dışı sigorta — yalnızca vadesiz hesap değil.</li>
+  <li><strong>Kapsam kârlı ürünlere uzanıyor.</strong> Konut kredileri, krediler, tasarruflar, yatırımlar, kripto varlıklar, emeklilik ve hayat dışı sigorta: yalnızca vadesiz hesap değil.</li>
   <li><strong>Metin nihai değil ve asıl mesele bu.</strong> FiDA 2025'in başında geri çekilmenin eşiğinden döndü. Hâlâ üçlü müzakerede ve şema kural kitapları, masaya kim oturuyorsa onlar tarafından paralel olarak yazılıyor.</li>
 </ul>
 <p class="post-lead-related"><strong>İlgili okumalar:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">2026'da Birleşik Krallık Ödemeler İleri Planı</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">Göçten Sonra ISO 20022: Ödeme Verisini Bankacılık Ürününe Çevirmek</a>.</p>
@@ -119,7 +119,7 @@ Bu geçmişten iki sonuç çıkıyor ve ikisi ters yönlere çekiyor.
 
 Öneri **siyaseten ayakta kalabilir, ama siyaseten güvende değil**; dolayısıyla mevcut metnin değişmeden çıkacağını varsayan bir program açıkta kalır. Kapsam, takvim ve ücretlendirme mekanizması tam da üçlü müzakerede oynayan hükümler.
 
-Aynı anda, hayatta kalma ihtimali en yüksek olan kısımlar **yapısal** olanlar — şema temelli yönetişim, izin yönetim panelleri, ilke olarak ücretlendirme — çünkü bunlar önerinin parametreleri değil, mimarisi. Bunlar aynı zamanda inşa süresi en uzun kısımlar.
+Aynı anda, hayatta kalma ihtimali en yüksek olan kısımlar **yapısal** olanlar (şema temelli yönetişim, izin yönetim panelleri, ilke olarak ücretlendirme) çünkü bunlar önerinin parametreleri değil, mimarisi. Bunlar aynı zamanda inşa süresi en uzun kısımlar.
 
 Doğru duruş bu nedenle ne "nihai metni bekle" ne de "mevcut taslağa göre inşa et". Doğru duruş, akla yatkın her versiyonun gerektirdiği yetkinlikleri kurmak ve parametrelerin kararlaştırıldığı yerde bulunmaktır.
 
@@ -154,7 +154,7 @@ Ortalama bir FiDA programının en yetersiz kaynak ayrılan parçası tam olarak
 
 PSD2 bankaları ödeme hesabı erişimini bedelsiz vermeye zorladı. FiDA önerisi farklı bir yerde duruyor: veri sahipleri, veriyi kullanılabilir kılmanın maliyetine bağlı olarak ve nesnel, şeffaf ve ayrımcı olmayan bir metodoloji üzerinden veri kullanıcılarından **makul ücretlendirme** talep edebilir.
 
-Bu tek değişiklik, bir yükümlülüğü düzenlemeye tabi bir ürün hattına yaklaştırıyor — ve bankaların çoğunun hiç ihtiyaç duymadığı bir yetkinlik istiyor.
+Bu tek değişiklik, bir yükümlülüğü düzenlemeye tabi bir ürün hattına yaklaştırıyor: ve bankaların çoğunun hiç ihtiyaç duymadığı bir yetkinlik istiyor.
 
 ### Tablo 2: Savunulabilir bir ücretlendirme pozisyonunun yanıtlaması gerekenler
 
@@ -175,20 +175,20 @@ Bu işi iyi yönetecek kurumlar, veri sağlamayı **şimdi**, hâlâ bir iç egz
 
 Uzun teslim süresini taşıyan üç yetkinlik var ve hiçbiri nihai metne bağlı değil.
 
-**Müşteri kimlik eşleştirme katmanı.** Bir veri talebini karşılamak, konut kredisi müşterisinin, emeklilik hesabı sahibinin ve vadesiz hesap sahibinin aynı kişi olduğunu — üzerine veri açacak kadar yüksek bir güvenle — bilmek demek. Kurumların çoğu kimlik eşleştirmelerinin sandıklarından zayıf olduğunu tam da denedikleri anda keşfediyor.
+**Müşteri kimlik eşleştirme katmanı.** Bir veri talebini karşılamak, konut kredisi müşterisinin, emeklilik hesabı sahibinin ve vadesiz hesap sahibinin aynı kişi olduğunu, üzerine veri açacak kadar yüksek bir güvenle, bilmek demek. Kurumların çoğu kimlik eşleştirmelerinin sandıklarından zayıf olduğunu tam da denedikleri anda keşfediyor.
 
 **Ürün verisinin normalleştirilmesi.** Şema ortak formatları tanımlayacak. Bu formatlar ne olursa olsun, eski ürün verisini *herhangi bir* dış standarda eşlemenin işi aynı iştir ve plandaki en büyük kalemdir.
 
-**Altyapı olarak izin durumu.** Panel bir görünümdür. Altında; hangi iznin kim tarafından, hangi veri üzerinde, ne süreyle verildiğini ve ne zaman geri çekildiğini tutan kalıcı ve denetlenebilir bir kayıt durmalı — talep karşılayan her sistem tarafından gerçek zamanlı sorgulanabilir olarak. İzin defterinden önce paneli inşa eden kurumlar, yeniden inşa etmek zorunda kalacakları şeyi inşa eder.
+**Altyapı olarak izin durumu.** Panel bir görünümdür. Altında; hangi iznin kim tarafından, hangi veri üzerinde, ne süreyle verildiğini ve ne zaman geri çekildiğini tutan kalıcı ve denetlenebilir bir kayıt durmalı: talep karşılayan her sistem tarafından gerçek zamanlı sorgulanabilir olarak. İzin defterinden önce paneli inşa eden kurumlar, yeniden inşa etmek zorunda kalacakları şeyi inşa eder.
 
 ## Operasyonel Yol Haritası
 
-1. **Şema müzakeresine birini koyun.** Mimar değil — sorumluluk ve fiyatlama konusunda yetkisi olan ticari bir müzakereci. Bu, elinizdeki en yüksek kaldıraçlı hamle ve en sık ertelenen hamle.
+1. **Şema müzakeresine birini koyun.** Mimar değil: sorumluluk ve fiyatlama konusunda yetkisi olan ticari bir müzakereci. Bu, elinizdeki en yüksek kaldıraçlı hamle ve en sık ertelenen hamle.
 2. **Veri sağlamayı şimdi maliyetlendirin.** Dağıtım modelini, konu hâlâ bir iç soruyken kurun. Müzakere baskısı altında uydurulan bir ücretlendirme metodolojisi incelemeye dayanmaz.
 3. **Kapsam netleşmeden kimlik eşleştirmesine başlayın.** FiDA'nın her versiyonu müşterinizin tek bir müşteri olduğunu bilmenizi gerektiriyor. Bu konuda üçlü müzakerede değişecek hiçbir şey yok.
 4. **Paneli değil, izin defterini inşa edin.** Görünen çıktı bir haftalık ön yüz işi. Altındaki kayıt ise iki yıllık kuyruğu olan parça.
 5. **Siloları dürüstçe envanterleyin.** Kapsamdaki hangi ürünlerin bugün hiçbir şekilde yapılandırılmış ve güncel veri üretemediğini tespit edin. Gerçek program planı o listedir.
-6. **Manşetleri değil, kapsamı izleyin.** Üçlü müzakerede en çok oynayacak parametreler — hangi ürünler, hangi veri, hangi takvim — planınızın yeniden tasarım gerektirmeden soğurabilmesi gereken parametrelerin ta kendisi.
+6. **Manşetleri değil, kapsamı izleyin.** Üçlü müzakerede en çok oynayacak parametreler (hangi ürünler, hangi veri, hangi takvim) planınızın yeniden tasarım gerektirmeden soğurabilmesi gereken parametrelerin ta kendisi.
 
 PSD2 bankalara açık veriyi asgariye indirilecek bir uyum maliyeti olarak görmeyi öğretti. Burada o içgüdü yanlış başlangıç noktası. Erişim fiyatlandığında, kapsamı müzakereyle belirlendiğinde ve bankanın gerçekten kazandığı ürünleri kapsadığında, bunu bir pazar olarak görenler şartları bir yük olarak görenler adına belirleyecek.
 

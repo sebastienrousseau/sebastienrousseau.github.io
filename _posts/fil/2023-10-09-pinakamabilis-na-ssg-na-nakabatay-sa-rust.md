@@ -2,7 +2,7 @@
 title: "Static Site Generator: ang pinakamabilis na SSG na nakabatay sa Rust"
 tags: "pain001, ISO 20022, payment automation, cost reduction, payments, payment files, pain message, DORA, post-quantum cryptography, AI, tokenised deposits, Rust, cloud native banking, cross-border payments, stablecoins"
 subtitle: "Isang napakabilis na tagalikha ng static na sayt na ginawa sa Rust, optimisado para sa SEO at ganap na tugma sa mga pamantayan ng pagiging accessible."
-description: "Ang Static Site Generator: isang napakabilis na tagalikha ng static na sayt na ginawa sa Rust — buong suporta sa GitHub Flavoured Markdown, awtomatikong sitemap at robots.txt, suporta sa PWA, at pagsunod sa WCAG at ADA."
+description: "Ang Static Site Generator: isang napakabilis na tagalikha ng static na sayt na ginawa sa Rust, buong suporta sa GitHub Flavoured Markdown, awtomatikong sitemap at robots.txt, suporta sa PWA, at pagsunod sa WCAG at ADA."
 date: "October 9, 2023"
 language: "fil-PH"
 locale: "fil_PH"
@@ -44,7 +44,7 @@ Bunga nito, ang sayt ay ganap na tumutugon, sumusunod sa [**Web Content Accessib
 
 ### Ang pagyakap sa bagong huwaran ay nangangailangan ng tapang at tiwala
 
-Naghahandog ang [**Static Site Generator ⧉**][00] ng bagong pananaw — isang mapanlikhang paraan ng pag-unawa sa web. Sa maingat nitong disenyo, binibigyang-kapangyarihan nito ang mga tagalikha ng nilalaman at ang mga malikhaing propesyonal na payamanin ang karanasang nakasentro sa kliyente.
+Naghahandog ang [**Static Site Generator ⧉**][00] ng bagong pananaw: isang mapanlikhang paraan ng pag-unawa sa web. Sa maingat nitong disenyo, binibigyang-kapangyarihan nito ang mga tagalikha ng nilalaman at ang mga malikhaing propesyonal na payamanin ang karanasang nakasentro sa kliyente.
 
 **Mga pangunahing tampok:**
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Wani gidan sadarwa na littafi mai rarrabuwa na zahiri wanda ke daskarewa zuwa ƙashin bayan bincike mai takardar shaida — yana nuna sauyi daga bincike-bincike na baya-baya da suka danganci hukuma zuwa tabbaci na sarƙar bulokci mai ci gaba da ake iya tabbatarwa ta sirri don bankin jomla"
+banner_alt: "Wani gidan sadarwa na littafi mai rarrabuwa na zahiri wanda ke daskarewa zuwa ƙashin bayan bincike mai takardar shaida: yana nuna sauyi daga bincike-bincike na baya-baya da suka danganci hukuma zuwa tabbaci na sarƙar bulokci mai ci gaba da ake iya tabbatarwa ta sirri don bankin jomla"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Daga hujja zuwa gaskiya: sarƙoƙin bulokci masu takardar shaida da amincewar banki"
 short_name: "sebastienrousseau"
-subtitle: "Dalilin da ya sa tabbaci na littafi da ake iya ba da takardar shaida — ba rashin canzawa kaɗai ba — zai fassara amincewa na hukumomi a 2026: ba da maki ga shugabanci, mutuncin yarjejeniya, sirri, kwangilolin wayo, da lura a kan DORA, ISO/IEC TC 307, da PFMI na CPMI-IOSCO."
+subtitle: "Dalilin da ya sa tabbaci na littafi da ake iya ba da takardar shaida, ba rashin canzawa kaɗai ba, zai fassara amincewa na hukumomi a 2026: ba da maki ga shugabanci, mutuncin yarjejeniya, sirri, kwangilolin wayo, da lura a kan DORA, ISO/IEC TC 307, da PFMI na CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Daga hujja zuwa gaskiya: dalilin da ya sa sarƙoƙin bulokci masu takardar shaida za su fassara sabon zamani na amincewar banki"
@@ -156,7 +156,7 @@ Don ba da damar babbar manaja su tantance kuma su ba da takardar shaida ga danda
 | **Ci gaban ISO/IEC TC 307** | Sauyawa daga rahotannin fasaha na ISO/TR zuwa tsare-tsaren takardar shaida na hukumance | Yana kafa tsari na farko da aka daidaita don ba da takardar shaida ga injunan littafi mai rarrabuwa | **ISO/IEC JTC 1 / SC 44** (Fasahohin littafi mai rarrabuwa) |
 | **Matakin samfuri na Aikin Agorá** | Bankuna na kasuwanci sama da 40 masu shiga; gwajin littafi guda ɗaya na ajiya masu alama | Yana kaura tsaftacewa na kan iyaka daga aikawa saƙo (SWIFT) zuwa sasantawa mai alama na atomatik | **Cibiyar Ƙirƙira ta Bankin Sasantawa na Duniya (BIS)** |
 | **Bincike na ɓangare na uku na DORA Mataki 30** | An bincika kashi 100% na masu ba da kumbura da masu masaukin kayan aiki a kan ma'aunan tsaro | Yana kawar da "kumburan tabbatarwa na inuwa"; yana wajabta cikakken bayyanannen sarƙar samarwa | **Hukumomin Kula na Turai (ESA)** |
-| **ISO/IEC 42001 (shugabancin AI)** | An sanya log na samfuri da horarwa na AI marasa canzawa ta sirri a kan sarƙa | Yana amfani da sarƙar bulokci a matsayin rajistar hujja marar canzawa ("ƙashin bayan bincike") don koyon na'ura | **ISO/IEC 42001:2023** (Fasahar bayanai — Basirar wucin gadi) |
+| **ISO/IEC 42001 (shugabancin AI)** | An sanya log na samfuri da horarwa na AI marasa canzawa ta sirri a kan sarƙa | Yana amfani da sarƙar bulokci a matsayin rajistar hujja marar canzawa ("ƙashin bayan bincike") don koyon na'ura | **ISO/IEC 42001:2023** (Fasahar bayanai, Basirar wucin gadi) |
 | **Isasshen jari na Basel III** | Rage matashin jari na haɗarin aiki bisa rage rikitarwa da aka rubuta | Tsarin haɗari na aiki da aka daidaita suna ba da lada kai tsaye ga juriya na littafi da aka tabbatar | **Kwamitin Basel na Kula da Banki (BCBS)** |
 
 ## 05. "Ƙashin bayan bincike" na AI: basira ta yiyuwa a kan kayan aiki na tabbatacce
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Muhimmiyar hanya na wannan jerin mu'amala tana buƙatar cewa kowane matakin tabb
 
 Don yin nasarar tafiyar da sauyi daga amincewa na ƙungiya zuwa amincewa na kayan aiki, shugabannin banki da manyan manajoji su aiwatar da umarni huɗu masu muhimmanci nan take:
 
-1. **Wajabta bincike na littafi a sarrafa haɗari na kamfani (ERM)**: aiwatar da manufa cewa babu dandamalin littafi mai rarrabuwa — na sirri, na jama'a, ko na ƙungiya — da za a iya tura don muhimman ayyuka ko masu muhimmanci (CIF) ba tare da an bincika shi a kan **gine-ginen Ma'aunin Sarƙoƙin Bulokci Masu Takardar Shaida** na sassa biyar ba (mafi ƙanƙanci CMM Mataki 3).  
+1. **Wajabta bincike na littafi a sarrafa haɗari na kamfani (ERM)**: aiwatar da manufa cewa babu dandamalin littafi mai rarrabuwa (na sirri, na jama'a, ko na ƙungiya) da za a iya tura don muhimman ayyuka ko masu muhimmanci (CIF) ba tare da an bincika shi a kan **gine-ginen Ma'aunin Sarƙoƙin Bulokci Masu Takardar Shaida** na sassa biyar ba (mafi ƙanƙanci CMM Mataki 3).  
 2. **Haɗa sarƙoƙin bulokci a matsayin ƙashin bayan hujja na AI na ISO 42001**: umarci Babban Jami'in Haɗari da babban Injiniyan AI su haɗa duk samfuran koyon na'ura masu tasiri sosai da sarƙar bulokci mai takardar shaida, suna ƙirƙirar rajistar bincike mai juriya ga gyara na nau'ikan samfuri, nauyi, shigarwa, da yanke shawara.  
 3. **Bincika sarƙar samar da kumburan tabbatarwa (DORA Mataki 30)**: buƙaci sashen saye ya bincika duk ɓangarori na uku da ke masaukin kumburan tabbatarwa ko sarrafa masaukin giza-gizai don cibiyoyin sadarwa na DLT, yana wajabta ma'aunan tsaro na yanar gizo da juriya na aiki iri ɗaya da aka yi amfani da su ga kumburan giza-gizai na cikin banki.  
 4. **Daidaita gine-ginen littafi da CPMI-IOSCO da BCBS 239**: umarci ƙungiyar injiniya na dandamali su daidaita telemetry na fitarwa na littafi kai tsaye da buƙatun rahoton bayanai na **BCBS 239**, kuma su tabbatar cewa ma'aunan yarjejeniya da ƙarshen sasantawa suna bin **Ƙa'idodi 8 da 9 na CPMI-IOSCO** sosai.
@@ -230,8 +230,8 @@ A mafi yawan hukunce-hukunce, sarƙoƙin bulokci na jama'a marasa izini kawai su
 
 * Kwamitin Basel na Kula da Banki (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bankin Sasantawa na Duniya. Ana samu a: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures da Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bankin Sasantawa na Duniya. Ana samu a: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Hukumar Banki ta Turai (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Ana samu a: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Hukumar Banki ta Turai (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Ana samu a: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Majalisar Turai da Majalisar Ƙungiyar Turai, 2022. *Dokar (EU) 2022/2554 game da juriya ta aiki na dijital don ɓangaren kuɗi (DORA)*. Brussels: Jaridar Hukuma ta Ƙungiyar Turai. Ana samu a: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: Ƙungiyar Ƙasa da Ƙasa don Daidaitawa. Ana samu a: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Kwamitin Fasaha na ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: Ƙungiyar Ƙasa da Ƙasa don Daidaitawa. Ana samu a: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: Ƙungiyar Ƙasa da Ƙasa don Daidaitawa. Ana samu a: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Kwamitin Fasaha na ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: Ƙungiyar Ƙasa da Ƙasa don Daidaitawa. Ana samu a: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Ana samu a: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

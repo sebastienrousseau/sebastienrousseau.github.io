@@ -8,7 +8,7 @@ A pillar page bundles a curated set of dated posts under a named topic
 (e.g. "Post-Quantum Cryptography") with a hand-written lede + a card
 grid of the cluster's posts. The page is a full standalone HTML
 document sharing the same shell (nav, footer, head meta, CSS) as the
-existing /articles/ listing — we fork the rendered shell rather than
+existing /articles/ listing: we fork the rendered shell rather than
 re-implementing it, so layout drift can't happen.
 
 Inputs:
@@ -24,7 +24,7 @@ Outputs:
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -437,7 +437,7 @@ PILLARS: list[dict[str, object]] = [
 
 def read_frontmatter(slug: str) -> dict[str, str]:
     """Parse a post's YAML frontmatter into a flat dict. Returns {} if
-    the slug doesn't resolve to a file — callers warn/exit on that case."""
+    the slug doesn't resolve to a file: callers warn/exit on that case."""
     return _core_read_frontmatter(POSTS / f"{slug}.md")
 
 
@@ -471,7 +471,7 @@ def _discover_frontmatter_topic_assignments() -> dict[str, list[str]]:
     PRs collided every time on those edits. Articles now self-assign
     via frontmatter (``topic_clusters: "iso-20022-payments, applied-ai-banking"``)
     and the merge happens at build time. PRs that don't set the field
-    just don't appear in any topic page — same as before.
+    just don't appear in any topic page: same as before.
     """
     out: dict[str, list[str]] = {}
     dated = _dated_post_frontmatter()
@@ -508,12 +508,12 @@ def _merge_frontmatter_assignments_into_topics() -> None:
             merged.append(s)
         TOPICS[cluster]["slugs"] = merged
     if unknown_clusters:
-        # Don't hard-fail — an article referencing an unknown cluster
+        # Don't hard-fail: an article referencing an unknown cluster
         # is recoverable (drop the bad reference at merge time). But
         # surface it so the typo gets caught.
         for c in sorted(set(unknown_clusters)):
             print(
-                f"build_topics: warning — article frontmatter references "
+                f"build_topics: warning, article frontmatter references "
                 f"unknown topic_cluster '{c}'; skipping.",
                 file=sys.stderr,
             )
@@ -626,7 +626,7 @@ def _strip_shell_hero(shell: str) -> str:
 
 def _strip_extra_jsonld(shell: str) -> str:
     """The articles shell ships an ItemList JSON-LD block listing every
-    article. Strip it — the topic page emits its own ItemList scoped to
+    article. Strip it: the topic page emits its own ItemList scoped to
     the cluster."""
     blocks = _LDJSON_BLOCKS_RE.findall(shell)
     if not blocks:
@@ -732,12 +732,12 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
         cards.append(render_card(s, fm))
         post_titles.append(fm.get("title") or s)
     if missing:
-        # Hard fail — silently dropping cards from a topic page lets a
+        # Hard fail: silently dropping cards from a topic page lets a
         # typo in TOPICS[].slugs ship to production unnoticed. Surface
         # the bad slugs so the editor fixes the typo before the build
         # completes.
         print(
-            f"build_topics: ERROR — topic '{slug}' references unknown slug(s):",
+            f"build_topics: ERROR, topic '{slug}' references unknown slug(s):",
             file=sys.stderr,
         )
         for s in missing:
@@ -771,7 +771,7 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
 
 def _render_topic_card(topic_slug: str) -> str:
     """Render a single topic card for the hub. Returns empty string if
-    the slug is missing from TOPICS — surfaces a build warning instead."""
+    the slug is missing from TOPICS: surfaces a build warning instead."""
     spec = TOPICS.get(topic_slug)
     if not spec:
         sys.stderr.write(f"build_topics: PILLARS references unknown topic {topic_slug!r}\n")
@@ -811,7 +811,7 @@ def render_hub(shell: str) -> tuple[str, str]:
     total_topics = sum(len(p["topics"]) for p in PILLARS)  # type: ignore[arg-type]
     total_articles = len({slug for spec in TOPICS.values() for slug in spec["slugs"]})  # type: ignore[union-attr]
 
-    # Pillar groups — each pillar gets a header + a 3-up card grid.
+    # Pillar groups: each pillar gets a header + a 3-up card grid.
     pillar_sections: list[str] = []
     for pillar in PILLARS:
         pillar_slug = html.escape(str(pillar["slug"]))
@@ -829,7 +829,7 @@ def render_hub(shell: str) -> tuple[str, str]:
             "</section>"
         )
 
-    # Pillar quick-nav (chips). Anchor links into each section — Apple-HIG
+    # Pillar quick-nav (chips). Anchor links into each section: Apple-HIG
     # selective navigation, no full filter UI for 14 items.
     chips = "".join(
         f'<a class="topic-chip" href="#pillar-{html.escape(str(p["slug"]))}">{html.escape(str(p["name"]))}</a>'
@@ -873,7 +873,7 @@ def render_hub(shell: str) -> tuple[str, str]:
 
 def main() -> None:
     if not SHELL_SRC.is_file():
-        raise SystemExit(f"shell template missing: {SHELL_SRC} — run ssg first")
+        raise SystemExit(f"shell template missing: {SHELL_SRC}, run ssg first")
     shell = SHELL_SRC.read_text(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)
     count = 0

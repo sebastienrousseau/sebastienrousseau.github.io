@@ -1,5 +1,5 @@
-title: "CloudCDN — yapay zekâ doğumlu edge için açık kaynak şablon"
-banner_alt: "Yapay zekâ doğumlu edge altyapısı — CloudCDN'nin referans uygulama olarak sunduğu sıfır güven MCP geçidi, atomik Durable Objects oran sınırlaması ve WebAuthn passkey çevresini simgeliyor"
+title: "CloudCDN: yapay zekâ doğumlu edge için açık kaynak şablon"
+banner_alt: "Yapay zekâ doğumlu edge altyapısı: CloudCDN'nin referans uygulama olarak sunduğu sıfır güven MCP geçidi, atomik Durable Objects oran sınırlaması ve WebAuthn passkey çevresini simgeliyor"
 sector: "Açık kaynak · Edge · Yapay zekâ altyapısı"
 role: "Yazar ve sürdürücü"
 status: "Üretimde, etkin biçimde bakımı sürüyor"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   "Güvenlik ekibinin okuyabileceği, çatallayabileceği ve
-  imzalayabileceği açık kaynak bir referans uygulama — pazarlama
+  imzalayabileceği açık kaynak bir referans uygulama: pazarlama
   PDF'si değil. Atomik Durable Objects oran sınırlaması, WebAuthn
   çevresi, SLSA L3 kökeni."
 
@@ -21,7 +21,7 @@ problem: >
   çağırmaya başlarken bankalar, DORA seviyesinde denetim kanıtını
   feda etmeden otonom trafiği taşıyabilecek bir çevre güvenliğine
   ihtiyaç duyuyor. Mevcut CDN'ler ya pazarlama dili ya da kapalı
-  planlar sunuyor — hiçbiri güvenlik ekibinin okuyup çatallayıp
+  planlar sunuyor: hiçbiri güvenlik ekibinin okuyup çatallayıp
   imzalayabileceği referans uygulamayı üretmiyor.
 
 what_i_built: >
@@ -37,7 +37,7 @@ rigour:
   - metric: "Tedarik zinciri kökeni"
     value: "SLSA Seviye 3 yapı kökeni ve Sigstore imzalama"
   - metric: "Sunulan MCP araçları"
-    value: "42 araç — her çağrı yapısal kanıtla denetim kaydında"
+    value: "42 araç: her çağrı yapısal kanıtla denetim kaydında"
   - metric: "Oran sınırlama"
     value: "Atomik Durable Objects (yarış durumu yok, çift sayım yok)"
   - metric: "Kimlik doğrulama"
@@ -46,5 +46,5 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "2026-06-11 tarihli makalede yer aldı: CloudCDN — Yapay Zekâ Doğumlu Edge için Açık Kaynak Şablon"
+  - "2026-06-11 tarihli makalede yer aldı: CloudCDN, Yapay Zekâ Doğumlu Edge için Açık Kaynak Şablon"
   - "DORA Madde 5, BCBS 239 ve Basel III operasyonel risk ile eşlendi"

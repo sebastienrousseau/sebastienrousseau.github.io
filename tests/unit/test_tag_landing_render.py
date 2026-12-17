@@ -1,14 +1,14 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tag landing pages — related-tag chips, hreflang chains, category lists.
+"""Tag landing pages: related-tag chips, hreflang chains, category lists.
 
 scripts/generators/tag_landing_render.py had 113 uncovered statements.
 
 The property worth protecting most here is determinism. `_render_related_tags`
 carries a comment explaining that `Counter.most_common()` breaks ties by
 insertion order, the counter is built by iterating a set, and set order is
-randomised per process — so tied co-occurrence counts made the page differ
+randomised per process, so tied co-occurrence counts made the page differ
 between builds. The fix sorts by `(-count, slug)`. That is the same class of
 bug as the wall-clock stamping that broke the byte-identical rebuild, and it
 had no test.
@@ -27,7 +27,7 @@ import pytest
 import tag_landing_render as tlr
 
 # ---------------------------------------------------------------------------
-# Related tags — determinism and the landing threshold
+# Related tags: determinism and the landing threshold
 # ---------------------------------------------------------------------------
 
 
@@ -105,7 +105,7 @@ def test_related_tags_heading_id_is_scoped_to_the_slug() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Category tag list — same threshold, different consequence
+# Category tag list: same threshold, different consequence
 # ---------------------------------------------------------------------------
 
 
@@ -116,7 +116,7 @@ def test_category_item_links_a_tag_at_or_above_the_threshold() -> None:
 
 
 def test_category_item_lists_but_does_not_link_a_thin_tag() -> None:
-    """Listed with its count, unlinked — the landing page does not exist."""
+    """Listed with its count, unlinked: the landing page does not exist."""
     entry = {"name": "Thin", "description": "About thin."}
     out = tlr._render_category_tag_item("thin", entry, tlr._LANDING_THRESHOLD - 1)
     assert "href=" not in out
@@ -351,6 +351,6 @@ def test_landing_html_carries_the_localised_name_and_description() -> None:
     assert '<p class="deck">Registre d&#x27;informations.</p>' in html
     assert '<meta name="description" content="Registre d&#x27;informations."' in html
     assert '<meta property="og:description" content="Registre d&#x27;informations."' in html
-    assert "<title>Règlement DORA — Articles by topic</title>" in html
+    assert "<title>Règlement DORA: Articles by topic</title>" in html
     assert "Normes NIST" in html
     assert "About dora." not in html

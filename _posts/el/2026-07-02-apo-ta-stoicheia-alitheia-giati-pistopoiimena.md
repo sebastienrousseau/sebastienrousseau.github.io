@@ -84,7 +84,7 @@ keywords: "πιστοποιημένο blockchain, κατανεμημένο κα�
 | **Πρόοδος ISO/IEC TC 307** | Μετάβαση από τεχνικές εκθέσεις ISO/TR σε τυπικά σχήματα πιστοποίησης | Θεσπίζει το πρώτο τυποποιημένο πλαίσιο για την πιστοποίηση μηχανών κατανεμημένου καθολικού | **ISO/IEC JTC 1 / SC 44** (Τεχνολογίες Κατανεμημένου Καθολικού) |
 | **Φάση Πρωτοτύπου Project Agorá** | 40+ συμμετέχουσες εμπορικές τράπεζες· δοκιμή ενοποιημένου καθολικού tokenised καταθέσεων | Μετατόπιση της διασυνοριακής εκκαθάρισης από τη μηνυματοδότηση (SWIFT) σε ατομικό tokenised διακανονισμό | **Bank for International Settlements (BIS) Innovation Hub** |
 | **Έλεγχος Τρίτων DORA Άρθρο 30** | 100% των παρόχων κόμβων και φιλοξενητών υποδομής ελεγμένοι έναντι κριτηρίων ασφάλειας | Εξαλείφει τους «κόμβους σκιώδους επικύρωσης»· επιβάλλει πλήρη διαφάνεια της αλυσίδας εφοδιασμού | **European Supervisory Authorities (ESA)** |
-| **ISO/IEC 42001 (Διακυβέρνηση ΤΝ)** | Κρυπτογραφικά αμετάβλητα αρχεία μοντέλων ΤΝ και εκπαίδευσης on-chain | Χρησιμοποιεί το blockchain ως το αμετάβλητο αποδεικτικό καθολικό («ραχοκοκαλιά ελέγχου») για τη μηχανική μάθηση | **ISO/IEC 42001:2023** (Τεχνολογία πληροφοριών — Τεχνητή νοημοσύνη) |
+| **ISO/IEC 42001 (Διακυβέρνηση ΤΝ)** | Κρυπτογραφικά αμετάβλητα αρχεία μοντέλων ΤΝ και εκπαίδευσης on-chain | Χρησιμοποιεί το blockchain ως το αμετάβλητο αποδεικτικό καθολικό («ραχοκοκαλιά ελέγχου») για τη μηχανική μάθηση | **ISO/IEC 42001:2023** (Τεχνολογία πληροφοριών, Τεχνητή νοημοσύνη) |
 | **Κεφαλαιακή Επάρκεια Basel III** | Μείωση των κεφαλαιακών αποθεμάτων λειτουργικού κινδύνου βάσει τεκμηριωμένης μείωσης πολυπλοκότητας | Τα τυποποιημένα πλαίσια λειτουργικού κινδύνου πιστώνουν άμεσα την επαληθευμένη ανθεκτικότητα του καθολικού | **Basel Committee on Banking Supervision (BCBS)** |
 
 ## 05. Η «Ραχοκοκαλιά Ελέγχου» ΤΝ: Πιθανοτική Νοημοσύνη σε Ντετερμινιστική Υποδομή
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ sequenceDiagram
 
 Για να πλοηγηθούν επιτυχώς στη μετάβαση από την οργανωσιακή εμπιστοσύνη στην υποδομική εμπιστοσύνη, τα διοικητικά στελέχη και οι ανώτεροι διαχειριστές των τραπεζών πρέπει να εκτελέσουν άμεσα τέσσερις βασικές οδηγίες:
 
-1. **Επιβολή Ελέγχων Καθολικού στη Διαχείριση Επιχειρησιακού Κινδύνου (ERM)**: Επιβάλετε μια πολιτική σύμφωνα με την οποία καμία πλατφόρμα κατανεμημένου καθολικού—είτε ιδιωτική, δημόσια ή βασισμένη σε κοινοπραξία—δεν μπορεί να αναπτυχθεί για κρίσιμες ή σημαντικές λειτουργίες (CIFs) εκτός εάν έχει ελεγχθεί έναντι της 5-επίπεδης **Αρχιτεκτονικής του Δείκτη Πιστοποιημένου Blockchain** (CMM Επίπεδο 3 κατ' ελάχιστον).
+1. **Επιβολή Ελέγχων Καθολικού στη Διαχείριση Επιχειρησιακού Κινδύνου (ERM)**: Επιβάλετε μια πολιτική σύμφωνα με την οποία καμία πλατφόρμα κατανεμημένου καθολικού (είτε ιδιωτική, δημόσια ή βασισμένη σε κοινοπραξία) δεν μπορεί να αναπτυχθεί για κρίσιμες ή σημαντικές λειτουργίες (CIFs) εκτός εάν έχει ελεγχθεί έναντι της 5-επίπεδης **Αρχιτεκτονικής του Δείκτη Πιστοποιημένου Blockchain** (CMM Επίπεδο 3 κατ' ελάχιστον).
 2. **Ενσωμάτωση των Blockchain ως Αποδεικτική Ραχοκοκαλιά ΤΝ κατά ISO 42001**: Δώστε εντολή στον Επικεφαλής Υπεύθυνο Κινδύνου και στον Επικεφαλής Αρχιτέκτονα ΤΝ να ενσωματώσουν όλα τα μοντέλα μηχανικής μάθησης υψηλού αντικτύπου με ένα πιστοποιημένο blockchain, δημιουργώντας ένα ελεγκτικό καθολικό με εμφανή σημάδια παραποίησης για τις εκδόσεις μοντέλων, τα βάρη, τις εισόδους και τις αποφάσεις.
 3. **Έλεγχος της Αλυσίδας Εφοδιασμού Κόμβων Επικύρωσης (DORA Άρθρο 30)**: Απαιτήστε από το τμήμα προμηθειών να ελέγξει όλες τις τρίτες οντότητες που φιλοξενούν κόμβους επικύρωσης ή διαχειρίζονται τη φιλοξενία cloud για δίκτυα DLT, επιβάλλοντας συμμόρφωση με τα ίδια πρότυπα κυβερνοασφάλειας και λειτουργικής ανθεκτικότητας που εφαρμόζονται στους εσωτερικούς κόμβους cloud της τράπεζας.
 4. **Ευθυγράμμιση των Αρχιτεκτονικών Καθολικού με τα CPMI-IOSCO και BCBS 239**: Δώστε εντολή στην ομάδα μηχανικής πλατφόρμας να ευθυγραμμίσει την τηλεμετρία εξόδου του καθολικού απευθείας με τις απαιτήσεις αναφοράς δεδομένων **BCBS 239** και διασφαλίστε ότι οι παράμετροι συναίνεσης και οριστικότητας διακανονισμού συμμορφώνονται αυστηρά με τις **Αρχές 8 και 9 των CPMI-IOSCO**.
@@ -158,8 +158,8 @@ sequenceDiagram
 
 * Basel Committee on Banking Supervision (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).
 * Committee on Payments and Market Infrastructures and Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
 * European Parliament and Council of the European Union, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. Available at: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
-* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
+* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Available at: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

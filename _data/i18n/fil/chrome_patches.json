@@ -1,21 +1,21 @@
 {
-  "_comment": "DRAFT inline chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT inline chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Pag-sign up sa newsletter\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — mga research note tungkol sa payments, AI at post-quantum crypto. Walang spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: mga research note tungkol sa payments, AI at post-quantum crypto. Walang spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"ikaw@bangko.ph\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Pag-sign up sa newsletter — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Pag-sign up sa newsletter · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

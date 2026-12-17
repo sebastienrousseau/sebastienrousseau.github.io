@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA nu este PSD2 cu mai multe endpointuri. Aderarea la o schemă, accesul tarifat și un domeniu mult mai larg transformă finanțele deschise într-o piață la care băncile trebuie să adere — iar termenii se scriu acum."
+twitter_description: "FiDA nu este PSD2 cu mai multe endpointuri. Aderarea la o schemă, accesul tarifat și un domeniu mult mai larg transformă finanțele deschise într-o piață la care băncile trebuie să adere: iar termenii se scriu acum."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logoul lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 a cerut băncilor un API. FiDA le cere să intre pe o piață.
 
-**Sub PSD2, o bancă se putea conforma pe cont propriu.** Construiește endpointul, publică specificația, atinge ținta de disponibilitate, gata. Propunerea Comisiei Europene privind accesul la date financiare elimină această opțiune. Conformitatea trece printr-o schemă de partajare a datelor financiare — un acord-cadru negociat între deținători de date, utilizatori de date și reprezentanți ai clienților — și nicio instituție nu poate constitui una singură. Munca tehnică este jumătatea mai mică. Jumătatea mai mare este o negociere comercială despre domeniul de aplicare, standarde, răspundere și preț, iar ea se desfășoară acum, în timp ce majoritatea băncilor așteaptă un text final.
+**Sub PSD2, o bancă se putea conforma pe cont propriu.** Construiește endpointul, publică specificația, atinge ținta de disponibilitate, gata. Propunerea Comisiei Europene privind accesul la date financiare elimină această opțiune. Conformitatea trece printr-o schemă de partajare a datelor financiare (un acord-cadru negociat între deținători de date, utilizatori de date și reprezentanți ai clienților) și nicio instituție nu poate constitui una singură. Munca tehnică este jumătatea mai mică. Jumătatea mai mare este o negociere comercială despre domeniul de aplicare, standarde, răspundere și preț, iar ea se desfășoară acum, în timp ce majoritatea băncilor așteaptă un text final.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> FiDA nu este PSD2 cu mai multe endpointuri. Trei rupturi structurale schimbă înțelesul conformității: accesul este guvernat de o schemă la care trebuie să aderi, nu de o interfață pe care o construiești singur; deținătorii de date pot solicita o compensație rezonabilă, așa că accesul devine un produs tarifat, nu o obligație gratuită; iar domeniul de aplicare acoperă credite ipotecare, economii, investiții, pensii și asigurări generale — produsele din care băncile chiar câștigă. Textul este încă în trilog, dar schemele care vor defini standardele se proiectează acum, iar acolo stă pârghia.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> FiDA nu este PSD2 cu mai multe endpointuri. Trei rupturi structurale schimbă înțelesul conformității: accesul este guvernat de o schemă la care trebuie să aderi, nu de o interfață pe care o construiești singur; deținătorii de date pot solicita o compensație rezonabilă, așa că accesul devine un produs tarifat, nu o obligație gratuită; iar domeniul de aplicare acoperă credite ipotecare, economii, investiții, pensii și asigurări generale: produsele din care băncile chiar câștigă. Textul este încă în trilog, dar schemele care vor defini standardele se proiectează acum, iar acolo stă pârghia.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Nu te poți conforma unilateral.</strong> O schemă de partajare a datelor financiare este un acord-cadru multipartit care acoperă standarde, cerințe de interfață, alocarea răspunderii și soluționarea litigiilor. Aderarea este calea către conformitate.</li>
   <li><strong>Accesul la date capătă un preț.</strong> Spre deosebire de accesul gratuit la conturile de plăți din PSD2, propunerea permite deținătorilor de date o compensație rezonabilă, legată de costul punerii datelor la dispoziție. Este o capabilitate de tarifare pe care majoritatea băncilor nu o au.</li>
-  <li><strong>Domeniul de aplicare atinge produsele profitabile.</strong> Credite ipotecare, împrumuturi, economii, investiții, cripto-active, pensii și asigurări generale — nu doar contul curent.</li>
+  <li><strong>Domeniul de aplicare atinge produsele profitabile.</strong> Credite ipotecare, împrumuturi, economii, investiții, cripto-active, pensii și asigurări generale: nu doar contul curent.</li>
   <li><strong>Textul nu este final, și tocmai asta contează.</strong> FiDA a fost aproape abandonată la începutul lui 2025 și a supraviețuit. Rămâne în trilog, iar regulamentele schemelor se redactează în paralel de către cine se prezintă la masă.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectură conexă:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Planul Payments Forward al Regatului Unit în 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 după migrare: transformarea datelor de plată în produse bancare</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Orice strategie construită pe FiDA trebuie să pornească de la o descriere onestă a stadiului real al dosarului.
 
-Comisia a propus-o în **iunie 2023**, împreună cu pachetul privind plățile care conține PSD3 și Regulamentul privind serviciile de plată. La începutul lui 2025, o versiune scursă a programului de lucru al Comisiei sugera că FiDA ar putea fi retrasă — semnalată atunci ca răspuns la îngrijorările privind povara asupra instituțiilor financiare din UE. Programul de lucru final a păstrat-o între propunerile în curs, iar negocierea a continuat. A trecut prin trilog, iar instituțiile lucrează spre un acord politic, cu obligații care ar urma să intre etapizat în vigoare după adoptare, pe măsură ce schemele se constituie.
+Comisia a propus-o în **iunie 2023**, împreună cu pachetul privind plățile care conține PSD3 și Regulamentul privind serviciile de plată. La începutul lui 2025, o versiune scursă a programului de lucru al Comisiei sugera că FiDA ar putea fi retrasă: semnalată atunci ca răspuns la îngrijorările privind povara asupra instituțiilor financiare din UE. Programul de lucru final a păstrat-o între propunerile în curs, iar negocierea a continuat. A trecut prin trilog, iar instituțiile lucrează spre un acord politic, cu obligații care ar urma să intre etapizat în vigoare după adoptare, pe măsură ce schemele se constituie.
 
 Din acest istoric decurg două lucruri, care trag în direcții opuse.
 
 Propunerea este **viabilă politic, dar nu sigură politic**, așa că un program care presupune că textul actual va ieși neschimbat este expus. Domeniul de aplicare, calendarul și mecanismul de compensație sunt exact prevederile care se mișcă în trilog.
 
-În același timp, părțile cu cele mai mari șanse să supraviețuiască sunt cele **structurale** — guvernanța prin scheme, panourile de gestionare a permisiunilor, compensația ca principiu — fiindcă ele sunt arhitectura propunerii, nu parametrii ei. Sunt și părțile cu cel mai lung timp de execuție.
+În același timp, părțile cu cele mai mari șanse să supraviețuiască sunt cele **structurale** (guvernanța prin scheme, panourile de gestionare a permisiunilor, compensația ca principiu) fiindcă ele sunt arhitectura propunerii, nu parametrii ei. Sunt și părțile cu cel mai lung timp de execuție.
 
 Postura corectă nu este, prin urmare, nici „așteptăm textul final”, nici „construim după proiectul actual”. Este să construiești capabilitățile pe care le cere orice versiune plauzibilă și să fii prezent acolo unde se decid parametrii.
 
@@ -154,7 +154,7 @@ Aceasta este partea cel mai slab dotată cu resurse din programul FiDA mediu. In
 
 PSD2 a obligat băncile să ofere gratuit accesul la conturile de plăți. Propunerea FiDA ia o poziție diferită: deținătorii de date pot solicita o **compensație rezonabilă** de la utilizatorii de date, legată de costul punerii datelor la dispoziție, pe baza unei metodologii obiective, transparente și nediscriminatorii.
 
-Această singură schimbare convertește o obligație în ceva mai apropiat de o linie de produs reglementată — și cere o capabilitate de care majoritatea băncilor nu au avut niciodată nevoie.
+Această singură schimbare convertește o obligație în ceva mai apropiat de o linie de produs reglementată: și cere o capabilitate de care majoritatea băncilor nu au avut niciodată nevoie.
 
 ### Tabelul 2: La ce trebuie să răspundă o poziție defendabilă privind compensația
 
@@ -179,16 +179,16 @@ Trei capabilități poartă timpul de execuție și niciuna nu depinde de textul
 
 **Normalizarea datelor de produs.** O schemă va defini formate comune. Oricare ar fi ele, munca de mapare a datelor de produs moștenite către *orice* standard extern este aceeași muncă și este cel mai mare element din plan.
 
-**Starea permisiunilor ca infrastructură.** Un panou este o vizualizare. Sub el trebuie să stea o evidență durabilă și auditabilă a permisiunii acordate, de către cine, asupra căror date, pentru cât timp și când a fost retrasă — interogabilă în timp real de fiecare sistem care servește o cerere. Instituțiile care construiesc panoul înaintea registrului de permisiuni construiesc exact lucrul pe care va trebui să îl reconstruiască.
+**Starea permisiunilor ca infrastructură.** Un panou este o vizualizare. Sub el trebuie să stea o evidență durabilă și auditabilă a permisiunii acordate, de către cine, asupra căror date, pentru cât timp și când a fost retrasă: interogabilă în timp real de fiecare sistem care servește o cerere. Instituțiile care construiesc panoul înaintea registrului de permisiuni construiesc exact lucrul pe care va trebui să îl reconstruiască.
 
 ## Manualul operațional
 
-1. **Pune pe cineva în discuția despre schemă.** Nu un arhitect — un negociator comercial cu mandat pe răspundere și tarifare. Este acțiunea cu cea mai mare pârghie disponibilă și cea mai des amânată.
+1. **Pune pe cineva în discuția despre schemă.** Nu un arhitect: un negociator comercial cu mandat pe răspundere și tarifare. Este acțiunea cu cea mai mare pârghie disponibilă și cea mai des amânată.
 2. **Calculează acum costul furnizării de date.** Construiește modelul de atribuire cât timp este o chestiune internă. O metodologie de compensație inventată sub presiunea negocierii nu va rezista scrutinului.
 3. **Începe reconcilierea identității înainte de fixarea domeniului de aplicare.** Orice versiune a FiDA cere să știi că un client este un singur client. Nimic din asta nu se schimbă în trilog.
 4. **Construiește registrul de permisiuni, nu panoul.** Artefactul vizibil înseamnă o săptămână de lucru pe front-end. Evidența de dedesubt este partea cu o coadă de doi ani.
 5. **Inventariază silozurile onest.** Identifică ce produse din domeniul de aplicare nu pot produce astăzi date structurate și actuale. Lista aceea este adevăratul plan de program.
-6. **Urmărește domeniul de aplicare, nu titlurile din presă.** Parametrii cu cele mai mari șanse să se miște în trilog — care produse, care date, ce calendar — sunt exact cei pe care planul tău trebuie să îi poată absorbi fără reproiectare.
+6. **Urmărește domeniul de aplicare, nu titlurile din presă.** Parametrii cu cele mai mari șanse să se miște în trilog (care produse, care date, ce calendar) sunt exact cei pe care planul tău trebuie să îi poată absorbi fără reproiectare.
 
 PSD2 a învățat băncile să trateze datele deschise ca pe un cost de conformitate de minimizat. Acel reflex este un punct de plecare greșit aici. Când accesul este tarifat, delimitat prin negociere și acoperă produsele din care o bancă chiar câștigă, instituțiile care îl tratează ca pe o piață vor fixa termenii pentru cele care îl tratează ca pe o povară.
 
@@ -207,7 +207,7 @@ Un acord-cadru între deținători de date, utilizatori de date și reprezentan�
 Părțile de care are nevoie orice versiune: reconcilierea identității clientului între silozurile de produs, normalizarea datelor de produs moștenite către un standard extern și un registru de permisiuni durabil sub panou. Niciuna dintre ele nu depinde de felul în care se așază domeniul de aplicare sau calendarul, iar toate trei au timpi de execuție lungi.
 
 **Ar trebui să ne opunem FiDA sau să o îmbrățișăm?**  
-Să te opui unei propuneri care a supraviețuit deja unei tentative de retragere este o folosire slabă a ferestrei rămase. Întrebarea mai productivă este dacă instituția ta este net deținător de date sau net utilizator de date în segmentele care o interesează — fiindcă asta determină dacă îți dorești metodologia de compensație sus sau jos, iar acea dispută se tranșează în schemă, nu la Bruxelles.
+Să te opui unei propuneri care a supraviețuit deja unei tentative de retragere este o folosire slabă a ferestrei rămase. Întrebarea mai productivă este dacă instituția ta este net deținător de date sau net utilizator de date în segmentele care o interesează: fiindcă asta determină dacă îți dorești metodologia de compensație sus sau jos, iar acea dispută se tranșează în schemă, nu la Bruxelles.
 
 ## Referințe
 

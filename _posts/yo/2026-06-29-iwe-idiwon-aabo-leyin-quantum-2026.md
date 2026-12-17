@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tábìlì ìgbìmọ̀ olórí oníṣirò àfojúrí tó ń yo padà sí àwọn ọ̀nà-lattice quantum — àpẹẹrẹ ìṣàkóso ìpele-ìlànà tí ó nílò láti ṣíkiri àjọṣe báńkì pàtàkì sí FIPS 203 àti 204"
+banner_alt: "Tábìlì ìgbìmọ̀ olórí oníṣirò àfojúrí tó ń yo padà sí àwọn ọ̀nà-lattice quantum: àpẹẹrẹ ìṣàkóso ìpele-ìlànà tí ó nílò láti ṣíkiri àjọṣe báńkì pàtàkì sí FIPS 203 àti 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -91,7 +91,7 @@ webmaster: "contact@sebastienrousseau.com"
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìbámu G20 àti àwọn ọjọ́ kẹ́yìn tó muna.</strong> Àwọn alábòójútó àgbáyé ti gbé àwọn ọdún ìpẹ̀kun-2020 kalẹ̀ gẹ́gẹ́ bí ọjọ́ kẹ́yìn tó muna fún ìyẹsẹ̀ aláìléwu-quantum, tí ó ń béèrè pé kí àwọn àjọṣe fi ìtẹ̀síwájú ìṣíkiri tí a lè wọ̀n hàn.</li>
-  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Lẹ́gbẹ̀ẹ́ BOM software, CBOM jẹ́ àkójọpọ̀ ìwòye, aládàṣe, tó wà ní àkókò-gidi ti gbogbo dúkìá cryptography — tó pọn dandan láti rí àfihàn kọjá ẹ̀wọ̀n ìpèsè.</li>
+  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Lẹ́gbẹ̀ẹ́ BOM software, CBOM jẹ́ àkójọpọ̀ ìwòye, aládàṣe, tó wà ní àkókò-gidi ti gbogbo dúkìá cryptography: tó pọn dandan láti rí àfihàn kọjá ẹ̀wọ̀n ìpèsè.</li>
   <li><strong>Ìfihàn Harvest-Now-Decrypt-Later (HNDL).</strong> Àwọn ọ̀tá ń gbá ẹrù dátà ìsanwó wholesale tó wúwo tí a fi cryptography bò mú lóòótọ́ báyìí, wọ́n sì ń pa á mọ́; dída èyí kù béèrè ìfisẹ̀ kíákíá ti àwọn ìpilẹ̀ṣẹ̀ PQC arabara.</li>
   <li><strong>Ìṣàkóso fiduciary nípasẹ̀ crypto-agility.</strong> Crypto-agility jẹ́ àmì ìṣàkóso tí a lè wọ̀n. Agbára láti yí àwọn primitive cryptography padà láìnílò ìmọ̀-ẹ̀rọ pàtó tuntun (lílo àwọn ìpilẹ̀ bíi KyberLib) báyìí jẹ́ ojúṣe ìpele-ìgbìmọ̀ olórí lábẹ́ SM&CR.</li>
 </ul>
@@ -161,11 +161,11 @@ graph TD
 
 ## Ìparí
 
-Ohun-ìní cryptography ti báńkì Ìpele-1 kì í ṣe ọ̀ràn CISO mọ́. Ó jẹ́ amọ́dàá fiduciary. NIST FIPS 203 àti 204 ń gbé àwọn algorithm kalẹ̀; DORA Article 5 ń gbé ojú-ìbo ojúṣe kalẹ̀; SM&CR ń so ó mọ́ olùṣàkóso àgbà tí orúkọ rẹ̀ wà. Ìwé-ìdíwọ̀n tó wà lókè — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — ń fún ìgbìmọ̀ olórí ní nọ́ńbà mẹ́rin tí ó nílò láti ṣe ìṣàkóso ohun-ìní yẹn láìnílò láti ka kóòdù cryptography.
+Ohun-ìní cryptography ti báńkì Ìpele-1 kì í ṣe ọ̀ràn CISO mọ́. Ó jẹ́ amọ́dàá fiduciary. NIST FIPS 203 àti 204 ń gbé àwọn algorithm kalẹ̀; DORA Article 5 ń gbé ojú-ìbo ojúṣe kalẹ̀; SM&CR ń so ó mọ́ olùṣàkóso àgbà tí orúkọ rẹ̀ wà. Ìwé-ìdíwọ̀n tó wà lókè (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) ń fún ìgbìmọ̀ olórí ní nọ́ńbà mẹ́rin tí ó nílò láti ṣe ìṣàkóso ohun-ìní yẹn láìnílò láti ka kóòdù cryptography.
 
 Nọ́ńbà tó ṣe pàtàkì jùlọ ni HNDL Exposure. Gbogbo ìwé encrypted-àtijọ́ tó jókòó nínú àkójọ ìsanwó-wholesale lónìí yóò ṣeé kà ní ọjọ́ tí wọ́n bá kọ́kọ́ fi cryptographically relevant quantum computer ránṣẹ́. Ìka-ìka náà ń lọ lọ́nà ìdákẹ́jẹ́ tí kò sì dọ́gba: àwọn olùdáàbò lè ṣiṣẹ́ lórí dátà tí wọ́n ní nìkan, àwọn ọ̀tá sì lè ṣiṣẹ́ lórí dátà tí wọ́n ti fi gbá kúrò ní ọdún sẹ́yìn. Àdéhùn bond corporate ọdún-30 tí a fi RSA-2048 fi bò ní 2024 jẹ́ àdéhùn tó ń pàdánù ìdánilójú ìpamọ́ rẹ̀ ní ọjọ́ tí CRQC bá bẹ̀rẹ̀ sí ṣiṣẹ́.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) àti àwọn ojúgbà rẹ̀ ń yí èyí padà láti ìkọ pẹpẹ-ọdún púpọ̀ sí ìyípadà ìṣètò. Iṣẹ́ ìgbìmọ̀ olórí kì í ṣe kíkọ kóòdù náà. Iṣẹ́ ìgbìmọ̀ olórí ni láti béèrè pé Crypto-Agility Readiness Index — ìpín àwọn ohun-èlò pàtàkì lẹ́yìn ojú-iṣẹ́ cryptography abstract — kọjá 85 % nínú oṣù méjìlá, kí ó sì ka ìwé-ìdíwọ̀n oníṣẹ̀rúkẹ́rin.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) àti àwọn ojúgbà rẹ̀ ń yí èyí padà láti ìkọ pẹpẹ-ọdún púpọ̀ sí ìyípadà ìṣètò. Iṣẹ́ ìgbìmọ̀ olórí kì í ṣe kíkọ kóòdù náà. Iṣẹ́ ìgbìmọ̀ olórí ni láti béèrè pé Crypto-Agility Readiness Index, ìpín àwọn ohun-èlò pàtàkì lẹ́yìn ojú-iṣẹ́ cryptography abstract, kọjá 85 % nínú oṣù méjìlá, kí ó sì ka ìwé-ìdíwọ̀n oníṣẹ̀rúkẹ́rin.
 
 <aside class="author-card" aria-label="Nípa òǹkọ̀wé"><img alt="Àwòrán Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Olùmọ̀ràn ìmọ̀-ẹ̀rọ báńkì àgbà tó ń kọ̀wé lórí AI tó wúlò, ìṣíkiri ISO 20022, cryptography lẹ́yìn-quantum fún àwọn iṣẹ́ ìnáwó, àti ìyípadà ètò ti àwọn ìsanwó wholesale.</span><span class="author-credentials">Ó ti lo ọdún 20+ kọjá HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Àyẹ̀wò ìkẹyìn <time datetime="2026-06-29">2026-06-29</time>.</p>

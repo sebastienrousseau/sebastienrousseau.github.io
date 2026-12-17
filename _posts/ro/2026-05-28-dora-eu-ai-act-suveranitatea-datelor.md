@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, suveranitatea datelor bănci, reziliență operațională, risc de concentrare cloud, conformitate AI servicii financiare, AI cu risc ridicat"
 language: "ro"
-excerpt: "DORA, EU AI Act, GDPR, riscul de concentrare cloud și suveranitatea datelor converg într-o singură stivă de conformitate bancară pentru 2026. Întrebarea strategică este disciplina de proiectare — rularea conformității, guvernanței AI, dovezilor de reziliență TIC și alegerilor privind datele suverane ca o arhitectură, nu cinci programe paralele."
+excerpt: "DORA, EU AI Act, GDPR, riscul de concentrare cloud și suveranitatea datelor converg într-o singură stivă de conformitate bancară pentru 2026. Întrebarea strategică este disciplina de proiectare: rularea conformității, guvernanței AI, dovezilor de reziliență TIC și alegerilor privind datele suverane ca o arhitectură, nu cinci programe paralele."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "ro_RO"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Stiva de conformitate bancară 2026 — reziliență DORA, transparență EU AI Act, control suveran al datelor, jurnale AI, concentrare cloud și dovezi privind furnizorii terți."
+item_description: "Stiva de conformitate bancară 2026: reziliență DORA, transparență EU AI Act, control suveran al datelor, jurnale AI, concentrare cloud și dovezi privind furnizorii terți."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Stiva de conformitate bancară 2026 — reziliență DORA, transparență EU AI Act, control suveran al datelor, jurnale AI, concentrare cloud și dovezi privind furnizorii terți."
+twitter_description: "Stiva de conformitate bancară 2026: reziliență DORA, transparență EU AI Act, control suveran al datelor, jurnale AI, concentrare cloud și dovezi privind furnizorii terți."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo al lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> DORA, EU AI Act, GDPR, riscul de concentrare cloud și regulile de suveranitate a datelor converg în 2026 într-o singură stivă de conformitate pentru bănci. Întrebarea strategică s-a deplasat de la „ce cadru de implementat" către „ce arhitectură orchestrează toate cinci" — rularea dovezilor de reziliență TIC, clasificării riscului AI, evidențelor privind temeiul juridic, limitelor de concentrare ale terților și alegerilor privind datele suverane printr-un singur model operațional pe care supervizorii îl pot audita. Cinci programe paralele construiesc riscul operațional al deceniului următor; un singur strat de orchestrare cu dovezi măsurabile câștigă.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> DORA, EU AI Act, GDPR, riscul de concentrare cloud și regulile de suveranitate a datelor converg în 2026 într-o singură stivă de conformitate pentru bănci. Întrebarea strategică s-a deplasat de la „ce cadru de implementat" către „ce arhitectură orchestrează toate cinci": rularea dovezilor de reziliență TIC, clasificării riscului AI, evidențelor privind temeiul juridic, limitelor de concentrare ale terților și alegerilor privind datele suverane printr-un singur model operațional pe care supervizorii îl pot audita. Cinci programe paralele construiesc riscul operațional al deceniului următor; un singur strat de orchestrare cu dovezi măsurabile câștigă.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Cele cinci regimuri sunt o problemă unică de arhitectură.</strong> DORA (reziliență TIC) + AI Act (riscul modelului) + GDPR (date) + concentrare cloud + suveranitate sunt unghiuri diferite asupra aceleiași întrebări de supraveghere: puteți dovedi controlul de la un capăt la altul?</li>
-  <li><strong>Dovezile sunt livrabilul, nu politica.</strong> Autoritățile de reglementare cer artefacte auditabile — clasificări de risc, jurnale de incidente, documentație a modelelor, hărți ale subprocesatorilor — produse ca subprodus al operațiunilor, nu asamblate în panică înaintea unei inspecții.</li>
+  <li><strong>Dovezile sunt livrabilul, nu politica.</strong> Autoritățile de reglementare cer artefacte auditabile (clasificări de risc, jurnale de incidente, documentație a modelelor, hărți ale subprocesatorilor) produse ca subprodus al operațiunilor, nu asamblate în panică înaintea unei inspecții.</li>
   <li><strong>Suveranitatea este acum o constrângere de proiectare.</strong> Deciziile privind rezidența datelor, strategia de ieșire și rutarea jurisdicțională se regăsesc în arhitectura platformei 2026, nu în notele de subsol juridice.</li>
-  <li><strong>Guvernanța AI funcționează în timp real.</strong> Clasificarea cu risc ridicat din AI Act, monitorizarea post-comercializare și raportarea incidentelor necesită dovezi la viteza fluxului de lucru — rapoartele batch nu țin pasul.</li>
+  <li><strong>Guvernanța AI funcționează în timp real.</strong> Clasificarea cu risc ridicat din AI Act, monitorizarea post-comercializare și raportarea incidentelor necesită dovezi la viteza fluxului de lucru: rapoartele batch nu țin pasul.</li>
   <li><strong>Fragmentarea este inamicul.</strong> Cinci echipe de conformitate, cinci instrumente, cinci depozite de dovezi = eșec viitor de audit. Un singur strat de orchestrare cu economie măsurabilă câștigă.</li>
 </ul>
 </aside>

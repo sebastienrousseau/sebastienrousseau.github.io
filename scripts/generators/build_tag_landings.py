@@ -15,7 +15,7 @@ against the corpus), emits a focused landing page:
   - JSON-LD     : CollectionPage + ItemList (Schema.org)
 
 The page reuses the just-emitted ``public/tags/index.html`` cover as
-a TEMPLATE skeleton — head/nav/footer/CSS link/CSP placeholders are
+a TEMPLATE skeleton: head/nav/footer/CSS link/CSP placeholders are
 all in place, so we just swap the content area. The follow-up
 postbuild pass fingerprints CSS, stamps hreflang (we leave a
 placeholder), and re-stamps the CSP hashes; locale forks come from
@@ -77,7 +77,7 @@ TEMPLATE_PATH = PUBLIC / "tags" / "index.html"
 # /categories/index.html.
 # Per-locale tags-path segment. Matches the hreflang chain already
 # emitted on /tags/index.html. The canonical tag slug stays English
-# (post-quantum-cryptography, iso-20022, …) — localising the slug
+# (post-quantum-cryptography, iso-20022, …): localising the slug
 # itself is a future polish; for now we get URL parity at /<lang>/
 # <localised-tags-segment>/<canonical>/index.html.
 LOCALES_NON_EN = [code for code in LOCALE_TAGS_PATH if code != "en"]
@@ -88,13 +88,13 @@ from _core import DATED_SLUG_RE as _DATED_SLUG_RE  # canonical dated-slug matche
 
 _HTML_LANG_RE = re.compile(r'<html lang="[^"]*"', re.IGNORECASE)
 # The /tags/index.html cover template carries a leftover hero section
-# from its own markdown frontmatter — `<section class="ap-hero"><h1>
+# from its own markdown frontmatter: `<section class="ap-hero"><h1>
 # Sebastien Rousseau</h1>…</section>`. Each landing supplies its own
 # `<h1>` inside the wrap-div, so we strip the cover's hero to keep
 # the page at exactly one h1 (WCAG 2.4.6 + 1.3.1 AAA).
 
 
-# Tiny per-card share rail — 6 monochrome SVG glyphs (X, LinkedIn, Facebook,
+# Tiny per-card share rail: 6 monochrome SVG glyphs (X, LinkedIn, Facebook,
 # WhatsApp, email, copy-link). Mirrors build_listings._card_share_rail; copied
 # here so build_tag_landings stays import-self-contained.
 
@@ -109,7 +109,7 @@ def _extract_excerpt(text: str) -> str:
 
 
 def _extract_banner(text: str, title: str) -> tuple[str, str]:
-    """Return (banner_url, banner_alt) — banner_alt falls back to title."""
+    """Return (banner_url, banner_alt): banner_alt falls back to title."""
     banner_m = _BANNER_FM_RE.search(text)
     banner_alt_m = _BANNER_ALT_FM_RE.search(text)
     banner = _strip_fm_quotes(banner_m.group(1)) if banner_m else _DEFAULT_BANNER
@@ -197,7 +197,7 @@ def _walk(
     * per-canonical [(title, iso-date, slug, excerpt, pillars, banner,
       banner_alt), ...] newest first
     * per-canonical Counter of OTHER canonicals that co-occur on the
-      same posts — drives the "related tags" sidebar.
+      same posts: drives the "related tags" sidebar.
     """
     amap = _alias_map(taxonomy)
     posts: dict[str, list[tuple[str, str, str, str, list[str], str, str]]] = (
@@ -219,7 +219,7 @@ def _walk(
 
 def _load_locale_article_slugs(lang: str) -> dict[str, str]:
     """Return {en-slug: locale-slug} from ``_data/i18n/<lang>/slugs.json``.
-    Returns {} when the file is missing — locale forks then keep the
+    Returns {} when the file is missing: locale forks then keep the
     EN article links rather than 404 silently."""
     import json
 
@@ -257,7 +257,7 @@ def _load_fr_to_en_slug_map(lang: str) -> dict[str, str]:
 def _load_locale_post_index(lang: str) -> dict[str, tuple[str, str, str, str]]:
     """Return ``{en_slug: (locale_slug, locale_title, locale_excerpt,
     locale_banner)}`` for every dated post in ``_posts/<lang>/``. Same
-    contract as build_listings._load_locale_post_index — duplicated
+    contract as build_listings._load_locale_post_index: duplicated
     here to keep build_tag_landings importable without forcing a
     cross-module import. Posts present only in EN fall back to the
     EN card content at render time."""
@@ -279,7 +279,7 @@ def _load_locale_post_index(lang: str) -> dict[str, tuple[str, str, str, str]]:
 _HREFLANG_ARTICLE_RE = re.compile(r'href="/(\d{4}-\d{2}-\d{2}-[^/"]+)/"')
 # JSON-LD "inLanguage":"en" / "en-GB" strings sprinkled across the EN
 # template. validate_jsonld.py flags them when the <html lang> base
-# doesn't match — see the build's JSON-LD validation step. Update in
+# doesn't match: see the build's JSON-LD validation step. Update in
 # place for each locale fork.
 _INLANG_RE = re.compile(r'"inLanguage":\s*"(?:en|en-GB|en-US)"')
 
@@ -300,7 +300,7 @@ def _localise_html_links(
     out = _CANONICAL_RE.sub(f'<link rel="canonical" href="{canonical}"', out, count=1)
     out = _OG_URL_RE.sub(f'<meta property="og:url" content="{canonical}"', out, count=1)
 
-    # Article slug remap — strict {en-slug} matches only so we don't
+    # Article slug remap: strict {en-slug} matches only so we don't
     # silently rewrite unrelated hrefs.
     def _swap_article(m: re.Match[str]) -> str:
         en_slug = m.group(1)
@@ -317,12 +317,12 @@ def _localise_html_links(
 
 def _translate_chrome_for(lang: str, html: str) -> str:
     """Run the EN shell through ``build_translations.translate_chrome``
-    bound to ``lang`` — translates nav, footer, search labels, aria
+    bound to ``lang``: translates nav, footer, search labels, aria
     attributes, language menu, dates. Keeps the body content (which
     is generator-emitted EN text) untouched. Raises ``RuntimeError`` if
     the package isn't importable so silent EN-chrome leaks don't ship."""
     # Ensure repo root is on sys.path even when this module is invoked
-    # as a script (`python3 scripts/generators/build_tag_landings.py`) —
+    # as a script (`python3 scripts/generators/build_tag_landings.py`):
     # otherwise the `scripts.generators...` package path won't resolve
     # and the import would have to fall back to untranslated chrome.
     import sys as _sys
@@ -401,7 +401,7 @@ def _write_category_locale_forks(
 ) -> int:
     """Same lang/canonical/links rewrite as tag-landing locales. The
     /categories/ path stays English across all locales (no localised
-    segment for this round — a future polish can add per-locale
+    segment for this round: a future polish can add per-locale
     "catégories" / "categorías" / etc.).
 
     Cards inside the "Recent articles" rail get re-rendered with

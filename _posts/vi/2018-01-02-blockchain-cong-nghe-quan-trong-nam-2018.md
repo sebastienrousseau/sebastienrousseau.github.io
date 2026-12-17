@@ -1,7 +1,7 @@
 ---
 title: 'Blockchain: công nghệ quan trọng trong năm 2018'
 subtitle: 'Vì sao các sổ cái phân tán định nghĩa lại tin cậy, hợp đồng và giá trị'
-description: 'Blockchain định hình lại tin cậy số, hợp đồng thông minh và thanh toán xuyên biên giới — vì sao 2018 là năm bản lề cho hạ tầng tài chính.'
+description: 'Blockchain định hình lại tin cậy số, hợp đồng thông minh và thanh toán xuyên biên giới: vì sao 2018 là năm bản lề cho hạ tầng tài chính.'
 date: 'January 2, 2018'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -58,7 +58,7 @@ Khả năng mở rộng vẫn là vấn đề: các blockchain công khai như B
 
 ### 2018 và những năm tiếp theo
 
-Năm 2018 không phải là năm blockchain thay thế các hệ thống hiện hữu. Đó là năm các tổ chức tài chính lớn — HSBC, JPMorgan, các ngân hàng trung ương — bắt đầu nghiêm túc đưa các thí điểm vào sản xuất. Các năm tiếp theo sẽ quyết định liệu công nghệ này có thực sự định nghĩa lại tin cậy trong xã hội số hay không.
+Năm 2018 không phải là năm blockchain thay thế các hệ thống hiện hữu. Đó là năm các tổ chức tài chính lớn (HSBC, JPMorgan, các ngân hàng trung ương) bắt đầu nghiêm túc đưa các thí điểm vào sản xuất. Các năm tiếp theo sẽ quyết định liệu công nghệ này có thực sự định nghĩa lại tin cậy trong xã hội số hay không.
 
 ## Kết luận
 

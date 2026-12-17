@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Rack de data center iluminado à noite — simbolizando a edge inspecionável, controlável por agente e de código aberto sobre a qual o CloudCDN é construído"
+banner_alt: "Rack de data center iluminado à noite: simbolizando a edge inspecionável, controlável por agente e de código aberto sobre a qual o CloudCDN é construído"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: blueprint de código aberto da edge AI-nativa"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN é um blueprint de código aberto para a edge AI-nativa — gateway MCP zero trust com 42 ferramentas, limitação de taxa atômica via Durable Objects, passkeys WebAuthn, signed URLs, proveniência SLSA Level 3 e 3.185 testes com 100% de cobertura, mapeados a DORA, BCBS 239 e Basel III."
+excerpt: "CloudCDN é um blueprint de código aberto para a edge AI-nativa: gateway MCP zero trust com 42 ferramentas, limitação de taxa atômica via Durable Objects, passkeys WebAuthn, signed URLs, proveniência SLSA Level 3 e 3.185 testes com 100% de cobertura, mapeados a DORA, BCBS 239 e Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> A tecnologia empresarial em 2026 é definida pela convergência entre execução serverless globalmente distribuída e IA agêntica. CDNs convencionais — construídas para cache de arquivos estáticos e roteamento básico de tráfego — estão estruturalmente obsoletas em uma era de orquestração ativa de dados em tempo real. O CloudCDN é um blueprint de código aberto que reposiciona a edge como um plano de controle ativo: runtimes serverless, coordenação stateful via Cloudflare Durable Objects e um gateway zero trust do Model Context Protocol (MCP) que permite a agentes autônomos de IA operar a infraestrutura web dentro de envelopes operacionais delimitados e protegidos criptograficamente.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> A tecnologia empresarial em 2026 é definida pela convergência entre execução serverless globalmente distribuída e IA agêntica. CDNs convencionais, construídas para cache de arquivos estáticos e roteamento básico de tráfego, estão estruturalmente obsoletas em uma era de orquestração ativa de dados em tempo real. O CloudCDN é um blueprint de código aberto que reposiciona a edge como um plano de controle ativo: runtimes serverless, coordenação stateful via Cloudflare Durable Objects e um gateway zero trust do Model Context Protocol (MCP) que permite a agentes autônomos de IA operar a infraestrutura web dentro de envelopes operacionais delimitados e protegidos criptograficamente.</p>
 <p class="post-lead-heading"><strong>Pontos-chave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Do cache estático ao plano de controle delimitado.</strong> O CloudCDN move a fronteira operacional para a edge, convertendo nós de CDN em portões de política ativos que executam decisões de segurança, roteamento e controle de acesso em frações de milissegundo.</li>
-  <li><strong>Coordenação stateful na edge.</strong> Cloudflare Durable Objects aplicam limitação de taxa atômica e coordenação de estado em tempo real, globalmente — sem condições de corrida distribuídas, sem abuso sistêmico de cotas entre regiões de edge.</li>
+  <li><strong>Coordenação stateful na edge.</strong> Cloudflare Durable Objects aplicam limitação de taxa atômica e coordenação de estado em tempo real, globalmente: sem condições de corrida distribuídas, sem abuso sistêmico de cotas entre regiões de edge.</li>
   <li><strong>Gestão agêntica segura da infraestrutura via MCP.</strong> Um gateway zero trust expõe 42 ferramentas MCP especializadas, permitindo que agentes de IA inspecionem, configurem e operem a infraestrutura sob limites assinados criptograficamente.</li>
   <li><strong>Segurança da cadeia de suprimentos como entregável do pipeline.</strong> Proveniência de build SLSA Level 3 via Sigstore/Cosign e 3.185 testes unitários com 100% de cobertura em cada release.</li>
   <li><strong>Evidência em nível de conselho, não dashboards.</strong> A telemetria de edge mapeia diretamente para a responsabilização do conselho do Artigo 5 da DORA, o reporte de risco do BCBS 239 e as regras de capital de risco operacional de Basel III.</li>
@@ -133,7 +133,7 @@ O ponto de referência de código aberto deste artigo é [cloudcdn.pro ⧉](http
 > - **Durable Objects tornam a limitação de taxa atômica.** A aplicação de cotas em tempo real e globalmente consistente fecha a janela de condição de corrida que limitadores de consistência eventual deixam aberta a atacantes e agentes com mau funcionamento.
 > - **Agentes operam a infraestrutura por meio de 42 ferramentas MCP delimitadas.** Cada invocação é validada contra passkeys WebAuthn, payloads assinados e política OPA antes de qualquer execução.
 > - **A cadeia de suprimentos faz parte do produto.** A proveniência SLSA Level 3 via Sigstore/Cosign vincula criptograficamente cada release ao seu código-fonte auditado.
-> - **Telemetria é evidência de conformidade.** As operações de edge mapeiam para o Artigo 5 da DORA, o BCBS 239 e o capital de risco operacional de Basel III — diretamente, não por relatórios a posteriori.
+> - **Telemetria é evidência de conformidade.** As operações de edge mapeiam para o Artigo 5 da DORA, o BCBS 239 e o capital de risco operacional de Basel III: diretamente, não por relatórios a posteriori.
 >
 ---
 
@@ -141,7 +141,7 @@ O ponto de referência de código aberto deste artigo é [cloudcdn.pro ⧉](http
 
 A TI corporativa em 2026 passou do provisionamento estático de infraestrutura para a orquestração de dados em tempo real, orientada a eventos. Duas forças de mercado impulsionam essa mudança.
 
-A primeira é a proliferação da IA agêntica. Modelos autônomos e agentes de software já executam tarefas operacionais complexas — mitigação automatizada de ameaças, decisões de roteamento, balanceamento de ledger em tempo real. Eles não usam dashboards. Eles fazem chamadas de ferramenta.
+A primeira é a proliferação da IA agêntica. Modelos autônomos e agentes de software já executam tarefas operacionais complexas: mitigação automatizada de ameaças, decisões de roteamento, balanceamento de ledger em tempo real. Eles não usam dashboards. Eles fazem chamadas de ferramenta.
 
 A segunda é a aplicação ativa do [Regulamento de Resiliência Operacional Digital (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulamento (UE) 2022/2554 relativo à resiliência operacional digital do setor financeiro"). Instituições bancárias já não podem depender de CDNs de terceiros opacas e proprietárias. Os reguladores exigem visibilidade completa da cadeia de suprimentos de software, capacidade de saída verificável e trilhas de auditoria criptográficas inalteráveis.
 
@@ -215,28 +215,28 @@ Para Chief Information Security Officers, CDNs proprietárias opacas representam
 
 O CloudCDN substitui essa assimetria por um modelo de confiança totalmente auditável e de código aberto, baseado em três mecanismos:
 
-1. **Proveniência matemática de build.** Sob SLSA Level 3, cada release é vinculada criptograficamente ao seu repositório GitHub de código aberto. Um CISO pode verificar — matematicamente, não contratualmente — que o binário em execução nos nós de edge globais da Cloudflare contém exatamente o código-fonte auditado.
+1. **Proveniência matemática de build.** Sob SLSA Level 3, cada release é vinculada criptograficamente ao seu repositório GitHub de código aberto. Um CISO pode verificar (matematicamente, não contratualmente) que o binário em execução nos nós de edge globais da Cloudflare contém exatamente o código-fonte auditado.
 2. **Auditorias de segurança contínuas e públicas.** O código é submetido a varreduras automatizadas, divulgação pública de vulnerabilidades e auditorias de código revisadas por pares. Obscuridade não é controle; revisão é.
-3. **Sem vendor lock-in (Artigo 28 da DORA).** A DORA exige que os bancos comprovem uma estratégia de saída clara e testada de provedores terceiros críticos. Como o CloudCDN é de código aberto e construído sobre primitivas serverless padrão, as instituições podem migrar configurações de edge da Cloudflare para outros runtimes serverless ou clusters Kubernetes privados — e evidenciar essa capacidade ao regulador.
+3. **Sem vendor lock-in (Artigo 28 da DORA).** A DORA exige que os bancos comprovem uma estratégia de saída clara e testada de provedores terceiros críticos. Como o CloudCDN é de código aberto e construído sobre primitivas serverless padrão, as instituições podem migrar configurações de edge da Cloudflare para outros runtimes serverless ou clusters Kubernetes privados: e evidenciar essa capacidade ao regulador.
 
 ## O padrão de edge em nível bancário
 
 O CloudCDN é projetado para atender aos padrões de conformidade do setor financeiro global, mapeando operações técnicas de edge diretamente para os frameworks que os supervisores de fato examinam:
 
 - **Gestão de risco de modelos ([SR 11-7 do Fed dos EUA ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Orientação de supervisão sobre gestão de risco de modelos") / SS1/23 do PRA britânico).** Modelos autônomos que executam tarefas operacionais caem sob a governança de risco de modelos. O gateway MCP do CloudCDN trata ferramentas agênticas como modelos quantitativos: limites estritos de política, registro em tempo real e aprovação humana obrigatória (human-in-the-loop) para ações de alto impacto.
-- **BCBS 239 (agregação de dados de risco).** Ao capturar, etiquetar e estruturar dados de transação na edge, as métricas operacionais são geradas em tempo real — atendendo aos requisitos do BCBS 239 de integridade de dados, tempestividade e rastreabilidade regulatória.
+- **BCBS 239 (agregação de dados de risco).** Ao capturar, etiquetar e estruturar dados de transação na edge, as métricas operacionais são geradas em tempo real: atendendo aos requisitos do BCBS 239 de integridade de dados, tempestividade e rastreabilidade regulatória.
 - **Artigo 5 da DORA (responsabilização do conselho).** O conselho carrega a responsabilidade pessoal final pela resiliência operacional. O CloudCDN traduz a telemetria de edge em evidência quantificada e verificável que conselheiros não técnicos podem levar a uma auditoria de responsabilidade pessoal.
-- **Capital de risco operacional de Basel III.** Os bancos mantêm capital regulatório contra risco operacional. Failover automatizado de DR e proveniência SLSA Level 3 reduzem o perfil de risco operacional da instituição — preservando capital no balanço, não apenas satisfazendo uma auditoria.
+- **Capital de risco operacional de Basel III.** Os bancos mantêm capital regulatório contra risco operacional. Failover automatizado de DR e proveniência SLSA Level 3 reduzem o perfil de risco operacional da instituição: preservando capital no balanço, não apenas satisfazendo uma auditoria.
 
 ## O que isso significa por tipo de banco
 
 ### Bancos globais sistemicamente importantes (G-SIBs)
 
-Os G-SIBs processam volumes massivos de transações em múltiplas jurisdições. A prioridade é substituir controles de perímetro legados e fragmentados por um único plano de edge unificado. Implantar o padrão CloudCDN permite a um G-SIB padronizar políticas de segurança, gateways de API e governança agêntica globalmente — e gerar pipelines de evidência em conformidade com a DORA como subproduto da operação, não como uma correria trimestral.
+Os G-SIBs processam volumes massivos de transações em múltiplas jurisdições. A prioridade é substituir controles de perímetro legados e fragmentados por um único plano de edge unificado. Implantar o padrão CloudCDN permite a um G-SIB padronizar políticas de segurança, gateways de API e governança agêntica globalmente: e gerar pipelines de evidência em conformidade com a DORA como subproduto da operação, não como uma correria trimestral.
 
 ### Bancos transacionais e corporativos
 
-Para bancos transacionais, o produto voltado ao cliente é um pacote de velocidade de execução, segurança e transparência de dados. O padrão CloudCDN permite que esses bancos exponham dashboards de API seguros e serviços de rastreamento de caixa em tempo real a tesoureiros corporativos — uma postura de edge resiliente que defende depósitos corporativos.
+Para bancos transacionais, o produto voltado ao cliente é um pacote de velocidade de execução, segurança e transparência de dados. O padrão CloudCDN permite que esses bancos exponham dashboards de API seguros e serviços de rastreamento de caixa em tempo real a tesoureiros corporativos: uma postura de edge resiliente que defende depósitos corporativos.
 
 ### Bancos regionais e de menor porte
 
@@ -248,7 +248,7 @@ A resiliência operacional deixou de ser uma métrica invisível de TI de back-o
 
 O roteiro para líderes seniores de tecnologia é curto:
 
-1. **Exija evidência como produto.** Orce pipelines automatizados e autodocumentados na edge — evidência gerada pela operação, não montada para o auditor.
+1. **Exija evidência como produto.** Orce pipelines automatizados e autodocumentados na edge: evidência gerada pela operação, não montada para o auditor.
 2. **Migre para controle stateful na edge.** Tire limitação de taxa, WAF e verificação de identidade dos servidores centralizados e leve-os a primitivas atômicas de edge.
 3. **Estabeleça limites agênticos criptográficos.** Imponha gateways MCP zero trust com validação de passkey e OPA para cada invocação automatizada de ferramenta.
 4. **Exija auditorias de build de código aberto.** Faça da proveniência de build SLSA Level 3 uma condição de implantação, não uma aspiração.
@@ -265,11 +265,11 @@ Limitadores de taxa distribuídos tradicionais dependem de consistência eventua
 
 **O que torna o CloudCDN AI-nativo?**
 
-Suas operações controladas por MCP e seu modelo de controle consciente de agentes. A infraestrutura é operada por meio de 42 ferramentas governadas, com identidade criptográfica e limites de política — projetada para fluxos de trabalho autônomos, não apenas para dashboards humanos.
+Suas operações controladas por MCP e seu modelo de controle consciente de agentes. A infraestrutura é operada por meio de 42 ferramentas governadas, com identidade criptográfica e limites de política: projetada para fluxos de trabalho autônomos, não apenas para dashboards humanos.
 
 **Código aberto aumenta o risco de exploits de dia zero?**
 
-Não. CDNs proprietárias de código fechado dependem de segurança por obscuridade. O código do CloudCDN é submetido continuamente a testes automatizados, revisão pública por pares e validação SLSA Level 3 — um limiar de confiança verificavelmente mais alto.
+Não. CDNs proprietárias de código fechado dependem de segurança por obscuridade. O código do CloudCDN é submetido continuamente a testes automatizados, revisão pública por pares e validação SLSA Level 3: um limiar de confiança verificavelmente mais alto.
 
 ## Referências
 

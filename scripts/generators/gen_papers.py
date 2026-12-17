@@ -19,7 +19,7 @@ feeling like a publications archive rather than a single product page.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -52,7 +52,7 @@ FEATURED = {
         "structural threat post-quantum cryptography poses to payment "
         "infrastructure across SWIFT, real-time gross settlement (RTGS) "
         "rails and instant payment schemes, and argues for coordinated "
-        "industry action — starting with cryptographic-asset inventories, "
+        "industry action: starting with cryptographic-asset inventories, "
         "PQC migration roadmaps aligned to the NIST FIPS 203/204/205 "
         "standards, and crypto-agility built into wholesale payment "
         "authentication."
@@ -131,7 +131,7 @@ RELATED = [
         "Advancing AI with Multimodal LLMs: Insights from MM1",
         "https://cloudcdn.pro/stocks/images/mm1-visual.webp",
         "Banner for Apple's MM1 multimodal LLM research",
-        "An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities.",
+        "An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities.",
         "/2024-03-18-advancing-ai-with-multimodal-llms-insights-from-mm1/index.html",
     ),
     (
@@ -263,7 +263,7 @@ def main() -> None:
 <section class="qa-list">
 <details class="qa-item">
 <summary class="qa-q">What kind of research and papers do you publish?</summary>
-<section class="qa-a"><p>Two strands sit side-by-side. <strong>Industry white papers</strong>, produced for organisations such as the <a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia</a> (EPAA), examine structural shifts to payment infrastructure — most recently the impact of cryptographically-relevant quantum computing on wholesale and real-time settlement rails. <strong>Applied research papers</strong>, published independently, share reproducible engineering work — for example, real-time speech recognition on macOS using OpenAI Whisper and Metal Performance Shaders.</p></section>
+<section class="qa-a"><p>Two strands sit side-by-side. <strong>Industry white papers</strong>, produced for organisations such as the <a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia</a> (EPAA), examine structural shifts to payment infrastructure: most recently the impact of cryptographically-relevant quantum computing on wholesale and real-time settlement rails. <strong>Applied research papers</strong>, published independently, share reproducible engineering work: for example, real-time speech recognition on macOS using OpenAI Whisper and Metal Performance Shaders.</p></section>
 </details>
 <details class="qa-item">
 <summary class="qa-q">Who is the intended audience?</summary>
@@ -279,11 +279,11 @@ def main() -> None:
 </details>
 <details class="qa-item">
 <summary class="qa-q">Can I commission a paper or speak at an event?</summary>
-<section class="qa-a"><p>Yes — limited, by selection. Commissioned work focuses on wholesale payments, ISO 20022 migration, post-quantum cryptography for financial services, and applied AI in banking. Speaking engagements at industry conferences, central-bank fora, and regulator round-tables are considered case-by-case. Use the <a href="/contact/index.html">contact form</a> with the brief, the audience and the timeline.</p></section>
+<section class="qa-a"><p>Yes: limited, by selection. Commissioned work focuses on wholesale payments, ISO 20022 migration, post-quantum cryptography for financial services, and applied AI in banking. Speaking engagements at industry conferences, central-bank fora, and regulator round-tables are considered case-by-case. Use the <a href="/contact/index.html">contact form</a> with the brief, the audience and the timeline.</p></section>
 </details>
 <details class="qa-item">
 <summary class="qa-q">How do I follow new publications?</summary>
-<section class="qa-a"><p>New papers and research notes are announced first through the site's <a href="/rss.xml">RSS feed</a> and the <a href="https://news.bankingonquantum.com" rel="external noopener">Banking On Quantum</a> newsletter, which covers post-quantum cryptography, central-bank policy, and the migration roadmap across major payment schemes. There is no spam — only new work.</p></section>
+<section class="qa-a"><p>New papers and research notes are announced first through the site's <a href="/rss.xml">RSS feed</a> and the <a href="https://news.bankingonquantum.com" rel="external noopener">Banking On Quantum</a> newsletter, which covers post-quantum cryptography, central-bank policy, and the migration roadmap across major payment schemes. There is no spam: only new work.</p></section>
 </details>
 </section>
 </section>

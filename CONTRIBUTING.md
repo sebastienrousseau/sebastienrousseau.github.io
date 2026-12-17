@@ -29,7 +29,7 @@ separately-validated migration (see
 | Path | What it is |
 |---|---|
 | `_posts/` | Article source (EN + 27 locale subdirectories). **Committed source of truth.** |
-| `_layouts/` | Page shells + `main.js` / `search.js`. Some layouts are **generated** — see below. |
+| `_layouts/` | Page shells + `main.js` / `search.js`. Some layouts are **generated**: see below. |
 | `_data/` | i18n slug maps, feeds, proof metrics. |
 | `scripts/generators/` | Python generators (`gen_layouts`, `gen_articles`, `build_topics`, …). |
 | `scripts/postbuild/` | Postbuild passes over `public/` (SEO, CSP, citations, enrich, …). |
@@ -37,7 +37,7 @@ separately-validated migration (see
 | `tests/` | 1,175+ tests: `unit/`, `validation/` (18 build gates), smoke. |
 | `docs/` | Architecture, ADRs, specs, plans. |
 
-## The build model — read this before editing
+## The build model: read this before editing
 
 The build is **copy-based and source-mutation-safe**
 ([`docs/adr/0003-build-copy-pipeline.md`](docs/adr/0003-build-copy-pipeline.md)).
@@ -65,7 +65,7 @@ is never mutated by a normal build.
 
 The pinned `ssg` 0.0.x emits some known-benign local warnings (YAML
 "double-quoted continuation", lang-leakage) that do not reproduce in CI. When a
-local build disagrees with CI, **trust CI** — it is the source of truth for
+local build disagrees with CI, **trust CI**: it is the source of truth for
 merge readiness. See
 [`docs/ci.md`](docs/ci.md).
 
@@ -82,8 +82,8 @@ gate (`scripts/editorial/check_voice.py`), pick a banner, scaffold + translate
 - **Branches:** `feat/<slug>`, `fix/<slug>`, `docs/<slug>`. One topic per branch.
 - **Commits:** [Conventional Commits](https://www.conventionalcommits.org/),
   GPG-signed **and signed off** (`git commit -S -s`). Content commits use
-  `feat(content): <date> — <title>`. See [Sign-off (DCO)](#sign-off-dco).
-- **Never** commit `public/` or `docs/` build output — CI builds and deploys
+  `feat(content): <date> - <title>`. See [Sign-off (DCO)](#sign-off-dco).
+- **Never** commit `public/` or `docs/` build output: CI builds and deploys
   `public/` fresh ([`docs/adr/0007-docs-to-public-deploy.md`](docs/adr/0007-docs-to-public-deploy.md)).
 - **Never** add `ANTHROPIC_API_KEY` or other secrets to CI, env files, or
   workflows.
@@ -160,22 +160,22 @@ anyone any rights.
 
 Every PR runs the full gate set; all are required:
 
-- **Static analysis** — `ruff`, `mypy` (strict tier), `radon` complexity,
+- **Static analysis**: `ruff`, `mypy` (strict tier), `radon` complexity,
   `jscpd` duplication (≤3%), naming, KV audit.
-- **Build + smoke tests + partition** — 100% coverage gate on
+- **Build + smoke tests + partition**: 100% coverage gate on
   `postbuild_lib` (pre- and post-build), plus the 18 `tests/validation/` gates
   (i18n leakage, hreflang, CSP, RTL, sitemap, news-sitemap, JSON-LD, canonical,
   meta-description).
 - **pa11y** ×4 shards at WCAG2AAA
   ([`docs/adr/0008-pa11y-sharding-and-cache.md`](docs/adr/0008-pa11y-sharding-and-cache.md)).
-- **Lighthouse** — performance, accessibility, best-practices, SEO all gated.
+- **Lighthouse**: performance, accessibility, best-practices, SEO all gated.
 - **CodeQL + OpenSSF Scorecard.**
 
 Fix the root cause of a gate failure; never skip a gate.
 
 ## Security
 
-Report vulnerabilities per [`SECURITY.md`](SECURITY.md). The security posture —
-hash-strict CSP, SRI, sigstore-signed builds, SBOMs, and the scanning suite — is
+Report vulnerabilities per [`SECURITY.md`](SECURITY.md). The security posture (
+hash-strict CSP, SRI, sigstore-signed builds, SBOMs, and the scanning suite) is
 described in [`docs/security.md`](docs/security.md) and
 [`docs/threat-model.md`](docs/threat-model.md).

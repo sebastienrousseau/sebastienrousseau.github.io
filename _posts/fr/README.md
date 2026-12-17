@@ -4,7 +4,7 @@
 
 This directory houses the manual French translations for the Sebastien Rousseau web platform, where every dated article published on the site gets translated to ensure content parity across all supported language trees.
 
-## Slug map — single source of truth
+## Slug map : single source of truth
 
 The file scripts/lib/_fr_slugs.py defines the canonical mapping between English and French URL slugs. Each entry follows a key-value contract where the key matches the English source file name and the value represents the localized French URL segment.
 

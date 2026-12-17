@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Migrasi Mustahil Tanpa Inventaris Kriptografi: CBOM yang Hilang
 
-**Setiap peta jalan pasca-kuantum di perbankan mengandaikan sebuah inventaris yang tidak pernah ada.** Rencananya sudah ditulis, komite pengarah rutin bersidang, kartu skor berwarna kuning. Di bawah semua itu bersandar satu asumsi: bahwa seseorang, di suatu tempat, sanggup menghasilkan daftar setiap titik tempat bank menjalankan operasi kriptografis — algoritma apa, panjang kunci berapa, pustaka mana, sertifikat mana, kedaluwarsa kapan. Nyaris tidak ada institusi yang sanggup. Tonggak pertama NCSC bukan tonggak migrasi: itu tonggak **identifikasi dan inventarisasi**, jatuh tempo 2028, dan justru tonggak itulah yang tidak pernah dianggarkan siapa pun.
+**Setiap peta jalan pasca-kuantum di perbankan mengandaikan sebuah inventaris yang tidak pernah ada.** Rencananya sudah ditulis, komite pengarah rutin bersidang, kartu skor berwarna kuning. Di bawah semua itu bersandar satu asumsi: bahwa seseorang, di suatu tempat, sanggup menghasilkan daftar setiap titik tempat bank menjalankan operasi kriptografis, algoritma apa, panjang kunci berapa, pustaka mana, sertifikat mana, kedaluwarsa kapan. Nyaris tidak ada institusi yang sanggup. Tonggak pertama NCSC bukan tonggak migrasi: itu tonggak **identifikasi dan inventarisasi**, jatuh tempo 2028, dan justru tonggak itulah yang tidak pernah dianggarkan siapa pun.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Tenggat pasca-kuantum yang pertama adalah identifikasi dan inventarisasi, bukan migrasi — NCSC menuntut gambaran lengkap ketergantungan kriptografis pada 2028, sebelum tonggak migrasi 2031 dan 2035. Bank tidak dapat menghasilkannya dari daftar aset yang sudah diwajibkan DORA, karena daftar itu mencatat server, pemilik dan tingkat kekritisan, tetapi bukan algoritma, panjang kunci, pustaka atau kedaluwarsa sertifikat. Cryptography Bill of Materials, kini bagian dari CycloneDX dan dibakukan sebagai ECMA-424, adalah model data yang hilang itu. Memperlakukannya sebagai lembar kerja PQC sekali jadi alih-alih sebagai kontrol yang dipelihara adalah kesalahan yang akan merenggut tonggak 2031.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Tenggat pasca-kuantum yang pertama adalah identifikasi dan inventarisasi, bukan migrasi: NCSC menuntut gambaran lengkap ketergantungan kriptografis pada 2028, sebelum tonggak migrasi 2031 dan 2035. Bank tidak dapat menghasilkannya dari daftar aset yang sudah diwajibkan DORA, karena daftar itu mencatat server, pemilik dan tingkat kekritisan, tetapi bukan algoritma, panjang kunci, pustaka atau kedaluwarsa sertifikat. Cryptography Bill of Materials, kini bagian dari CycloneDX dan dibakukan sebagai ECMA-424, adalah model data yang hilang itu. Memperlakukannya sebagai lembar kerja PQC sekali jadi alih-alih sebagai kontrol yang dipelihara adalah kesalahan yang akan merenggut tonggak 2031.</p>
 <p class="post-lead-heading"><strong>Poin-poin utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Identifikasi dan inventarisasi adalah kendala yang mengikat.</strong> Panduan NCSC menempatkan gambaran penuh ketergantungan kriptografis pada 2028, migrasi prioritas tertinggi pada 2031 dan penuntasan pada 2035. NIST IR 8547 mendeprekasi RSA dan ECC setelah 2030 dan melarangnya setelah 2035. Landasan pacu rekayasanya lebih pendek daripada yang disiratkan tanggal utama.</li>
@@ -106,16 +106,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Urutannya adalah identifikasi, lalu kelincahan, baru migrasi.** Panduan NCSC menetapkan tonggak identifikasi dan inventarisasi yang tegas pada 2028, migrasi prioritas tertinggi pada 2031 dan penuntasan pada 2035. Institusi yang mulai bermigrasi sebelum selesai menginventarisasi hanya akan memigrasikan sistem yang kebetulan diketahuinya.
 > - **Daftar yang Anda punya tidak menjawab pertanyaan yang kini Anda hadapi.** DORA Pasal 8 mewajibkan entitas keuangan mengidentifikasi, mengklasifikasi dan mendokumentasikan aset TIK serta memetakan saling ketergantungannya. Pasal itu tidak menuntut satu pun properti kriptografis, sehingga daftar yang patuh Pasal 8 bisa lengkap dan tetap tidak berguna untuk perencanaan kelincahan kriptografi.
-> - **Standarnya sudah ada.** Aset kriptografis — algoritma beserta ukuran kunci, mode dan kurva; kunci; sertifikat; protokol — dapat direpresentasikan dalam CycloneDX, yang diterbitkan sebagai ECMA-424. Ini persoalan skema, bukan persoalan pengadaan.
+> - **Standarnya sudah ada.** Aset kriptografis: algoritma beserta ukuran kunci, mode dan kurva; kunci; sertifikat; protokol: dapat direpresentasikan dalam CycloneDX, yang diterbitkan sebagai ECMA-424. Ini persoalan skema, bukan persoalan pengadaan.
 > - **Kuartil tersulit bukan milik Anda untuk dipindai.** Modul keamanan perangkat keras, perangkat pembayaran, pustaka tertanam vendor dan penyedia SaaS tidak dapat diinventarisasi dengan mengarahkan pemindai kepadanya. Bagian inventaris itu dibangun dari atestasi kontraktual, dan klausulnya harus ada sebelum peta jalannya bisa ada.
 
 ## Tenggat yang Tidak Dianggarkan Siapa Pun
 
-Baca lini masa migrasi yang telah diterbitkan dengan cermat dan urutannya tidak ambigu. Peta jalan National Cyber Security Centre menempatkan **identifikasi dan inventarisasi — gambaran penuh tentang sistem dan layanan mana yang bergantung pada kriptografi — pada 2028**, pekerjaan migrasi prioritas tertinggi pada **2031**, dan penuntasan di seluruh sistem, layanan dan produk pada **2035**. Laporan transisi NIST, IR 8547, berjalan di jalur yang selaras: algoritma kunci publik yang rentan terhadap komputasi kuantum termasuk RSA dan ECC dideprekasi setelah **2030** dan dilarang setelah **2035**.
+Baca lini masa migrasi yang telah diterbitkan dengan cermat dan urutannya tidak ambigu. Peta jalan National Cyber Security Centre menempatkan **identifikasi dan inventarisasi, gambaran penuh tentang sistem dan layanan mana yang bergantung pada kriptografi, pada 2028**, pekerjaan migrasi prioritas tertinggi pada **2031**, dan penuntasan di seluruh sistem, layanan dan produk pada **2035**. Laporan transisi NIST, IR 8547, berjalan di jalur yang selaras: algoritma kunci publik yang rentan terhadap komputasi kuantum termasuk RSA dan ECC dideprekasi setelah **2030** dan dilarang setelah **2035**.
 
 Sebagian besar program perbankan sudah menanamkan 2035 sebagai tanggalnya. Itu ujung jadwal yang salah untuk dijadikan titik perencanaan.
 
-Dua tanggal jauh lebih penting. Yang pertama 2028, karena identifikasi dan inventarisasi adalah masukan bagi segala hal di hilirnya — Anda tidak bisa menetapkan ruang lingkup, biaya atau urutan sebuah migrasi terhadap penyebut yang tidak diketahui. Yang kedua 2030, karena "dideprekasi" bukan kata yang lunak di institusi teregulasi: itu titik ketika terus bersandar pada sebuah algoritma menjadi keputusan yang harus ditandatangani seseorang.
+Dua tanggal jauh lebih penting. Yang pertama 2028, karena identifikasi dan inventarisasi adalah masukan bagi segala hal di hilirnya: Anda tidak bisa menetapkan ruang lingkup, biaya atau urutan sebuah migrasi terhadap penyebut yang tidak diketahui. Yang kedua 2030, karena "dideprekasi" bukan kata yang lunak di institusi teregulasi: itu titik ketika terus bersandar pada sebuah algoritma menjadi keputusan yang harus ditandatangani seseorang.
 
 Dari sekarang sampai 2028 tersisa kurang dari tiga puluh bulan. Itu satu, mungkin dua, siklus anggaran untuk membangun kapabilitas yang belum dimulai kebanyakan institusi.
 
@@ -123,7 +123,7 @@ Dari sekarang sampai 2028 tersisa kurang dari tiga puluh bulan. Itu satu, mungki
 
 Inilah bagian yang mengejutkan orang. Sebagian besar bank besar Eropa sudah memelihara inventaris aset TIK yang terperinci dan ditinjau berkala, karena DORA mewajibkannya.
 
-Pasal 8 Regulation (EU) 2022/2554 mewajibkan entitas keuangan mengidentifikasi, mengklasifikasi dan mendokumentasikan secara memadai seluruh fungsi bisnis yang ditopang TIK, informasi dan aset TIK yang menopangnya, serta peran dan ketergantungannya terhadap risiko TIK — dan memetakan konfigurasi aset tersebut beserta keterkaitan di antaranya, dengan peninjauan berkelanjutan.
+Pasal 8 Regulation (EU) 2022/2554 mewajibkan entitas keuangan mengidentifikasi, mengklasifikasi dan mendokumentasikan secara memadai seluruh fungsi bisnis yang ditopang TIK, informasi dan aset TIK yang menopangnya, serta peran dan ketergantungannya terhadap risiko TIK: dan memetakan konfigurasi aset tersebut beserta keterkaitan di antaranya, dengan peninjauan berkelanjutan.
 
 Itu inventaris yang serius. Itu juga bentuk yang salah untuk masalah ini.
 
@@ -131,12 +131,12 @@ Itu inventaris yang serius. Itu juga bentuk yang salah untuk masalah ini.
 
 | Pertanyaan | Daftar aset TIK (DORA Pasal 8) | Inventaris kriptografi (CBOM) |
 | ---- | ---- | ---- |
-| Aset apa ini dan siapa pemiliknya? | Ya — inilah inti daftarnya | Bukan tujuannya |
-| Seberapa kritis, dan bergantung pada apa? | Ya — klasifikasi dan pemetaan saling ketergantungan | Diwarisi dari daftar aset |
-| Algoritma apa yang dipakainya, dan di mana? | **Tidak** | Ya — per komponen, dengan ukuran kunci, mode dan kurva |
+| Aset apa ini dan siapa pemiliknya? | Ya: inilah inti daftarnya | Bukan tujuannya |
+| Seberapa kritis, dan bergantung pada apa? | Ya: klasifikasi dan pemetaan saling ketergantungan | Diwarisi dari daftar aset |
+| Algoritma apa yang dipakainya, dan di mana? | **Tidak** | Ya: per komponen, dengan ukuran kunci, mode dan kurva |
 | Pustaka mana yang mengimplementasikannya, versi berapa? | Sebagian, lewat SBOM bila ada | Ya, sebagai relasi eksplisit |
 | Sertifikat apa yang disajikannya, kedaluwarsa kapan? | Jarang, dan biasanya di perkakas PKI terpisah | Ya |
-| Di mana kuncinya berada, dan bagaimana dilindungi? | Tidak | Ya — termasuk apakah ada HSM di jalurnya |
+| Di mana kuncinya berada, dan bagaimana dilindungi? | Tidak | Ya: termasuk apakah ada HSM di jalurnya |
 | Apakah aset ini rentan terhadap komputasi kuantum? | Tidak dapat diturunkan | **Dapat dijawab langsung** |
 
 Baris terakhir itulah seluruh argumennya. Sebuah institusi bisa sepenuhnya patuh pada Pasal 8, lolos pemeriksaan, dan tetap tidak mampu menjawab "berapa banyak sistem kami yang akan rusak pada 2030" tanpa memesan proyek identifikasi dari nol.
@@ -145,7 +145,7 @@ Ini bukan kritik terhadap DORA. Pasal 8 ditulis untuk menjawab pertanyaan resili
 
 ## Apa yang Sebenarnya Ada di Dalam CBOM
 
-Cryptography Bill of Materials adalah inventaris formal atas aset kriptografis dalam sebuah sistem — algoritma, kunci, sertifikat dan protokol, beserta relasinya dengan komponen perangkat lunak yang memakainya.
+Cryptography Bill of Materials adalah inventaris formal atas aset kriptografis dalam sebuah sistem: algoritma, kunci, sertifikat dan protokol, beserta relasinya dengan komponen perangkat lunak yang memakainya.
 
 Poin strukturalnya yang penting: ini bukan format berkas baru. Dukungan aset kriptografis dikontribusikan ke dalam **CycloneDX**, spesifikasi bill of materials yang didukung OWASP, yang diterbitkan sebagai standar Ecma International, **ECMA-424**. Karena itu CBOM adalah dokumen CycloneDX dengan bidang kriptografi terisi. Ia divalidasi dengan skema yang sama, bergerak melalui pipeline yang sama, dan mendarat di registri artefak yang sama dengan SBOM yang sudah diproduksi institusi untuk keperluan rantai pasok.
 
@@ -161,25 +161,25 @@ Itu lebih berarti daripada kedengarannya. Pembeda antara standar yang benar-bena
 | **Protokol** | Protokol dan versi, beserta suite sandi yang ditawarkan | Apa yang sebenarnya dinegosiasikan di jalur data, bukan apa yang diklaim berkas konfigurasi? |
 | **Komponen terkait** | Pustaka, versi dan lokasi kode yang mengimplementasikan hal di atas | Jika pustaka ini diganti, apa lagi yang ikut bergerak? |
 
-Baris terakhir itulah yang mengubah inventaris menjadi rencana. Daftar algoritma memberi tahu Anda ukuran masalahnya. Daftar algoritma **yang disatukan dengan komponen yang mengimplementasikannya** memberi tahu Anda bentuk pekerjaannya — dan dari situlah urutan migrasi sesungguhnya dibangun.
+Baris terakhir itulah yang mengubah inventaris menjadi rencana. Daftar algoritma memberi tahu Anda ukuran masalahnya. Daftar algoritma **yang disatukan dengan komponen yang mengimplementasikannya** memberi tahu Anda bentuk pekerjaannya: dan dari situlah urutan migrasi sesungguhnya dibangun.
 
 ## Identifikasi dan Inventarisasi Adalah Empat Masalah, Bukan Satu
 
 Memperlakukannya sebagai satu alur kerja tunggal adalah cara paling umum program semacam ini gagal. Ini empat masalah berbeda dengan empat perkakas berbeda, empat pemilik berbeda, dan tingkat keyakinan yang sangat berlainan.
 
-**1. Kode sumber — apa yang diminta kode.** Analisis statis atas repositori Anda sendiri menemukan panggilan kriptografis, parameter yang ditanam keras dan pustaka yang dipanggil. Perkakas terbuka sudah tersedia: proyek CBOMkit dan plugin SonarQube-nya mendeteksi aset kriptografis di kode sumber dan menghasilkan CycloneDX. Keyakinan tertinggi, cakupan tersempit — ia hanya melihat kode yang Anda tulis dan masih Anda bangun.
+**1. Kode sumber: apa yang diminta kode.** Analisis statis atas repositori Anda sendiri menemukan panggilan kriptografis, parameter yang ditanam keras dan pustaka yang dipanggil. Perkakas terbuka sudah tersedia: proyek CBOMkit dan plugin SonarQube-nya mendeteksi aset kriptografis di kode sumber dan menghasilkan CycloneDX. Keyakinan tertinggi, cakupan tersempit: ia hanya melihat kode yang Anda tulis dan masih Anda bangun.
 
-**2. Biner dan kontainer — apa yang benar-benar dikirim.** Analisis sumber melewatkan segala hal yang ditarik sebagai dependensi terkompilasi atau dipanggang ke dalam base image. Pemindaian kontainer dan sistem berkas menutup sebagian celah itu. Perkirakan kedua sudut pandang akan berbeda; perbedaannya sendiri adalah temuan.
+**2. Biner dan kontainer: apa yang benar-benar dikirim.** Analisis sumber melewatkan segala hal yang ditarik sebagai dependensi terkompilasi atau dipanggang ke dalam base image. Pemindaian kontainer dan sistem berkas menutup sebagian celah itu. Perkirakan kedua sudut pandang akan berbeda; perbedaannya sendiri adalah temuan.
 
-**3. Jaringan — apa yang sungguh dinegosiasikan.** Konfigurasi adalah niat, bukan observasi. Observasi pasif atas negosiasi TLS langsung di seluruh estat adalah satu-satunya cara mengetahui bahwa layanan yang mendokumentasikan TLS 1.3 masih menerima sesuatu yang lebih tua dengan pihak lawan internal yang tak pernah dimutakhirkan. Di estat pembayaran, pihak lawan itulah yang sering paling menentukan.
+**3. Jaringan: apa yang sungguh dinegosiasikan.** Konfigurasi adalah niat, bukan observasi. Observasi pasif atas negosiasi TLS langsung di seluruh estat adalah satu-satunya cara mengetahui bahwa layanan yang mendokumentasikan TLS 1.3 masih menerima sesuatu yang lebih tua dengan pihak lawan internal yang tak pernah dimutakhirkan. Di estat pembayaran, pihak lawan itulah yang sering paling menentukan.
 
-**4. Estat vendor dan perangkat keras — apa yang sama sekali tidak bisa Anda pindai.** Modul keamanan perangkat keras, terminal pembayaran, perangkat jaringan, subsistem mainframe, dan setiap penyedia SaaS dalam rantai. Tidak ada pemindai yang menjangkaunya. Kuartil ini diinventarisasi dengan bertanya, berdasarkan kontrak, dan di sinilah eksposur sejati perbankan wholesale terkonsentrasi, karena sistem yang melakukan kliring dan setelmen secara tidak proporsional dipasok vendor.
+**4. Estat vendor dan perangkat keras: apa yang sama sekali tidak bisa Anda pindai.** Modul keamanan perangkat keras, terminal pembayaran, perangkat jaringan, subsistem mainframe, dan setiap penyedia SaaS dalam rantai. Tidak ada pemindai yang menjangkaunya. Kuartil ini diinventarisasi dengan bertanya, berdasarkan kontrak, dan di sinilah eksposur sejati perbankan wholesale terkonsentrasi, karena sistem yang melakukan kliring dan setelmen secara tidak proporsional dipasok vendor.
 
 Yang keempat adalah yang harus dimulai sekarang, karena waktu tunggunya paling panjang dan ia bukan tugas rekayasa. Ia tugas pengadaan: memasukkan klausul pengungkapan kriptografis dan kelincahan kriptografi ke dalam kontrak, dan ke dalam templat perpanjangan, sehingga pada 2028 jawabannya datang sebagai kewajiban pemasok, bukan sebagai kebaikan hati. Setiap kuartal klausul itu absen dari templat adalah satu kuartal perpanjangan yang nanti harus dibuka kembali.
 
 ## Menjadikannya Kontrol, Bukan Proyek
 
-Modus kegagalan yang akan saya pertaruhkan bukanlah bank melewatkan inventarisnya. Modusnya adalah mereka memesannya sebagai pekerjaan sekali jadi, menyerahkan potret yang bisa dipertahankan pada 2028, lalu membiarkannya lapuk — karena ia didanai sebagai keluaran proyek pasca-kuantum, bukan dibangun sebagai kontrol yang dipelihara.
+Modus kegagalan yang akan saya pertaruhkan bukanlah bank melewatkan inventarisnya. Modusnya adalah mereka memesannya sebagai pekerjaan sekali jadi, menyerahkan potret yang bisa dipertahankan pada 2028, lalu membiarkannya lapuk: karena ia didanai sebagai keluaran proyek pasca-kuantum, bukan dibangun sebagai kontrol yang dipelihara.
 
 Inventaris kriptografi lapuk lebih cepat daripada daftar aset. Sertifikat dirotasi. Pustaka dinaikkan versinya oleh otomasi dependensi. Sebuah base image berubah dan seluruh layanan diam-diam memperoleh tumpukan TLS yang berbeda. Potret yang diambil pada 2028 akan meleset secara material pada 2029, yaitu persis saat pekerjaan prioritisasi 2031 bergantung padanya.
 
@@ -187,7 +187,7 @@ Tiga komitmen mencegah hal itu.
 
 **Hasilkan di pipeline, bukan lewat survei.** CBOM harus dikeluarkan oleh proses build, berdampingan dengan SBOM, dan disimpan sebagai artefak berversi terhadap rilisnya. Inventaris yang dirakit dengan mengirimkan kuesioner kepada pemilik aplikasi sudah usang begitu tiba dan tidak bisa dibandingkan antarversi.
 
-**Bandingkan selisihnya, dan berikan peringatan atas selisih itu.** Sinyal yang berharga bukan inventarisnya; melainkan perubahan pada inventaris. Layanan yang memperoleh dependensi kriptografis baru, sertifikat yang masa berlakunya memendek, algoritma yang muncul di tempat yang sebelumnya bersih — itulah peristiwa yang layak dikendalikan. Penalaran yang sama membuat pembandingan SBOM lebih berguna daripada pengarsipan SBOM.
+**Bandingkan selisihnya, dan berikan peringatan atas selisih itu.** Sinyal yang berharga bukan inventarisnya; melainkan perubahan pada inventaris. Layanan yang memperoleh dependensi kriptografis baru, sertifikat yang masa berlakunya memendek, algoritma yang muncul di tempat yang sebelumnya bersih: itulah peristiwa yang layak dikendalikan. Penalaran yang sama membuat pembandingan SBOM lebih berguna daripada pengarsipan SBOM.
 
 **Satukan dengan daftar yang sudah Anda pelihara.** CBOM menjawab "kriptografi yang mana"; daftar Pasal 8 menjawab "seberapa kritis, milik siapa, dan apa yang bergantung padanya". Tak satu pun merupakan prioritisasi bila berdiri sendiri. Disatukan, keduanya menghasilkan satu-satunya pemeringkatan yang berarti: operasi yang rentan terhadap komputasi kuantum, diurutkan menurut kekritisan fungsi bisnis yang bertumpu di atasnya. Penyatuan itulah keluaran sesungguhnya dari sebuah program identifikasi dan inventarisasi, dan layak dinamai demikian di dalam rencananya.
 

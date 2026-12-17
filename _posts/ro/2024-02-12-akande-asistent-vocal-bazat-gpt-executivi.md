@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé este un asistent vocal Python open-source care îmbină recunoașterea vocală OpenAI Whisper, chat completions GPT-4 și un cache SQLite local într-un flux vocal — generând rezumate PDF din istoricul conversațiilor și păstrând toate datele stocate local."
+description: "Àkàndé este un asistent vocal Python open-source care îmbină recunoașterea vocală OpenAI Whisper, chat completions GPT-4 și un cache SQLite local într-un flux vocal: generând rezumate PDF din istoricul conversațiilor și păstrând toate datele stocate local."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé este un asistent vocal Python open-source care combină Whisper, GPT-4 și cache SQLite local — generând rezumate PDF din istoricul conversațiilor fără stocare în cloud."
+twitter_description: "Àkàndé este un asistent vocal Python open-source care combină Whisper, GPT-4 și cache SQLite local: generând rezumate PDF din istoricul conversațiilor fără stocare în cloud."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2024-02-12"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Àkàndé este un asistent vocal Python open-source care îmbină recunoașterea vocală OpenAI Whisper, chat completions GPT-4 și un cache SQLite local într-un flux vocal — generând rezumate PDF din istoricul conversațiilor prin fpdf2 și păstrând toate datele stocate local, fără persistență în cloud."
+excerpt: "Àkàndé este un asistent vocal Python open-source care îmbină recunoașterea vocală OpenAI Whisper, chat completions GPT-4 și un cache SQLite local într-un flux vocal: generând rezumate PDF din istoricul conversațiilor prin fpdf2 și păstrând toate datele stocate local, fără persistență în cloud."
 last_reviewed: "2026-05-24"
 ---
 
@@ -99,8 +99,8 @@ last_reviewed: "2026-05-24"
 <ul class="post-lead-takeaways">
   <li><strong>Cache-ul SQLite elimină apelurile API redundante.</strong> Răspunsurile la interogări sunt stocate sub un hash SHA-256 al șirului de interogare normalizat; accesările cache-ului revin în mai puțin de 10 ms față de ~600–900 ms pentru un apel live GPT-4 API, și nu costă nimic în tokeni.</li>
   <li><strong>Whisper gestionează intrările multilingve fără un model local.</strong> Audioul este trimis la endpoint-ul <code>openai.audio.transcriptions.create()</code>, care suportă 99 de limbi; transcrierea rulează pe server, deci nu este necesar niciun model ASR mare pe mașina gazdă.</li>
-  <li><strong>Contextul multi-tur este gestionat pe partea clientului.</strong> Àkàndé menține o listă <code>messages</code> în memorie pe durata sesiunii, transmițând istoricul complet al conversației la Chat Completions API la fiecare tur — modelul standard pentru menținerea contextului în fereastra de context GPT.</li>
-  <li><strong>Exportul PDF folosește fpdf2 cu paginare automată.</strong> Transcriptul complet al sesiunii este paginat folosind metoda <code>multi_cell()</code> din fpdf2, păstrând etichetele vorbitorului, marcajele de timp și fonturile configurabile, apoi scris pe disc — fără încărcare în cloud.</li>
+  <li><strong>Contextul multi-tur este gestionat pe partea clientului.</strong> Àkàndé menține o listă <code>messages</code> în memorie pe durata sesiunii, transmițând istoricul complet al conversației la Chat Completions API la fiecare tur: modelul standard pentru menținerea contextului în fereastra de context GPT.</li>
+  <li><strong>Exportul PDF folosește fpdf2 cu paginare automată.</strong> Transcriptul complet al sesiunii este paginat folosind metoda <code>multi_cell()</code> din fpdf2, păstrând etichetele vorbitorului, marcajele de timp și fonturile configurabile, apoi scris pe disc: fără încărcare în cloud.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectură suplimentară:</strong> <a href="https://sebastienrousseau.com/2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper/">Recunoașterea vorbirii în timp real pe macOS: OpenAI Whisper</a>, <a href="https://sebastienrousseau.com/2024-01-29-ai-powered-audio-insights-analysis-translations/">Audio Analyser: Azure Speech, NLP și pipeline de traducere</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">Ingineria prompturilor AI 2024: tehnici care funcționează</a>.</p>
 </aside>
@@ -110,9 +110,9 @@ last_reviewed: "2026-05-24"
 >
 > - **[Àkàndé ⧉][00]** este un asistent vocal Python cu sursă deschisă care înlănțuie OpenAI Whisper pentru conversia vorbirii în text, GPT-4 chat completions, un cache de răspunsuri SQLite local și exportul PDF fpdf2 într-un singur flux de lucru bazat pe voce, fără stocare în cloud și fără ponderi locale ale modelului AI.
 > - **Cache-ul SQLite** stochează hashuri SHA-256 ale șirurilor de interogare normalizate asociate cu textul brut al răspunsurilor API; accesările cache-ului costă zero tokeni și revin în mai puțin de 10 ms, făcând interogările repetate (cum ar fi revizuirea unei decizii de mai devreme din ședință) practic gratuite.
-> - **Conversația multi-tur** este menținută prin construirea listei `messages` în memorie și transmiterea ei la fiecare apel Chat Completions API — modelul primește istoricul complet al sesiunii pentru a se putea referi la schimburile anterioare, cu costul utilizării incrementale a tokenilor pe tur.
+> - **Conversația multi-tur** este menținută prin construirea listei `messages` în memorie și transmiterea ei la fiecare apel Chat Completions API: modelul primește istoricul complet al sesiunii pentru a se putea referi la schimburile anterioare, cu costul utilizării incrementale a tokenilor pe tur.
 > - **Generarea rezumatului PDF** serializează lista `messages` a sesiunii într-un document fpdf2 formatat: tururile utilizatorului și ale asistentului sunt etichetate, marcajele de timp sunt inserate, iar paginarea automată gestionează sesiuni de orice lungime; fișierul este scris în sistemul de fișiere local, nu încărcat.
-> - **Limita de confidențialitate:** doar interogarea live (și istoricul sesiunii până la limita ferestrei de context) părăsește dispozitivul — nicio înregistrare audio, niciun transcript și niciun răspuns din cache nu sunt trimise către niciun serviciu la distanță altul decât API-ul OpenAI.
+> - **Limita de confidențialitate:** doar interogarea live (și istoricul sesiunii până la limita ferestrei de context) părăsește dispozitivul, nicio înregistrare audio, niciun transcript și niciun răspuns din cache nu sunt trimise către niciun serviciu la distanță altul decât API-ul OpenAI.
 
 [**Àkàndé ⧉**][00] este un asistent vocal Python cu sursă deschisă, construit în jurul a trei componente compozabile: OpenAI Whisper pentru recunoașterea vorbirii, API-ul GPT-4 Chat Completions pentru înțelegerea și generarea limbajului, și o bază de date SQLite locală pentru memorarea în cache a răspunsurilor și persistența sesiunii. Rezultatul este un flux de lucru bazat pe voce care poate fi rulat pe un laptop fără ponderi locale ale modelului, infrastructură de stocare offline sau un stack de containere.
 
@@ -122,12 +122,12 @@ Acest articol descrie arhitectura tehnică a fiecărei componente, deciziile de 
 
 O singură interacțiune Àkàndé urmează această secvență:
 
-1. **Capturarea audio** — utilizatorul vorbește; aplicația înregistrează audio într-un fișier WAV temporar folosind `sounddevice` sau o bibliotecă audio compatibilă.
-2. **Conversia vorbirii în text** — fișierul WAV este trimis la `openai.audio.transcriptions.create()` (Whisper API); transcriptul este returnat ca un șir simplu.
-3. **Căutarea în cache** — transcriptul este normalizat (litere mici, spații comprimate) și hașat cu SHA-256; hashul este căutat în tabelul local SQLite `response_cache`.
-4. **Apel API sau accesare cache** — la un miss, transcriptul este adăugat la lista `messages` a sesiunii și trimis la `openai.chat.completions.create()`; textul răspunsului este stocat în cache.
-5. **Conversia textului în vorbire** — textul răspunsului este convertit în audio folosind endpoint-ul `openai.audio.speech.create()` (TTS) sau o bibliotecă TTS locală, și redat.
-6. **Exportul PDF** (la cerere) — lista completă `messages` este serializată într-un document fpdf2 formatat și scrisă pe disc.
+1. **Capturarea audio**: utilizatorul vorbește; aplicația înregistrează audio într-un fișier WAV temporar folosind `sounddevice` sau o bibliotecă audio compatibilă.
+2. **Conversia vorbirii în text**: fișierul WAV este trimis la `openai.audio.transcriptions.create()` (Whisper API); transcriptul este returnat ca un șir simplu.
+3. **Căutarea în cache**: transcriptul este normalizat (litere mici, spații comprimate) și hașat cu SHA-256; hashul este căutat în tabelul local SQLite `response_cache`.
+4. **Apel API sau accesare cache**: la un miss, transcriptul este adăugat la lista `messages` a sesiunii și trimis la `openai.chat.completions.create()`; textul răspunsului este stocat în cache.
+5. **Conversia textului în vorbire**: textul răspunsului este convertit în audio folosind endpoint-ul `openai.audio.speech.create()` (TTS) sau o bibliotecă TTS locală, și redat.
+6. **Exportul PDF** (la cerere): lista completă `messages` este serializată într-un document fpdf2 formatat și scrisă pe disc.
 
 ## Integrarea cu OpenAI: Chat Completions și Whisper
 
@@ -174,7 +174,7 @@ messages = [
 ]
 ```
 
-Setarea `temperature=0.2` sacrifică variația creativă în favoarea determinismului — important pentru interogări factuale, cum ar fi reamintirea unei decizii de mai devreme în sesiune.
+Setarea `temperature=0.2` sacrifică variația creativă în favoarea determinismului: important pentru interogări factuale, cum ar fi reamintirea unei decizii de mai devreme în sesiune.
 
 ## Cache-ul de răspunsuri SQLite
 
@@ -231,7 +231,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -254,10 +254,10 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 Limita de confidențialitate în Àkàndé este definită de trei fapte:
 
 1. Audioul este trimis la Whisper API prin HTTPS și nu este reținut de OpenAI după apelul API (conform politicii de utilizare a datelor API OpenAI din februarie 2024).
-2. Apelurile Chat Completions API transmit lista `messages` a sesiunii — care poate conține istoricul complet al conversației pentru sesiunile multi-tur.
+2. Apelurile Chat Completions API transmit lista `messages` a sesiunii: care poate conține istoricul complet al conversației pentru sesiunile multi-tur.
 3. Baza de date SQLite și fișierele PDF trăiesc în întregime în sistemul de fișiere local; nu apare nicio sincronizare în fundal cu niciun serviciu cloud.
 
-Pentru cazurile de utilizare executivă implicând subiecte sensibile — discuții M&A, probleme de personal, strategie de reglementare — istoricul sesiunii transmis la API ar trebui revizuit față de politica de utilizare AI a organizației înainte de implementare. Limita `max_tokens` din promptul de sistem poate fi folosită pentru a preveni transmiterea inadvertentă a contextului care depășește domeniul de divulgare intenționat.
+Pentru cazurile de utilizare executivă implicând subiecte sensibile (discuții M&A, probleme de personal, strategie de reglementare) istoricul sesiunii transmis la API ar trebui revizuit față de politica de utilizare AI a organizației înainte de implementare. Limita `max_tokens` din promptul de sistem poate fi folosită pentru a preveni transmiterea inadvertentă a contextului care depășește domeniul de divulgare intenționat.
 
 ## Întrebări frecvente
 
@@ -275,7 +275,7 @@ Da. Funcția de export fpdf2 acceptă lista `messages` ca singura intrare necesa
 
 ## Referințe
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

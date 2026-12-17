@@ -2,7 +2,7 @@
 title: "CRYSTALS-Kyber: ang algoritmong nagsasanggalang sa panahong quantum"
 tags: "quantum, CRYSTALS-Kyber, encryption, cybersecurity, banking, finance, data, future, post-quantum cryptography, cryptography, ISO 20022, DORA, quantum computing, AI, Rust"
 subtitle: "Isang mekanismo ng pagbabalot ng susi na nakabatay sa sala-sala, hinirang ng NIST, na naghahandog ng seguridad na lumalaban sa quantum sa mas maliit na susi."
-description: "Ang CRYSTALS-Kyber: isang mekanismo ng pagbabalot ng susi (KEM) na nakabatay sa suliraning Learning With Errors sa sala-sala — ang tatlong antas ng seguridad nito, ang laki ng susi nito, at kung bakit ito niyakap ng banking at ng mga serbisyong pinansiyal."
+description: "Ang CRYSTALS-Kyber: isang mekanismo ng pagbabalot ng susi (KEM) na nakabatay sa suliraning Learning With Errors sa sala-sala, ang tatlong antas ng seguridad nito, ang laki ng susi nito, at kung bakit ito niyakap ng banking at ng mga serbisyong pinansiyal."
 date: "Nov 19, 2023"
 language: "fil-PH"
 locale: "fil_PH"

@@ -1,5 +1,5 @@
 {
-  "_comment": "Simplified Chinese (zh-hans) takeaway-aside labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
+  "_comment": "Simplified Chinese (zh-hans) takeaway-aside labels：DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
   "Idea": "想法",
   "Impact": "影响",
   "Incentives": "激励",

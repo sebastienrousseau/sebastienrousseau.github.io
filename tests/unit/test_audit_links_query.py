@@ -4,7 +4,7 @@
 """Query strings survive href collection.
 
 They used to be discarded along with the fragment. That is right for an
-internal link — a static file is found by path — and wrong for an external
+internal link, a static file is found by path, and wrong for an external
 one, where the query often *is* the resource. Every EUR-Lex citation on the
 site is /legal-content/EN/TXT/?uri=CELEX:…; stripping the query left a bare
 path that legitimately 404s, so 11 working citations were reported broken.
@@ -64,7 +64,7 @@ def test_share_endpoints_are_not_audited():
     they 404 to a HEAD from a datacentre.
 
     Keeping the query string so a real citation resolves made every share
-    button its own URL — 3675 of 3832 reported-broken links were one
+    button its own URL: 3675 of 3832 reported-broken links were one
     bsky.app share repeated once per page, which buried the real result.
     """
     for url in (

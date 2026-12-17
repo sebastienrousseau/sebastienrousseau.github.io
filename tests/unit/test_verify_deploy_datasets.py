@@ -4,7 +4,7 @@
 """Dataset distributions are asserted by the deploy check.
 
 A Dataset advertising a distribution.contentUrl that 404s is worse than
-publishing no Dataset — it is a broken promise to the exact consumers the
+publishing no Dataset: it is a broken promise to the exact consumers the
 markup exists for, and it is the same present-in-the-build-missing-in-
 production failure verify_deploy.py was written for.
 """

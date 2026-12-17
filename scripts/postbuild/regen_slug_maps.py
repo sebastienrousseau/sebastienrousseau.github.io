@@ -9,7 +9,7 @@ Why: each article PR used to commit slug-map updates manually (one line
 per locale × 27 = 27 modified JSON files per PR). With multiple articles
 in flight on stacked PRs, those updates collide every time. By deriving
 the article slug map from the on-disk locale filenames at build time,
-PRs become additive-only — they ship only the new article source files
+PRs become additive-only: they ship only the new article source files
 (EN + 27 translations) and the slug map regenerates itself.
 
 Slug map shape:
@@ -26,7 +26,7 @@ Algorithm:
        posts. Each locale file's stem is the locale slug; match it to
        the EN slug by date prefix and write the mapping.
     3. Preserve ``_comment`` and ``static`` from the existing
-       ``slugs.json`` — those are hand-curated and the regen never owns
+       ``slugs.json``: those are hand-curated and the regen never owns
        them. Only the ``articles`` dict is rewritten.
     4. Write the result back with stable key ordering so diffs are
        deterministic when an article is added.
@@ -52,7 +52,7 @@ _DATED_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
 def _index_en_slugs_by_date() -> dict[str, list[str]]:
     """Return ``{YYYY-MM-DD: [en-slug, ...]}`` for every top-level dated
     EN post. A date may host multiple EN articles (e.g. a Saturday
-    publishing two pieces) — earlier versions of this script kept only
+    publishing two pieces): earlier versions of this script kept only
     one stem per date, which silently dropped one EN article from every
     locale's slug map. The list form preserves all of them."""
     out: dict[str, list[str]] = {}
@@ -78,14 +78,14 @@ def _articles_map_for_language(
 
     Per-date pairing rules, applied in order:
 
-      1. **Sticky preference** — the slug already in the existing
+      1. **Sticky preference**: the slug already in the existing
          ``slugs.json`` wins if its source file still exists. Once a
          translator chose a slug, a later stub dropped in for the same
          date can't silently steal the mapping.
-      2. **Exact stem match** — if a locale stem matches the EN stem
+      2. **Exact stem match**, if a locale stem matches the EN stem
          exactly (the locale uses the EN-named filename, common in
          languages that haven't translated the URL yet), pair them.
-      3. **Sorted residual pairing** — after sticky + exact have
+      3. **Sorted residual pairing**: after sticky + exact have
          claimed their pairs, the remaining EN slugs and remaining
          locale stems for the same date are paired up in sorted order.
          This is deterministic but order-coupled; if a date has, say,
@@ -140,18 +140,18 @@ def _pair_one_date(
         locale_stems.remove(locale_stem)
         en_remaining.remove(en_slug)
 
-    # Pass 1: sticky preference — the slug already committed to slugs.json.
+    # Pass 1: sticky preference, the slug already committed to slugs.json.
     for en_slug in list(en_remaining):
         prior = previous.get(en_slug)
         if prior and prior in locale_stems:
             claim(en_slug, prior)
 
-    # Pass 2: exact stem match — the locale kept the EN filename.
+    # Pass 2: exact stem match, the locale kept the EN filename.
     for en_slug in list(en_remaining):
         if en_slug in locale_stems:
             claim(en_slug, en_slug)
 
-    # Pass 3: sorted residual pairing — deterministic, order-coupled.
+    # Pass 3: sorted residual pairing, deterministic, order-coupled.
     en_remaining.sort()
     locale_stems.sort()
     out.update(zip(en_remaining, locale_stems, strict=False))
@@ -163,7 +163,7 @@ def regen_one(lang: str, *, en_by_date: dict[str, str]) -> tuple[int, int]:
     slugs_path = I18N / lang / "slugs.json"
     lang_dir = POSTS / lang
     if not slugs_path.exists():
-        # Nothing to preserve — fresh write would lose hand-curated
+        # Nothing to preserve: fresh write would lose hand-curated
         # `_comment`/`static`. Skip silently.
         return (0, 0)
     existing = json.loads(slugs_path.read_text(encoding="utf-8"))

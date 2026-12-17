@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-08-19
-**Supersedes:** —
+**Supersedes:**,
 **Related:** [ADR-0012](0012-locale-slug-policy.md), [SEO spec](../web-performance-seo-spec.md)
 
 ---
@@ -20,13 +20,13 @@ the year in the slug:
 ```
 
 Two costs follow. A dated URL advertises its own age in the SERP, which
-suppresses click-through on regulatory analysis that stays relevant for years —
+suppresses click-through on regulatory analysis that stays relevant for years:
 the site's most valuable content, and precisely the content whose value does
 *not* decay on the schedule the URL implies. And 37 of 105 articles hard-code a
 past year in the filename, so the URL keeps asserting a date the content has
 outgrown even after a refresh.
 
-The obvious fix — clean slugs — is also the most expensive change available
+The obvious fix, clean slugs, is also the most expensive change available
 here. 105 articles carry accumulated inbound links, AI-engine citations, and
 28 locale forks each. A bulk rewrite risks all of it to gain a cosmetic
 improvement whose actual traffic effect nobody has measured.
@@ -35,7 +35,7 @@ improvement whose actual traffic effect nobody has measured.
 
 **Change nothing about URLs in this pass.**
 
-The site had no analytics of any kind when this was written — no Search
+The site had no analytics of any kind when this was written: no Search
 Console, no field data, no referral data, no AI-crawler logs. There was
 therefore no way to answer the only questions that matter before a migration:
 which articles earn traffic, which earn AI citations, and whether dated URLs
@@ -48,7 +48,7 @@ mistake this repo's improvement plan already warns about elsewhere.
 
 When the data exists, the migration is a three-step change, not a rename:
 
-1. Adopt clean slugs for **new** articles from a chosen date. Costs nothing —
+1. Adopt clean slugs for **new** articles from a chosen date. Costs nothing:
    no existing URL moves.
 2. Serve the dated forms as 301s from the Cloudflare Worker that already
    fronts the origin (`workers/lang-router.js`), which is where redirects

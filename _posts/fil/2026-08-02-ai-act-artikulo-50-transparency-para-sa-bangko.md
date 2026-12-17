@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Lumipat sa Disyembre 2027 ang Inyong High-Risk Deadline. Hindi ang sa Chatbot Ninyo.
 
-**Siyam na araw ang nakalipas, nagkabisa ang AI omnibus at nagbalik ng labing-anim na buwan sa mga bangko.** Ang high-risk obligations para sa mga sistema ng Annex III — ang mga sumasaklaw sa pagtatasa ng creditworthiness at sa pagpepresyo ng seguro, ang mga probisyong pinagtayuan ng bawat programang AI ng bangko — ay lumipat mula ngayon patungong 2 Disyembre 2027. Ang mga sistemang nakabaon sa mga regulated na produkto sa ilalim ng Annex I ay lumipat sa 2 Agosto 2028. Tunay na ginhawa iyon sa pinakamahal na bahagi ng file. Ito rin ang pinakadelikadong uri ng magandang balita, dahil ang pagpapaliban na inanunsyo sa isang talata ay nababasang pagpapaliban ng lahat. Hindi lumipat ang Article 50. Ang mga transparency obligations nito ay umiiral simula ngayon, at hindi sila bumabagsak sa credit engine. Bumabagsak sila sa chatbot ng mobile app, sa liham na isinulat ng AI, at sa sintetikong boses sa contact centre.
+**Siyam na araw ang nakalipas, nagkabisa ang AI omnibus at nagbalik ng labing-anim na buwan sa mga bangko.** Ang high-risk obligations para sa mga sistema ng Annex III (ang mga sumasaklaw sa pagtatasa ng creditworthiness at sa pagpepresyo ng seguro, ang mga probisyong pinagtayuan ng bawat programang AI ng bangko) ay lumipat mula ngayon patungong 2 Disyembre 2027. Ang mga sistemang nakabaon sa mga regulated na produkto sa ilalim ng Annex I ay lumipat sa 2 Agosto 2028. Tunay na ginhawa iyon sa pinakamahal na bahagi ng file. Ito rin ang pinakadelikadong uri ng magandang balita, dahil ang pagpapaliban na inanunsyo sa isang talata ay nababasang pagpapaliban ng lahat. Hindi lumipat ang Article 50. Ang mga transparency obligations nito ay umiiral simula ngayon, at hindi sila bumabagsak sa credit engine. Bumabagsak sila sa chatbot ng mobile app, sa liham na isinulat ng AI, at sa sintetikong boses sa contact centre.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Tunay at makitid ang ginhawa.** Ang labing-anim na buwan sa Annex III ay materyal na nagbabago sa ekonomiya ng programa. Nalalapat ito sa gawaing klasipikasyon ng high-risk, hindi sa transparency.
 > - **Aktibong petsa ng pagsunod ang araw na ito.** Ipinatutupad ang Article 50 mula 2 Agosto 2026. Walang grace period sa teksto para sa mga sistemang inilabas sa merkado matapos ang kasunduang omnibus.
 > - **Mas makitid ang transitional provision kaysa sa dating nito.** Ang mga generative system na nasa merkado na bago ang kasunduang omnibus ay may hanggang 2 Disyembre 2026 para sa machine-readable marking. Hindi ito minamana ng mga bagong deployment.
-> - **Problema itong pang-channel na may suot na badge ng model risk.** Halos bawat apektadong surface ay pag-aari ng digital, marketing o contact centre — mga tungkuling walang upuan sa AI Act steering committee.
+> - **Problema itong pang-channel na may suot na badge ng model risk.** Halos bawat apektadong surface ay pag-aari ng digital, marketing o contact centre: mga tungkuling walang upuan sa AI Act steering committee.
 
 ## Ano ang lumipat at ano ang hindi
 
 Mas mahalaga rito ang katumpakan kaysa karaniwan, dahil naghihiwalay ang headline at ang tekstong ipinatutupad.
 
-Ang AI Act mismo ay ang Regulation (EU) 2024/1689. Ang simplification package na kilala bilang AI omnibus ay iminungkahi noong Nobyembre 2025, umabot sa politikal na kasunduan noong Mayo 2026, at nagkabisa noong 27 Hulyo 2026 — siyam na araw bago ang petsang dala ng artikulong ito.
+Ang AI Act mismo ay ang Regulation (EU) 2024/1689. Ang simplification package na kilala bilang AI omnibus ay iminungkahi noong Nobyembre 2025, umabot sa politikal na kasunduan noong Mayo 2026, at nagkabisa noong 27 Hulyo 2026: siyam na araw bago ang petsang dala ng artikulong ito.
 
 Ang ipinagpaliban nito:
 
 - **Ang high-risk obligations ng Annex III** ay lumilipat sa **2 Disyembre 2027**. Ito ang bloke na naglalaman ng pagtatasa ng creditworthiness at credit scoring ng mga natural na tao, at ng pagtatasa ng panganib at pagpepresyo sa life at health insurance. Para sa karamihan ng bangko, ito ang buong programa.
-- **Ang high-risk ng Annex I** — mga sistemang nakabaon bilang safety component sa mga produktong saklaw na ng batas-produkto ng EU — ay lumilipat sa **2 Agosto 2028**.
+- **Ang high-risk ng Annex I**, mga sistemang nakabaon bilang safety component sa mga produktong saklaw na ng batas-produkto ng EU, ay lumilipat sa **2 Agosto 2028**.
 
 Ang hindi nito ipinagpaliban:
 
 - **Ang transparency obligations ng Article 50** ay ipinatutupad mula **2 Agosto 2026**.
 
-Ang agwat sa pagitan ng dalawang katotohanang iyon ang buong paksa ng sulating ito. Ang bangkong gumugol ng labing-walong buwan sa pagbuo ng conformity assessment, teknikal na dokumentasyon at kakayahang magparehistro para sa isang scoring model ay katatanggap lamang ng labing-anim na buwang luwag para sa gawaing iyon. Ang parehong bangko ay malamang may assistant na humaharap sa kostumer sa mobile app nito na kumuha ng legal na obligasyon ngayong araw — sa ilalim ng ibang direktor, pinondohan ng ibang badyet, at ganap na wala sa plano ng programang AI Act.
+Ang agwat sa pagitan ng dalawang katotohanang iyon ang buong paksa ng sulating ito. Ang bangkong gumugol ng labing-walong buwan sa pagbuo ng conformity assessment, teknikal na dokumentasyon at kakayahang magparehistro para sa isang scoring model ay katatanggap lamang ng labing-anim na buwang luwag para sa gawaing iyon. Ang parehong bangko ay malamang may assistant na humaharap sa kostumer sa mobile app nito na kumuha ng legal na obligasyon ngayong araw: sa ilalim ng ibang direktor, pinondohan ng ibang badyet, at ganap na wala sa plano ng programang AI Act.
 
 Hindi pagsuway ang paraan ng pagkabigo. Isa itong organisational chart.
 
@@ -138,7 +138,7 @@ Maikli ang Article 50, at sulit maging tiyak sa kung ano talaga ang hinihingi ni
 
 **Emotion recognition at biometric categorisation.** Dapat ipaalam ng mga deployer sa mga taong nalalantad sa sistema. Ang sentiment analytics sa contact centre ang malinaw na kandidato, at madalas itong binibili bilang kasangkapan sa quality assurance sa halip na bilang AI system.
 
-**Deepfakes at tekstong may pampublikong interes.** Ang mga deployer na lumilikha o nagbabago ng larawan, audio o video na bumubuo ng deepfake ay dapat ipaalam ito. Ang tekstong inilalathala upang ipaalam sa publiko ang mga usaping may pampublikong interes ay may tungkulin ding ipaalam — at umaabot ito sa corporate communications at sa paglalathala ng pananaliksik nang mas malalim kaysa sa inaasahan ng karamihan sa mga bangko.
+**Deepfakes at tekstong may pampublikong interes.** Ang mga deployer na lumilikha o nagbabago ng larawan, audio o video na bumubuo ng deepfake ay dapat ipaalam ito. Ang tekstong inilalathala upang ipaalam sa publiko ang mga usaping may pampublikong interes ay may tungkulin ding ipaalam: at umaabot ito sa corporate communications at sa paglalathala ng pananaliksik nang mas malalim kaysa sa inaasahan ng karamihan sa mga bangko.
 
 ### Talahanayan 1: Kung saan talaga bumabagsak ang bawat tungkulin
 
@@ -148,7 +148,7 @@ Maikli ang Article 50, at sulit maging tiyak sa kung ano talaga ang hinihingi ni
 | Machine-readable marking | Nilalamang pang-marketing, sulatang isinulat ng AI | Marketing, operations | Halos hindi kailanman |
 | Abiso sa emotion recognition | Sentiment analytics sa contact centre | Customer operations | Hindi |
 | Deepfakes at tekstong may pampublikong interes | Corporate communications, pananaliksik | Communications | Hindi |
-| Pagsunod sa high-risk (ipinagpaliban) | Credit scoring, pagpepresyo ng seguro | Model risk | Oo — at kalilipat lamang |
+| Pagsunod sa high-risk (ipinagpaliban) | Credit scoring, pagpepresyo ng seguro | Model risk | Oo: at kalilipat lamang |
 
 Ang pattern sa kanang hanay ang natuklasan. Ang tanging obligasyong buhay ngayon ay iyong walang nakatalagang tao.
 
@@ -156,11 +156,11 @@ Ang pattern sa kanang hanay ang natuklasan. Ang tanging obligasyong buhay ngayon
 
 Sa apat na tungkulin, ang kahilingan sa marking ang tanging bumubuo ng programang pang-inhenyeriya at hindi pagbabago ng salita.
 
-Ang nakikitang «ginawa gamit ang AI» ay makatwirang hakbang at hindi tumutupad sa tungkuling itinayo sa paligid ng machine readability. Ang layunin ng kahilingan ay upang matukoy ng sistemang nasa dulo — plataporma, browser, kasangkapan sa pagpapatunay — ang pinagmulan nang walang taong nagbabasa ng pahina. Ang watermarking, nakabaong metadata, cryptographic provenance at fingerprinting ay pawang mga pinangalanang teknik, at magkakaiba ang kilos nila sa mga kondisyong tunay na nararanasan ng nilalaman: muling pag-encode, pagputol, screenshot, pagpapalit ng format, at pagdaan sa mga third-party na plataporma na tinatanggal ang metadata bilang tuntunin.
+Ang nakikitang «ginawa gamit ang AI» ay makatwirang hakbang at hindi tumutupad sa tungkuling itinayo sa paligid ng machine readability. Ang layunin ng kahilingan ay upang matukoy ng sistemang nasa dulo (plataporma, browser, kasangkapan sa pagpapatunay) ang pinagmulan nang walang taong nagbabasa ng pahina. Ang watermarking, nakabaong metadata, cryptographic provenance at fingerprinting ay pawang mga pinangalanang teknik, at magkakaiba ang kilos nila sa mga kondisyong tunay na nararanasan ng nilalaman: muling pag-encode, pagputol, screenshot, pagpapalit ng format, at pagdaan sa mga third-party na plataporma na tinatanggal ang metadata bilang tuntunin.
 
 Tatlong tanong ang idinudulot nito sa bangko, at wala ni isang legal.
 
-Aling content pipelines ang talagang gumagawa ng sintetikong output — kasama na ang mga lumitaw sa labas ng governance, gaya ng sulatang pangkostumer na isinulat ng AI at ang paglikha ng larawang pang-marketing. Aling teknik sa marking ang nakakaligtas sa daanang pamamahagi na ginagamit ng bawat pipeline. At kung sinusuportahan ito ng mga kasangkapan sa stack, dahil ang tungkulin sa marking ay kasinglakas lamang ng pinakamahinang sistema sa tanikalang humahawak sa asset matapos itong likhain.
+Aling content pipelines ang talagang gumagawa ng sintetikong output: kasama na ang mga lumitaw sa labas ng governance, gaya ng sulatang pangkostumer na isinulat ng AI at ang paglikha ng larawang pang-marketing. Aling teknik sa marking ang nakakaligtas sa daanang pamamahagi na ginagamit ng bawat pipeline. At kung sinusuportahan ito ng mga kasangkapan sa stack, dahil ang tungkulin sa marking ay kasinglakas lamang ng pinakamahinang sistema sa tanikalang humahawak sa asset matapos itong likhain.
 
 May transitional provision na dapat basahin nang maingat sa halip na may pag-asa. Ang mga generative system na nasa merkado na bago ang kasunduang omnibus noong Mayo 2026 ay may hanggang **2 Disyembre 2026** upang tuparin ang machine-readable marking sa ilalim ng Article 50(2). Para sa umiiral nang deployment, tunay iyong ginhawa. Hindi ito pangkalahatang grace period, at hindi umaabot sa itatayo ng bangko sa susunod na buwan.
 
@@ -168,13 +168,13 @@ May transitional provision na dapat basahin nang maingat sa halip na may pag-asa
 
 Nahahati ang mga obligasyon ayon sa papel, at ang paghahating iyon ang puntong karaniwang bumibigay ang mga palagay sa procurement.
 
-Sa malawakang tingin, ang pagmarka sa sintetikong output sa puntong nililikha ito ay nasa **provider** — ang partidong bumubuo ng sistema at naglalabas nito sa merkado. Ang pagpapaalam sa mga apektadong tao ay karaniwang nasa **deployer** — ang bangkong gumagamit ng sistema sa ilalim ng sarili nitong awtoridad. Ang bangkong nagli-lisensya ng conversational assistant ay deployer. Maaari rin itong maging provider kung ilalagay nito ang sariling pangalan sa sistema o babaguhin ito nang malaki, at iyon mismo ang nangyayari kapag binalot ng institusyon ang isang foundation model sa sariling assistant na may sariling tatak.
+Sa malawakang tingin, ang pagmarka sa sintetikong output sa puntong nililikha ito ay nasa **provider**: ang partidong bumubuo ng sistema at naglalabas nito sa merkado. Ang pagpapaalam sa mga apektadong tao ay karaniwang nasa **deployer**: ang bangkong gumagamit ng sistema sa ilalim ng sarili nitong awtoridad. Ang bangkong nagli-lisensya ng conversational assistant ay deployer. Maaari rin itong maging provider kung ilalagay nito ang sariling pangalan sa sistema o babaguhin ito nang malaki, at iyon mismo ang nangyayari kapag binalot ng institusyon ang isang foundation model sa sariling assistant na may sariling tatak.
 
 Dalawang bunga ang sumusunod.
 
 Ang katunayan mula sa vendor ay hindi nagtatapos sa tungkulin ng deployer. Ang «sumusunod ang aming plataporma sa AI Act» ay pahayag tungkol sa obligasyon ng vendor, hindi tungkol sa pagpapaalam ng bangko sa sarili nitong kostumer sa sarili nitong interface.
 
-At maaaring itawid ng white-labelling ang bangko sa kabilang linya. Habang lalong ginagawang sarili ng institusyon ang sistema ng ibang partido — pangalan, tono, fine-tuning — lalong nagiging malamang na nagdadala ito ng mga obligasyong pang-provider na hindi naman nito kinontrata.
+At maaaring itawid ng white-labelling ang bangko sa kabilang linya. Habang lalong ginagawang sarili ng institusyon ang sistema ng ibang partido (pangalan, tono, fine-tuning) lalong nagiging malamang na nagdadala ito ng mga obligasyong pang-provider na hindi naman nito kinontrata.
 
 ### Talahanayan 2: Ano ang dapat matiyak bago ang susunod na release
 
@@ -199,7 +199,7 @@ Limang hakbang, at ang una ay hindi legal na pagsusuri.
 
 1. **Itala ang mga bahagi, hindi ang mga modelo.** Tanungin ang bawat tungkuling humaharap sa kostumer kung aling AI ang humihipo sa kostumer. Ang talaang AI Act na binuo ng model risk ay hindi maglalaman ng image generator ng marketing ni ng drafting assistant sa contact centre.
 2. **Uriin ang provider laban sa deployer bawat sistema.** Gawin ito bawat sistema at hindi bawat vendor, dahil maaari kayong iwan ng parehong tagapagtustos sa magkaibang papel depende sa lalim ng pagtatatak at pag-aayos ninyo sa ibinenta niya.
-3. **Subukan kung nakakaligtas ang inyong marking.** Ipadaan ang isang minarkahang asset sa tunay na daanang pamamahagi — CMS, email platform, social channel — at tingnan kung naroon pa ang provenance signal sa dulo. Karamihan sa metadata ay hindi nakakaligtas sa paglalakbay na iyon.
+3. **Subukan kung nakakaligtas ang inyong marking.** Ipadaan ang isang minarkahang asset sa tunay na daanang pamamahagi (CMS, email platform, social channel) at tingnan kung naroon pa ang provenance signal sa dulo. Karamihan sa metadata ay hindi nakakaligtas sa paglalakbay na iyon.
 4. **Magtalaga ng may-hawak sa release gate.** Ang pagsunod sa Article 50 ay katangian ng channel bawat release, hindi minsanang sertipikasyon. Kung walang pinangalanang tagapag-apruba, uurong ito sa unang pagkakataong magpapadala ang isang koponan sa ilalim ng deadline.
 5. **Panatilihing mainit ang ipinagpalibang programa.** Ang labing-anim na buwan ay hindi pagkansela. Ang mga koponang binuwag noong Agosto 2026 ay muling itatayo sa mas mataas na halaga sa 2027, at ang gawaing klasipikasyon na tumutukoy kung nasa Annex III ba talaga ang isang sistema ay hindi naging mas madali.
 
@@ -211,19 +211,19 @@ Bihirang pantay ang ginhawang pang-regulasyon, at halos hindi kailanman pantay s
 Bahagya. Ang AI omnibus, na may bisa mula 27 Hulyo 2026, ay nagpaliban sa high-risk obligations ng Annex III hanggang 2 Disyembre 2027 at ng Annex I hanggang 2 Agosto 2028. Hindi nito ipinagpaliban ang Article 50, na ang transparency obligations ay ipinatutupad mula 2 Agosto 2026.
 
 **Third-party chatbot lang ang ginagamit namin. Saklaw ba kami?**  
-Halos tiyak na oo, bilang deployer. Ang mga tungkulin ng deployer — kabilang ang pagsasabi sa mga tao na nakikipag-ugnayan sila sa AI system — ay nasa bangkong nagpapatakbo ng sistema sa ilalim ng sarili nitong awtoridad, at hindi natatapos sa compliance statement ng vendor. Kung tinatakan ninyo ang assistant bilang sarili ninyo o binago nang malaki, maaari kayong magdala rin ng mga tungkuling pang-provider.
+Halos tiyak na oo, bilang deployer. Ang mga tungkulin ng deployer, kabilang ang pagsasabi sa mga tao na nakikipag-ugnayan sila sa AI system, ay nasa bangkong nagpapatakbo ng sistema sa ilalim ng sarili nitong awtoridad, at hindi natatapos sa compliance statement ng vendor. Kung tinatakan ninyo ang assistant bilang sarili ninyo o binago nang malaki, maaari kayong magdala rin ng mga tungkuling pang-provider.
 
 **Sapat na ba ang nakikitang label na «AI-generated»?**  
-Hindi para sa tungkulin sa marking. Ang Article 50(2) ay itinayo sa paligid ng machine-readable marking upang matukoy ng mga sistemang nasa dulo ang sintetikong pinagmulan nang walang pagbabasa ng tao — watermarks, metadata, cryptographic provenance indicators, fingerprints. Ang nakikitang label ay mabuting kasanayang idinaragdag, hindi kapalit.
+Hindi para sa tungkulin sa marking. Ang Article 50(2) ay itinayo sa paligid ng machine-readable marking upang matukoy ng mga sistemang nasa dulo ang sintetikong pinagmulan nang walang pagbabasa ng tao: watermarks, metadata, cryptographic provenance indicators, fingerprints. Ang nakikitang label ay mabuting kasanayang idinaragdag, hindi kapalit.
 
 **Ano ang transitional provision para sa content marking?**  
 Ang mga generative system na nasa merkado na bago ang kasunduang omnibus noong Mayo 2026 ay may hanggang 2 Disyembre 2026 upang tuparin ang kahilingan sa machine-readable marking. Tiyak ito sa pangkat na iyon; ang sistemang na-deploy pagkatapos ay hindi minamana ang karagdagang panahon.
 
 **Dapat ba naming buwagin ang programang high-risk dahil lumipat na ito?**  
-Hindi. Ang labing-anim na buwang ginhawa ay pagkakataong gawing maayos ang gawaing klasipikasyon, hindi dahilan upang tumigil. Ang pagtukoy kung nasa Annex III ba talaga ang isang partikular na sistema ang bahaging palaging minamaliit ng mga institusyon, at hindi ito naipagpaliban sa hirap — sa deadline lamang.
+Hindi. Ang labing-anim na buwang ginhawa ay pagkakataong gawing maayos ang gawaing klasipikasyon, hindi dahilan upang tumigil. Ang pagtukoy kung nasa Annex III ba talaga ang isang partikular na sistema ang bahaging palaging minamaliit ng mga institusyon, at hindi ito naipagpaliban sa hirap: sa deadline lamang.
 
 **Magkano ang halaga kung magkamali kami?**  
-Ang mga paglabag sa Article 50 ay nasa antas na may administratibong multa hanggang 15 milyong euro o 3% ng kabuuang pandaigdigang taunang turnover, alinman ang mas mataas. Kung ihahambing sa pagsisikap sa pagwawasto — mga tekstong pang-abiso at isang pipeline sa pagmarka ng nilalaman — ang ratio na iyon ang dahilan upang kumilos ngayong quarter.
+Ang mga paglabag sa Article 50 ay nasa antas na may administratibong multa hanggang 15 milyong euro o 3% ng kabuuang pandaigdigang taunang turnover, alinman ang mas mataas. Kung ihahambing sa pagsisikap sa pagwawasto, mga tekstong pang-abiso at isang pipeline sa pagmarka ng nilalaman, ang ratio na iyon ang dahilan upang kumilos ngayong quarter.
 
 ## Mga Sanggunian
 

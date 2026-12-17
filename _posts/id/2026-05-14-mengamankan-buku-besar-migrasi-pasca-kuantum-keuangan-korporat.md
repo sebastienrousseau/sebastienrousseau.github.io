@@ -51,7 +51,7 @@ Bagi dewan, implikasinya tidak nyaman tetapi spesifik: setiap data sensitif yang
 
 Data corporate banking memiliki umur simpan institusional yang tidak biasa panjang. Dokumentasi M&A strategis dapat tetap sensitif pasar selama satu dekade. Komunikasi trade secret dan valuasi intellectual property dapat tetap rahasia selama lima belas sampai dua puluh tahun. Cross-border settlement logs, central counterparty exposures, dan counterparty credit assessments mempertahankan sensitivitas komersial jauh melampaui umur transaksional langsungnya.
 
-[Mosca equation ⧉](https://www.cryptomathic.com/a-bankers-guide-to-quantum-safe-cryptography-part-3-roadmap-to-pqc-migration-for-financial-institutions-cryptomathic "A Banker's Guide to Quantum Safe Cryptography — Part 3"), awalnya dirumuskan Michele Mosca dan kini tertanam di setiap framework migrasi serius, memformalkan masalah ini. Jika **S** adalah shelf life data, **M** adalah waktu yang dibutuhkan untuk memigrasikan sistem pelindungnya, dan **Q** adalah waktu sampai CRQC tersedia, maka:
+[Mosca equation ⧉](https://www.cryptomathic.com/a-bankers-guide-to-quantum-safe-cryptography-part-3-roadmap-to-pqc-migration-for-financial-institutions-cryptomathic "A Banker's Guide to Quantum Safe Cryptography: Part 3"), awalnya dirumuskan Michele Mosca dan kini tertanam di setiap framework migrasi serius, memformalkan masalah ini. Jika **S** adalah shelf life data, **M** adalah waktu yang dibutuhkan untuk memigrasikan sistem pelindungnya, dan **Q** adalah waktu sampai CRQC tersedia, maka:
 
 ```
 If S + M > Q, the data is already exposed.
@@ -81,9 +81,9 @@ EU beroperasi pada tiga layer. [Coordinated Implementation Roadmap Komisi Eropa 
 
 UK NCSC menerbitkan guidance definitif pada Maret 2025 dan menegaskannya kembali melalui Annual Review 2025. Timeline tiga fasenya eksplisit:
 
-- **Hingga 2028** — Identifikasi layanan kriptografis yang membutuhkan upgrade, bangun rencana migrasi, dan hasilkan inventaris kriptografis lengkap.
-- **2028 hingga 2031** — Jalankan upgrade prioritas tinggi, terutama pada sistem kritis dan protokol internet yang menghadap eksternal.
-- **2031 hingga 2035** — Selesaikan migrasi di semua sistem, layanan, dan produk.
+- **Hingga 2028**: Identifikasi layanan kriptografis yang membutuhkan upgrade, bangun rencana migrasi, dan hasilkan inventaris kriptografis lengkap.
+- **2028 hingga 2031**: Jalankan upgrade prioritas tinggi, terutama pada sistem kritis dan protokol internet yang menghadap eksternal.
+- **2031 hingga 2035**: Selesaikan migrasi di semua sistem, layanan, dan produk.
 
 Bagi institusi keuangan UK, [CMORG PQC Guidance ⧉](https://www.cmorg.org.uk/sites/default/files/2025-06/CMORG%20-%20Guidance%20for%20Post-Quantum%20Cryptography%20-%20April%202025%20-%20TLP%20CLEAR%20(1).pdf "CMORG Guidance for Post-Quantum Cryptography") berada berdampingan dengan framework NCSC, memperlakukan bank sebagai critical national infrastructure dan menekankan kesiapan vendor serta penyelarasan supply chain.
 
@@ -113,11 +113,11 @@ Bagi CFO yang meninjau business case PQC, temuan Project Leap berguna justru kar
 
 Pusat teknis setiap framework nasional yang kredibel adalah suite standar post-quantum NIST yang diterbitkan pada Agustus 2024. Dua standar adalah fokus langsung corporate banking: ML-KEM (FIPS 203) untuk key encapsulation dan ML-DSA (FIPS 204) untuk digital signatures. Keduanya berbagi fondasi matematis, bergantung pada hardness Module Learning With Errors (ML-LWE) dan Module Short Integer Solution problems di structured lattices, tetapi perannya berbeda dalam estate kriptografis, dan profil performa serta ukurannya berbeda material.
 
-### ML-KEM (FIPS 203) — Key Encapsulation
+### ML-KEM (FIPS 203): Key Encapsulation
 
 ML-KEM, diturunkan dari [CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html), adalah pengganti ECDH dan RSA-KEM dalam protokol ketika dua pihak perlu membangun shared symmetric key di channel tidak aman. Secara praktis, inilah arah TLS handshakes setelah RSA dan ECDH dipensiunkan. NIST menetapkan tiga parameter set dengan security strength meningkat dan performa menurun: ML-KEM-512 (NIST Category 1), ML-KEM-768 (Category 3), dan ML-KEM-1024 (Category 5).
 
-### ML-DSA (FIPS 204) — Digital Signatures
+### ML-DSA (FIPS 204): Digital Signatures
 
 ML-DSA, diturunkan dari CRYSTALS-Dilithium, adalah pengganti tanda tangan RSA dan ECDSA. Ia menangani certificate signing, code signing, document signing, dan authentication. Tiga parameter set-nya adalah ML-DSA-44, ML-DSA-65, dan ML-DSA-87, kira-kira sesuai NIST Categories 2, 3, dan 5.
 
@@ -159,19 +159,19 @@ Bagi dewan yang menyetujui program PQC multi-tahun, pertanyaan operasionalnya ad
 └──────────────────────┘   └──────────────────────┘   └──────────────────────┘
 ```
 
-### Phase 1 — Discovery dan Cryptographic Bill of Materials (CBOM)
+### Phase 1: Discovery dan Cryptographic Bill of Materials (CBOM)
 
 Migrasi tidak dapat direncanakan untuk estate kriptografis yang belum dipetakan, dan kebanyakan institusi belum memiliki peta akurat. Fase pertama adalah produksi Cryptographic Bill of Materials, inventaris terstruktur dari setiap instance kriptografi asimetris di organisasi, dengan setiap instance diberi tag untuk algoritma, panjang kunci, konteks protokol, sensitivitas data, dan system owner. Scanning otomatis di codebases, web applications, container images, database configurations, certificate stores, hardware security modules, dan vendor interfaces adalah mekanisme praktis; inventaris manual sistem legacy dan protokol proprietary adalah pelengkap yang tidak terhindarkan.
 
 Output Phase 1 tidak glamor, tetapi satu-satunya fondasi untuk Phase 2 dan 3. Ini juga deliverable pertama yang akan dicari internal audit dan regulator eksternal ketika attestasi kepatuhan PQC mulai diminta.
 
-### Phase 2 — Risk Triage Menggunakan Mosca Equation
+### Phase 2: Risk Triage Menggunakan Mosca Equation
 
 Dengan CBOM di tangan, institusi dapat menerapkan framework Mosca asset demi asset. Untuk setiap ketergantungan kriptografis, pertanyaannya apakah **S + M > Q**, yaitu apakah shelf life data ditambah waktu migrasi melebihi estimasi waktu menuju CRQC. Asset yang ketimpangannya paling akut, data sensitif berumur panjang pada infrastruktur yang membutuhkan bertahun-tahun untuk bermigrasi, masuk ke depan antrean. Asset dengan lifespan data pendek atau infrastruktur yang sudah dimodernisasi dapat disekuensikan belakangan.
 
 Di fase inilah risk appetite dewan paling terlihat. Nilai Q yang dipilih institusi pada dasarnya adalah taruhan strategis pada laju kemajuan hardware kuantum. Q konservatif, pertengahan 2030-an, menghasilkan rencana migrasi lebih agresif dan capital line jangka pendek lebih tinggi. Q optimistis, setelah 2040, menghasilkan rencana lebih santai dan residual exposure lebih tinggi terhadap data yang sudah dipanen. Keduanya harus menjadi keputusan eksplisit dewan, bukan default implisit fungsi teknologi.
 
-### Phase 3 — Hybrid Deployment
+### Phase 3: Hybrid Deployment
 
 Setelah asset prioritas diidentifikasi, deployment sebaiknya mengikuti pola hybrid yang dibuktikan Project Leap dan didukung NCSC, ANSSI, BSI, serta roadmap G7. Deployment hybrid menjalankan algoritma klasik dan algoritma post-quantum secara paralel, menggabungkan outputnya ke satu envelope. Komposit ini aman terhadap serangan klasik karena algoritma klasik bertahan hari ini, dan terhadap serangan kuantum karena algoritma PQC bertahan besok. Pola umum adalah X25519 digabung dengan ML-KEM-768 atau ML-KEM-1024 untuk key encapsulation, serta ECDSA digabung dengan ML-DSA untuk signatures ketika dual signatures feasible secara operasional.
 
@@ -179,7 +179,7 @@ Temuan Project Leap bahwa hybrid "much, much heavier" daripada pendekatan murni 
 
 ## Biayanya, dan Mengapa Tidak Melakukan Apa-apa Lebih Mahal
 
-Analisis Mastercard, [dilaporkan awal 2026 ⧉](https://www.qnulabs.com/blog/bank-2030-expiry-date-q-day-fatal-strategy "Your Bank's 2030 Expiry — QNu Labs"), menempatkan biaya migrasi PQC sektor keuangan global pada $28-42 miliar. Di dalam agregat itu, riset [RedCompass Labs dan CMORG ⧉](https://www.cmorg.org.uk/sites/default/files/2025-06/CMORG%20-%20Guidance%20for%20Post-Quantum%20Cryptography%20-%20April%202025%20-%20TLP%20CLEAR%20(1).pdf "CMORG Guidance for Post-Quantum Cryptography") yang melacak belanja institusional aktual menunjukkan bank tier-one berkomitmen $20-30 juta per tahun untuk program kesiapan, dengan timeline implementasi melintasi beberapa siklus kepemimpinan. Angka-angka ini besar. Namun itu bukan pembanding yang relevan.
+Analisis Mastercard, [dilaporkan awal 2026 ⧉](https://www.qnulabs.com/blog/bank-2030-expiry-date-q-day-fatal-strategy "Your Bank's 2030 Expiry: QNu Labs"), menempatkan biaya migrasi PQC sektor keuangan global pada $28-42 miliar. Di dalam agregat itu, riset [RedCompass Labs dan CMORG ⧉](https://www.cmorg.org.uk/sites/default/files/2025-06/CMORG%20-%20Guidance%20for%20Post-Quantum%20Cryptography%20-%20April%202025%20-%20TLP%20CLEAR%20(1).pdf "CMORG Guidance for Post-Quantum Cryptography") yang melacak belanja institusional aktual menunjukkan bank tier-one berkomitmen $20-30 juta per tahun untuk program kesiapan, dengan timeline implementasi melintasi beberapa siklus kepemimpinan. Angka-angka ini besar. Namun itu bukan pembanding yang relevan.
 
 Pembanding yang relevan adalah biaya satu peristiwa dekripsi retrospektif. Bagi institusi yang wire traffic, korespondensi M&A, atau data counterparty exposure yang dipanen menjadi dapat dibaca adversary pada 2032, biaya operasional dan reputasinya tidak dibatasi oleh baris capex migrasi. Ia dibatasi oleh nilai satu dekade informasi strategis yang mendasarinya, yang bagi institusi systemically important mana pun secara material lebih besar daripada budget migrasi yang masuk akal. Framing G7 atas transisi kriptografis sebagai isu systemic risk-management, bukan upgrade teknologi, tepat, dan dewan harus menanganinya seperti itu.
 
@@ -226,5 +226,5 @@ Biayanya tidak nol, dan tidak simetris. Menunggu satu tahun mengorbankan satu ta
 - G7 Cyber Expert Group, (2026). [Advancing a Coordinated Roadmap for the Transition to Post-Quantum Cryptography in the Financial Sector ⧉](https://www.gov.uk/government/publications/advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector/g7-cyber-expert-group-statement-on-advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector-january-20 "G7 CEG Statement, January 2026"). GOV.UK.
 - Bank for International Settlements, (2025). [Project Leap Phase 2: Quantum-Proofing Payment Systems ⧉](https://www.bis.org/publ/othp107.htm "Project Leap phase 2: quantum-proofing payment systems"). BIS.
 - NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard"). NIST.
-- UK NCSC, (2025). [Timelines for Migration to Post-Quantum Cryptography ⧉](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines "Timelines for migration to post-quantum cryptography — NCSC"). UK National Cyber Security Centre.
+- UK NCSC, (2025). [Timelines for Migration to Post-Quantum Cryptography ⧉](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines "Timelines for migration to post-quantum cryptography: NCSC"). UK National Cyber Security Centre.
 - CMORG, (2025). [Guidance for Post-Quantum Cryptography ⧉](https://www.cmorg.org.uk/sites/default/files/2025-06/CMORG%20-%20Guidance%20for%20Post-Quantum%20Cryptography%20-%20April%202025%20-%20TLP%20CLEAR%20(1).pdf "CMORG Guidance for Post-Quantum Cryptography"). Cross-Market Operational Resilience Group.

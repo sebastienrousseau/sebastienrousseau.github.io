@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Pelan keluar DORA anda dihargakan, bukan dirancang. Pada Januari harganya lenyap.
 
-**Dalam masa lima bulan, invois yang menjadikan keluar daripada awan mustahil dibayangkan disifarkan oleh undang-undang, dan alasan paling tahan lama dalam pengurusan risiko pihak ketiga turut lenyap bersamanya.** DORA mewajibkan strategi keluar bagi perkhidmatan ICT yang menyokong fungsi kritikal atau penting sejak ia mula terpakai. Kebanyakan bank menulisnya. Jauh lebih sedikit yang mengira kosnya, dan lebih sedikit lagi yang melatihnya, kerana jawapan jujur kepada soalan "apakah yang diperlukan untuk pergi?" melibatkan bil egress data yang tiada siapa mahu letakkan di hadapan jawatankuasa kos. Mulai **12 Januari 2027**, Akta Data Kesatuan Eropah menghapuskan caj penukaran pembekal sepenuhnya, termasuk egress data. Itu tidak menjadikan migrasi mudah. Ia menyingkirkan satu-satunya halangan yang boleh digambarkan sebagai tidak dapat diatasi tanpa sesiapa perlu menguji sama ada ia benar-benar begitu — dan sebaik sahaja halangan komersial itu hilang, yang tinggal ialah persoalan kejuruteraan yang berhak dilihat jawapannya oleh pihak penyelia.
+**Dalam masa lima bulan, invois yang menjadikan keluar daripada awan mustahil dibayangkan disifarkan oleh undang-undang, dan alasan paling tahan lama dalam pengurusan risiko pihak ketiga turut lenyap bersamanya.** DORA mewajibkan strategi keluar bagi perkhidmatan ICT yang menyokong fungsi kritikal atau penting sejak ia mula terpakai. Kebanyakan bank menulisnya. Jauh lebih sedikit yang mengira kosnya, dan lebih sedikit lagi yang melatihnya, kerana jawapan jujur kepada soalan "apakah yang diperlukan untuk pergi?" melibatkan bil egress data yang tiada siapa mahu letakkan di hadapan jawatankuasa kos. Mulai **12 Januari 2027**, Akta Data Kesatuan Eropah menghapuskan caj penukaran pembekal sepenuhnya, termasuk egress data. Itu tidak menjadikan migrasi mudah. Ia menyingkirkan satu-satunya halangan yang boleh digambarkan sebagai tidak dapat diatasi tanpa sesiapa perlu menguji sama ada ia benar-benar begitu: dan sebaik sahaja halangan komersial itu hilang, yang tinggal ialah persoalan kejuruteraan yang berhak dilihat jawapannya oleh pihak penyelia.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Percuma bukan bermakna mudah.</strong> Akta ini menghapuskan cajnya, bukan kerja seni bina semula. Kebergantungan pada perkhidmatan terurus tidak menjadi mudah alih semata-mata kerana pemindahan menjadi percuma.</li>
   <li><strong>"Diuji dengan mencukupi" ialah ungkapan yang menggigit.</strong> DORA meminta pelan keluar yang teruji, bukan yang bertulis, dan alasan komersial bagi jurang itu ditarik balik pada tarikh yang diketahui.</li>
   <li><strong>Kontrak ialah kerja jangka terdekat.</strong> Terma yang digubal berpaksikan rejim pengecajan yang akan lenyap perlu ditulis semula sebelum kitaran pembaharuan, bukan selepasnya.</li>
-  <li><strong>Soalan yang tidak selesa ialah penumpuan.</strong> Jika keluar kini murah dan masih tidak meyakinkan, sebabnya bersifat seni bina — dan itulah tepatnya yang ditanya oleh pihak penyelia.</li>
+  <li><strong>Soalan yang tidak selesa ialah penumpuan.</strong> Jika keluar kini murah dan masih tidak meyakinkan, sebabnya bersifat seni bina: dan itulah tepatnya yang ditanya oleh pihak penyelia.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan berkaitan:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA menyelamatkan anda daripada NIS2. Ia tidak akan menyelamatkan anda daripada CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Pasukan merah menjadi rantaian bekalan yang diselia: apa sebenarnya yang dituntut rejim TLPT DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Satu tarikh, bukan satu haluan.** Caj penukaran tamat pada 12 Januari 2027. Hak di sisi undang-undang untuk menukar, dan menerima bantuan teknikal untuk berbuat demikian, telah berkuat kuasa sejak 12 September 2025.
 > - **Yang ditarik balik ialah alasannya, bukan kesukarannya.** Penetapan harga egress tidak pernah menjadi satu-satunya sebab pelan keluar kekal teori. Ia ialah sebab yang tidak menuntut sesiapa mengakui adanya masalah seni bina.
 > - **DORA sudah pun meminta lebih daripada sekadar dokumen.** Perkara 28(8) mewajibkan strategi keluar yang menyeluruh, berdokumentasi dan diuji dengan mencukupi, serta disemak secara berkala.
-> - **Soalan penyeliaan bertukar bentuk.** Bukan "adakah anda mempunyai pelan keluar?" tetapi "anda beritahu kami kekangannya ialah kos — kos itu telah hilang, jadi tunjukkan latihannya."
+> - **Soalan penyeliaan bertukar bentuk.** Bukan "adakah anda mempunyai pelan keluar?" tetapi "anda beritahu kami kekangannya ialah kos: kos itu telah hilang, jadi tunjukkan latihannya."
 
 ## Apa yang sebenarnya berubah pada 12 Januari 2027
 
@@ -117,7 +117,7 @@ Sejak **12 September 2025**, pelanggan perkhidmatan pemprosesan data yang terang
 
 Sejak Akta itu berkuat kuasa, satu rejim peralihan mengehadkan apa yang boleh dicaj oleh pembekal. Dalam tempoh itu, caj penukaran dan egress tidak boleh melebihi kos yang benar-benar ditanggung pembekal dan yang berkait secara langsung dengan proses penukaran berkenaan. Tiada margin, tiada penetapan harga strategik.
 
-Mulai **12 Januari 2027**, di bawah peruntukan penarikan berperingkat dalam Perkara 29, caj penukaran diharamkan sepenuhnya. Itu termasuk caj bagi egress data — penetapan harga pemindahan setiap gigabait yang paling banyak berperanan menjadikan pemodelan keluar kelihatan membebankan.
+Mulai **12 Januari 2027**, di bawah peruntukan penarikan berperingkat dalam Perkara 29, caj penukaran diharamkan sepenuhnya. Itu termasuk caj bagi egress data: penetapan harga pemindahan setiap gigabait yang paling banyak berperanan menjadikan pemodelan keluar kelihatan membebankan.
 
 Tiga akibat menyusul serta-merta, dan hanya satu daripadanya berkenaan wang.
 
@@ -141,11 +141,11 @@ Di bawahnya, tiga kekangan yang lebih sukar melakukan kerja sebenar, dan tiada s
 
 | Halangan untuk keluar | Dihapuskan pada 12 Januari 2027? |
 |---|---|
-| Caj egress dan penukaran | **Ya** — diharamkan sepenuhnya |
-| Terma kontrak yang dibina berpaksikan caj tersebut | Tidak — perlu dirundingkan semula |
-| Gandingan dengan perkhidmatan terurus | Tidak — seni bina semula, bukan pemindahan |
+| Caj egress dan penukaran | **Ya**: diharamkan sepenuhnya |
+| Terma kontrak yang dibina berpaksikan caj tersebut | Tidak: perlu dirundingkan semula |
+| Gandingan dengan perkhidmatan terurus | Tidak: seni bina semula, bukan pemindahan |
 | Graviti data dalam persekitaran analitik | Tidak |
-| Ketiadaan peralihan yang pernah dilatih | Tidak — itulah kerjanya |
+| Ketiadaan peralihan yang pernah dilatih | Tidak: itulah kerjanya |
 
 Lajur kedua itulah intinya. Satu baris berubah, dan itulah baris yang selama ini mewakili semua baris lain.
 
@@ -153,7 +153,7 @@ Lajur kedua itulah intinya. Satu baris berubah, dan itulah baris yang selama ini
 
 Kewajipan yang tersingkap di sini bukan perkara baharu, dan ia lebih menuntut daripada layanan biasa terhadapnya.
 
-Perkara 28(8) mewajibkan entiti kewangan mewujudkan strategi keluar bagi perkhidmatan ICT yang menyokong fungsi kritikal atau penting. Strategi itu mesti mengambil kira kegagalan pembekal, kemerosotan mutu perkhidmatan, gangguan perniagaan akibat penyediaan yang tidak memadai, dan risiko material terhadap penyampaian perkhidmatan yang berterusan. Pelan itu mesti menyeluruh, berdokumentasi dan — ungkapan yang penting — **diuji dengan mencukupi serta disemak secara berkala**.
+Perkara 28(8) mewajibkan entiti kewangan mewujudkan strategi keluar bagi perkhidmatan ICT yang menyokong fungsi kritikal atau penting. Strategi itu mesti mengambil kira kegagalan pembekal, kemerosotan mutu perkhidmatan, gangguan perniagaan akibat penyediaan yang tidak memadai, dan risiko material terhadap penyampaian perkhidmatan yang berterusan. Pelan itu mesti menyeluruh, berdokumentasi dan, ungkapan yang penting, **diuji dengan mencukupi serta disemak secara berkala**.
 
 "Diuji dengan mencukupi" sentiasa menjadi klausa yang sukar. Dokumen yang menerangkan migrasi bukanlah bukti bahawa migrasi itu mungkin dilakukan dalam tempoh yang boleh ditanggung. Jangkaan penyeliaan tertumpu pada keupayaannya, bukan pada artifaknya.
 
@@ -182,7 +182,7 @@ Daripada situ terhasil satu kerja tersendiri dengan tarikh akhir yang semula jad
 
 Ada satu kemungkinan yang tidak selesa yang wajar dinamakan, kerana tarikh Januari akan memaksanya ke permukaan.
 
-Jika penukaran itu percuma dan keluar masih tidak meyakinkan, maka kos tidak pernah menjadi kekangan yang mengikat. Kekangan yang mengikat ialah penumpuan — satu fungsi kritikal yang berada pada pembekal yang secara praktiknya tidak dapat ditinggalkan, iaitu tepatnya keadaan yang kewujudan rejim pihak ketiga DORA bertujuan menyingkapnya, dan sebab mengapa pembekal pihak ketiga ICT yang kritikal ditetapkan dan diselia sama sekali.
+Jika penukaran itu percuma dan keluar masih tidak meyakinkan, maka kos tidak pernah menjadi kekangan yang mengikat. Kekangan yang mengikat ialah penumpuan: satu fungsi kritikal yang berada pada pembekal yang secara praktiknya tidak dapat ditinggalkan, iaitu tepatnya keadaan yang kewujudan rejim pihak ketiga DORA bertujuan menyingkapnya, dan sebab mengapa pembekal pihak ketiga ICT yang kritikal ditetapkan dan diselia sama sekali.
 
 Ini bukan hujah untuk membawa pulang beban kerja. Awan kekal jawapan yang betul bagi kebanyakan yang dijalankan bank, dan keluar yang dilaksanakan dengan buruk lebih teruk daripada kebergantungan yang diurus dengan baik. Ini hujah untuk mengetahui anda berada dalam yang mana antara dua keadaan itu, dan mampu membuktikannya. Institusi yang boleh berkata "kami menguji keluar separa bagi perkhidmatan ini, ia mengambil masa sebelas minggu, inilah yang rosak" berada dalam perbualan penyeliaan yang jauh berbeza daripada institusi yang menghasilkan dokumen empat puluh muka surat dan satu anggaran.
 
@@ -192,13 +192,13 @@ Peraturan telah menyingkirkan alasannya. Ia tidak menyingkirkan masalahnya, dan 
 
 Lima langkah, dan yang pertama bukan semakan kontrak.
 
-1. **Pilih satu fungsi kritikal atau penting dan kirakan kos keluarnya dengan jujur — sekarang, pada harga lama.** Anda mahukan angka itu semasa egress masih berharga, kerana ia memberitahu berapa banyak keengganan anda yang pernah benar-benar bersifat kewangan. Selalunya jawapannya: kurang daripada yang disangka semua orang.
+1. **Pilih satu fungsi kritikal atau penting dan kirakan kos keluarnya dengan jujur: sekarang, pada harga lama.** Anda mahukan angka itu semasa egress masih berharga, kerana ia memberitahu berapa banyak keengganan anda yang pernah benar-benar bersifat kewangan. Selalunya jawapannya: kurang daripada yang disangka semua orang.
 2. **Latih satu keluar separa.** Bukan keseluruhan persekitaran. Satu perkhidmatan, satu kebergantungan, satu pemulihan ke pembekal kedua atau ke infrastruktur sendiri, dengan jam berjalan. Hasilnya ialah satu tempoh dan satu senarai kecacatan, dan itulah yang diminta oleh "diuji dengan mencukupi".
 3. **Buat inventori terma yang mati pada Januari.** Caj penukaran, penetapan harga egress, kewajipan bantuan yang ditentukur kepadanya. Masukkan pembetulan ke dalam kitaran pembaharuan dan bukan membiarkan klausa yang tidak boleh dikuatkuasakan kekal berkuat kuasa kerana inersia.
 4. **Asingkan pemindahan daripada penulisan semula, bagi setiap beban kerja.** Dua lajur. Apa yang boleh dipindahkan sekiranya egress percuma, dan apa yang perlu dibina semula. Lajur kedua ialah ufuk keluar anda yang sebenar, dan itulah angka yang tidak pernah diberikan kepada lembaga pengarah.
 5. **Berikan keupayaan itu seorang pemilik antara ujian.** Kesediaan keluar ialah sifat seni bina semasa, bukan dokumen dengan tarikh semakan. Tanpa pemilik yang dinamakan, ia merosot secara senyap dengan setiap sprint yang menambah satu kebergantungan terurus.
 
-Kelonggaran kawal selia lazimnya tiba sebagai sesuatu yang dibuang. Yang ini membuang satu angka yang selama ini mewakili satu hujah. Institusi yang akan kelihatan paling teruk pada 2027 bukanlah yang masih bergantung pada satu pembekal — kebanyakannya memang begitu. Ia institusi yang menghabiskan dua tahun memberitahu penyelia bahawa halangannya ialah kos, dan tiada apa hendak dikatakan pada Januari apabila ia bukan lagi begitu.
+Kelonggaran kawal selia lazimnya tiba sebagai sesuatu yang dibuang. Yang ini membuang satu angka yang selama ini mewakili satu hujah. Institusi yang akan kelihatan paling teruk pada 2027 bukanlah yang masih bergantung pada satu pembekal: kebanyakannya memang begitu. Ia institusi yang menghabiskan dua tahun memberitahu penyelia bahawa halangannya ialah kos, dan tiada apa hendak dikatakan pada Januari apabila ia bukan lagi begitu.
 
 ## Soalan Lazim
 

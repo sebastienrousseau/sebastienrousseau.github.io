@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA kì í ṣe PSD2 pẹ̀lú endpoint kún un. Ìjẹ́-ọmọ-ẹgbẹ́ scheme, ààyè onílówó àti scope gbòòrò yóò sọ open finance di ọjà — a sì ń kọ àdéhùn rẹ̀ báyìí."
+twitter_description: "FiDA kì í ṣe PSD2 pẹ̀lú endpoint kún un. Ìjẹ́-ọmọ-ẹgbẹ́ scheme, ààyè onílówó àti scope gbòòrò yóò sọ open finance di ọjà: a sì ń kọ àdéhùn rẹ̀ báyìí."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Lógò ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 Mú Àwọn Báńkì Kọ́ API. FiDA Mú Wọn Wọlé Sí Ọjà.
 
-**Lábẹ́ PSD2, báńkì kan lè tẹ̀lé òfin fúnra rẹ̀.** Kọ́ endpoint náà, tẹ ìwé-ìlànà rẹ̀ jáde, dé àmì ìwàláàyè-ìṣiṣẹ́ tí a gbé kalẹ̀, ó parí. Àbá Financial Data Access ti Ìgbìmọ̀ Yúróòpù fẹ́ gba ààyè yẹn kúrò. Ìtẹ̀lé-òfin yóò gba ọ̀nà financial data sharing scheme — àdéhùn ìlànà tí a ń jíròrò láàrin àwọn data holder, data user àti àwọn aṣojú oníbàárà — kò sì sí ilé-iṣẹ́ kan tí ó lè dá ọ̀kan sílẹ̀ nìkan. Iṣẹ́ ẹ̀rọ ni ìdajì kékeré. Ìdajì tí ó tóbi jù ni ìjíròrò ọjà nípa scope, ọ̀pá-ìwọ̀n, liability àti iye owó, ó sì ń ṣẹlẹ̀ báyìí, nígbà tí ọ̀pọ̀ àwọn báńkì ń dúró de ìwé ìkẹyìn.
+**Lábẹ́ PSD2, báńkì kan lè tẹ̀lé òfin fúnra rẹ̀.** Kọ́ endpoint náà, tẹ ìwé-ìlànà rẹ̀ jáde, dé àmì ìwàláàyè-ìṣiṣẹ́ tí a gbé kalẹ̀, ó parí. Àbá Financial Data Access ti Ìgbìmọ̀ Yúróòpù fẹ́ gba ààyè yẹn kúrò. Ìtẹ̀lé-òfin yóò gba ọ̀nà financial data sharing scheme (àdéhùn ìlànà tí a ń jíròrò láàrin àwọn data holder, data user àti àwọn aṣojú oníbàárà) kò sì sí ilé-iṣẹ́ kan tí ó lè dá ọ̀kan sílẹ̀ nìkan. Iṣẹ́ ẹ̀rọ ni ìdajì kékeré. Ìdajì tí ó tóbi jù ni ìjíròrò ọjà nípa scope, ọ̀pá-ìwọ̀n, liability àti iye owó, ó sì ń ṣẹlẹ̀ báyìí, nígbà tí ọ̀pọ̀ àwọn báńkì ń dúró de ìwé ìkẹyìn.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA kì í ṣe PSD2 pẹ̀lú endpoint kún un. Ìyapa ìṣètò mẹ́ta ló yí ìtumọ̀ ìtẹ̀lé-òfin padà: scheme tí o gbọ́dọ̀ wọ̀ ni yóò máa ṣàkóso ààyè, kì í ṣe interface tí o kọ́ fúnra rẹ; àwọn data holder lè béèrè compensation tí ó bọ́gbọ́n mu, nítorí náà ààyè yóò di ọjà onílówó dípò ojúṣe ọ̀fẹ́; scope náà sì dé mọ́gẹ́ẹ̀jì, ìfowópamọ́, ìdókòwò, owó ìfẹ̀yìntì àti non-life insurance — àwọn ọjà tí àwọn báńkì ń jèrè lórí ní ti gidi. Ìwé náà ṣì wà nínú trilogue, ṣùgbọ́n a ń ṣe àpẹrẹ àwọn scheme tí yóò pinnu àwọn ọ̀pá-ìwọ̀n báyìí, ibẹ̀ sì ni agbára ìdúnàádúrà wà.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA kì í ṣe PSD2 pẹ̀lú endpoint kún un. Ìyapa ìṣètò mẹ́ta ló yí ìtumọ̀ ìtẹ̀lé-òfin padà: scheme tí o gbọ́dọ̀ wọ̀ ni yóò máa ṣàkóso ààyè, kì í ṣe interface tí o kọ́ fúnra rẹ; àwọn data holder lè béèrè compensation tí ó bọ́gbọ́n mu, nítorí náà ààyè yóò di ọjà onílówó dípò ojúṣe ọ̀fẹ́; scope náà sì dé mọ́gẹ́ẹ̀jì, ìfowópamọ́, ìdókòwò, owó ìfẹ̀yìntì àti non-life insurance: àwọn ọjà tí àwọn báńkì ń jèrè lórí ní ti gidi. Ìwé náà ṣì wà nínú trilogue, ṣùgbọ́n a ń ṣe àpẹrẹ àwọn scheme tí yóò pinnu àwọn ọ̀pá-ìwọ̀n báyìí, ibẹ̀ sì ni agbára ìdúnàádúrà wà.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>O kò lè tẹ̀lé òfin fúnra rẹ.</strong> Financial data sharing scheme jẹ́ àdéhùn ìlànà oníbùdó-púpọ̀ tí ó bo àwọn ọ̀pá-ìwọ̀n, ohun tí interface gbọ́dọ̀ ní, liability allocation àti dispute resolution. Ìjẹ́-ọmọ-ẹgbẹ́ ni ọ̀nà ìtẹ̀lé-òfin.</li>
   <li><strong>Ààyè sí dátà yóò gba iye owó.</strong> Yàtọ̀ sí ààyè ọ̀fẹ́ sí account ìsanwó lábẹ́ PSD2, àbá náà fàyè gba àwọn data holder láti gba compensation tí ó bọ́gbọ́n mu tí a so mọ́ ìnáwó ṣíṣe dátà náà wà. Agbára ìdíyelé ni ìyẹn, èyí tí ọ̀pọ̀ báńkì kò ní.</li>
-  <li><strong>Scope náà dé àwọn ọjà tí ń mérè wá.</strong> Mọ́gẹ́ẹ̀jì, awin, ìfowópamọ́, ìdókòwò, crypto-assets, owó ìfẹ̀yìntì àti non-life insurance — kì í ṣe account lọ́wọ́lọ́wọ́ nìkan.</li>
+  <li><strong>Scope náà dé àwọn ọjà tí ń mérè wá.</strong> Mọ́gẹ́ẹ̀jì, awin, ìfowópamọ́, ìdókòwò, crypto-assets, owó ìfẹ̀yìntì àti non-life insurance: kì í ṣe account lọ́wọ́lọ́wọ́ nìkan.</li>
   <li><strong>Ìwé náà kò tíì parí, ìyẹn sì ni kókó.</strong> A fẹ́rẹ̀ ju FiDA sílẹ̀ ní ìbẹ̀rẹ̀ ọdún 2025 ó sì yè. Ó ṣì wà nínú trilogue, a sì ń kọ àwọn ìwé-ìlànà scheme lẹ́gbẹ̀ẹ́ rẹ̀ láti ọwọ́ ẹnikẹ́ni tí ó bá dé ibẹ̀.</li>
 </ul>
 <p class="post-lead-related"><strong>Ìwé kíkà tí ó jọ mọ́ ọn:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Ètò Ìsanwó Iwájú ti UK ní 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 Lẹ́yìn Ìṣíkiri: Sísọ Dátà Ìsanwó Di Ọjà Báńkì</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Gbogbo ìlànà tí a bá kọ́ lórí FiDA gbọ́dọ̀ bẹ̀rẹ̀ pẹ̀lú ọ̀rọ̀ òtítọ́ nípa ibi tí fáìlì náà wà ní tòótọ́.
 
-Ìgbìmọ̀ náà gbé e kalẹ̀ ní **oṣù Kẹfà 2023**, pẹ̀lú pákéèjì ìsanwó tí ó gbé PSD3 àti Payment Services Regulation. Ní ìbẹ̀rẹ̀ ọdún 2025, àkọsílẹ̀ ètò iṣẹ́ Ìgbìmọ̀ náà tí ó jò jáde fi hàn pé a lè fagilé FiDA — a ròyìn rẹ̀ nígbà náà gẹ́gẹ́ bí ìdáhùn sí àníyàn nípa ẹrù tí ó wà lórí àwọn ilé-iṣẹ́ ìṣúnná owó EU. Ètò iṣẹ́ ìkẹyìn fi í sílẹ̀ láàrin àwọn àbá tí ó ṣẹ́kù, ìjíròrò sì ń tẹ̀síwájú. Ó ti gba inú trilogue kọjá, àwọn ilé-iṣẹ́ náà sì ń ṣiṣẹ́ lọ sí àdéhùn òṣèlú, pẹ̀lú ìretí pé àwọn ojúṣe yóò wọlé lẹ́sẹẹsẹ lẹ́yìn ìfọwọ́sí bí a ṣe ń dá àwọn scheme sílẹ̀.
+Ìgbìmọ̀ náà gbé e kalẹ̀ ní **oṣù Kẹfà 2023**, pẹ̀lú pákéèjì ìsanwó tí ó gbé PSD3 àti Payment Services Regulation. Ní ìbẹ̀rẹ̀ ọdún 2025, àkọsílẹ̀ ètò iṣẹ́ Ìgbìmọ̀ náà tí ó jò jáde fi hàn pé a lè fagilé FiDA: a ròyìn rẹ̀ nígbà náà gẹ́gẹ́ bí ìdáhùn sí àníyàn nípa ẹrù tí ó wà lórí àwọn ilé-iṣẹ́ ìṣúnná owó EU. Ètò iṣẹ́ ìkẹyìn fi í sílẹ̀ láàrin àwọn àbá tí ó ṣẹ́kù, ìjíròrò sì ń tẹ̀síwájú. Ó ti gba inú trilogue kọjá, àwọn ilé-iṣẹ́ náà sì ń ṣiṣẹ́ lọ sí àdéhùn òṣèlú, pẹ̀lú ìretí pé àwọn ojúṣe yóò wọlé lẹ́sẹẹsẹ lẹ́yìn ìfọwọ́sí bí a ṣe ń dá àwọn scheme sílẹ̀.
 
 Nǹkan méjì ni ó tẹ̀lé ìtàn yẹn, wọ́n sì ń fa ara wọn sí ọ̀nà òdìkejì.
 
 Àbá náà **lè yè lóṣèlú ṣùgbọ́n kò dáàbò bò lóṣèlú**, nítorí náà ètò tí ó gbà pé ìwé lọ́wọ́lọ́wọ́ yóò jáde láìyípadà ti fi ara rẹ̀ hàn sí ewu. Scope, àkókò àti ọ̀nà compensation ni gan-an àwọn ìpèsè tí ń yí padà nínú trilogue.
 
-Ní àkókò kan náà, àwọn apá tí ó ṣeé ṣe kí ó yè jùlọ ni àwọn tí ó jẹ́ **ti ìṣètò** — ìṣàkóso tí ó dá lórí scheme, àwọn permission dashboard, compensation ní ìpìlẹ̀ — nítorí pé wọ́n jẹ́ ìkọ́lé àbá náà, kì í ṣe àwọn òṣùwọ̀n rẹ̀. Àwọn náà sì ni ó ní àkókò ìkọ́lé tí ó gùn jùlọ.
+Ní àkókò kan náà, àwọn apá tí ó ṣeé ṣe kí ó yè jùlọ ni àwọn tí ó jẹ́ **ti ìṣètò** (ìṣàkóso tí ó dá lórí scheme, àwọn permission dashboard, compensation ní ìpìlẹ̀) nítorí pé wọ́n jẹ́ ìkọ́lé àbá náà, kì í ṣe àwọn òṣùwọ̀n rẹ̀. Àwọn náà sì ni ó ní àkókò ìkọ́lé tí ó gùn jùlọ.
 
 Ìdúró tí ó tọ́ nítorí náà kì í ṣe "dúró de ìwé ìkẹyìn" bẹ́ẹ̀ sì ni kì í ṣe "kọ́ sí àkọsílẹ̀ lọ́wọ́lọ́wọ́". Ó jẹ́ láti kọ́ àwọn agbára tí gbogbo àpẹẹrẹ tí ó ṣeé ṣe yóò béèrè, àti láti wà níbi tí a ti ń pinnu àwọn òṣùwọ̀n náà.
 
@@ -154,7 +154,7 @@ Ka àkọsílẹ̀ yẹn gẹ́gẹ́ bí ìwé ìforúkọsílẹ̀ ewu, ìtum�
 
 PSD2 fi dandan lé àwọn báńkì lórí láti fún ni ní ààyè sí account ìsanwó lọ́fẹ̀ẹ́. Àbá FiDA gba ipò mìíràn: àwọn data holder lè béèrè **compensation tí ó bọ́gbọ́n mu** lọ́wọ́ àwọn data user, tí a so mọ́ ìnáwó ṣíṣe dátà náà wà, lórí ọ̀nà ìṣirò tí ó ṣe kedere, tí ó hàn gbangba, tí kò sì ṣe ojúsàájú.
 
-Ìyípadà kan yẹn ń sọ ojúṣe di ohun tí ó sún mọ́ ìlà ọjà tí a ṣàkóso — ó sì béèrè agbára tí ọ̀pọ̀ báńkì kò tíì nílò rí.
+Ìyípadà kan yẹn ń sọ ojúṣe di ohun tí ó sún mọ́ ìlà ọjà tí a ṣàkóso: ó sì béèrè agbára tí ọ̀pọ̀ báńkì kò tíì nílò rí.
 
 ### Tábìlì 2: Ohun tí ipò compensation tí ó lẹ́sẹ̀ nílẹ̀ gbọ́dọ̀ dáhùn
 
@@ -179,16 +179,16 @@ Agbára mẹ́ta ni ó gba àkókò ìdúró jùlọ, kò sì sí ọ̀kan nín�
 
 **Ṣíṣe dátà ọjà ní déédéé.** Scheme yóò pinnu àwọn ọ̀nà àjọṣe. Ohunkóhun tí wọ́n bá jẹ́, iṣẹ́ mímú dátà ọjà àtijọ́ bá ọ̀pá-ìwọ̀n ìta *èyíkéyìí* mu jẹ́ iṣẹ́ kan náà, òun sì ni ohun tí ó tóbi jùlọ nínú ètò náà.
 
-**Ipò ìyọ̀nda gẹ́gẹ́ bí ìkọ́lé-ẹ̀rọ.** Dashboard jẹ́ ojú-ìwòye. Lábẹ́ rẹ̀ ni àkọsílẹ̀ tí ó dúró ṣinṣin, tí a lè ṣàyẹ̀wò gbọ́dọ̀ dùbúlẹ̀: ìyọ̀nda wo ni a fún ni, ẹni tí ó fúnni, lórí dátà wo, fún ìgbà mélòó, àti ìgbà tí a fà á sẹ́yìn — tí gbogbo ètò tí ó ń sin ìbéèrè lè wádìí ní àkókò gidi. Àwọn ilé-iṣẹ́ tí ó kọ́ dashboard náà kí wọ́n tó kọ́ ìwé-ìkọsílẹ̀ ìyọ̀nda ń kọ́ ohun tí wọn yóò tún kọ́ lẹ́ẹ̀kejì.
+**Ipò ìyọ̀nda gẹ́gẹ́ bí ìkọ́lé-ẹ̀rọ.** Dashboard jẹ́ ojú-ìwòye. Lábẹ́ rẹ̀ ni àkọsílẹ̀ tí ó dúró ṣinṣin, tí a lè ṣàyẹ̀wò gbọ́dọ̀ dùbúlẹ̀: ìyọ̀nda wo ni a fún ni, ẹni tí ó fúnni, lórí dátà wo, fún ìgbà mélòó, àti ìgbà tí a fà á sẹ́yìn, tí gbogbo ètò tí ó ń sin ìbéèrè lè wádìí ní àkókò gidi. Àwọn ilé-iṣẹ́ tí ó kọ́ dashboard náà kí wọ́n tó kọ́ ìwé-ìkọsílẹ̀ ìyọ̀nda ń kọ́ ohun tí wọn yóò tún kọ́ lẹ́ẹ̀kejì.
 
 ## Ìtọ́sọ́nà Ìṣiṣẹ́
 
-1. **Fi ẹnìkan sínú ìjíròrò scheme náà.** Kì í ṣe ayàwòrán-ìkọ́lé — olùjíròrò ọjà tí ó ní àṣẹ lórí liability àti ìdíyelé. Èyí ni ìṣe tí ó ní agbára jùlọ tí ó wà, òun sì ni èyí tí a sábà ń sún síwájú jùlọ.
+1. **Fi ẹnìkan sínú ìjíròrò scheme náà.** Kì í ṣe ayàwòrán-ìkọ́lé: olùjíròrò ọjà tí ó ní àṣẹ lórí liability àti ìdíyelé. Èyí ni ìṣe tí ó ní agbára jùlọ tí ó wà, òun sì ni èyí tí a sábà ń sún síwájú jùlọ.
 2. **Ṣírò ìnáwó ìpèsè dátà báyìí.** Kọ́ àwòṣe ìpínsí nígbà tí ó ṣì jẹ́ ìbéèrè inú ilé. Ọ̀nà ìṣirò compensation tí a dá sílẹ̀ lábẹ́ ìkìmọ́lẹ̀ ìjíròrò kò ní dúró lábẹ́ ìwádìí.
 3. **Bẹ̀rẹ̀ entity resolution kí a tó pinnu scope.** Gbogbo àpẹẹrẹ FiDA béèrè kí o mọ̀ pé oníbàárà rẹ jẹ́ oníbàárà kan. Kò sí ohun tí ó yí padà nínú ìyẹn ní trilogue.
 4. **Kọ́ ìwé-ìkọsílẹ̀ ìyọ̀nda, kì í ṣe dashboard.** Ohun tí ojú ń rí jẹ́ iṣẹ́ front-end ọ̀sẹ̀ kan. Àkọsílẹ̀ tí ó wà lábẹ́ rẹ̀ ni apá tí ó ní ìrù ọdún méjì.
 5. **Ka àwọn silo náà pẹ̀lú òtítọ́.** Dá àwọn ọjà tí ó wà nínú scope tí kò lè pèsè dátà tí ó ní ìṣètò, tí ó sì wà lọ́wọ́lọ́wọ́ rárá mọ̀. Àkọsílẹ̀ yẹn ni ètò gidi náà.
-6. **Tọ́pinpin scope, kì í ṣe àkọlé ìròyìn.** Àwọn òṣùwọ̀n tí ó ṣeé ṣe kí ó yí padà jùlọ ní trilogue — ọjà wo, dátà wo, àkókò wo — ni gan-an àwọn tí ètò rẹ gbọ́dọ̀ lè gbà láìjẹ́ pé o tún un kọ́.
+6. **Tọ́pinpin scope, kì í ṣe àkọlé ìròyìn.** Àwọn òṣùwọ̀n tí ó ṣeé ṣe kí ó yí padà jùlọ ní trilogue (ọjà wo, dátà wo, àkókò wo) ni gan-an àwọn tí ètò rẹ gbọ́dọ̀ lè gbà láìjẹ́ pé o tún un kọ́.
 
 PSD2 kọ́ àwọn báńkì láti mú dátà ṣíṣí gẹ́gẹ́ bí ìnáwó ìtẹ̀lé-òfin tí a gbọ́dọ̀ dín kù. Èrò yẹn kì í ṣe ibi ìbẹ̀rẹ̀ tí ó tọ́ níhìn-ín. Nígbà tí ààyè bá ní iye owó, tí a bá fi ìjíròrò pinnu scope rẹ̀, tí ó sì bo àwọn ọjà tí báńkì ń jèrè lórí ní tòótọ́, àwọn ilé-iṣẹ́ tí ó bá mú un gẹ́gẹ́ bí ọjà ni yóò gbé àdéhùn kalẹ̀ fún àwọn tí ó mú un gẹ́gẹ́ bí ẹrù.
 
@@ -207,7 +207,7 @@ Rárá. A gbé e kalẹ̀ ní oṣù Kẹfà 2023 gẹ́gẹ́ bí ara pákéèj
 Àwọn apá tí gbogbo àpẹẹrẹ nílò: entity resolution oníbàárà káàkiri àwọn product silo, ṣíṣe dátà ọjà àtijọ́ ní déédéé sí ọ̀pá-ìwọ̀n ìta, àti ìwé-ìkọsílẹ̀ ìyọ̀nda tí ó dúró ṣinṣin lábẹ́ dashboard náà. Kò sí ọ̀kan nínú wọn tí ó sinmi lé bí scope tàbí àkókò yóò ṣe dúró, gbogbo àwọn mẹ́tẹ̀ẹ̀ta sì ní àkókò ìdúró gígùn.
 
 **Ṣé kí a kọ FiDA tàbí kí a tẹ̀wọ́gbà á?**  
-Kíkọ àbá tí ó ti yè nínú ìgbìyànjú ìfagilé kan jẹ́ ìlò búburú fún fèrèsé àkókò tí ó ṣẹ́kù. Ìbéèrè tí ó wúlò jù ni bóyá ilé-iṣẹ́ rẹ jẹ́ data holder tàbí data user ní àpapọ̀ nínú àwọn abala tí ó jẹ ọ́ lógún — nítorí ìyẹn ni yóò pinnu bóyá o fẹ́ kí ọ̀nà ìṣirò compensation ga tàbí kí ó rẹlẹ̀, a sì ń yanjú àríyànjiyàn yẹn nínú scheme, kì í ṣe ní Brussels.
+Kíkọ àbá tí ó ti yè nínú ìgbìyànjú ìfagilé kan jẹ́ ìlò búburú fún fèrèsé àkókò tí ó ṣẹ́kù. Ìbéèrè tí ó wúlò jù ni bóyá ilé-iṣẹ́ rẹ jẹ́ data holder tàbí data user ní àpapọ̀ nínú àwọn abala tí ó jẹ ọ́ lógún: nítorí ìyẹn ni yóò pinnu bóyá o fẹ́ kí ọ̀nà ìṣirò compensation ga tàbí kí ó rẹlẹ̀, a sì ń yanjú àríyànjiyàn yẹn nínú scheme, kì í ṣe ní Brussels.
 
 ## Àwọn Ìtọ́kasí
 

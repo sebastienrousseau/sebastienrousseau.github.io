@@ -1,7 +1,7 @@
 slug: pain001
-title: "pain001 — ISO 20022 支付檔案自動化"
+title: "pain001：ISO 20022 支付檔案自動化"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
-banner_alt: "黃昏時分的鳥瞰城市景觀——象徵 ISO 20022 架構下、跨全球清算網絡的結構化支付檔案自動化"
+banner_alt: "黃昏時分的鳥瞰城市景觀：象徵 ISO 20022 架構下、跨全球清算網絡的結構化支付檔案自動化"
 category: "Payments"
 category_slug: "payments"
 kicker: "ISO 20022 · PAIN.001 · MT→MX MIGRATION"
@@ -22,7 +22,7 @@ outcome_highlights:
 
 pull_quote: >
   「獲 EPAA《抗量子支付》白皮書引用（2025 年 9 月）。
-  開源、自發布日起即可稽核——無須在 ERP 與清算網絡之
+  開源、自發布日起即可稽核：無須在 ERP 與清算網絡之
   間夾入任何專有翻譯器。」
 
 problem: >
@@ -35,10 +35,10 @@ what_i_built: >
   一套開源 Python 函式庫，能由 CSV / SQLite / Parquet
   產出已驗證的 ISO 20022 pain.001（客戶信用轉帳發起）
   訊息。內建發送前 XSD 驗證、IBAN / BIC 檢核碼、PII
-  遮罩，及完整的 XSD 結構符合性——所有功能皆封裝於可
+  遮罩，及完整的 XSD 結構符合性：所有功能皆封裝於可
   直接嵌入既有 ERP 與財資工作流的 Python 流程內。
 
-# Engineering rigour metrics — verifiable from the repository.
+# Engineering rigour metrics：verifiable from the repository.
 # Adoption metrics live in metrics.json (fetched at build time from
 # pypistats and pepy). Never fabricate adopter counts.
 rigour:
@@ -49,9 +49,9 @@ rigour:
   - metric: "內建驗證器"
     value: "IBAN 檢核位元、BIC 與 LEI 檢核碼（ISO 7064 Modulo 97-10）"
   - metric: "授權條款"
-    value: "Apache-2.0 / MIT——可自由使用、分叉與審計"
+    value: "Apache-2.0 / MIT：可自由使用、分叉與審計"
 
-# Adoption / external validation — externally verifiable items only.
+# Adoption / external validation：externally verifiable items only.
 validation:
   - "獲 EPAA《抗量子支付》白皮書引用（2025 年 9 月）"
   - "自 2023 年 9 月起，多次獲 sebastienrousseau.com 專文引用"

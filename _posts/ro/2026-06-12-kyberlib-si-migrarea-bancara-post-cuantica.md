@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vedere aeriană a City of London la apus — simbol al migrării post-cuantice pe care băncile trebuie să o ducă de la standardele NIST până la cod criptografic inspectabil"
+banner_alt: "Vedere aeriană a City of London la apus: simbol al migrării post-cuantice pe care băncile trebuie să o ducă de la standardele NIST până la cod criptografic inspectabil"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe — ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
+description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe: ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe — ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
+item_description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe: ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe — ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
+twitter_description: "KyberLib transformă migrarea bancară post-cuantică în Rust inspectabil și memory-safe: ML-KEM FIPS 203, handshake-uri hibride și frontiere cripto-agile."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo al lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib și migrarea bancară post-cuantică"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib transformă migrarea bancară post-cuantică din document de politici în Rust inspectabil — încapsulare a cheilor ML-KEM FIPS 203, handshake-uri hibride clasic plus cuantic, compilare no_std pentru HSM-uri, frontiere de abstractizare cripto-agile și dovezile de guvernanță DORA articolul 5."
+excerpt: "KyberLib transformă migrarea bancară post-cuantică din document de politici în Rust inspectabil: încapsulare a cheilor ML-KEM FIPS 203, handshake-uri hibride clasic plus cuantic, compilare no_std pentru HSM-uri, frontiere de abstractizare cripto-agile și dovezile de guvernanță DORA articolul 5."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Infrastructura bancară se confruntă în 2026 cu o amenințare sistemică al cărei deznodământ este cunoscut: calculul la scară cuantică va sparge schimbul de chei RSA și ECC care protejează astăzi traficul în tranzit. Standardele federale și documentele de politici ale supraveghetorilor au crescut gradul de conștientizare; execuția tehnică rămâne fragmentată. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> este un plan de inginerie open source care mută narativul post-cuantic în cod Rust concret, sigur pentru memorie — implementând ML-KEM standardizat de NIST (FIPS 203) în spatele unor frontiere de abstractizare cripto-agile, astfel încât instituțiile să poată moderniza securitatea transportului și încapsularea cheilor înainte ca atacurile „Store Now, Decrypt Later" să le ajungă arhivele.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Infrastructura bancară se confruntă în 2026 cu o amenințare sistemică al cărei deznodământ este cunoscut: calculul la scară cuantică va sparge schimbul de chei RSA și ECC care protejează astăzi traficul în tranzit. Standardele federale și documentele de politici ale supraveghetorilor au crescut gradul de conștientizare; execuția tehnică rămâne fragmentată. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> este un plan de inginerie open source care mută narativul post-cuantic în cod Rust concret, sigur pentru memorie: implementând ML-KEM standardizat de NIST (FIPS 203) în spatele unor frontiere de abstractizare cripto-agile, astfel încât instituțiile să poată moderniza securitatea transportului și încapsularea cheilor înainte ca atacurile „Store Now, Decrypt Later" să le ajungă arhivele.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>De la politici la cod inspectabil.</strong> KyberLib mută criptografia post-cuantică din foile de parcurs strategice abstracte în implementări Rust concrete, performante și auditabile.</li>
-  <li><strong>Execuție standardizată FIPS 203 ML-KEM.</strong> Biblioteca implementează ML-KEM — algoritmul de stabilire a cheilor finalizat sub NIST FIPS 203 — menținând conformitatea aliniată la așteptările de reglementare globale.</li>
+  <li><strong>Execuție standardizată FIPS 203 ML-KEM.</strong> Biblioteca implementează ML-KEM, algoritmul de stabilire a cheilor finalizat sub NIST FIPS 203, menținând conformitatea aliniată la așteptările de reglementare globale.</li>
   <li><strong>Cripto-agilitate prin proiectare.</strong> Frontierele de abstractizare stabile permit aplicațiilor bancare să înlocuiască primitivele criptografice fără rescrieri de aplicații costisitoare și predispuse la erori.</li>
   <li><strong>Siguranța memoriei garantată de Rust.</strong> Regulile de ownership verificate la compilare elimină buffer overflow-urile și scurgerile de memorie care afectează bibliotecile criptografice moștenite scrise în C, la viteza abstracțiilor cu cost zero.</li>
   <li><strong>Atenuarea răspunderii fiduciare.</strong> Dovezile de migrare observabile și testabile oferă administratorilor evidența „măsurilor rezonabile" pe care o cer auditurile de răspundere personală sub DORA articolul 5.</li>
@@ -110,23 +110,23 @@ Migrarea post-cuantică a încetat să mai fie un exercițiu de planificare. În
 > **Rezumat executiv / Concluzii principale**
 >
 > - **Amenințarea este deja operațională.** Adversarii execută astăzi colectarea „Store Now, Decrypt Later"; confidențialitatea datelor cedează retroactiv în ziua în care apare un calculator cuantic relevant criptografic.
-> - **Standardele sunt finalizate.** NIST FIPS 203 (ML-KEM) și FIPS 204 (ML-DSA) oferă comitetelor de audit un reper clar și testabil — apărarea „așteptăm standardele" nu mai există.
+> - **Standardele sunt finalizate.** NIST FIPS 203 (ML-KEM) și FIPS 204 (ML-DSA) oferă comitetelor de audit un reper clar și testabil: apărarea „așteptăm standardele" nu mai există.
 > - **KyberLib este planul de inginerie.** Rust sigur pentru memorie, compilare `no_std` pentru HSM-uri și carduri inteligente și tipare de handshake hibrid care păstrează interoperabilitatea clasică.
-> - **Cripto-agilitatea este obiectivul durabil.** Frontierele de abstractizare stabile permit schimbarea primitivelor fără rescrieri de aplicații — lecția care supraviețuiește oricărui algoritm.
+> - **Cripto-agilitatea este obiectivul durabil.** Frontierele de abstractizare stabile permit schimbarea primitivelor fără rescrieri de aplicații: lecția care supraviețuiește oricărui algoritm.
 > - **Consiliile poartă răspunderea.** DORA articolul 5 plasează responsabilitatea personală asupra administratorilor; codul de migrare inspectabil și observabil este dovada care o satisface.
 >
 ---
 
 ## De ce contează acest proiect open source în 2026
 
-Pe măsură ce criptografia asimetrică se apropie de uzura morală, amenințarea nu așteaptă construirea unui calculator cuantic relevant criptografic. Adversarii execută acum atacuri **„Store Now, Decrypt Later" (SNDL)** — colectează fluxurile criptate în tranzit cu tranzacții bancare corporative, secrete comerciale și comunicații instituționale, cu intenția de a le decripta odată ce capacitățile cuantice se maturizează. Pentru o bancă, fiecare handshake clasic aflat astăzi pe fir este o breșă de confidențialitate cu dată de detonare amânată.
+Pe măsură ce criptografia asimetrică se apropie de uzura morală, amenințarea nu așteaptă construirea unui calculator cuantic relevant criptografic. Adversarii execută acum atacuri **„Store Now, Decrypt Later" (SNDL)**: colectează fluxurile criptate în tranzit cu tranzacții bancare corporative, secrete comerciale și comunicații instituționale, cu intenția de a le decripta odată ce capacitățile cuantice se maturizează. Pentru o bancă, fiecare handshake clasic aflat astăzi pe fir este o breșă de confidențialitate cu dată de detonare amânată.
 
 Autoritățile de reglementare au răspuns cu obligații concrete:
 
-1. **DORA articolul 6 (managementul riscului ICT)** cere instituțiilor să cartografieze, să identifice și să atenueze vulnerabilitățile din întregul patrimoniu criptografic — inclusiv schimbul asimetric de chei îngropat în middleware-ul pe care nimeni nu l-a inventariat.
+1. **DORA articolul 6 (managementul riscului ICT)** cere instituțiilor să cartografieze, să identifice și să atenueze vulnerabilitățile din întregul patrimoniu criptografic: inclusiv schimbul asimetric de chei îngropat în middleware-ul pe care nimeni nu l-a inventariat.
 2. **NIST FIPS 203 și 204** stabilesc standardele post-cuantice oficiale pentru încapsularea cheilor (ML-KEM) și semnăturile digitale (ML-DSA), oferind comitetelor de audit un reper standardizat față de care se măsoară progresul migrării.
 
-Executarea acestei migrări fără a perturba operațiunile în curs cere depășirea documentelor de politici către **infrastructură criptografică open source, inspectabilă**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") livrează exact asta: o bibliotecă Rust sigură pentru memorie, conformă cu FIPS 203, care transformă tranziția post-cuantică într-un pipeline de inginerie măsurabil și verificabil — și mută conversația despre investiția în tehnologie către un randament tangibil al rezilienței.
+Executarea acestei migrări fără a perturba operațiunile în curs cere depășirea documentelor de politici către **infrastructură criptografică open source, inspectabilă**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") livrează exact asta: o bibliotecă Rust sigură pentru memorie, conformă cu FIPS 203, care transformă tranziția post-cuantică într-un pipeline de inginerie măsurabil și verificabil, și mută conversația despre investiția în tehnologie către un randament tangibil al rezilienței.
 
 ## Lentila arhitecturală
 
@@ -138,7 +138,7 @@ KyberLib stă în spatele unor frontiere API stabile, izolând aplicațiile tran
 | **Limbaj** | Implementare Rust sigură pentru memorie | Elimină vulnerabilitățile de corupere a memoriei (buffer overflow, use-after-free) endemice în C/C++ | Proliferarea dependențelor care compromite integritatea lanțului de build |
 | **Abstractizare** | Frontiere cripto-agile stabile | Aplicațiile schimbă algoritmii în spatele unei interfețe unificate pe măsură ce standardele evoluează | Primitive codificate rigid care impun rescrieri manuale la fiecare migrare viitoare |
 | **Desfășurare** | Handshake-uri de criptare hibride | Combină KEM-urile post-cuantice cu algoritmii clasici într-un plic dublu împachetat | Pierderea interoperabilității moștenite sau deriva silențioasă a configurației |
-| **Asigurare** | Proveniență SLSA Level 3 și teste inspectabile | Garantează sursa și proveniența codului; exemplele pot fi auditate linie cu linie | Teatru de securitate — biblioteci black-box ale căror erori de implementare ies la iveală în producție |
+| **Asigurare** | Proveniență SLSA Level 3 și teste inspectabile | Garantează sursa și proveniența codului; exemplele pot fi auditate linie cu linie | Teatru de securitate: biblioteci black-box ale căror erori de implementare ies la iveală în producție |
 
 ## Semnale operaționale de urmărit
 
@@ -154,17 +154,17 @@ A demonstra conformitatea post-cuantică în fața consiliilor de supraveghere �
 
 ## De ce contează Rust pentru criptografia post-cuantică
 
-Implementarea algoritmilor post-cuantici precum ML-KEM cere operații matematice complexe, de nivel scăzut, pe inele polinomiale. Istoric, rularea acestor operații la viteză de producție însemna C/C++ sau assembler scrise manual — o suprafață mare de atac pentru coruperea memoriei, exact în codul pe care o bancă își permite cel mai puțin să-l greșească.
+Implementarea algoritmilor post-cuantici precum ML-KEM cere operații matematice complexe, de nivel scăzut, pe inele polinomiale. Istoric, rularea acestor operații la viteză de producție însemna C/C++ sau assembler scrise manual: o suprafață mare de atac pentru coruperea memoriei, exact în codul pe care o bancă își permite cel mai puțin să-l greșească.
 
 Rust schimbă postura de securitate a ingineriei criptografice în trei moduri concrete:
 
 1. **Siguranța memoriei la compilare.** Modelul de ownership din Rust garantează că buffer overflow-urile, eliberările duble și erorile use-after-free sunt prevenite la compilare. Acest lucru contează acut pentru bibliotecile post-cuantice, unde dimensiunile cheilor și ale textelor cifrate sunt semnificativ mai mari decât echivalentele lor clasice.
 2. **Abstracții deterministe, cu cost zero.** Rust compilează în cod mașină nativ fără garbage collector, astfel încât viteza de execuție și amprenta de memorie egalează sau depășesc bibliotecile bazate pe C, păstrând în același timp siguranța.
-3. **Compatibilitate `no_std`.** KyberLib compilează fără biblioteca standard Rust, deci rulează în medii constrânse, bare-metal — inclusiv module hardware de securitate (HSM) și carduri inteligente — păstrând criptografia de calibru bancar în interiorul frontierelor de securitate fizică.
+3. **Compatibilitate `no_std`.** KyberLib compilează fără biblioteca standard Rust, deci rulează în medii constrânse, bare-metal, inclusiv module hardware de securitate (HSM) și carduri inteligente, păstrând criptografia de calibru bancar în interiorul frontierelor de securitate fizică.
 
 ## Proiectarea unei arhitecturi cripto-agile
 
-Modul clasic de eșec al migrărilor criptografice este codificarea rigidă: ipoteze specifice algoritmului încastrate direct în logica aplicației, redescoperite dureros la fiecare tranziție. Obiectivul durabil pentru 2026 este **cripto-agilitatea** — un strat de abstractizare care tratează algoritmii ca module interșanjabile în spatele unei interfețe stabile, astfel încât următoarea migrare să fie o schimbare de configurație, nu o rescriere la nivelul întregului patrimoniu.
+Modul clasic de eșec al migrărilor criptografice este codificarea rigidă: ipoteze specifice algoritmului încastrate direct în logica aplicației, redescoperite dureros la fiecare tranziție. Obiectivul durabil pentru 2026 este **cripto-agilitatea**: un strat de abstractizare care tratează algoritmii ca module interșanjabile în spatele unei interfețe stabile, astfel încât următoarea migrare să fie o schimbare de configurație, nu o rescriere la nivelul întregului patrimoniu.
 
 Secvența de mai jos arată cum wrapper-ul cripto-agil al KyberLib coordonează un handshake hibrid (clasic plus post-cuantic) de schimb de chei:
 
@@ -213,7 +213,7 @@ Plicul hibrid este detaliul important operațional. Până când primitivele pos
 
 Securitatea post-cuantică nu este o preocupare de criptare de back-office; este o problemă de guvernanță la nivel de consiliu, cu mize personale. Managerii seniori ar trebui să încadreze migrarea prin prisma responsabilității fiduciare:
 
-- **DORA articolul 5 (guvernanță și organizare)** plasează responsabilitatea personală pentru securitatea ICT asupra consiliului de administrație. Testele open source, observabile, sunt dovada directă pe care o cere un audit de răspundere personală — „am selectat o implementare FIPS 203 inspectabilă și iată rulările sale de conformitate" este un răspuns apărabil; „furnizorul nostru ne-a asigurat" nu este.
+- **DORA articolul 5 (guvernanță și organizare)** plasează responsabilitatea personală pentru securitatea ICT asupra consiliului de administrație. Testele open source, observabile, sunt dovada directă pe care o cere un audit de răspundere personală: „am selectat o implementare FIPS 203 inspectabilă și iată rulările sale de conformitate" este un răspuns apărabil; „furnizorul nostru ne-a asigurat" nu este.
 - **Managementul riscului de model (Fed SR 11-7 în SUA / PRA SS1/23 în Regatul Unit)** se aplică arhitecturilor de wrapper criptografic la fel de mult ca modelelor de evaluare. Straturile de abstractizare ar trebui să treacă prin validarea MRM, inclusiv performanța în scenarii de perturbare extremă.
 - **Capitalul pentru risc operațional sub Basel III** recompensează maturitatea demonstrată a controalelor. Handshake-urile hibride testate reduc profilul de risc operațional pe termen lung al instituției, diminuând prima de capital și eliberând capacitate bilanțieră pentru utilizare activă de trezorerie.
 
@@ -225,7 +225,7 @@ Băncile G-SIB operează patrimonii tranzacționale dominate de sisteme moșteni
 
 ### Băncile de tranzacții și băncile corporative
 
-Confidențialitatea pe șinele de plăți este însăși franciza. Pentru că KyberLib compilează pentru ținte bare-metal `no_std`, băncile de tranzacții pot desfășura handshake-uri post-cuantice direct în hardware-ul de rutare a plăților și de gestionare a lichidității de la margine — nu doar în stratul aplicativ.
+Confidențialitatea pe șinele de plăți este însăși franciza. Pentru că KyberLib compilează pentru ținte bare-metal `no_std`, băncile de tranzacții pot desfășura handshake-uri post-cuantice direct în hardware-ul de rutare a plăților și de gestionare a lichidității de la margine: nu doar în stratul aplicativ.
 
 ### Băncile regionale și mai mici
 

@@ -12,7 +12,7 @@ keywords: "blockchain, क्रिप्टोकरेंसी, Bitcoin, P2P,
 
 ![भूरी लकड़ी की मेज़ पर बंद पड़ा एक लैपटॉप](https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** निजी-कुंजी क्रिप्टोग्राफी और पीयर-टू-पीयर (P2P) नेटवर्क के माध्यम से डिजिटल लेनदेन को सुरक्षित करने की असाधारण यात्रा का वर्णन। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** निजी-कुंजी क्रिप्टोग्राफी और पीयर-टू-पीयर (P2P) नेटवर्क के माध्यम से डिजिटल लेनदेन को सुरक्षित करने की असाधारण यात्रा का वर्णन। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -79,7 +79,7 @@ La versatilidad का blockchain है generado अनुप्रयोग in
 
 ### Obstáculos persistentes के लिए वह adopción masiva
 
-Aunque परिवर्तनकारी, blockchain presenta limitaciones —विनियमन, इंटरऑपरेबिलिटी, complejidad और मापनीयता— जो frenan वह adopción masiva.
+Aunque परिवर्तनकारी, blockchain presenta limitaciones (विनियमन, इंटरऑपरेबिलिटी, complejidad और मापनीयता) जो frenan वह adopción masiva.
 
 La falta का claridad नियामक बीच jurisdicciones inhibe वह निवेश institucional. Resolver वे चुनौतियाँ relacionados के साथ वह गोपनीयता और वह gestión का डेटा है crucial. La सुरक्षा का वह नेटवर्क और वह consumo energético भी आवश्यक हैं atención को medida जो blockchain escala.
 
@@ -93,7 +93,7 @@ La blockchain parece dispuesta को continuar उसका विकास exp
 
 Se espera जो वह प्रौद्योगिकी se extienda के माध्यम से वे sectores económicos, के साथ एक fuerte विकास proyectado especialmente में वित्त, cadenas logísticas और sanidad. Pero एक नवाचार responsable है अत्यावश्यक.
 
-Con vientos favorables —políticas का apoyo, समाधान का इंटरऑपरेबिलिटी और diseño centrado में वह उपयोगकर्ता— जो superen वे limitaciones actuales, blockchain podría recablear profundamente वह manera में जो वह sociedad registra, transfiere और distribuye वह मूल्य.
+Con vientos favorables (políticas का apoyo, समाधान का इंटरऑपरेबिलिटी और diseño centrado में वह उपयोगकर्ता) जो superen वे limitaciones actuales, blockchain podría recablear profundamente वह manera में जो वह sociedad registra, transfiere और distribuye वह मूल्य.
 
 ## निष्कर्ष
 

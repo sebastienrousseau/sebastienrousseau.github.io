@@ -15,7 +15,7 @@ keywords: "pacs008, ISO 20022 pacs.008, FI-to-FI ügyfélátutalás, strukturál
 
 A régi pénzügyi adatok és a strukturált bankközi üzenetküldés közötti szakadék áthidalása egy auditálható, sémavalidált Python-folyamaton keresztül.
 
-Ennek a cikknek a nyílt forráskódú kiindulópontja a [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — nyílt forráskódú Python-könyvtár"). A repozitóriumot úgy pozicionáljuk, mint egy Python-könyvtárat az [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 FI-to-FI ügyfélátutalási XML-üzenetek automatizálására.
+Ennek a cikknek a nyílt forráskódú kiindulópontja a [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: nyílt forráskódú Python-könyvtár"). A repozitóriumot úgy pozicionáljuk, mint egy Python-könyvtárat az [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 FI-to-FI ügyfélátutalási XML-üzenetek automatizálására.
 
 ## Miért fontos ez a nyílt forráskódú projekt 2026-ban
 
@@ -41,7 +41,7 @@ döntéseket kimondani ahelyett, hogy a kódban maradnának burkoltan.
 rendszerkörnyezetben az ösztön az, hogy előbb elkészül az üzenet, azután
 ellenőrzik, mert így van kialakítva az átvizsgálási folyamat: elkészül egy
 állomány, valaki megnézi, a kivételek sorba kerülnek. Ez a sorrend garantálja,
-hogy a hibák a legkisebb hatásfokú ponton derüljenek ki — miután az üzenet
+hogy a hibák a legkisebb hatásfokú ponton derüljenek ki: miután az üzenet
 összeállítása már megtörtént, és gyakran azután, hogy elhagyta az intézményt. Ha
 előbb validálunk, akkor a nem megfelelő cím vagy a hibás IBAN build-hiba lesz,
 nem hálózati elutasítás.
@@ -60,7 +60,7 @@ ellentmondjon.
 
 **A CI-t célozza, nem egy átvizsgálási lépést.** Az a validátor, amelynek
 futtatására egy embernek emlékeznie kell, az a validátor, amelyet határidős
-nyomás alatt már nem futtatnak — vagyis épp akkor nem, amikor a legfontosabb.
+nyomás alatt már nem futtatnak: vagyis épp akkor nem, amikor a legfontosabb.
 
 Az is éppúgy szándékos, amit a könyvtár tudatosan nem csinál. Ez egy
 üzenetrétegbeli eszközkészlet. Nem helyettesít fizetési motort, szankciószűrő

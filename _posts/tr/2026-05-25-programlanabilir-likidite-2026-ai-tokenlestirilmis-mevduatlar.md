@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "programlanabilir likidite 2026, hazine orkestrasyonu, AI hazine, tokenleştirilmiş mevduatlar, gerçek zamanlı likidite, stablecoin hazine, çok raylı ödemeler, sanal hesaplar, işlem bankacılığı, teminat hareketliliği"
 language: "tr"
-excerpt: "2026'da programlanabilir likidite; AI tahminleme, tokenleştirilmiş mevduatlar, gerçek zamanlı rayları, sanal hesapları, stablecoin'leri ve TMS'leri işletme sermayesi için tek bir orkestrasyon katmanında birleştirir. Bankalar için stratejik soru tasarım disiplinidir: hangi veriler, raylar, kontroller, yükümlülükler ve müşteri iş akışları bir arada durmalı — ve orkestrasyon müşterilere ve denetleyicilere nasıl kanıtlanmalı."
+excerpt: "2026'da programlanabilir likidite; AI tahminleme, tokenleştirilmiş mevduatlar, gerçek zamanlı rayları, sanal hesapları, stablecoin'leri ve TMS'leri işletme sermayesi için tek bir orkestrasyon katmanında birleştirir. Bankalar için stratejik soru tasarım disiplinidir: hangi veriler, raylar, kontroller, yükümlülükler ve müşteri iş akışları bir arada durmalı, ve orkestrasyon müşterilere ve denetleyicilere nasıl kanıtlanmalı."
 last_reviewed: "2026-05-25"
 layout: "report"
 locale: "tr_TR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 programlanabilir likidite planı — AI tahminleme, gerçek zamanlı hazine, çok raylı para hareketi, tokenleştirilmiş mevduatlar, stablecoin'ler, sanal hesaplar ve teminat hareketliliği."
+item_description: "2026 programlanabilir likidite planı: AI tahminleme, gerçek zamanlı hazine, çok raylı para hareketi, tokenleştirilmiş mevduatlar, stablecoin'ler, sanal hesaplar ve teminat hareketliliği."
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 programlanabilir likidite planı — AI tahminleme, gerçek zamanlı hazine, çok raylı para hareketi, tokenleştirilmiş mevduatlar, stablecoin'ler, sanal hesaplar ve teminat hareketliliği."
+twitter_description: "2026 programlanabilir likidite planı: AI tahminleme, gerçek zamanlı hazine, çok raylı para hareketi, tokenleştirilmiş mevduatlar, stablecoin'ler, sanal hesaplar ve teminat hareketliliği."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da programlanabilir likidite; AI tahminleme, tokenleştirilmiş mevduatlar, gerçek zamanlı ödeme rayları, sanal hesaplar, stablecoin'ler ve hazine yönetim sistemlerini kurumsal işletme sermayesi için tek bir orkestrasyon katmanında birleştirir. Bankalar için stratejik soru "hangi ürünü piyasaya sürelim" sorusundan "hangi mimariyi orkestre edelim" sorusuna kaymıştır — politika, ürün, veri, ray seçimi, risk kontrolleri ve kanıtı; denetleyicilerin denetleyebileceği ve CFO'ların kullanabileceği tek bir işletim modelinde birleştirmek. Her hazine iş akışını yönlendirebilen, yönetebilen, fiyatlandırabilen, kanıtlayabilen ve açıklayabilen banka, yalnızca başka bir araç benimseyen bankayı geride bırakır.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da programlanabilir likidite; AI tahminleme, tokenleştirilmiş mevduatlar, gerçek zamanlı ödeme rayları, sanal hesaplar, stablecoin'ler ve hazine yönetim sistemlerini kurumsal işletme sermayesi için tek bir orkestrasyon katmanında birleştirir. Bankalar için stratejik soru "hangi ürünü piyasaya sürelim" sorusundan "hangi mimariyi orkestre edelim" sorusuna kaymıştır: politika, ürün, veri, ray seçimi, risk kontrolleri ve kanıtı; denetleyicilerin denetleyebileceği ve CFO'ların kullanabileceği tek bir işletim modelinde birleştirmek. Her hazine iş akışını yönlendirebilen, yönetebilen, fiyatlandırabilen, kanıtlayabilen ve açıklayabilen banka, yalnızca başka bir araç benimseyen bankayı geride bırakır.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Hazine orkestrasyonu ürün haberi değil, stratejiktir.</strong> Standard Chartered + J.P. Morgan + Oliver Wyman 2026 raporları tek bir işletim modeli resminde buluşur.</li>
   <li><strong>Tasarım ilkesi sürekli likiditedir.</strong> Atıl bakiyeler, mutabakat gecikmeleri, FX float'ı ve gün sonu döngüleri, orkestrasyon katmanının ortadan kaldırmak üzere tasarlandığı sürtünmedir.</li>
   <li><strong>Kontrol modeli gerçek zamanlı olmalıdır.</strong> Likidite, dolandırıcılık, uyum ve operasyonel risk kararları, toplu dosyalara karşı geriye dönük değil, iş akışı hızında çalışmalıdır.</li>
   <li><strong>Veri kalitesi ticari avantaja dönüşür.</strong> Yapılandırılmış ISO 20022 verisi, işlem bağlamı, kimlik sinyalleri ve denetim kayıtları, kurumların prim ödediği zemindir.</li>
-  <li><strong>Parçalanma düşmandır.</strong> Her ray / token / AI kullanım senaryosu için ayrı pilotlar, önümüzdeki on yılın operasyonel riskini kurar — yalnızca ölçülebilir ekonomiye sahip orkestrasyon kazanır.</li>
+  <li><strong>Parçalanma düşmandır.</strong> Her ray / token / AI kullanım senaryosu için ayrı pilotlar, önümüzdeki on yılın operasyonel riskini kurar: yalnızca ölçülebilir ekonomiye sahip orkestrasyon kazanır.</li>
 </ul>
 </aside>
 <!-- lead-end -->

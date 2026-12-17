@@ -1,10 +1,10 @@
-# State-of-site audit — 2026-05-16
+# State-of-site audit: 2026-05-16
 
 Captured after merging #32 (AR + postbuild module split), #33 (gh-stats refresh)
 and #34 (CDN asset-fingerprint fix). All measurements are reproducible from the
 build output in `public/`.
 
-## Lighthouse — desktop preset, 3 runs per URL, median reported
+## Lighthouse: desktop preset, 3 runs per URL, median reported
 
 | URL                                                            | Perf | A11y | BP  | SEO | LCP    | CLS   | TBT  | FCP    |
 |----------------------------------------------------------------|-----:|-----:|----:|----:|-------:|------:|-----:|-------:|
@@ -22,15 +22,15 @@ build output in `public/`.
 Targets (Google "good" thresholds): LCP ≤ 2.5 s, CLS ≤ 0.1, FID/TBT ≤ 200 ms.
 **Every measured page is comfortably inside the green band on every metric.**
 
-## Accessibility — pa11y-ci WCAG2AAA
+## Accessibility: pa11y-ci WCAG2AAA
 
 * 265 / 265 pages pass.
 * Standard: WCAG2AAA (strictest tier).
-* CI gate: `.github/workflows/ci.yml::accessibility` — fails the build on any violation.
+* CI gate: `.github/workflows/ci.yml::accessibility`, fails the build on any violation.
 
 ## Static analysis & complexity
 
-* `ruff check scripts/ tests/` — **clean**.
+* `ruff check scripts/ tests/`: **clean**.
 * `radon mi` (maintainability index, A is best, ≥ 20):
   | File                                 | MI            |
   |--------------------------------------|---------------|
@@ -43,7 +43,7 @@ Targets (Google "good" thresholds): LCP ≤ 2.5 s, CLS ≤ 0.1, FID/TBT ≤ 200 
 * **Max complexity: B (CC ≤ 10).** Every C-grade function from the previous
   baseline has been refactored. CI gate enforces ``radon cc -n C`` finds nothing.
 
-## Code duplication — jscpd
+## Code duplication: jscpd
 
 * `npx jscpd scripts/ tests/ _layouts/ --min-tokens 50`
 * **1.46 %** duplicated lines across 11 808 source lines.
@@ -76,7 +76,7 @@ Total `postbuild_lib`: **100 %** (was 38 % baseline). 316 pytest cases
 * JSON-LD `inLanguage` matches `<html lang>` on all 265 pages.
 * Sitemap completeness: 256 non-excluded rendered pages, all present (16 143 total entries).
 * No bare-`localhost` URLs in any built HTML (postbuild scrub).
-* No bare asset names in `<script src>` / `<link href>` — every cacheable
+* No bare asset names in `<script src>` / `<link href>`: every cacheable
   asset reference is fingerprinted (`stamp_asset_fingerprints`).
 
 ## Security
@@ -128,5 +128,5 @@ the duplicate-strip pass before injecting fresh hreflang links was a
 no-op. The regex is now `<link …rel=alternate…hreflang=…/?>` with
 attribute-order-insensitive lookahead. Build report still shows 264
 paired pages; what dropped is the duplicate
-`<link rel="alternate" hreflang>` Static Site Generator emits — `/about/` is now
+`<link rel="alternate" hreflang>` Static Site Generator emits: `/about/` is now
 1 hreflang link, was 2.

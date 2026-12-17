@@ -107,7 +107,7 @@ You are a research analyst assistant. Answer questions based only on the
 documents provided below. Cite the document ID for every claim.
 If the documents do not contain sufficient information, say "insufficient data".
 
-[Retrieved context — injected by RAG pipeline]
+[Retrieved context: injected by RAG pipeline]
 [DOC-001] Q4 2023 earnings release: revenue £4.2bn, +8% YoY, driven by...
 [DOC-002] Analyst note (2024-01-15): EPS forecast revised to 240p...
 

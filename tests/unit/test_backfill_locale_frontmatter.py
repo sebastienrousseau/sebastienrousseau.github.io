@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Coverage for backfill_locale_frontmatter — Phase 1.3 + Phase 4.1 guard.
+"""Coverage for backfill_locale_frontmatter: Phase 1.3 + Phase 4.1 guard.
 
 The 500-line per-locale stop-word table was extracted to
 _data/i18n/locale-stopwords.json. This pins the data contract and covers the

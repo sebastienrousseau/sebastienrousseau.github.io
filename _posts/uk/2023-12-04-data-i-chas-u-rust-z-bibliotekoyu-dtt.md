@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: ""
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Dec 04, 2023"
-description: "DateTime (DTT) — бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу — висока точність, широка функціональність."
+description: "DateTime (DTT) (бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу) висока точність, широка функціональність."
 format-detection: "telephone=no"
 hreflang: "uk"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2023-12-04-mastering-date-and-time-in-
 category: "Open Source"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "DateTime (DTT) — це комплексна бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу. Вона пропонує високий рівень точності та широкий спектр функціональних можливостей."
+item_description: "DateTime (DTT): це комплексна бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу. Вона пропонує високий рівень точності та широкий спектр функціональних можливостей."
 item_guid: "https://sebastienrousseau.com/2023-12-04-mastering-date-and-time-in-rust-with-the-dtt-library/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-12-04-mastering-date-and-time-in-rust-with-the-dtt-library/rss.xml"
 item_pub_date: "Mon, 04 Dec 2023 09:00:00 +0000"
@@ -76,7 +76,7 @@ msapplication-navbutton-color: "0, 67, 165"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "DateTime (DTT) — це комплексна бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу. Вона пропонує високий рівень точності та широкий спектр функціональних можливостей."
+twitter_description: "DateTime (DTT): це комплексна бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу. Вона пропонує високий рівень точності та широкий спектр функціональних можливостей."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Логотип Себастьяна Руссо"
 twitter_site: "@wwdseb"
@@ -99,7 +99,7 @@ last_reviewed: "2026-05-11"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Стислий зміст статті">
-<p class="post-lead-tldr"><strong>Стисло.</strong> DateTime (DTT) — бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу — висока точність, широка функціональність.</p>
+<p class="post-lead-tldr"><strong>Стисло.</strong> DateTime (DTT) (бібліотека Rust для розбору, валідації, маніпулювання та форматування дат і часу) висока точність, широка функціональність.</p>
 <p class="post-lead-heading"><strong>Ключові висновки</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ефективне керування датою та часом із DateTime (DTT).</strong> У сфері розробки програмного забезпечення ефективне керування датами та часом є поширеною проблемою.</li>
@@ -216,8 +216,8 @@ DTT розроблено з думкою про простоту та зручн
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Рекомендоване читання</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="Агентне проєктування для банків: план на 2026 рік для керівництва та інженерів, які його створюватимуть" tabindex="-1"><img alt="Діаграма архітектури агентного проєктування для банків — керовані специфікаціями ШІ-агенти, площина контролю управління, квантово-безпечна підкладка та потоки модернізації застарілих мейнфреймів" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">Агентне проєктування для банків: план на 2026 рік для керівництва та інженерів, які його створюватимуть</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Захист реєстру: керівництво на рівні ради директорів щодо постквантової міграції для корпоративних фінансів" tabindex="-1"><img alt="Діаграма дорожньої карти міграції на постквантову криптографію — перехід інфраструктури корпоративного банкінгу з RSA на ML-KEM та ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Захист реєстру: керівництво на рівні ради директорів щодо постквантової міграції для корпоративних фінансів</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="Агентне проєктування для банків: план на 2026 рік для керівництва та інженерів, які його створюватимуть" tabindex="-1"><img alt="Діаграма архітектури агентного проєктування для банків, керовані специфікаціями ШІ-агенти, площина контролю управління, квантово-безпечна підкладка та потоки модернізації застарілих мейнфреймів" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">Агентне проєктування для банків: план на 2026 рік для керівництва та інженерів, які його створюватимуть</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Захист реєстру: керівництво на рівні ради директорів щодо постквантової міграції для корпоративних фінансів" tabindex="-1"><img alt="Діаграма дорожньої карти міграції на постквантову криптографію, перехід інфраструктури корпоративного банкінгу з RSA на ML-KEM та ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Захист реєстру: керівництво на рівні ради директорів щодо постквантової міграції для корпоративних фінансів</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2024-03-08-rustlogs-advanced-logging-library-for-rust-applications/index.html" class="related-media" aria-label="RustLogs (RLG): бібліотека структурованого логування для Rust" tabindex="-1"><img alt="Банер для RustLogs (RLG)" src="https://cloudcdn.pro/stocks/images/rustlogs.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2024-03-08-rustlogs-advanced-logging-library-for-rust-applications/index.html">RustLogs (RLG): бібліотека структурованого логування для Rust</a></h3><p><time datetime="2024-03-08">2024-03-08</time></p></footer></article>
 </div>
 </aside>

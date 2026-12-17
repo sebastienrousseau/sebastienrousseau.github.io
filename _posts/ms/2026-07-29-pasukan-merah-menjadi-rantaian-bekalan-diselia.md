@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Penetapan, bukan penilaian kendiri.</strong> Pihak berkuasa berwibawa mengenal pasti entiti yang wajib melaksanakan TLPT, berdasarkan kepentingan sistemik, saiz dan profil risiko ICT. Perusahaan mikro dikecualikan. Anda tidak memilih untuk masuk, dan anda tidak boleh menarik diri secara senyap.</li>
   <li><strong>Pasaran pembekal ialah kekangannya.</strong> Article 27 menetapkan syarat akreditasi atau kod tatalaku formal, laporan jaminan bebas, dan insurans tanggung rugi profesional termasuk perlindungan terhadap salah laku dan kecuaian. Itu kumpulan yang kecil, dan setiap entiti yang ditetapkan di seluruh Kesatuan berada pada jam tiga tahun yang sama.</li>
-  <li><strong>Pasukan merah dalaman tidak mampu memikul program ini.</strong> Mereka dibenarkan bagi sehingga dua daripada setiap tiga ujian, tertakluk kepada kelulusan penyeliaan dan kawalan konflik kepentingan — dan risikan ancaman tetap mesti datang dari luar institusi.</li>
+  <li><strong>Pasukan merah dalaman tidak mampu memikul program ini.</strong> Mereka dibenarkan bagi sehingga dua daripada setiap tiga ujian, tertakluk kepada kelulusan penyeliaan dan kawalan konflik kepentingan: dan risikan ancaman tetap mesti datang dari luar institusi.</li>
   <li><strong>Fungsi kritikal yang anda sumber luar termasuk dalam skop ujian.</strong> Apabila fungsi kritikal atau penting bergantung pada penyedia pihak ketiga ICT, penyedia itu boleh ditarik masuk ke dalam ujian. Kontrak mesti membenarkannya sebelum perbincangan skop ujian, bukan selepasnya.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan berkaitan:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Indeks Daya Tahan Perbankan pada 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, Akta AI EU, dan Kedaulatan Data</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Ringkasan Eksekutif**
 >
 > - **Rejim ini kini terperinci, bukan lakaran kasar.** Commission Delegated Regulation (EU) 2025/1190, diterbitkan dalam Jurnal Rasmi pada 18 Jun 2025, melengkapkan Article 26 DORA dengan piawaian teknikal kawal selia yang merangkumi skop ujian, metodologi, keputusan, penggunaan penyedia ujian dalaman, dan kerjasama penyeliaan termasuk pengiktirafan bersama merentas Negara Anggota.
-> - **TIBER-EU ialah asasnya.** Rejim ini dibina di atas rangka kerja Eropah untuk pasukan merah beretika berasaskan risikan ancaman, jadi institusi yang berpengalaman dengan TIBER tidak bermula dari kosong — tetapi penyertaan TIBER bersifat sukarela dan yang ini tidak.
+> - **TIBER-EU ialah asasnya.** Rejim ini dibina di atas rangka kerja Eropah untuk pasukan merah beretika berasaskan risikan ancaman, jadi institusi yang berpengalaman dengan TIBER tidak bermula dari kosong: tetapi penyertaan TIBER bersifat sukarela dan yang ini tidak.
 > - **Tiga tahun ialah lantai, bukan rancangan.** Entiti yang ditetapkan menguji sekurang-kurangnya setiap tiga tahun merentas fungsi kritikal, dan pihak berkuasa berwibawa boleh menaikkan atau menurunkan kekerapan itu berdasarkan profil risiko entiti berkenaan.
-> - **Ujian hanyalah separuh daripada penghantaran.** Sesuatu TLPT menghasilkan bukti penyeliaan. Artifaknya — rasional skop ujian, risikan ancaman, naratif serangan, pemulihan dan ujian semula — ialah keluaran yang penting, dan ia perlu dibina sepanjang latihan berjalan, bukan dihimpun selepasnya.
+> - **Ujian hanyalah separuh daripada penghantaran.** Sesuatu TLPT menghasilkan bukti penyeliaan. Artifaknya (rasional skop ujian, risikan ancaman, naratif serangan, pemulihan dan ujian semula) ialah keluaran yang penting, dan ia perlu dibina sepanjang latihan berjalan, bukan dihimpun selepasnya.
 
 ## Apa Yang Sebenarnya Berubah Apabila Sesuatu Ujian Menjadi TLPT
 
@@ -158,9 +158,9 @@ Institusi yang melayan perolehan penyedia ujian sebagai kerja pensumberan rutin 
 
 Bank yang memiliki keupayaan ofensif matang dengan munasabah bertanya sama ada pasukan dalaman boleh menyerap kerja ini. Sebahagiannya boleh.
 
-Penyedia ujian dalaman dibenarkan, tertakluk kepada kelulusan penyeliaan, sumber yang mencukupi, dan pengurusan konflik kepentingan — tetapi dengan dua had keras. Penyedia ujian luaran mesti dikontrakkan setiap tiga ujian, jadi pasukan dalaman boleh meliputi paling banyak dua kitaran daripada tiga. Dan penyedia risikan ancaman mesti berada di luar institusi **dalam setiap ujian**, termasuk ujian yang dilaksanakan oleh pasukan dalaman.
+Penyedia ujian dalaman dibenarkan, tertakluk kepada kelulusan penyeliaan, sumber yang mencukupi, dan pengurusan konflik kepentingan: tetapi dengan dua had keras. Penyedia ujian luaran mesti dikontrakkan setiap tiga ujian, jadi pasukan dalaman boleh meliputi paling banyak dua kitaran daripada tiga. Dan penyedia risikan ancaman mesti berada di luar institusi **dalam setiap ujian**, termasuk ujian yang dilaksanakan oleh pasukan dalaman.
 
-Peraturan kedua itu lebih menarik, kerana ia sebenarnya bukan tentang keupayaan. Fungsi risikan dalaman tahu kesimpulan mana yang akan menyusahkan. Menuntut risikan datang dari luar ialah pertahanan berstruktur terhadap pasukan merah yang secara senyap menguji perkara yang organisasi sudah selesa diuji — mod kegagalan yang menjadikan sesuatu latihan itu melegakan dan bukannya bermaklumat.
+Peraturan kedua itu lebih menarik, kerana ia sebenarnya bukan tentang keupayaan. Fungsi risikan dalaman tahu kesimpulan mana yang akan menyusahkan. Menuntut risikan datang dari luar ialah pertahanan berstruktur terhadap pasukan merah yang secara senyap menguji perkara yang organisasi sudah selesa diuji: mod kegagalan yang menjadikan sesuatu latihan itu melegakan dan bukannya bermaklumat.
 
 Akibat perancangan yang praktikal: bina keupayaan dalaman untuk kitaran yang mampu ia layan, tetapi layan risikan luaran sebagai butiran belanjawan tetap dan bukan berkala.
 
@@ -172,7 +172,7 @@ Bagi bank borong, itu bukan nota kaki. Fungsi kritikal dalam pembayaran, kustodi
 
 1. **Adakah kontrak membenarkannya?** Klausa hak untuk menguji yang ditulis untuk penilaian konvensional selalunya tidak membayangkan pasukan merah berpandukan risikan yang beroperasi terhadap pengeluaran tanpa kakitangan operasi penyedia diberi amaran awal.
 2. **Siapa memikul risiko jika ujian mencetuskan insiden?** Antara bank, penyedia ujian dan penyedia perkhidmatan, perkara ini perlu diselesaikan secara bertulis sebelum penskopan, bukan dirundingkan di bawah tekanan masa apabila tetingkap ujian sudah ditempah.
-3. **Bolehkah penyedia itu melayan semua orang serentak?** Penyedia tertumpu yang melayan banyak entiti yang ditetapkan menghadapi permintaan segerak yang sama seperti pasaran penyedia ujian — dan ia tiada kewajipan mengutamakan anda.
+3. **Bolehkah penyedia itu melayan semua orang serentak?** Penyedia tertumpu yang melayan banyak entiti yang ditetapkan menghadapi permintaan segerak yang sama seperti pasaran penyedia ujian: dan ia tiada kewajipan mengutamakan anda.
 
 Kerja klausa mempunyai masa pendahuluan yang lebih panjang daripada ujian itu sendiri. Ia wajar dimasukkan ke dalam templat pembaharuan sekarang, atas sebab dan logik yang sama seperti mana-mana hak akses penyeliaan yang lain.
 
@@ -191,7 +191,7 @@ Tiga komitmen membezakan latihan yang menghasilkan bukti daripada latihan yang m
 ## Buku Panduan Operasi
 
 1. **Tentukan sama ada anda menjangka penetapan, dan rancang seolah-olah anda ditetapkan.** Masa pendahuluan perolehan cukup panjang sehingga menunggu notifikasi rasmi menjadi pilihan yang mahal.
-2. **Letakkan perolehan penyedia ujian pada pelan hadapan tiga tahun, bukan jadual projek.** Layakkan sebuah panel terhadap syarat Article 27 — akreditasi atau pematuhan kod, laporan jaminan, perlindungan tanggung rugi — jauh sebelum tetingkap masa diperlukan.
+2. **Letakkan perolehan penyedia ujian pada pelan hadapan tiga tahun, bukan jadual projek.** Layakkan sebuah panel terhadap syarat Article 27 (akreditasi atau pematuhan kod, laporan jaminan, perlindungan tanggung rugi) jauh sebelum tetingkap masa diperlukan.
 3. **Kontrakkan risikan ancaman luaran sebagai pengaturan berkekalan.** Ia dituntut dalam setiap kitaran tanpa mengira siapa yang melaksanakan ujian, jadi ia bukan kos berubah.
 4. **Betulkan klausa pihak ketiga pada suku tahun ini.** Hak untuk menguji, kewajipan penyertaan, pengagihan risiko insiden. Ini mempunyai masa pendahuluan paling panjang antara semua perkara di sini dan ia bukan tugas kejuruteraan.
 5. **Naikkan ketelitian telemetri pengesanan sebelum latihan pertama.** Pakej bukti hanya sebaik apa yang dirakam semasa pasukan merah sedang beroperasi.
@@ -202,7 +202,7 @@ Institusi yang akan mengendalikan perkara ini dengan tenang bukanlah yang memili
 ## Soalan Lazim
 
 **Adakah setiap entiti yang dikawal selia DORA wajib melaksanakan TLPT?**  
-Tidak. Pihak berkuasa berwibawa mengenal pasti entiti yang dikehendaki melaksanakannya, berdasarkan kepentingan sistemik, saiz dan profil risiko ICT, dan perusahaan mikro dikecualikan. Entiti yang tidak ditetapkan kekal tertakluk kepada keperluan ujian daya tahan operasi digital am DORA — jangkaan itu tidak hilang, hanya rejim formalnya sahaja.
+Tidak. Pihak berkuasa berwibawa mengenal pasti entiti yang dikehendaki melaksanakannya, berdasarkan kepentingan sistemik, saiz dan profil risiko ICT, dan perusahaan mikro dikecualikan. Entiti yang tidak ditetapkan kekal tertakluk kepada keperluan ujian daya tahan operasi digital am DORA: jangkaan itu tidak hilang, hanya rejim formalnya sahaja.
 
 **Berapa kerap entiti yang ditetapkan mesti menguji?**  
 Sekurang-kurangnya setiap tiga tahun, meliputi fungsi kritikal atau penting. Pihak berkuasa berwibawa boleh menuntut kekerapan lebih tinggi atau lebih rendah bergantung pada profil risiko dan keadaan operasi entiti berkenaan.
@@ -211,7 +211,7 @@ Sekurang-kurangnya setiap tiga tahun, meliputi fungsi kritikal atau penting. Pih
 Bagi sehingga dua daripada setiap tiga ujian, tertakluk kepada kelulusan penyeliaan, sumber yang mencukupi dan pengurusan konflik kepentingan; penyedia ujian luaran mesti dikontrakkan pada setiap ujian ketiga. Secara berasingan, dan dalam setiap kitaran, penyedia risikan ancaman mesti berada di luar institusi.
 
 **Adakah penyedia yang kami sumber luar perlu turut serta?**  
-Mereka boleh dikehendaki berbuat demikian. Apabila fungsi kritikal atau penting bergantung pada penyedia pihak ketiga ICT, sistem penyedia itu boleh termasuk dalam skop ujian dan penyedia itu boleh dikehendaki menyertainya — sebab itulah hak untuk menguji dan pengagihan risiko insiden perlu diselesaikan secara kontraktual terlebih dahulu.
+Mereka boleh dikehendaki berbuat demikian. Apabila fungsi kritikal atau penting bergantung pada penyedia pihak ketiga ICT, sistem penyedia itu boleh termasuk dalam skop ujian dan penyedia itu boleh dikehendaki menyertainya: sebab itulah hak untuk menguji dan pengagihan risiko insiden perlu diselesaikan secara kontraktual terlebih dahulu.
 
 **Kami sudah menjalankan latihan TIBER-EU. Adakah kami mematuhi?**  
 Kedudukan anda baik, kerana rejim ini dibina di atas rangka kerja yang sama, tetapi kedua-duanya tidak setara. Penyertaan TIBER bersifat sukarela; kewajipan DORA diselia, membawa kitaran yang diwajibkan, dan datang bersama syarat penyedia ujian yang khusus serta pengaturan pengiktirafan rentas sempadan yang ditetapkan dalam piawaian teknikal kawal selia.

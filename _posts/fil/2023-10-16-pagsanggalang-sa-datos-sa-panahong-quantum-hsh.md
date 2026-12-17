@@ -2,7 +2,7 @@
 title: "Pagsanggalang sa datos sa panahong quantum: ang aklatang hash (HSH)"
 tags: "post-quantum cryptography, hash library, HSH, password hashing, key derivation, Argon2i, Bcrypt, Scrypt, quantum computing, ISO 20022, AI, Rust, open source"
 subtitle: "Kriptograpiyang lumalaban sa quantum sa Rust: Argon2i, BScrypt at Scrypt sa isang magaan na aklatan para sa pag-hash at pagpapatunay ng password."
-description: "Paano binabanta ng quantum computing ang tradisyunal na encryption, at paano naghahandog ang aklatang hash (HSH) na nakabatay sa Rust ng mga punsiyong PBKDF na lumalaban sa quantum — Argon2i, BScrypt, Scrypt — para sa pag-hash at pagpapatunay ng password."
+description: "Paano binabanta ng quantum computing ang tradisyunal na encryption, at paano naghahandog ang aklatang hash (HSH) na nakabatay sa Rust ng mga punsiyong PBKDF na lumalaban sa quantum (Argon2i, BScrypt, Scrypt) para sa pag-hash at pagpapatunay ng password."
 date: "Oct 16, 2023"
 language: "fil-PH"
 locale: "fil_PH"
@@ -34,14 +34,14 @@ Sa kasalukuyang kalagayan, kayang makipag-usap nang ligtas nina Alice at Bob gam
 
 ##### Paliwanag
 
-* *Alice tungo kay Eve — nagpapadala si Alice ng naka-encrypt na mensahe*
-* *Sinasalo ni Eve — sinasalo ni Eve ang mensahe ni Alice*
-* *Sinusubukang basagin ni Eve — sinusubukan ni Eve ngunit nabibigo siyang basagin ang encryption*
-* *Eve tungo kay Bob — nagpapadala si Eve ng naka-encrypt na mensahe kay Bob*
-* *Bob tungo kay Eve — nagpapadala si Bob ng naka-encrypt na tugon kay Eve*
-* *Sinasalo ni Eve — sinasalo ni Eve ang tugon ni Bob*
-* *Sinusubukang basagin ni Eve — muling nabibigo si Eve na basagin ang encryption*
-* *Eve tungo kay Alice — nagpapadala si Eve ng naka-encrypt na mensahe kay Alice*
+* *Alice tungo kay Eve: nagpapadala si Alice ng naka-encrypt na mensahe*
+* *Sinasalo ni Eve: sinasalo ni Eve ang mensahe ni Alice*
+* *Sinusubukang basagin ni Eve: sinusubukan ni Eve ngunit nabibigo siyang basagin ang encryption*
+* *Eve tungo kay Bob: nagpapadala si Eve ng naka-encrypt na mensahe kay Bob*
+* *Bob tungo kay Eve: nagpapadala si Bob ng naka-encrypt na tugon kay Eve*
+* *Sinasalo ni Eve: sinasalo ni Eve ang tugon ni Bob*
+* *Sinusubukang basagin ni Eve: muling nabibigo si Eve na basagin ang encryption*
+* *Eve tungo kay Alice: nagpapadala si Eve ng naka-encrypt na mensahe kay Alice*
 
 ##### Pagpapaliwanag
 

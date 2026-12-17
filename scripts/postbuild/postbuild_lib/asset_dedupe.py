@@ -11,14 +11,14 @@ between page types re-downloaded ~25 KB gzipped of bytes they already had.
 The worst case was subtle. ``--accent`` was a per-page template variable
 (``rgb({{theme-color}})``) sitting *inside* the shared block, which made the
 whole ~138 KB stylesheet page-variable: ssg emitted a separate full copy per
-distinct accent — two 138 KB bundles differing in six bytes, covering 82 % of
+distinct accent: two 138 KB bundles differing in six bytes, covering 82 % of
 pages between them. Splitting the accent into its own tiny block (see the
 second ``<style>`` in ``_layouts/*.html``) made the big blocks byte-identical,
 but ssg still fingerprints them separately.
 
 This pass is the other half: hash the actual bytes, keep one file per distinct
 hash, delete the rest, and rewrite every reference. Content-addressed, so it
-cannot change rendering — the bytes a page gets are identical either way.
+cannot change rendering: the bytes a page gets are identical either way.
 
 Idempotent: a second run finds no duplicates.
 """
@@ -42,7 +42,7 @@ def find_duplicate_assets(public: Path) -> dict[str, str]:
     """``{duplicate_url: canonical_url}`` for byte-identical assets.
 
     The lexicographically-first filename in each group wins, so the surviving
-    URL is stable across rebuilds — the reproducibility gate compares trees.
+    URL is stable across rebuilds: the reproducibility gate compares trees.
     """
     asset_dir = public / _ASSET_DIR
     if not asset_dir.is_dir():

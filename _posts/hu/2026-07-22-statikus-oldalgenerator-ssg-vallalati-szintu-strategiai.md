@@ -262,12 +262,12 @@ A `DepGraph` feltöltése és a `--incremental` kapcsoló bekötése. Az inkreme
 
 ## Hivatkozások
 
-- [Cloudflare, *lol-html: alacsony kimeneti késleltetésű folyamatos HTML-átíró*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — folyamatos HTML-átíró") ⧉. [A folyamatos, adatmásolás nélküli HTML-átíró, amelyet a 0.1.0 szakaszban a törékeny karakterlánc-manipuláció lecserélésére javasolnak.]
-- [W3C, *A webes tartalmak akadálymentesítési irányelve (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 ajánlás") ⧉. [A fordítási idejű akadálymentességi kapu által kikényszerített AA szintű sikerkritériumok.]
-- [Európai Unió, *(EU) 2022/2554 rendelet (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — a digitális működési ellenállóképességről szóló rendelet") ⧉. [Az IKT-kockázatkezelési és -ellenállóképességi cikkek, amelyekhez a biztonsági alapállás rendelhető.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specifikáció") ⧉. [A builderedet-igazolási keretrendszer, amelyet 1.0-nál igazolható Level 3 tanúsításra céloznak.]
-- [Armin Ronacher, *MiniJinja sablonmotor*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimális Jinja2-motor Rusthoz") ⧉. [A függőségszegény motor, amely felváltotta a Terát, és megnyeste a tranzitív fát.]
-- [CycloneDX, *Szoftverdarabjegyzék-specifikáció v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM-specifikáció v1.5") ⧉. [Az SBOM-formátum, amelyet minden buildnél kibocsátanak az ellátási lánc auditjához.]
-- [Európai Unió, *(EU) 2019/882 irányelv (európai akadálymentesítési irányelv)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — európai akadálymentesítési irányelv") ⧉. [Az akadálymentességi kötelezettség, amelynek kielégítésére a fordítási idejű WCAG-kaput tervezték.]
+- [Cloudflare, *lol-html: alacsony kimeneti késleltetésű folyamatos HTML-átíró*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: folyamatos HTML-átíró") ⧉. [A folyamatos, adatmásolás nélküli HTML-átíró, amelyet a 0.1.0 szakaszban a törékeny karakterlánc-manipuláció lecserélésére javasolnak.]
+- [W3C, *A webes tartalmak akadálymentesítési irányelve (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 ajánlás") ⧉. [A fordítási idejű akadálymentességi kapu által kikényszerített AA szintű sikerkritériumok.]
+- [Európai Unió, *(EU) 2022/2554 rendelet (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: a digitális működési ellenállóképességről szóló rendelet") ⧉. [Az IKT-kockázatkezelési és -ellenállóképességi cikkek, amelyekhez a biztonsági alapállás rendelhető.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specifikáció") ⧉. [A builderedet-igazolási keretrendszer, amelyet 1.0-nál igazolható Level 3 tanúsításra céloznak.]
+- [Armin Ronacher, *MiniJinja sablonmotor*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimális Jinja2-motor Rusthoz") ⧉. [A függőségszegény motor, amely felváltotta a Terát, és megnyeste a tranzitív fát.]
+- [CycloneDX, *Szoftverdarabjegyzék-specifikáció v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM-specifikáció v1.5") ⧉. [Az SBOM-formátum, amelyet minden buildnél kibocsátanak az ellátási lánc auditjához.]
+- [Európai Unió, *(EU) 2019/882 irányelv (európai akadálymentesítési irányelv)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: európai akadálymentesítési irányelv") ⧉. [Az akadálymentességi kötelezettség, amelynek kielégítésére a fordítási idejű WCAG-kaput tervezték.]
 
 *Utoljára felülvizsgálva: 2026. július. Az eredeti elemzés a `static-site-generator` kódbázisának v0.0.41 verziójú vizsgálatán alapul; a források hivatkozottak, nem reprodukáltak. A verziószámok és a funkcióállapot gyorsan változik, újraközlés előtt ellenőrizze a tárolóval szemben. CC-BY-4.0 licenc alatt.*

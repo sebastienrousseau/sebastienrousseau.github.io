@@ -74,7 +74,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser 與財資交易智能"
 twitter_url: "https://sebastienrousseau.com/zh-hant/2026-06-14-cong-duizhangdan-dao-tongyi-jiaoyi-zhineng-tw"
-excerpt: "BankStatementParser 是開源 Python 工具集,將 CAMT、PAIN.001、MT940、OFX/QFX、CSV 與掃描 PDF 轉為財資可稽核的統一交易模型——確定性解析、LLM 回退、OCR、餘額驗證與互動式審查兼備。"
+excerpt: "BankStatementParser 是開源 Python 工具集,將 CAMT、PAIN.001、MT940、OFX/QFX、CSV 與掃描 PDF 轉為財資可稽核的統一交易模型：確定性解析、LLM 回退、OCR、餘額驗證與互動式審查兼備。"
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="文章摘要">
 
-**重點速覽。**銀行對帳單是營運證據——但它們以 CAMT、PAIN.001、MT940、OFX/QFX、CSV、原生 PDF 與掃描 PDF 等格式抵達,每一種都有自身的怪癖。BankStatementParser 是把這些格式收斂為單一可稽核交易模型的開源 Python 工具集:確定性 ISO 20022 解析、處理雜亂 PDF 的 LLM 回退、應付掃描件的 OCR、餘額驗證、分類,以及財資能真正落地使用的互動式審查模式。
+**重點速覽。**銀行對帳單是營運證據：但它們以 CAMT、PAIN.001、MT940、OFX/QFX、CSV、原生 PDF 與掃描 PDF 等格式抵達,每一種都有自身的怪癖。BankStatementParser 是把這些格式收斂為單一可稽核交易模型的開源 Python 工具集:確定性 ISO 20022 解析、處理雜亂 PDF 的 LLM 回退、應付掃描件的 OCR、餘額驗證、分類,以及財資能真正落地使用的互動式審查模式。
 
 **關鍵要點:**
 
 - **統一交易模型才是產品。**解析只是手段;對帳、預測與稽核才是目的。
 - **確定性優先,AI 居次。**結構化格式以確定性解析;只有雜亂 PDF 才進入 LLM/OCR 回退。
-- **餘額驗證是信任閘門。**期初 + 變動總和 = 期末——否則檔案應遭拒,而非靜默匯入。
+- **餘額驗證是信任閘門。**期初 + 變動總和 = 期末：否則檔案應遭拒,而非靜默匯入。
 - **分類是工作流,而非模型。**規則、建議與人工審查,勝過不透明的端到端分類。
 - **開源即稽核軌跡。**財資與風險可逐條檢視每項解析規則、每次回退與每段提示詞。
 
@@ -163,7 +163,7 @@ site_software: "Static Site Generator, Rust"
 
 ### 對銀行科技領導者
 
-問題在於,該專案能否協助把戰略壓力轉為可執行的架構。當倉庫能提供具體可檢視的對象——介面、設定、測試、安全邊界、部署假設與失效模式時,價值最為突出。
+問題在於,該專案能否協助把戰略壓力轉為可執行的架構。當倉庫能提供具體可檢視的對象：介面、設定、測試、安全邊界、部署假設與失效模式時,價值最為突出。
 
 ### 對安全與風險團隊
 

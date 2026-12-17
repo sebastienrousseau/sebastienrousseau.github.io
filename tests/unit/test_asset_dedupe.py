@@ -4,7 +4,7 @@
 """Byte-identical /_csp/ assets collapse onto one URL (F-10).
 
 Each layout embeds the site stylesheet inline and ssg extracts each layout's
-block to its own fingerprinted file — fingerprinted per layout, not per
+block to its own fingerprinted file: fingerprinted per layout, not per
 content. Two 138 KB bundles differing in six bytes covered 82 % of pages
 between them, so crossing from an article to a listing re-downloaded ~25 KB
 gzipped of bytes the reader already had.
@@ -65,7 +65,7 @@ def test_non_asset_suffixes_are_ignored(public: Path) -> None:
 
 
 def test_keeper_choice_is_stable(public: Path) -> None:
-    """The surviving URL must not move between rebuilds — the
+    """The surviving URL must not move between rebuilds: the
     reproducibility gate diffs whole trees."""
     assert find_duplicate_assets(public) == find_duplicate_assets(public)
 

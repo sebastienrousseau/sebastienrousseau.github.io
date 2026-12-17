@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "मद्धम प्रकाश में डेवलपर वर्कस्टेशन — MCP सर्वर, SLSA हस्ताक्षर, age/SOPS रहस्यों और मल्टी-शेल समानता के लिए AI-जागरूक, पुनरुत्पादनीय, सुरक्षित dotfiles का प्रतीक"
+banner_alt: "मद्धम प्रकाश में डेवलपर वर्कस्टेशन: MCP सर्वर, SLSA हस्ताक्षर, age/SOPS रहस्यों और मल्टी-शेल समानता के लिए AI-जागरूक, पुनरुत्पादनीय, सुरक्षित dotfiles का प्रतीक"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI-जागरूक dotfiles MCP युग में सुरक्षित, पुनरुत्पादनीय वर्कस्टेशन का स्वरूप हैं — Chezmoi के माध्यम से घोषणात्मक कॉन्फ़िगरेशन, SOPS/age रहस्य, SLSA Level 3 उत्पत्ति-प्रमाण, मल्टी-शेल समानता और स्थानीय AI एजेंटों के लिए परिबद्ध सैंडबॉक्स सीमाएँ।"
+description: "AI-जागरूक dotfiles MCP युग में सुरक्षित, पुनरुत्पादनीय वर्कस्टेशन का स्वरूप हैं: Chezmoi के माध्यम से घोषणात्मक कॉन्फ़िगरेशन, SOPS/age रहस्य, SLSA Level 3 उत्पत्ति-प्रमाण, मल्टी-शेल समानता और स्थानीय AI एजेंटों के लिए परिबद्ध सैंडबॉक्स सीमाएँ।"
 format-detection: "telephone=no"
 hreflang: "hi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-re
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "macOS, Linux और WSL पर सुरक्षित, पुनरुत्पादनीय डेवलपर वर्कस्टेशन के लिए घोषणात्मक dotfiles का विश्लेषण — MCP जागरूकता, SLSA, age, SOPS और मल्टी-शेल समानता के साथ।"
+item_description: "macOS, Linux और WSL पर सुरक्षित, पुनरुत्पादनीय डेवलपर वर्कस्टेशन के लिए घोषणात्मक dotfiles का विश्लेषण: MCP जागरूकता, SLSA, age, SOPS और मल्टी-शेल समानता के साथ।"
 item_guid: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_pub_date: "Tue, 16 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "macOS, Linux और WSL पर सुरक्षित, पुनरुत्पादनीय डेवलपर वर्कस्टेशन के लिए घोषणात्मक dotfiles का विश्लेषण — MCP जागरूकता, SLSA, age, SOPS और मल्टी-शेल समानता के साथ।"
+twitter_description: "macOS, Linux और WSL पर सुरक्षित, पुनरुत्पादनीय डेवलपर वर्कस्टेशन के लिए घोषणात्मक dotfiles का विश्लेषण: MCP जागरूकता, SLSA, age, SOPS और मल्टी-शेल समानता के साथ।"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "सुरक्षित डेवलपर वर्कस्टेशन के लिए AI-जागरूक dotfiles"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "2026 में AI-जागरूक dotfiles डेवलपर वर्कस्टेशन को आपूर्ति-श्रृंखला अवसंरचना के रूप में मानते हैं — MCP जागरूकता, SLSA-हस्ताक्षरित रिलीज़, age/SOPS रहस्यों, उप-सेकंड स्टार्टअप और macOS/Linux/WSL समानता के साथ chezmoi द्वारा प्रबंधित घोषणात्मक कॉन्फ़िगरेशन।"
+excerpt: "2026 में AI-जागरूक dotfiles डेवलपर वर्कस्टेशन को आपूर्ति-श्रृंखला अवसंरचना के रूप में मानते हैं: MCP जागरूकता, SLSA-हस्ताक्षरित रिलीज़, age/SOPS रहस्यों, उप-सेकंड स्टार्टअप और macOS/Linux/WSL समानता के साथ chezmoi द्वारा प्रबंधित घोषणात्मक कॉन्फ़िगरेशन।"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="लेख सारांश">
-<p class="post-lead-tldr"><strong>संक्षेप में।</strong> डेवलपर वर्कस्टेशन अब केवल एक एंडपॉइंट नहीं है; यह सॉफ़्टवेयर आपूर्ति श्रृंखला का सक्रिय भागीदार है और स्थानीय AI नियंत्रण-तल का प्रत्यक्ष इंटरफ़ेस है। टर्मिनल-आधारित AI सहायक और <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> सर्वर सीधे स्थानीय शेल कमांड निष्पादित करते हैं, रिपॉज़िटरी का निरीक्षण करते हैं और संवेदनशील कॉन्फ़िगरेशन फ़ाइलें पढ़ते हैं। <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> एक घोषणात्मक, ओपन-सोर्स फ़्रेमवर्क है जो macOS, Linux और Windows Subsystem for Linux (WSL) पर सुरक्षित, पुनरुत्पादनीय वर्कस्टेशन बनाता है — मेमोरी-सुरक्षित रहस्य पृथक्करण और स्थानीय AI मॉडलों के लिए परिबद्ध निष्पादन पथों हेतु <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> और SLSA Level 3 बिल्ड उत्पत्ति-प्रमाण को एकीकृत करते हुए।</p>
+<p class="post-lead-tldr"><strong>संक्षेप में।</strong> डेवलपर वर्कस्टेशन अब केवल एक एंडपॉइंट नहीं है; यह सॉफ़्टवेयर आपूर्ति श्रृंखला का सक्रिय भागीदार है और स्थानीय AI नियंत्रण-तल का प्रत्यक्ष इंटरफ़ेस है। टर्मिनल-आधारित AI सहायक और <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> सर्वर सीधे स्थानीय शेल कमांड निष्पादित करते हैं, रिपॉज़िटरी का निरीक्षण करते हैं और संवेदनशील कॉन्फ़िगरेशन फ़ाइलें पढ़ते हैं। <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> एक घोषणात्मक, ओपन-सोर्स फ़्रेमवर्क है जो macOS, Linux और Windows Subsystem for Linux (WSL) पर सुरक्षित, पुनरुत्पादनीय वर्कस्टेशन बनाता है: मेमोरी-सुरक्षित रहस्य पृथक्करण और स्थानीय AI मॉडलों के लिए परिबद्ध निष्पादन पथों हेतु <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> और SLSA Level 3 बिल्ड उत्पत्ति-प्रमाण को एकीकृत करते हुए।</p>
 <p class="post-lead-heading"><strong>मुख्य निष्कर्ष</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>वर्कस्टेशन आपूर्ति-श्रृंखला अवसंरचना हैं।</strong> डेवलपर परिवेश कॉन्फ़िगरेशन को उत्पादन सर्वर परिनियोजनों के समान घोषणात्मक कठोरता से प्रबंधित किया जाना चाहिए, जिससे मैन्युअल कॉन्फ़िगरेशन विचलन समाप्त हो।</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 स्थानीय AI मॉडलों और एजेंटिक डेवलपर उपकरणों के युग में घोषणात्मक वर्कस्टेशन कॉन्फ़िगरेशन और सुरक्षित सॉफ़्टवेयर आपूर्ति श्रृंखलाओं के बीच की खाई को पाटना।
 
-इस लेख का ओपन-सोर्स संदर्भ-बिंदु [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — घोषणात्मक वर्कस्टेशन कॉन्फ़िगरेशन") है। यह रिपॉज़िटरी इस प्रकार स्थित है: macOS, Linux और WSL के लिए घोषणात्मक dotfiles, जो मल्टी-शेल समानता, उप-सेकंड स्टार्टअप, SLSA-हस्ताक्षरित रिलीज़ और AI/MCP-जागरूक कॉन्फ़िगरेशन प्रस्तुत करते हैं।
+इस लेख का ओपन-सोर्स संदर्भ-बिंदु [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: घोषणात्मक वर्कस्टेशन कॉन्फ़िगरेशन") है। यह रिपॉज़िटरी इस प्रकार स्थित है: macOS, Linux और WSL के लिए घोषणात्मक dotfiles, जो मल्टी-शेल समानता, उप-सेकंड स्टार्टअप, SLSA-हस्ताक्षरित रिलीज़ और AI/MCP-जागरूक कॉन्फ़िगरेशन प्रस्तुत करते हैं।
 
 ## यह ओपन-सोर्स परियोजना 2026 में क्यों महत्वपूर्ण है
 
@@ -135,13 +135,13 @@ site_software: "Static Site Generator, Rust"
 
 यदि डेवलपर के स्थानीय परिवेश में सख़्त सीमाएँ न हों तो ये स्वायत्त AI उपकरण अनजाने में संवेदनशील व्यक्तिगत डेटा पढ़ सकते हैं, सार्वजनिक LLM APIs को क्लाउड क्रेडेंशियल लीक कर सकते हैं, या स्वचालित बिल्ड के दौरान दुर्भावनापूर्ण पैकेज निष्पादित कर सकते हैं।
 
-Digital Operational Resilience Act (DORA) और NIST Cybersecurity Framework (CSF) 2.0 के अंतर्गत, वित्तीय संस्थानों के लिए सॉफ़्टवेयर आपूर्ति श्रृंखला तक पहुँच रखने वाले प्रत्येक डिवाइस की उत्पत्ति और सुरक्षा-अखंडता सत्यापित करना कानूनी बाध्यता है। "स्नोफ़्लेक लैपटॉप" — मैन्युअल रूप से कॉन्फ़िगर, बिना-ऑडिट, विचलनशील कॉन्फ़िगरेशन — अब वैश्विक बैंकिंग मानकों के अनुरूप नहीं हैं।
+Digital Operational Resilience Act (DORA) और NIST Cybersecurity Framework (CSF) 2.0 के अंतर्गत, वित्तीय संस्थानों के लिए सॉफ़्टवेयर आपूर्ति श्रृंखला तक पहुँच रखने वाले प्रत्येक डिवाइस की उत्पत्ति और सुरक्षा-अखंडता सत्यापित करना कानूनी बाध्यता है। "स्नोफ़्लेक लैपटॉप" (मैन्युअल रूप से कॉन्फ़िगर, बिना-ऑडिट, विचलनशील कॉन्फ़िगरेशन) अब वैश्विक बैंकिंग मानकों के अनुरूप नहीं हैं।
 
 [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) इस समस्या का समाधान करता है। यह एक ओपन-सोर्स, घोषणात्मक वर्कस्टेशन प्रबंधन फ़्रेमवर्क है जो सुरक्षित, पुनरुत्पादनीय डेवलपर वर्कस्टेशन स्थापित करता है। मानकीकृत, ऑडिट-योग्य कॉन्फ़िगरेशन आधाररेखा लागू करके यह परियोजना उच्च Return on Resilience (RoR) देती है, डेवलपर ऑनबोर्डिंग समय सप्ताहों से घंटों तक घटाती है और एंडपॉइंट कमज़ोरियों से संवेदनशील वित्तीय आपूर्ति श्रृंखलाओं की रक्षा करती है।
 
 ## AI-जागरूक वर्कस्टेशन 2026 वास्तुकला दृष्टिकोण
 
-dotfiles फ़्रेमवर्क एक सुरक्षित, घोषणात्मक परिवेश प्रबंधक के रूप में संचालित होता है — सभी स्थानीय शेल, उपकरण और रहस्य व्यवस्थित रूप से प्रबंधित, ऑडिट और पृथक्कृत:
+dotfiles फ़्रेमवर्क एक सुरक्षित, घोषणात्मक परिवेश प्रबंधक के रूप में संचालित होता है: सभी स्थानीय शेल, उपकरण और रहस्य व्यवस्थित रूप से प्रबंधित, ऑडिट और पृथक्कृत:
 
 | परत | डिज़ाइन निर्णय | क्यों महत्वपूर्ण है | ग़लत संचालन का जोखिम |
 |---|---|---|---|
@@ -165,7 +165,7 @@ dotfiles फ़्रेमवर्क एक सुरक्षित, घो�
 
 ## घोषणात्मक कॉन्फ़िगरेशन वर्कस्टेशन सुरक्षा का केंद्र क्यों है
 
-डेवलपर वर्कस्टेशन सेटअप के पारंपरिक तरीक़े अत्यधिक मैन्युअल हैं, जिनसे "स्नोफ़्लेक लैपटॉप" बनते हैं — ऐसे परिवेश जहाँ कॉन्फ़िगरेशन समय के साथ विचलित होती है क्योंकि डेवलपर कस्टम उपकरण इंस्टॉल करते हैं, चर समायोजित करते हैं और स्थानीय स्क्रिप्ट संशोधित करते हैं। यह विचलन कई गंभीर कमज़ोरियाँ पैदा करता है:
+डेवलपर वर्कस्टेशन सेटअप के पारंपरिक तरीक़े अत्यधिक मैन्युअल हैं, जिनसे "स्नोफ़्लेक लैपटॉप" बनते हैं: ऐसे परिवेश जहाँ कॉन्फ़िगरेशन समय के साथ विचलित होती है क्योंकि डेवलपर कस्टम उपकरण इंस्टॉल करते हैं, चर समायोजित करते हैं और स्थानीय स्क्रिप्ट संशोधित करते हैं। यह विचलन कई गंभीर कमज़ोरियाँ पैदा करता है:
 
 1. **अनट्रैक छाया-कॉन्फ़िगरेशन।** विचलित लैपटॉप अक्सर पुराने, असुरक्षित सॉफ़्टवेयर पैकेज या ऐसी स्थानीय स्क्रिप्ट चलाते हैं जो कॉर्पोरेट सुरक्षा उपकरणों को बायपास करती हैं।
 2. **रहस्यों का रिसाव।** डेवलपर अक्सर API कुंजियाँ, GitHub टोकन या AWS क्रेडेंशियल सीधे सादे-पाठ स्क्रिप्ट या शेल प्रोफ़ाइल में हार्डकोड करते हैं, जिससे ये चोरी के लिए अत्यधिक संवेदनशील हो जाते हैं।
@@ -250,7 +250,7 @@ MCP एक खुला मानक है जो AI मॉडलों को 
 
 **यह फ़्रेमवर्क कौन-कौन से शेल समर्थित करता है?**
 
-Bash, Zsh, Fish, Nushell और PowerShell — macOS, Linux और WSL पर समानता के साथ, ताकि चाहे डेवलपर कोई भी टर्मिनल खोले, कमांड व्यवहार समान बना रहे।
+Bash, Zsh, Fish, Nushell और PowerShell: macOS, Linux और WSL पर समानता के साथ, ताकि चाहे डेवलपर कोई भी टर्मिनल खोले, कमांड व्यवहार समान बना रहे।
 
 ## संदर्भ
 

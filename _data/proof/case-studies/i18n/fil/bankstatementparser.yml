@@ -1,5 +1,5 @@
-title: "BankStatementParser — pinag-isang transaction intelligence para sa treasury"
-banner_alt: "Modernong finance office sa gabi — sumisimbolo sa pinag-isang transaction intelligence sa mga format na CAMT, MT940, OFX, at CSV ng bank statement"
+title: "BankStatementParser: pinag-isang transaction intelligence para sa treasury"
+banner_alt: "Modernong finance office sa gabi: sumisimbolo sa pinag-isang transaction intelligence sa mga format na CAMT, MT940, OFX, at CSV ng bank statement"
 sector: "Open-source · Corporate treasury · Risk-data aggregation"
 role: "May-akda at maintainer"
 status: "Produksiyon, aktibong pinapanatili"
@@ -13,7 +13,7 @@ outcome_highlights:
 pull_quote: >
   "Schema-validated na CAMT / MT940 / PAIN parsers, OCR fallback para sa
   na-scan na mga PDF, deterministic field mapping, audit evidence sa
-  antas ng SR 11-7 — bawat transformation step ay naitala at
+  antas ng SR 11-7: bawat transformation step ay naitala at
   reproducible."
 
 problem: >
@@ -38,7 +38,7 @@ rigour:
   - metric: "Normalisation target"
     value: "Isang pinag-isang transaction record schema"
   - metric: "Audit trail"
-    value: "Per-field provenance — source format at parser version naka-log bawat row"
+    value: "Per-field provenance: source format at parser version naka-log bawat row"
   - metric: "Lisensya"
     value: "Apache-2.0 / MIT"
 

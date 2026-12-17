@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hoton edita na sama daga Miguel Sousa da ke nuna haɗaɗɗun tsare-tsare — zaɓi na gani don ra'ayin dashboard na kwamiti kan Index na Tsarin Banki na 2026"
+banner_alt: "Hoton edita na sama daga Miguel Sousa da ke nuna haɗaɗɗun tsare-tsare: zaɓi na gani don ra'ayin dashboard na kwamiti kan Index na Tsarin Banki na 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Tsarin banki a 2026 ya isa wurin da yake buƙatar index, ba wani jerin yanayi ba. Tsari mai jagora daga Stanford AI Index don auna shirin bankuna kan AI mai cin gashin kansa, tsaron quantum, juriya na-asalin-girgije, da biyan kuɗi na babba — duka a matsayin samfuri ɗaya na aiki."
+excerpt: "Tsarin banki a 2026 ya isa wurin da yake buƙatar index, ba wani jerin yanayi ba. Tsari mai jagora daga Stanford AI Index don auna shirin bankuna kan AI mai cin gashin kansa, tsaron quantum, juriya na-asalin-girgije, da biyan kuɗi na babba: duka a matsayin samfuri ɗaya na aiki."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-  <p class="post-lead-tldr"><strong>Game da abin da labarin ke magana:</strong> Tsari mai irin na Stanford AI Index don auna shirin bankuna a kan fagagen tsarin guda huɗu na 2026 da yanzu ke motsi tare — AI mai cin gashin kansa, cryptography bayan quantum, juriya na-asalin-girgije, da biyan kuɗi na babba — tare da ma'auni guda biyar na matakin kwamiti waɗanda ke juya tsarin zuwa ƙwarewar aiki.</p>
+  <p class="post-lead-tldr"><strong>Game da abin da labarin ke magana:</strong> Tsari mai irin na Stanford AI Index don auna shirin bankuna a kan fagagen tsarin guda huɗu na 2026 da yanzu ke motsi tare (AI mai cin gashin kansa, cryptography bayan quantum, juriya na-asalin-girgije, da biyan kuɗi na babba) tare da ma'auni guda biyar na matakin kwamiti waɗanda ke juya tsarin zuwa ƙwarewar aiki.</p>
   <p class="post-lead-takeaways"><strong>Wa ya kamata ya karanta wannan:</strong> CTO na bankuna, Shugabannin Injiniya, Babban Jami'an Haɗari da Juriya, Shugabannin Biyan Kuɗi, Shugabannin Injiniyancin Cryptography, daraktocin kwamiti masu kula da fasaha, da masu sa ido (PRA, ECB, FCA, OCC) da ke sa idanu a kansu.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Tsarin banki a 2026 ya isa wurin da yake buƙatar index, ba wani jerin yanayi ba
 >
 ---
 
-![Dashboard na matakin kwamiti na Index na Tsarin Banki na 2026 da ke nuna fagage huɗu na shiri — AI mai cin gashin kansa, cryptography bayan quantum, juriya na-asalin-girgije, da biyan kuɗi na babba — da aka auna kusa da samfuri ɗaya na aiki](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Dashboard na matakin kwamiti na Index na Tsarin Banki na 2026 da ke nuna fagage huɗu na shiri (AI mai cin gashin kansa, cryptography bayan quantum, juriya na-asalin-girgije, da biyan kuɗi na babba) da aka auna kusa da samfuri ɗaya na aiki](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Me ya sa 2026 Ita ce Shekarar da Wannan Index Yake da Muhimmanci
 

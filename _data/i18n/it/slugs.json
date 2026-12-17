@@ -1,5 +1,5 @@
 {
-  "_comment": "Italian slugs — DRAFT pending native review. EN → IT slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Italian slugs: DRAFT pending native review. EN → IT slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "chi-sono",
     "papers": "pubblicazioni",

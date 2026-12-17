@@ -1,7 +1,7 @@
 ---
 title: 'libmake: bộ sinh mã giảm tác vụ lặp lại và xây dựng thư viện Rust chất lượng cao'
 subtitle: 'Tự động hoá việc khởi tạo dự án Rust với cấu trúc tốt'
-description: 'libmake — một CLI Rust tạo các thư viện Rust mới với cấu trúc tốt, kiểm thử, CI/CD và tài liệu sẵn sàng.'
+description: 'libmake: một CLI Rust tạo các thư viện Rust mới với cấu trúc tốt, kiểm thử, CI/CD và tài liệu sẵn sàng.'
 date: 'October 26, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,7 +12,7 @@ keywords: 'libmake, Rust, scaffold, sinh mã, CLI, mã nguồn mở, năng suấ
 
 ![Cấu trúc thư mục thư viện Rust](https://cloudcdn.pro/stocks/images/rustlogs.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** `libmake` là một CLI tạo các dự án thư viện Rust hoàn chỉnh — bao gồm bộ khung mã, các bài kiểm thử, cấu hình CI/CD GitHub Actions, tài liệu và mẫu README — bằng một lệnh duy nhất.
+> **TL;DR.** `libmake` là một CLI tạo các dự án thư viện Rust hoàn chỉnh (bao gồm bộ khung mã, các bài kiểm thử, cấu hình CI/CD GitHub Actions, tài liệu và mẫu README) bằng một lệnh duy nhất.
 >
 > **Điểm chính**
 >

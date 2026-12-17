@@ -1,5 +1,5 @@
 {
-  "_comment": "Ukrainian home_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
+  "_comment": "Ukrainian home_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Квантові обчислення загрожують криптографічним основам фінансових послуг. Платежі — від реального часу до транскордонних розрахунків — спираються на захист, який квантові обчислення з часом зроблять застарілим."
+      "Квантові обчислення загрожують криптографічним основам фінансових послуг. Платежі, від реального часу до транскордонних розрахунків, спираються на захист, який квантові обчислення з часом зроблять застарілим."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">Нещодавні дослідження та публікації про квантово-стійку криптографію, міграцію на ISO 20022 та майбутнє оптових платежів.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>Стейблкоїни не можуть виплачувати дохідність за GENIUS Act. Заявки BRSRV і BSTBL від BlackRock демонструють обхід — токенізований грошовий фонд, що працює паралельно з регульованим стейблкоїном для надання дохідності через суміжний відповідний рейк.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Стейблкоїни не можуть виплачувати дохідність за GENIUS Act. Заявки BRSRV і BSTBL від BlackRock демонструють обхід: токенізований грошовий фонд, що працює паралельно з регульованим стейблкоїном для надання дохідності через суміжний відповідний рейк.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

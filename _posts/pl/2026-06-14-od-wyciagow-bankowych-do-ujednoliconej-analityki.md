@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Nowoczesne biuro finansowe nocą — symbolizujące ujednolicony model transakcji, który BankStatementParser buduje z CAMT, PAIN.001, MT940, OFX, CSV i skanowanych PDF"
+banner_alt: "Nowoczesne biuro finansowe nocą: symbolizujące ujednolicony model transakcji, który BankStatementParser buduje z CAMT, PAIN.001, MT940, OFX, CSV i skanowanych PDF"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser: analityka transakcyjna dla skarbca"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser to otwartoźródłowy toolkit Python, który przekształca CAMT, PAIN.001, MT940, OFX/QFX, CSV oraz skanowane PDF w ujednolicony model transakcji audytowalny dla skarbca — deterministyczne parsery, fallback LLM, OCR, weryfikacja salda i interaktywny przegląd."
+excerpt: "BankStatementParser to otwartoźródłowy toolkit Python, który przekształca CAMT, PAIN.001, MT940, OFX/QFX, CSV oraz skanowane PDF w ujednolicony model transakcji audytowalny dla skarbca: deterministyczne parsery, fallback LLM, OCR, weryfikacja salda i interaktywny przegląd."
 slug: "od-wyciagow-bankowych-do-analityki-transakcyjnej-open-source-parser-skarbiec-2026"
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="W skrócie">
 
-**W skrócie.** Wyciągi bankowe to dowody operacyjne — ale docierają w CAMT, PAIN.001, MT940, OFX/QFX, CSV, natywnym PDF i skanowanym PDF, każdy z własnymi osobliwościami. BankStatementParser to otwartoźródłowy toolkit Python, który sprowadza je do jednego audytowalnego modelu transakcji: deterministyczne parsery ISO 20022, fallback LLM dla nieuporządkowanych PDF, OCR dla skanów, weryfikacja salda, kategoryzacja oraz tryb interaktywnego przeglądu, z którego skarbiec rzeczywiście potrafi korzystać.
+**W skrócie.** Wyciągi bankowe to dowody operacyjne: ale docierają w CAMT, PAIN.001, MT940, OFX/QFX, CSV, natywnym PDF i skanowanym PDF, każdy z własnymi osobliwościami. BankStatementParser to otwartoźródłowy toolkit Python, który sprowadza je do jednego audytowalnego modelu transakcji: deterministyczne parsery ISO 20022, fallback LLM dla nieuporządkowanych PDF, OCR dla skanów, weryfikacja salda, kategoryzacja oraz tryb interaktywnego przeglądu, z którego skarbiec rzeczywiście potrafi korzystać.
 
 **Wnioski kluczowe:**
 
 - **Ujednolicony model transakcji to właściwy produkt.** Parsowanie jest środkiem; uzgodnienie, prognozowanie i audyt są celem.
 - **Najpierw deterministyka, potem AI.** Formaty strukturalne parsują się deterministycznie; tylko nieuporządkowane PDF trafiają do fallbacku LLM/OCR.
-- **Weryfikacja salda to bramka zaufania.** Saldo otwarcia + suma(ruchów) = saldo zamknięcia — albo plik jest odrzucany, a nie cicho importowany.
+- **Weryfikacja salda to bramka zaufania.** Saldo otwarcia + suma(ruchów) = saldo zamknięcia: albo plik jest odrzucany, a nie cicho importowany.
 - **Kategoryzacja to proces, nie model.** Reguły, sugestie i przegląd człowieka biją nieprzezroczystą klasyfikację end-to-end.
 - **Open source to ślad audytowy.** Skarbiec i ryzyko mogą prześwietlić każdą regułę parsowania, każdy fallback, każdy prompt.
 
@@ -179,7 +179,7 @@ Szansa polega na wzmacnianiu projektu tam, gdzie realne instytucje potrzebują p
 
 ## Wnioski
 
-Powodem, by pisać o bankstatementparser, jest to, że zamienia szerszy problem branżowy w coś konkretnego. W 2026 banki nie potrzebują kolejnego abstrakcyjnego języka transformacji. Potrzebują systemów, które można prześwietlić — pokazujących, jak nowoczesna infrastruktura może być budowana, zabezpieczana, testowana i nadzorowana. Open source pozostaje najbardziej wiarygodnym sposobem, by ten argument uczynić widocznym.
+Powodem, by pisać o bankstatementparser, jest to, że zamienia szerszy problem branżowy w coś konkretnego. W 2026 banki nie potrzebują kolejnego abstrakcyjnego języka transformacji. Potrzebują systemów, które można prześwietlić: pokazujących, jak nowoczesna infrastruktura może być budowana, zabezpieczana, testowana i nadzorowana. Open source pozostaje najbardziej wiarygodnym sposobem, by ten argument uczynić widocznym.
 
 ## Najczęściej zadawane pytania
 

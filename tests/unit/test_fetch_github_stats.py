@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""The GitHub stats fetcher — stale-data retention is the behaviour that matters.
+"""The GitHub stats fetcher: stale-data retention is the behaviour that matters.
 
 These figures feed the KPI numbers on the home page, /about/ and /projects/.
 The interesting logic is not the HTTP call but what happens when it fails:
@@ -10,7 +10,7 @@ build publishes last-known numbers rather than dropping a repo silently. A
 missing repo would quietly shrink the totals, and nothing downstream would
 notice a smaller number.
 
-Only fetch_repo is stubbed — the merge, the stale marking, the ordering and
+Only fetch_repo is stubbed: the merge, the stale marking, the ordering and
 the file write all run for real against a tmp path. No socket is opened.
 """
 
@@ -69,7 +69,7 @@ def test_load_existing_degrades_on_malformed_json(
 
 
 # ---------------------------------------------------------------------------
-# main — the merge and stale-retention path
+# main: the merge and stale-retention path
 # ---------------------------------------------------------------------------
 
 
@@ -106,7 +106,7 @@ def test_main_keeps_last_known_data_and_marks_it_stale(
 def test_main_omits_a_repo_that_failed_and_has_no_history(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """Nothing to fall back on — better absent than invented."""
+    """Nothing to fall back on: better absent than invented."""
     p = _out(tmp_path, monkeypatch)
     first = gh.REPOS[0]
     monkeypatch.setattr(
@@ -122,7 +122,7 @@ def test_main_omits_a_repo_that_failed_and_has_no_history(
 def test_main_preserves_the_declared_repo_order(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """Output order follows REPOS, not thread-pool completion order — the
+    """Output order follows REPOS, not thread-pool completion order: the
     file is committed, so a shuffling order would churn the diff every run."""
     p = _out(tmp_path, monkeypatch)
     monkeypatch.setattr(gh, "fetch_repo", lambda slug, token: _repo(slug))
@@ -146,7 +146,7 @@ def test_main_totals_stars_and_forks_in_its_summary(
 def test_main_warns_when_no_token_is_present(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """Unauthenticated is 60 requests/hour — worth saying out loud."""
+    """Unauthenticated is 60 requests/hour: worth saying out loud."""
     _out(tmp_path, monkeypatch)
     monkeypatch.setattr(gh, "fetch_repo", lambda slug, token: _repo(slug))
     gh.main()
@@ -192,7 +192,7 @@ def test_main_stamps_a_generated_at_timestamp(
 
 
 # ---------------------------------------------------------------------------
-# fetch_repo — the HTTP boundary. urlopen is stubbed; no socket is opened.
+# fetch_repo: the HTTP boundary. urlopen is stubbed; no socket is opened.
 # ---------------------------------------------------------------------------
 
 
@@ -234,7 +234,7 @@ def test_fetch_repo_maps_the_api_payload(monkeypatch: pytest.MonkeyPatch) -> Non
 
 
 def test_fetch_repo_defaults_every_absent_field(monkeypatch: pytest.MonkeyPatch) -> None:
-    """A sparse payload must yield zeros and empty strings, never None —
+    """A sparse payload must yield zeros and empty strings, never None:
     these values are summed and rendered straight into the page."""
     monkeypatch.setattr(gh.urllib.request, "urlopen", lambda *a, **k: _Resp({}))
     out = gh.fetch_repo("o/n", None)
@@ -250,7 +250,7 @@ def test_fetch_repo_coerces_explicit_nulls_to_empty_strings(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """The API sends `null`, not a missing key, for an unset description or
-    licence — `.get(k, "")` alone would let None through into the page."""
+    licence: `.get(k, "")` alone would let None through into the page."""
     monkeypatch.setattr(
         gh.urllib.request,
         "urlopen",

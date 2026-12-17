@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kisi buku besar terdistribusi abstrak yang mengkristal menjadi tulang punggung audit bersertifikat — memvisualisasikan peralihan dari audit retrospektif berbasis entitas ke jaminan blockchain berkelanjutan yang dapat diverifikasi secara kriptografis untuk perbankan grosir"
+banner_alt: "Kisi buku besar terdistribusi abstrak yang mengkristal menjadi tulang punggung audit bersertifikat: memvisualisasikan peralihan dari audit retrospektif berbasis entitas ke jaminan blockchain berkelanjutan yang dapat diverifikasi secara kriptografis untuk perbankan grosir"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Dari bukti menuju kebenaran: blockchain bersertifikat dan kepercayaan perbankan"
 short_name: "sebastienrousseau"
-subtitle: "Mengapa jaminan buku besar yang dapat disertifikasi — bukan sekadar ketidakubahan — akan menentukan kepercayaan institusional pada 2026: menilai tata kelola, integritas konsensus, kriptografi, kontrak pintar, dan keteramatan terhadap DORA, ISO/IEC TC 307, dan PFMI CPMI-IOSCO."
+subtitle: "Mengapa jaminan buku besar yang dapat disertifikasi, bukan sekadar ketidakubahan, akan menentukan kepercayaan institusional pada 2026: menilai tata kelola, integritas konsensus, kriptografi, kontrak pintar, dan keteramatan terhadap DORA, ISO/IEC TC 307, dan PFMI CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Dari bukti menuju kebenaran: mengapa blockchain bersertifikat akan menentukan era berikutnya dari kepercayaan perbankan"
@@ -156,7 +156,7 @@ Agar manajemen senior dapat mengevaluasi dan menyertifikasi platform buku besar 
 | **Kemajuan ISO/IEC TC 307** | Peralihan dari laporan teknis ISO/TR ke skema sertifikasi formal | Menetapkan kerangka terstandardisasi pertama untuk menyertifikasi mesin buku besar terdistribusi | **ISO/IEC JTC 1 / SC 44** (Teknologi buku besar terdistribusi) |
 | **Fase prototipe Proyek Agorá** | Lebih dari 40 bank komersial peserta; pengujian buku besar terpadu untuk simpanan tertokenisasi | Menggeser kliring lintas batas dari pesan (SWIFT) ke penyelesaian tertokenisasi atomik | **Pusat Inovasi Bank for International Settlements (BIS)** |
 | **Audit pihak ketiga DORA Pasal 30** | 100% penyedia node dan host infrastruktur diaudit terhadap kriteria keamanan | Menghapus "node validator bayangan"; mewajibkan transparansi rantai pasok penuh | **Otoritas Pengawas Eropa (ESA)** |
-| **ISO/IEC 42001 (tata kelola AI)** | Log model dan pelatihan AI dijadikan tidak dapat diubah secara kriptografis di rantai | Menggunakan blockchain sebagai register bukti yang tidak dapat diubah ("tulang punggung audit") untuk pembelajaran mesin | **ISO/IEC 42001:2023** (Teknologi informasi — Kecerdasan buatan) |
+| **ISO/IEC 42001 (tata kelola AI)** | Log model dan pelatihan AI dijadikan tidak dapat diubah secara kriptografis di rantai | Menggunakan blockchain sebagai register bukti yang tidak dapat diubah ("tulang punggung audit") untuk pembelajaran mesin | **ISO/IEC 42001:2023** (Teknologi informasi, Kecerdasan buatan) |
 | **Kecukupan modal Basel III** | Pengurangan penyangga modal risiko operasional berdasarkan pengurangan kompleksitas yang terdokumentasi | Kerangka risiko operasional terstandardisasi secara langsung memperhitungkan ketahanan buku besar yang terverifikasi | **Komite Basel untuk Pengawasan Perbankan (BCBS)** |
 
 ## 05. "Tulang punggung audit" AI: kecerdasan probabilistik di atas infrastruktur deterministik
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Jalur kritis dari urutan transaksional ini menuntut agar setiap langkah validasi
 
 Untuk berhasil menavigasi transisi dari kepercayaan organisasional ke kepercayaan infrastruktural, eksekutif bank dan manajer senior harus segera menjalankan empat arahan utama:
 
-1. **Mewajibkan audit buku besar dalam manajemen risiko perusahaan (ERM)**: memberlakukan kebijakan bahwa tidak ada platform buku besar terdistribusi — privat, publik, atau konsorsium — yang boleh diterapkan untuk fungsi kritis atau penting (CIF) tanpa diaudit terhadap **arsitektur Indeks Blockchain Bersertifikat** lima lapisan (minimum CMM Tingkat 3).  
+1. **Mewajibkan audit buku besar dalam manajemen risiko perusahaan (ERM)**: memberlakukan kebijakan bahwa tidak ada platform buku besar terdistribusi (privat, publik, atau konsorsium) yang boleh diterapkan untuk fungsi kritis atau penting (CIF) tanpa diaudit terhadap **arsitektur Indeks Blockchain Bersertifikat** lima lapisan (minimum CMM Tingkat 3).  
 2. **Mengintegrasikan blockchain sebagai tulang punggung bukti AI ISO 42001**: mengarahkan Chief Risk Officer dan Arsitek AI Utama untuk mengintegrasikan semua model pembelajaran mesin berdampak tinggi dengan blockchain bersertifikat, menciptakan register audit tahan-rusak tentang versi model, bobot, masukan, dan keputusan.  
 3. **Mengaudit rantai pasok node validator (DORA Pasal 30)**: mewajibkan divisi pengadaan mengaudit semua entitas pihak ketiga yang menghosting node validator atau mengelola hosting cloud untuk jaringan DLT, memberlakukan standar keamanan siber dan ketahanan operasional yang sama seperti yang diterapkan pada node cloud internal bank.  
 4. **Menyelaraskan arsitektur buku besar dengan CPMI-IOSCO dan BCBS 239**: mengarahkan tim rekayasa platform untuk menyelaraskan telemetri keluaran buku besar langsung dengan persyaratan pelaporan data **BCBS 239**, dan memastikan parameter konsensus dan finalitas penyelesaian secara ketat mematuhi **Prinsip 8 dan 9 CPMI-IOSCO**.
@@ -230,8 +230,8 @@ Di sebagian besar yurisdiksi, blockchain publik murni tanpa izin gagal memenuhi 
 
 * Komite Basel untuk Pengawasan Perbankan (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Tersedia di: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures dan Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Tersedia di: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Otoritas Perbankan Eropa (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Tersedia di: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Otoritas Perbankan Eropa (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Tersedia di: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Parlemen Eropa dan Dewan Uni Eropa, 2022. *Regulasi (UE) 2022/2554 tentang ketahanan operasional digital untuk sektor keuangan (DORA)*. Brussels: Jurnal Resmi Uni Eropa. Tersedia di: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Jenewa: Organisasi Internasional untuk Standardisasi. Tersedia di: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Komite Teknis ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Jenewa: Organisasi Internasional untuk Standardisasi. Tersedia di: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Jenewa: Organisasi Internasional untuk Standardisasi. Tersedia di: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Komite Teknis ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Jenewa: Organisasi Internasional untuk Standardisasi. Tersedia di: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Tersedia di: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

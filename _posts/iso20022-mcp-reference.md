@@ -389,7 +389,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">No parameters</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this first, before any generation or validation call, to discover the exact <code>message_type</code> strings this server accepts. Do not use it to fetch a type's fields or schema - call <code>get_required_fields</code> or <code>get_input_schema</code> for that.</p>
+<p class="ref-tool-desc">Use this first, before any generation or validation call, to discover the exact <code>message_type</code> strings this server accepts. Do not use it to fetch a type's fields or schema: call <code>get_required_fields</code> or <code>get_input_schema</code> for that.</p>
 <p class="ref-tool-desc">Returns a list of <code>{"message_type": ..., "name": ...}</code> dictionaries, one per supported message type (e.g. <code>pain.001.001.09</code>).</p>
 <p class="ref-noparams">This tool takes no parameters.</p>
 </div>
@@ -525,7 +525,7 @@ site_software: "Static Site Generator, Rust"
 <td><code>value</code></td>
 <td>string</td>
 <td><span class="ref-req ref-req-required">Required</span></td>
-<td>The identifier string to check - an IBAN or BIC/SWIFT code matching the chosen kind.</td>
+<td>The identifier string to check: an IBAN or BIC/SWIFT code matching the chosen kind.</td>
 </tr>
 </tbody>
 </table>
@@ -665,7 +665,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">2 parameters · 1 required</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this to read a bank's account statement (the reply that confirms settlement) into a header + entry list. Reads <code>xml_file_path</code> from the local filesystem. For the payment-status reply (accepted/rejected per transaction) use <code>parse_pain002</code> instead; to validate a camt.053 string you already hold, this is not it - this tool needs a file path.</p>
+<p class="ref-tool-desc">Use this to read a bank's account statement (the reply that confirms settlement) into a header + entry list. Reads <code>xml_file_path</code> from the local filesystem. For the payment-status reply (accepted/rejected per transaction) use <code>parse_pain002</code> instead; to validate a camt.053 string you already hold, this is not it: this tool needs a file path.</p>
 <p class="ref-tool-desc">Wraps <code>pain001.parse_camt053_statement</code>. When <code>xsd_file_path</code> is provided, the document is first validated against that XSD; on a schema or parse error the tool returns <code>{"error": ...}</code> rather than raising.</p>
 <div class="ref-params-wrap">
 <table class="ref-params">
@@ -703,7 +703,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">2 parameters · 1 required</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this to read the bank's acknowledgement of a submitted pain.001 - the per-transaction accepted/rejected status and reason codes. Reads <code>xml_file_path</code> from the local filesystem. For the account statement that later confirms booked entries, use <code>parse_camt053</code> instead.</p>
+<p class="ref-tool-desc">Use this to read the bank's acknowledgement of a submitted pain.001: the per-transaction accepted/rejected status and reason codes. Reads <code>xml_file_path</code> from the local filesystem. For the account statement that later confirms booked entries, use <code>parse_camt053</code> instead.</p>
 <p class="ref-tool-desc">Wraps <code>pain001.parse_pain002_report</code>. When <code>xsd_file_path</code> is provided, the document is first validated against that XSD; on a schema or parse error the tool returns <code>{"error": ...}</code> rather than raising.</p>
 <div class="ref-params-wrap">
 <table class="ref-params">
@@ -811,7 +811,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">3 parameters · 3 required</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this to upgrade/downgrade records when your bank requires a different pain.001 version than your source data uses (e.g. move <code>.03</code> rows to <code>.09</code>); it reports which fields were renamed, derived, or dropped. This transforms records only - run <code>validate_records</code> afterwards, then <code>generate_message</code> to emit XML.</p>
+<p class="ref-tool-desc">Use this to upgrade/downgrade records when your bank requires a different pain.001 version than your source data uses (e.g. move <code>.03</code> rows to <code>.09</code>); it reports which fields were renamed, derived, or dropped. This transforms records only: run <code>validate_records</code> afterwards, then <code>generate_message</code> to emit XML.</p>
 <p class="ref-tool-desc">Wraps <code>pain001.migration.VersionMapper</code>. Returns the migrated rows plus a summary of which fields were renamed, derived, or dropped; <code>{"error": ...}</code> if either version is unsupported.</p>
 <div class="ref-params-wrap">
 <table class="ref-params">
@@ -835,13 +835,13 @@ site_software: "Static Site Generator, Rust"
 <td><code>from_version</code></td>
 <td>string</td>
 <td><span class="ref-req ref-req-required">Required</span></td>
-<td>Source pain.001 schema version the records currently use, e.g. 'pain.001.001.03' - see list_message_types.</td>
+<td>Source pain.001 schema version the records currently use, e.g. 'pain.001.001.03': see list_message_types.</td>
 </tr>
 <tr>
 <td><code>to_version</code></td>
 <td>string</td>
 <td><span class="ref-req ref-req-required">Required</span></td>
-<td>Target pain.001 schema version to migrate the records to, e.g. 'pain.001.001.09' - see list_message_types.</td>
+<td>Target pain.001 schema version to migrate the records to, e.g. 'pain.001.001.09': see list_message_types.</td>
 </tr>
 </tbody>
 </table>
@@ -925,7 +925,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">1 parameter · 1 required</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this to bridge the Nov-2025+ SWIFT MT→MX migration: parse an MT101 (<em>Request for Transfer</em>) into the flat records the other tools consume - feed the result straight to <code>validate_records</code> / <code>validate_payment_scheme</code> and then <code>generate_message</code> to emit pain.001.001.09 XML. An MT101 can request many transfers (repeating sequence B), so this returns <em>one record per transaction</em>. Operates on the supplied text only; no file is read or written.</p>
+<p class="ref-tool-desc">Use this to bridge the Nov-2025+ SWIFT MT→MX migration: parse an MT101 (<em>Request for Transfer</em>) into the flat records the other tools consume, feed the result straight to <code>validate_records</code> / <code>validate_payment_scheme</code> and then <code>generate_message</code> to emit pain.001.001.09 XML. An MT101 can request many transfers (repeating sequence B), so this returns <em>one record per transaction</em>. Operates on the supplied text only; no file is read or written.</p>
 <p class="ref-tool-desc">Wraps <code>pain001_loader_mt101.loader.parse_mt101</code>. Sequence-A ordering-customer / account-servicing fields apply to every transaction unless a sequence-B block overrides them; fields the MT101 does not carry are synthesised to schema defaults (<code>payment_method</code> <code>"TRF"</code>, <code>service_level_code</code> <code>"SEPA"</code>, etc.).</p>
 <div class="ref-params-wrap">
 <table class="ref-params">
@@ -943,7 +943,7 @@ site_software: "Static Site Generator, Rust"
 <td><code>mt101_text</code></td>
 <td>string</td>
 <td><span class="ref-req ref-req-required">Required</span></td>
-<td>A legacy SWIFT MT101 (Request for Transfer) message as text - a bare ':tag:' field list or a raw '{4:...-}' block-4 envelope. An MT101 may carry several sequence-B transfers; each becomes its own record.</td>
+<td>A legacy SWIFT MT101 (Request for Transfer) message as text: a bare ':tag:' field list or a raw '{4:...-}' block-4 envelope. An MT101 may carry several sequence-B transfers; each becomes its own record.</td>
 </tr>
 </tbody>
 </table>
@@ -1301,7 +1301,7 @@ site_software: "Static Site Generator, Rust"
 <span class="ref-tool-meta">1 parameter · 1 required</span>
 </summary>
 <div class="qa-a ref-tool-body">
-<p class="ref-tool-desc">Use this to see where an address stands against the 14 November 2026 SWIFT cliff: <code>structured</code> (town + country + structured detail, no free-form lines), <code>hybrid</code> (town + country + 1-2 free-form <code>adr_line</code> lines, the minimum CBPR+ UG2026 bar), or <code>unstructured</code> (free-form only - rejected from the cliff date). To check acceptability under a policy use <code>validate_address</code>; to upgrade legacy lines use <code>repair_address</code>.</p>
+<p class="ref-tool-desc">Use this to see where an address stands against the 14 November 2026 SWIFT cliff: <code>structured</code> (town + country + structured detail, no free-form lines), <code>hybrid</code> (town + country + 1-2 free-form <code>adr_line</code> lines, the minimum CBPR+ UG2026 bar), or <code>unstructured</code> (free-form only, rejected from the cliff date). To check acceptability under a policy use <code>validate_address</code>; to upgrade legacy lines use <code>repair_address</code>.</p>
 <p class="ref-tool-desc">Returns <code>{"classification": str, "is_structured": bool, "is_hybrid": bool, "is_unstructured": bool, "has_structured_fields": bool}</code> or an <code>{"error": ...}</code> payload.</p>
 <div class="ref-params-wrap">
 <table class="ref-params">

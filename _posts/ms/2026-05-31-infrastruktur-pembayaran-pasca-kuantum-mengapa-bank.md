@@ -13,7 +13,7 @@ keywords: "kriptografi pasca-kuantum, pembayaran PQC, ketangkasan kripto, Harves
 
 ## Infrastruktur Pembayaran Pasca-Kuantum: Mengapa Bank Mungkin Mengganti dan Bukan Memasang Semula Landasan Lama
 
-Primitif kriptografi yang mengesahkan setiap pembayaran borong dalam pengeluaran hari ini — RSA, ECDSA, ECDH — mempunyai tarikh luput. [Akta Kesediaan Keselamatan Siber Pengkomputeran Kuantum ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") Amerika Syarikat menulis tarikh luput itu ke dalam undang-undang perolehan persekutuan pada penghujung 2022. [Kertas Kerja BIS No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") meletakkan tarikh luput yang sama ke dalam rangka penyeliaan bagi bank pusat. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") dan [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") menerbitkan penggantinya pada Ogos 2024.
+Primitif kriptografi yang mengesahkan setiap pembayaran borong dalam pengeluaran hari ini (RSA, ECDSA, ECDH) mempunyai tarikh luput. [Akta Kesediaan Keselamatan Siber Pengkomputeran Kuantum ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") Amerika Syarikat menulis tarikh luput itu ke dalam undang-undang perolehan persekutuan pada penghujung 2022. [Kertas Kerja BIS No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") meletakkan tarikh luput yang sama ke dalam rangka penyeliaan bagi bank pusat. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") dan [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") menerbitkan penggantinya pada Ogos 2024.
 
 Infrastruktur pembayaran masih belum menyerap apa maksud semua itu.
 
@@ -34,9 +34,9 @@ Artikel ini ialah kes kejuruteraan untuk penggantian berbanding pemasangan semul
 
 ## Harvest Now, Decrypt Later: Model Ancaman yang Menghapuskan Pilihan untuk Menunggu
 
-HNDL menyongsangkan jadual masa kriptografi yang lazim. Penilaian risiko konvensional bertanya bilakah ancaman itu terwujud. HNDL bertanya bilakah data yang ditangkap hari ini menjadi berguna kepada musuh. Bagi mesej pembayaran — identiti benefisiari, nombor akaun, data kiriman wang berstruktur, muatan penyaringan sekatan, arahan penyelesaian antara bank — jendela kepekaan ialah bertahun hingga berdekad. Kebanyakan trafik itu sedang dirakam di suatu tempat sekarang juga.
+HNDL menyongsangkan jadual masa kriptografi yang lazim. Penilaian risiko konvensional bertanya bilakah ancaman itu terwujud. HNDL bertanya bilakah data yang ditangkap hari ini menjadi berguna kepada musuh. Bagi mesej pembayaran (identiti benefisiari, nombor akaun, data kiriman wang berstruktur, muatan penyaringan sekatan, arahan penyelesaian antara bank) jendela kepekaan ialah bertahun hingga berdekad. Kebanyakan trafik itu sedang dirakam di suatu tempat sekarang juga.
 
-[Jadual masa CNSA 2.0 NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") memberi sistem keselamatan negara sehingga 2035 untuk menyempurnakan peralihan. Penyelia kewangan bergerak mengikut jadual yang lebih pantas — [jangkaan PRA terhadap daya tahan operasi ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") menganggap ketangkasan kriptografi sebagai risiko penumpuan pihak ketiga. Jangkaan pada 2026 ialah landasan pembayaran yang penting menerbitkan pelan migrasi PQC mereka dalam pengesahan sendiri daya tahan mereka.
+[Jadual masa CNSA 2.0 NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") memberi sistem keselamatan negara sehingga 2035 untuk menyempurnakan peralihan. Penyelia kewangan bergerak mengikut jadual yang lebih pantas: [jangkaan PRA terhadap daya tahan operasi ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") menganggap ketangkasan kriptografi sebagai risiko penumpuan pihak ketiga. Jangkaan pada 2026 ialah landasan pembayaran yang penting menerbitkan pelan migrasi PQC mereka dalam pengesahan sendiri daya tahan mereka.
 
 Musuh HNDL tidak memerlukan CRQC hari ini. Musuh memerlukan:
 
@@ -65,7 +65,7 @@ Angka-angka itu memetakan secara langsung kepada mod kegagalan yang tidak pernah
 - **Daya pemprosesan HSM.** Penandatanganan ML-DSA pada armada HSM yang dipasang adalah 3–10× lebih lambat daripada ECDSA bagi setiap operasi, pada perkakasan yang belanjawan kunci-per-saatnya sudah pun berjalan panas semasa tetingkap kelompok penghujung hari.
 - **Berat rantai sijil.** Hierarki CA empat peringkat yang dikeluarkan semula dengan tandatangan ML-DSA membesar daripada kira-kira 6 KB kepada kira-kira 60 KB. Setiap jabat tangan TLS ke landasan itu membayar kos tersebut.
 
-Laluan pemasangan semula ialah untuk mengelas kekangan ini satu demi satu — penimbal lebih besar di sini, HSM lebih pantas di sana, toleransi pemecahan pada kotak tengah. Itu ialah jambatan enam bulan yang boleh dipertahankan. Ia bukan seni bina.
+Laluan pemasangan semula ialah untuk mengelas kekangan ini satu demi satu: penimbal lebih besar di sini, HSM lebih pantas di sana, toleransi pemecahan pada kotak tengah. Itu ialah jambatan enam bulan yang boleh dipertahankan. Ia bukan seni bina.
 
 ## Pasang Semula Berbanding Ganti: Keputusan yang Mentakrifkan Program
 
@@ -78,7 +78,7 @@ Pemasangan semula bermaksud:
 - Penimbal MT lebih besar dan dasar MTU yang lebih ketat pada VPN pembayaran.
 - Kemas kini perisian tegar HSM di mana vendor menyokong primitif PQC; penggantian penuh HSM di mana mereka tidak.
 
-Kerja itu boleh dilakukan. Ia tidak membetulkan masalah yang mendasari, iaitu SWIFT MT dan banyak pelaksanaan ISO 20022 mengekod sampul kriptografi di dalam format mesej yang memaku algoritma. Peralihan algoritma seterusnya — dan ia akan berlaku, apabila ML-KEM akhirnya menunjukkan kelemahan atau piawaian baharu menggantinya — menjalankan migrasi yang sama sekali lagi pada landasan yang sama.
+Kerja itu boleh dilakukan. Ia tidak membetulkan masalah yang mendasari, iaitu SWIFT MT dan banyak pelaksanaan ISO 20022 mengekod sampul kriptografi di dalam format mesej yang memaku algoritma. Peralihan algoritma seterusnya (dan ia akan berlaku, apabila ML-KEM akhirnya menunjukkan kelemahan atau piawaian baharu menggantinya) menjalankan migrasi yang sama sekali lagi pada landasan yang sama.
 
 Penggantian bermaksud menerima bahawa lapisan kriptografi bukanlah sifat format mesej. Ia adalah sifat sebuah perkhidmatan sampul yang boleh diasingkan yang dipanggil oleh format mesej. Secara konkrit:
 
@@ -109,7 +109,7 @@ Profil pendedahan berbeza mengikut institusi. Arahannya berbeza dengan sewajarny
 
 ### Bank Global
 
-Bank global mengendalikan armada HSM yang dipasang terbesar, rantai sijil terpanjang, dan laluan rangkaian paling kompleks antara pihak lawan. Risiko dominan bukanlah pemilihan algoritma — ia adalah kos penyelarasan untuk menukar algoritma merentasi ratusan perkhidmatan dalaman dan berpuluh pihak lawan luaran secara serentak.
+Bank global mengendalikan armada HSM yang dipasang terbesar, rantai sijil terpanjang, dan laluan rangkaian paling kompleks antara pihak lawan. Risiko dominan bukanlah pemilihan algoritma: ia adalah kos penyelarasan untuk menukar algoritma merentasi ratusan perkhidmatan dalaman dan berpuluh pihak lawan luaran secara serentak.
 
 Arahannya ialah membiayai CA berkeupayaan PQC, sempadan pengangkutan tangkas-kripto, dan perkhidmatan penandatanganan berparameter-algoritma sebagai kerja 2026, sebelum mana-mana landasan tunggal dipasang semula. Pemasangan semula kemudian menjadi perubahan pengeluaran rutin di dalam rangka kerja yang diketahui. Tanpa rangka kerja itu, setiap pemasangan semula landasan membangkitkan semula keputusan seni bina yang sama.
 
@@ -117,17 +117,17 @@ Arahannya ialah membiayai CA berkeupayaan PQC, sempadan pengangkutan tangkas-kri
 
 Bank serantau mempunyai kawasan permukaan algoritma yang lebih kecil tetapi kakitangan pakar yang lebih sedikit secara berkadaran. Risiko dominan ialah terkurung-vendor HSM kepada algoritma yang vendor belum berjanji untuk menyokong.
 
-Arahannya ialah menulis sokongan PQC — khususnya ML-KEM dan ML-DSA, dengan laluan naik taraf perisian tegar yang teruji — ke dalam setiap pembaharuan kontrak HSM dari 2026 dan seterusnya. Bank tanpa klausa itu mewarisi penggantian perkakasan yang terpaksa mengikut jadual vendor, bukan jadual mereka sendiri.
+Arahannya ialah menulis sokongan PQC (khususnya ML-KEM dan ML-DSA, dengan laluan naik taraf perisian tegar yang teruji) ke dalam setiap pembaharuan kontrak HSM dari 2026 dan seterusnya. Bank tanpa klausa itu mewarisi penggantian perkakasan yang terpaksa mengikut jadual vendor, bukan jadual mereka sendiri.
 
 ### Fintek dan PSP
 
 Penyedia perkhidmatan pembayaran dan fintek lazimnya berada di antara pihak lawan bank dan sistem peniaga atau pengguna akhir. Pendedahan kriptografi mereka ialah sempadan API pada kedua-dua belah.
 
-Arahannya ialah menerbitkan antara muka TLS hibrid — klasik ditambah ML-KEM — pada bahagian yang menghadap bank sebagai syarat asas dalam perbualan komersial 2026. Fintek yang tiba dengan kesalingoperasian PQC yang telah pun ditunjukkan memenangi kitaran integrasi berbanding fintek yang belum bermula.
+Arahannya ialah menerbitkan antara muka TLS hibrid, klasik ditambah ML-KEM, pada bahagian yang menghadap bank sebagai syarat asas dalam perbualan komersial 2026. Fintek yang tiba dengan kesalingoperasian PQC yang telah pun ditunjukkan memenangi kitaran integrasi berbanding fintek yang belum bermula.
 
 ### Bendahari Korporat
 
-Bendahari tidak mengendalikan infrastruktur kriptografi secara langsung. Mereka menggunakannya — setiap API bank, setiap pemindahan fail selamat, setiap pengesahan bertandatangan bergantung pada PKI bank.
+Bendahari tidak mengendalikan infrastruktur kriptografi secara langsung. Mereka menggunakannya: setiap API bank, setiap pemindahan fail selamat, setiap pengesahan bertandatangan bergantung pada PKI bank.
 
 Arahannya ialah menambah tiga soalan ke dalam setiap RFP bank pada 2026: algoritma PQC yang manakah digunakan oleh bank hari ini dalam TLS yang menghadap pelanggan, apakah pelan bank untuk pengesahan pembayaran bertandatangan ML-DSA, dan bagaimanakah bank bercadang untuk memelihara kebolehsahihan rekod bertandatangan bersejarah sebaik sahaja RSA dinyahtaraf. Bank yang tidak dapat menjawab soalan tersebut memberi isyarat sesuatu tentang kesediaan kejuruteraan asas mereka.
 
@@ -161,14 +161,14 @@ Bank yang menunggu mewarisi jendela migrasi yang diterbitkan oleh landasan, yang
 
 **Apakah satu perkara berdaya-ungkit tertinggi yang perlu dibiayai terlebih dahulu?**
 
-Sebuah pihak berkuasa sijil subordinat berkeupayaan PQC, yang disepadukan ke dalam PKI sedia ada, yang boleh mengeluarkan sijil dua-algoritma (RSA ditambah ML-DSA) tanpa mengganggu kepercayaan pengeluaran. Itu mewujudkan primitif putaran. Segala yang lain — naik taraf pengangkutan, perancangan partisyen HSM, perubahan sampul-mesej — boleh dijadualkan di sekelilingnya.
+Sebuah pihak berkuasa sijil subordinat berkeupayaan PQC, yang disepadukan ke dalam PKI sedia ada, yang boleh mengeluarkan sijil dua-algoritma (RSA ditambah ML-DSA) tanpa mengganggu kepercayaan pengeluaran. Itu mewujudkan primitif putaran. Segala yang lain (naik taraf pengangkutan, perancangan partisyen HSM, perubahan sampul-mesej) boleh dijadualkan di sekelilingnya.
 
 ## Rujukan
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").

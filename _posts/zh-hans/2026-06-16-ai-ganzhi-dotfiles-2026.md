@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "低光环境下的开发者工作站——象征面向 MCP 服务器、SLSA 签名、age/SOPS 密钥与多 shell 一致性的 AI 感知、可复现、安全 dotfiles"
+banner_alt: "低光环境下的开发者工作站：象征面向 MCP 服务器、SLSA 签名、age/SOPS 密钥与多 shell 一致性的 AI 感知、可复现、安全 dotfiles"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI 感知 dotfiles 是 MCP 时代下安全、可复现的工作站范式——以 Chezmoi 实现声明式配置、以 SOPS/age 管理密钥、采用 SLSA Level 3 来源证明、保持多 shell 一致性，并为本地 AI 智能体设定受限沙箱边界。"
+description: "AI 感知 dotfiles 是 MCP 时代下安全、可复现的工作站范式：以 Chezmoi 实现声明式配置、以 SOPS/age 管理密钥、采用 SLSA Level 3 来源证明、保持多 shell 一致性，并为本地 AI 智能体设定受限沙箱边界。"
 format-detection: "telephone=no"
 hreflang: "zh-hans"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "AI 感知 dotfiles：安全的开发者工作站"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "2026 年的 AI 感知 dotfiles 把开发者工作站视为供应链基础设施——以 chezmoi 管理的声明式配置，搭配 MCP 感知、SLSA 签名发布、age/SOPS 密钥管理、亚秒启动以及 macOS/Linux/WSL 一致性。"
+excerpt: "2026 年的 AI 感知 dotfiles 把开发者工作站视为供应链基础设施：以 chezmoi 管理的声明式配置，搭配 MCP 感知、SLSA 签名发布、age/SOPS 密钥管理、亚秒启动以及 macOS/Linux/WSL 一致性。"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>开发者工作站不再只是一个端点；它已成为软件供应链中的主动参与者，也是本地 AI 控制平面的直接接口。基于终端的 AI 助手与 <a href="https://modelcontextprotocol.io">Model Context Protocol（MCP）</a>服务器会执行本地 shell 命令、审视代码仓库并直接读取敏感配置文件。<a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau 的 Dotfiles</a> 是一套声明式的开源框架，可在 macOS、Linux 与 Windows Subsystem for Linux（WSL）上构建安全、可复现的工作站——整合 <a href="https://www.chezmoi.io/">Chezmoi</a>、<a href="https://github.com/getsops/sops">SOPS、age</a> 以及 SLSA Level 3 构建来源证明，实现内存安全的密钥隔离，并为调用 MCP 工具的本地 AI 模型提供受限的执行路径。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>开发者工作站不再只是一个端点；它已成为软件供应链中的主动参与者，也是本地 AI 控制平面的直接接口。基于终端的 AI 助手与 <a href="https://modelcontextprotocol.io">Model Context Protocol（MCP）</a>服务器会执行本地 shell 命令、审视代码仓库并直接读取敏感配置文件。<a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau 的 Dotfiles</a> 是一套声明式的开源框架，可在 macOS、Linux 与 Windows Subsystem for Linux（WSL）上构建安全、可复现的工作站：整合 <a href="https://www.chezmoi.io/">Chezmoi</a>、<a href="https://github.com/getsops/sops">SOPS、age</a> 以及 SLSA Level 3 构建来源证明，实现内存安全的密钥隔离，并为调用 MCP 工具的本地 AI 模型提供受限的执行路径。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>工作站即供应链基础设施。</strong>开发环境配置必须以等同于生产服务器部署的声明式严谨性来对待，杜绝手工配置漂移。</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 在本地 AI 模型与智能体型开发者工具的时代，把声明式工作站配置与安全的软件供应链对齐。
 
-本文的开源参照是 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles —— 声明式工作站配置")。该仓库的定位是：面向 macOS、Linux 与 WSL 的声明式 dotfiles，提供多 shell 一致性、亚秒启动、SLSA 签名发布以及 AI/MCP 感知配置。
+本文的开源参照是 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles：声明式工作站配置")。该仓库的定位是：面向 macOS、Linux 与 WSL 的声明式 dotfiles，提供多 shell 一致性、亚秒启动、SLSA 签名发布以及 AI/MCP 感知配置。
 
 ## 为什么这一开源项目在 2026 年值得关注
 
@@ -135,13 +135,13 @@ site_software: "Static Site Generator, Rust"
 
 如果开发者的本地环境缺乏严格边界，这些自治的 AI 工具就可能无意中读取敏感个人数据、把云凭据泄露给公共 LLM API，或在自动化构建期间执行恶意软件包。
 
-在《数字运营韧性法案》（DORA）与 NIST 网络安全框架（CSF）2.0 之下，金融机构在法律上必须核验每一台接入软件供应链的设备的来源与安全完整性。"雪花式笔记本"——手工配置、未经审计、配置不断漂移——已不再符合全球银行业标准。
+在《数字运营韧性法案》（DORA）与 NIST 网络安全框架（CSF）2.0 之下，金融机构在法律上必须核验每一台接入软件供应链的设备的来源与安全完整性。"雪花式笔记本"（手工配置、未经审计、配置不断漂移）已不再符合全球银行业标准。
 
 [Sebastien Rousseau 的 Dotfiles](https://github.com/sebastienrousseau/dotfiles) 正是为此而生。它是一套开源、声明式的工作站管理框架，用于建立安全、可复现的开发者工作站。通过强制执行标准化、可审计的配置基线，该项目带来高韧性回报（Return on Resilience, RoR），将开发者入职时间从数周缩短到数小时，并保护敏感的金融供应链免受端点漏洞侵害。
 
 ## 2026 年 AI 感知工作站的架构视角
 
-dotfiles 框架运作为一个安全、声明式的环境管理器——所有本地 shell、工具与密钥都被系统化地管理、审计与隔离：
+dotfiles 框架运作为一个安全、声明式的环境管理器：所有本地 shell、工具与密钥都被系统化地管理、审计与隔离：
 
 | 层次 | 设计选择 | 重要性 | 处置失当的风险 |
 |---|---|---|---|
@@ -165,7 +165,7 @@ dotfiles 框架运作为一个安全、声明式的环境管理器——所有�
 
 ## 为什么声明式配置是工作站安全的核心
 
-传统的开发者工作站搭建方式高度依赖手工，最终形成"雪花式笔记本"——开发者安装定制工具、调整变量、修改本地脚本，配置随时间不断漂移。这种漂移会带来若干关键风险：
+传统的开发者工作站搭建方式高度依赖手工，最终形成"雪花式笔记本"：开发者安装定制工具、调整变量、修改本地脚本，配置随时间不断漂移。这种漂移会带来若干关键风险：
 
 1. **未受跟踪的影子配置。**漂移的笔记本经常运行过时、含漏洞的软件包或可绕过企业安全工具的本地脚本。
 2. **密钥外泄。**开发者经常把 API 密钥、GitHub 令牌或 AWS 凭据直接硬编码进明文脚本或 shell 配置，极易被窃。
@@ -250,7 +250,7 @@ MCP 是一项允许 AI 模型安全执行本地工具并访问文件的开放标
 
 **该框架支持哪些 shell？**
 
-Bash、Zsh、Fish、Nushell 与 PowerShell——并在 macOS、Linux 与 WSL 上保持一致性，无论开发者打开哪个终端，命令行为都保持相同。
+Bash、Zsh、Fish、Nushell 与 PowerShell：并在 macOS、Linux 与 WSL 上保持一致性，无论开发者打开哪个终端，命令行为都保持相同。
 
 ## 参考资料
 

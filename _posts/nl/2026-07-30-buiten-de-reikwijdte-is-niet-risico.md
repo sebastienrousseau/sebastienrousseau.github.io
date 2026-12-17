@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Buiten de reikwijdte is niet buiten risico: SR 26-2 en GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Een governancelezing voor chief risk officers en hoofden modelrisico: de Amerikaanse toezichthouders herschreven het modelrisicobeheer in april 2026 en sloten generatieve en agentische AI uitdrukkelijk uit, terwijl de technologieneutrale Britse toezichtsverklaring dezelfde modellen wél blijft binnenhalen — waardoor groepsbanken één model onder twee antwoorden draaien."
+subtitle: "Een governancelezing voor chief risk officers en hoofden modelrisico: de Amerikaanse toezichthouders herschreven het modelrisicobeheer in april 2026 en sloten generatieve en agentische AI uitdrukkelijk uit, terwijl de technologieneutrale Britse toezichtsverklaring dezelfde modellen wél blijft binnenhalen, waardoor groepsbanken één model onder twee antwoorden draaien."
 tags: "modelrisico, generatieve AI, AI-governance, SR 26-2, PRA SS1/23, EU AI Act, bankentoezicht, regelgeving, validatie, risico van derden, bankwezen"
 theme-color: "0, 83, 191"
 title: "Buiten de reikwijdte is niet buiten risico: modelrisico 2026"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De VS sloten generatieve en agentische AI uit van het modelrisicobeheer. Buiten de reikwijdte is niet buiten risico — en het VK denkt er anders over."
+twitter_description: "De VS sloten generatieve en agentische AI uit van het modelrisicobeheer. Buiten de reikwijdte is niet buiten risico: en het VK denkt er anders over."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Buiten de reikwijdte is niet buiten risico: de modelrisicoherziening van 2026 liet precies de modellen weg die banken daadwerkelijk uitrollen
 
-**Vijftien jaar modelrisicodoctrine werd in april herschreven, en de zwaarstwegende alinea is die welke zegt wat de toezichtsrichtlijn níét dekt.** Op 17 april 2026 publiceerden de Federal Reserve, de OCC en de FDIC een herziene toezichtsrichtlijn over modelrisicobeheer, ter vervanging van het kader uit 2011 waaromheen de sector zich anderhalf decennium lang heeft georganiseerd. De herziening is zorgvuldig, risicogebaseerd en grotendeels welkom. Zij stelt ook met zoveel woorden dat generatieve AI- en agentische AI-modellen niet binnen haar reikwijdte vallen — met een consultatie die nog moet volgen. Banken bevinden zich daarmee in een tussenperiode: zij rollen de modellen uit die het kader uitsluit, onder een kader dat nog niet geschreven is.
+**Vijftien jaar modelrisicodoctrine werd in april herschreven, en de zwaarstwegende alinea is die welke zegt wat de toezichtsrichtlijn níét dekt.** Op 17 april 2026 publiceerden de Federal Reserve, de OCC en de FDIC een herziene toezichtsrichtlijn over modelrisicobeheer, ter vervanging van het kader uit 2011 waaromheen de sector zich anderhalf decennium lang heeft georganiseerd. De herziening is zorgvuldig, risicogebaseerd en grotendeels welkom. Zij stelt ook met zoveel woorden dat generatieve AI- en agentische AI-modellen niet binnen haar reikwijdte vallen: met een consultatie die nog moet volgen. Banken bevinden zich daarmee in een tussenperiode: zij rollen de modellen uit die het kader uitsluit, onder een kader dat nog niet geschreven is.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Managementsamenvatting**
 >
-> - **Het compromis van 2011 is met pensioen.** SR 26-2 en OCC Bulletin 2026-13, beide gedateerd 17 april 2026, vervangen de langlopende richtlijn uit 2011 en haar aanvulling uit 2021. De architectuur op drie pijlers — degelijke ontwikkeling, effectieve tegenspraak, doorlopende monitoring — blijft overeind.
+> - **Het compromis van 2011 is met pensioen.** SR 26-2 en OCC Bulletin 2026-13, beide gedateerd 17 april 2026, vervangen de langlopende richtlijn uit 2011 en haar aanvulling uit 2021. De architectuur op drie pijlers (degelijke ontwikkeling, effectieve tegenspraak, doorlopende monitoring) blijft overeind.
 > - **Proportionaliteit is nu expliciet.** De toezichthouders stellen dat de richtlijn naar verwachting het meest relevant is voor bankorganisaties met meer dan 30 miljard dollar aan totale activa, terwijl zij relevant blijft voor kleinere instellingen met aanzienlijk modelrisico. Dat is een betekenisvolle accentverschuiving, geen vrijstelling.
 > - **De AI-vraag is uitgesteld, niet beantwoord.** Generatieve en agentische AI zijn uitgesloten van deze toezichtsrichtlijn, met een consultatie die nog volgt over modelrisicobeheer in het algemeen en het AI-gebruik van banken in het bijzonder.
-> - **Uitstel is geen toestemming.** De juiste lezing is dat de toezichthouders nog niet hebben besloten hoe zij deze modellen willen beoordelen — wat wezenlijk iets anders is dan besluiten dat zij geen governance nodig hebben.
+> - **Uitstel is geen toestemming.** De juiste lezing is dat de toezichthouders nog niet hebben besloten hoe zij deze modellen willen beoordelen: wat wezenlijk iets anders is dan besluiten dat zij geen governance nodig hebben.
 
 ## Wat de toezichthouders werkelijk hebben veranderd
 
@@ -153,7 +153,7 @@ De duurste verkeerde lezing die in 2026 beschikbaar is, luidt dat uitsluiting va
 | Raakt een krediet- of prijsbeslissing | Consumentenbescherming en non-discriminatoire kredietverlening | Kunt u aantonen dat de uitkomst niet discriminerend was, en reconstrueren waarom zij tot stand kwam? |
 | Zit in een klantgericht of operationeel proces | Operationeel risico en weerbaarheid | Wat gebeurt er als het degradeert, en wie merkt dat? |
 | Levert output waarop medewerkers vertrouwen | Governance en verantwoordelijkheid van de top | Wie is eigenaar van dit systeem, en wat is die verteld over de grenzen ervan? |
-| Wordt uitgerold in de EU of het VK | EU AI Act; PRA SS1/23 | Het antwoord over de reikwijdte is hier anders — zie hieronder |
+| Wordt uitgerold in de EU of het VK | EU AI Act; PRA SS1/23 | Het antwoord over de reikwijdte is hier anders: zie hieronder |
 
 Geen daarvan zijn nieuwe verplichtingen. Dat is precies het punt: de aprilrichtlijn heeft versmald wat *zij* dekt, en niets uit iets anders gehaald.
 
@@ -163,7 +163,7 @@ Er is ook een asymmetrie in toezichtsverwachtingen die het benoemen waard is. Wa
 
 Voor een instelling die aan beide zijden van de Atlantische Oceaan opereert, creëert het aprilbesluit een actuele divergentie.
 
-De Britse toezichtsverklaring over beginselen voor modelrisicobeheer bij banken, SS1/23, trad op 17 mei 2024 in werking. Zij rust op vijf beginselen — identificatie en modelinventaris, governance, ontwikkeling en implementatie en gebruik, onafhankelijke validatie, en mitigerende maatregelen voor modellen met tekortkomingen — en zij is bewust technologieneutraal. Kunstmatige intelligentie en machine learning zijn niet uitgezonderd; er wordt uitdrukkelijk rekening mee gehouden.
+De Britse toezichtsverklaring over beginselen voor modelrisicobeheer bij banken, SS1/23, trad op 17 mei 2024 in werking. Zij rust op vijf beginselen (identificatie en modelinventaris, governance, ontwikkeling en implementatie en gebruik, onafhankelijke validatie, en mitigerende maatregelen voor modellen met tekortkomingen) en zij is bewust technologieneutraal. Kunstmatige intelligentie en machine learning zijn niet uitgezonderd; er wordt uitdrukkelijk rekening mee gehouden.
 
 Hetzelfde generatieve model, uitgerold binnen dezelfde groep, in dezelfde bedrijfslijn, valt dus binnen de Britse modelrisicoperimeter en buiten de zojuist herziene Amerikaanse. Voeg de verplichtingen van de EU AI Act toe voor een Europese uitrol en er zijn drie antwoorden, niet twee.
 
@@ -171,7 +171,7 @@ Instellingen hebben precies twee samenhangende reacties.
 
 **Draai één kader op de strengste norm.** Beheer generatieve AI alsof zij overal binnen de reikwijdte valt, want zij valt ergens binnen de reikwijdte en zal er breder binnen vallen zodra de RFI is afgerond. Dit kost nu meer en is in elke jurisdictie verdedigbaar.
 
-**Draai werkelijk gescheiden perimeters.** Juridisch mogelijk, operationeel ellendig. Het betekent twee inventarissen, twee validatienormen en twee bewijsdossiers voor één model — plus de reputatieschade van het uitleggen, na een incident, dat de versie van de beheersmaatregel die het had kunnen opvangen, de versie was die in de andere jurisdictie werd toegepast.
+**Draai werkelijk gescheiden perimeters.** Juridisch mogelijk, operationeel ellendig. Het betekent twee inventarissen, twee validatienormen en twee bewijsdossiers voor één model: plus de reputatieschade van het uitleggen, na een incident, dat de versie van de beheersmaatregel die het had kunnen opvangen, de versie was die in de andere jurisdictie werd toegepast.
 
 De eerste is het juiste antwoord voor vrijwel elke instelling die groot genoeg is om deze vraag te hebben. De tweede is wat standaard gebeurt wanneer niemand beslist.
 
@@ -181,7 +181,7 @@ De RFI komt eraan. Het venster tussen nu en een uitgekristalliseerd kader is het
 
 Drie toezeggingen maken die tussenperiode overleefbaar.
 
-**Inventariseer nu, classificeer later.** Het waardevolste artefact is een volledig register van waar generatieve en agentische systemen daadwerkelijk draaien — inclusief de exemplaren die zijn ingekocht als functie binnen SaaS-producten, waar de meeste zich verstoppen. Of elk daarvan formeel een "model" is onder een toekomstige definitie, is een vraag die u kunt beantwoorden zodra u weet dat ze bestaan. U kunt niet classificeren wat u niet hebt gevonden.
+**Inventariseer nu, classificeer later.** Het waardevolste artefact is een volledig register van waar generatieve en agentische systemen daadwerkelijk draaien: inclusief de exemplaren die zijn ingekocht als functie binnen SaaS-producten, waar de meeste zich verstoppen. Of elk daarvan formeel een "model" is onder een toekomstige definitie, is een vraag die u kunt beantwoorden zodra u weet dat ze bestaan. U kunt niet classificeren wat u niet hebt gevonden.
 
 **Schrijf de validatieaanpak die u zou verdedigen.** Klassieke backtesting laat zich niet schoon overzetten op een niet-deterministisch systeem, en precies daarom stelden de toezichthouders uit. Dat is geen reden om geen aanpak te hebben. Generatietests tegen achtergehouden casussen, het volgen van menselijke overrides, parallelle uitkomstanalyse tegen het bestaande proces en gedocumenteerde acceptatiedrempels zijn vandaag alle beschikbaar en voor een toezichthouder alle leesbaar.
 
@@ -192,7 +192,7 @@ Drie toezeggingen maken die tussenperiode overleefbaar.
 1. **IJk nu opnieuw tegen de herziene toezichtsrichtlijn.** Bevestig welke van uw bestaande modellen onder de expliciete proportionaliteitstekst verschuiven, in beide richtingen. Sommige vragen minder; sommige vragen meer.
 2. **Haal niets uit de modelinventaris vanwege de AI-uitsluiting.** Verwijdering is een besluit dat achteraf zeer slecht zal lezen, en herontdekking kost meer dan behoud.
 3. **Markeer elk generatief en agentisch systeem in de inventaris als classificatie-in-afwachting.** Maak de tussenperiode zichtbaar in het register in plaats van afwezig.
-4. **Koppel elk systeem aan de kaders waaraan het wél antwoordt** — derden, operationeel, consumentenbescherming, non-discriminatoire kredietverlening — en bevestig dat elk daarvan een benoemde eigenaar heeft.
+4. **Koppel elk systeem aan de kaders waaraan het wél antwoordt** (derden, operationeel, consumentenbescherming, non-discriminatoire kredietverlening) en bevestig dat elk daarvan een benoemde eigenaar heeft.
 5. **Neem de strengste transatlantische norm aan als groepsbeleid.** Eén inventaris, één validatielat, één bewijsdossier.
 6. **Bereid een RFI-reactie voor.** Het is de goedkoopste beschikbare invloed op de norm waartegen u zult worden beoordeeld.
 
@@ -204,7 +204,7 @@ De toezichthouders deden in april iets redelijks: zij weigerden een regel te sch
 Nee. Het betekent dat generatieve en agentische AI-modellen buiten de reikwijdte van *die specifieke toezichtsrichtlijn* vallen. Die systemen blijven onderworpen aan het beheer van risico van derden, operationeel risico, consumentenbescherming, non-discriminatoire kredietverlening en algemene verwachtingen inzake soliditeit en veiligheid. De toezichthouders hebben zich ook vastgelegd op een consultatie over het AI-gebruik van banken, inclusief generatieve en agentische AI.
 
 **Wat is er precies vervangen?**  
-De herziene toezichtsrichtlijn, op 17 april 2026 uitgebracht door de Federal Reserve, de OCC en de FDIC, vervangt de modelrisicorichtlijn uit 2011 en haar aanvulling uit 2021. De kernarchitectuur — degelijke ontwikkeling, effectieve tegenspraak, doorlopende monitoring — blijft overeind.
+De herziene toezichtsrichtlijn, op 17 april 2026 uitgebracht door de Federal Reserve, de OCC en de FDIC, vervangt de modelrisicorichtlijn uit 2011 en haar aanvulling uit 2021. De kernarchitectuur (degelijke ontwikkeling, effectieve tegenspraak, doorlopende monitoring) blijft overeind.
 
 **Betekent de drempel van 30 miljard dollar dat kleinere banken dit kunnen negeren?**  
 Nee. De richtlijn stelt dat zij naar verwachting het meest relevant is voor organisaties boven die omvang, en voegt toe dat zij ook relevant kan zijn voor kleinere organisaties met aanzienlijke blootstelling aan modelrisico vanwege de omvang en complexiteit van hun modellen, of activiteiten buiten het traditionele lokale bankbedrijf. Het is een uitspraak over proportionaliteit, geen vrijstellingsgrens.
@@ -213,7 +213,7 @@ Nee. De richtlijn stelt dat zij naar verwachting het meest relevant is voor orga
 Het wijkt ervan af. SS1/23, van kracht sinds 17 mei 2024, is technologieneutraal en sluit AI of machine learning niet uit. Een groepsbank die hetzelfde model in beide jurisdicties draait, krijgt nu verschillende antwoorden over de reikwijdte, en daarom is sturen op de strengste norm de praktische route.
 
 **Moeten wij generatieve AI-tools nu uit onze modelinventaris halen omdat zij buiten de reikwijdte vallen?**  
-Nee — en dit is het besluit waarvan spijt het meest waarschijnlijk is. Volledigheid van de inventaris is goedkoop te onderhouden en duur te herbouwen. Markeer die systemen in plaats daarvan als classificatie-in-afwachting, zodat het register weergeeft wat werkelijk is uitgerold wanneer het kader er komt.
+Nee: en dit is het besluit waarvan spijt het meest waarschijnlijk is. Volledigheid van de inventaris is goedkoop te onderhouden en duur te herbouwen. Markeer die systemen in plaats daarvan als classificatie-in-afwachting, zodat het register weergeeft wat werkelijk is uitgerold wanneer het kader er komt.
 
 ## Referenties
 

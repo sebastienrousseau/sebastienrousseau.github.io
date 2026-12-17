@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Visual na talatuntunan para sa wholesale-payments shift sa 2026 — paglilipat ng messaging na nagbibigay-daan sa programmable settlement sa ISO 20022, tokenised deposits, real-time rails, at cross-border atomicity."
+banner_alt: "Visual na talatuntunan para sa wholesale-payments shift sa 2026: paglilipat ng messaging na nagbibigay-daan sa programmable settlement sa ISO 20022, tokenised deposits, real-time rails, at cross-border atomicity."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 6, 2026"
 description: "Index para sa kahandaan ng wholesale payments sa 2026: kalidad ng ISO 20022 data, tokenised deposits, real-time rails, cross-border settlement, at liquidity efficiency."
-excerpt: "Index framework para sukatin ang kahandaan ng wholesale-payments sa 2026: pagsunod sa structured-address ng ISO 20022 bago ang milestone ng SWIFT noong Nobyembre 2026, settlement sa tokenised deposits, cross-border atomicity ng BIS Project Agorá, orkestrasyon ng real-time rails, at liquidity efficiency. Apat na porsyento — structured-data completeness, rail-routing optimality, settlement-finality lag, at saklaw ng Agorá-corridor — ginagawang supervisory-ready evidence ang postura ng payment operations."
+excerpt: "Index framework para sukatin ang kahandaan ng wholesale-payments sa 2026: pagsunod sa structured-address ng ISO 20022 bago ang milestone ng SWIFT noong Nobyembre 2026, settlement sa tokenised deposits, cross-border atomicity ng BIS Project Agorá, orkestrasyon ng real-time rails, at liquidity efficiency. Apat na porsyento (structured-data completeness, rail-routing optimality, settlement-finality lag, at saklaw ng Agorá-corridor) ginagawang supervisory-ready evidence ang postura ng payment operations."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Nasa hangganan ng dalawang istrukturang paglilipat ang wholesale payments sa 2026: pinipilit ng ISO 20022 ang structured payment data papasok sa operating model, at inilalapit ng tokenised deposits + BIS Project Agorá ang cross-border settlement sa atomic, programmable, at laging-bukas na rails. Hindi na "nakapaglipat ba kami ng mga mensahe" ang 2026 na tanong para sa isang bangko, kundi "nasusukat, nairu-route, at nababantayan ba ang aming payment operations" — at hinahati iyon ng index sa apat na eksaktong porsyento: structured-data completeness, rail-routing optimality, settlement-finality lag, at saklaw ng Agorá-corridor.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Nasa hangganan ng dalawang istrukturang paglilipat ang wholesale payments sa 2026: pinipilit ng ISO 20022 ang structured payment data papasok sa operating model, at inilalapit ng tokenised deposits + BIS Project Agorá ang cross-border settlement sa atomic, programmable, at laging-bukas na rails. Hindi na "nakapaglipat ba kami ng mga mensahe" ang 2026 na tanong para sa isang bangko, kundi "nasusukat, nairu-route, at nababantayan ba ang aming payment operations": at hinahati iyon ng index sa apat na eksaktong porsyento: structured-data completeness, rail-routing optimality, settlement-finality lag, at saklaw ng Agorá-corridor.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Matigas na deadline ang Nobyembre 2026, hindi gabay.</strong> Tinatanggal ng SWIFT ang suporta sa unstructured-address sa SR 2026; ang mga bayad na walang bayan at bansa sa itinakdang mga field ay titigil sa pag-clear. Mula "metrika" patungong "regulator-visible posture" ang repair cost, reject rate, at kapasidad ng operations.</li>
   <li><strong>Mas nangunguna ang tokenised deposits kaysa stablecoins para sa regulated wholesale.</strong> Iniingatan nila ang relasyon ng bangko at depositor at ang central-bank settlement asset habang inihahayag ang programmability. May papel pa rin ang stablecoins sa gilid; nasa core ang tokenised deposits.</li>
   <li><strong>BIS Project Agorá ang sanggunian sa mga corridor.</strong> Kung hindi makakapatakbo sa loob ng isang Agorá corridor ang cross-border product ng isang bangko sa 2027, nakikipagkumpitensya ito sa isang rail na inaalisan na ng merkado.</li>
-  <li><strong>Orkestrasyon ng real-time rails ang operating model.</strong> Hindi "anong rail" ang 2026 multi-rail na desisyon (FedNow / RTP / TIPS / SEPA Inst / on-chain) — ito ang policy registry, liquidity profile, at routing engine na pumipili ng rail bawat bayad.</li>
-  <li><strong>Sukatin o sukatin ka.</strong> Apat na porsyento — structured-data completeness, rail-routing optimality, settlement-finality lag, saklaw ng Agorá-corridor — ginagawang supervisory-ready evidence ang postura ng payments bago ang 2026/27 audit window.</li>
+  <li><strong>Orkestrasyon ng real-time rails ang operating model.</strong> Hindi "anong rail" ang 2026 multi-rail na desisyon (FedNow / RTP / TIPS / SEPA Inst / on-chain): ito ang policy registry, liquidity profile, at routing engine na pumipili ng rail bawat bayad.</li>
+  <li><strong>Sukatin o sukatin ka.</strong> Apat na porsyento (structured-data completeness, rail-routing optimality, settlement-finality lag, saklaw ng Agorá-corridor) ginagawang supervisory-ready evidence ang postura ng payments bago ang 2026/27 audit window.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Hindi research agenda ang 2026 signal set. Isa itong delivery checklist na kasal
 
 | Senyales | Sanggunian ng G20 / SWIFT / BIS | Teknikal na Pagpapatupad sa Platform |
 |---|---|---|
-| **65% ng mga payment message ay naglalaman pa rin ng unstructured addresses** | [SWIFT SR 2026 — structured-address milestone, Nob 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Schema validation sa payment middleware bago tumama ang mensahe sa SWIFTNet adapter; automated address parsing sa corporate-channel + correspondent-bank ingress. |
+| **65% ng mga payment message ay naglalaman pa rin ng unstructured addresses** | [SWIFT SR 2026: structured-address milestone, Nob 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Schema validation sa payment middleware bago tumama ang mensahe sa SWIFTNet adapter; automated address parsing sa corporate-channel + correspondent-bank ingress. |
 | **FSB G20 target: 75% ng cross-border payments matapos sa loob ng 1 oras pagsapit ng 2027** | [FSB cross-border payments roadmap, 2026 implementation phase ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Real-time FX-conversion gateways na may pre-agreed liquidity windows; T+0 confirmation hooks sa client portal; rail-routing engine na hindi pumipili ng anumang corridor na hindi kayang matupad ang 1-oras na sukatan. |
 | **FSB G20 target: average cross-border transaction cost na mababa sa 1%, retail na mababa sa 3%** | [FSB G20 quantitative targets ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Cost-attribution telemetry sa bawat corridor (FX spread, correspondent fee, lifting cost); margin policy registry na naglalantad ng non-compliant pricing bago mag-quote. |
 | **Papasok sa prototype phase ang BIS Project Agorá sa pitong central bank + 41 commercial bank** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Unified-ledger integration spec: tokenised-deposit ledger node + wholesale-CBDC settlement plane + KYC/AML hooks; on-chain liquidity pools na ayon sa bahagi ng bangko sa corridor. |
-| **Nagiging maliwanag ang "digital money" framework ng Deutsche Bank sa client architecture** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | Wallet-agnostic settlement API na nag-aabstract ng pagpili ng stablecoin / tokenised-deposit / CBDC bawat bayad; programmable conditions na sinusuri laban sa policy registry ng bangko, hindi ng kliyente. |
+| **Nagiging maliwanag ang "digital money" framework ng Deutsche Bank sa client architecture** | [Deutsche Bank: Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | Wallet-agnostic settlement API na nag-aabstract ng pagpili ng stablecoin / tokenised-deposit / CBDC bawat bayad; programmable conditions na sinusuri laban sa policy registry ng bangko, hindi ng kliyente. |
 
 ## Ang Inflection Point ng Payment Data
 
 Lumipat na ang ISO 20022 mula sa proyekto ng messaging format patungo sa operating model para sa kalidad ng data. Kung mahina ang data ng beneficiary, debtor, creditor, agent, bayan, bansa, layunin, at party, makakaranas ang bangko ng mga reject, repair, sanctions friction, pagkadismaya ng kliyente, at mahinang analytics.
 
-**Ginagawang matigas na kontrata, hindi advisory, ng SR 2026 ang bagay na ito.** Ipinapatupad ng SWIFT Standards Release 2026 (Nobyembre 2026) ang structured-address na patakaran sa network layer — mga mensahe na ang `<PstlAdr>` element ay hindi nagdadala ng `<TwnNm>` at `<Ctry>` ay tatanggihan sa pagtanggap ng SWIFTNet validation stack, hindi ima-flag para sa pag-aayos. Hindi na isang back-office cost line ang repair queue kundi isang settlement-failure event na may client-visible delay. Nasa maling runbook ang mga operations team na itinuturing ang SR 2026 bilang "mas mahigpit na gabay" lamang.
+**Ginagawang matigas na kontrata, hindi advisory, ng SR 2026 ang bagay na ito.** Ipinapatupad ng SWIFT Standards Release 2026 (Nobyembre 2026) ang structured-address na patakaran sa network layer: mga mensahe na ang `<PstlAdr>` element ay hindi nagdadala ng `<TwnNm>` at `<Ctry>` ay tatanggihan sa pagtanggap ng SWIFTNet validation stack, hindi ima-flag para sa pag-aayos. Hindi na isang back-office cost line ang repair queue kundi isang settlement-failure event na may client-visible delay. Nasa maling runbook ang mga operations team na itinuturing ang SR 2026 bilang "mas mahigpit na gabay" lamang.
 
 ### Pagsunod sa Structured Payment Data sa ilalim ng ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: PvP settlement complete
 ```
 
-Atomic ang settlement sa pamamagitan ng konstruksyon: parehong kumikilos ang dalawang leg o parehong umuurong. Ang settlement finality sa wholesale-CBDC leg ang nagpapaepektibo sa commercial-bank tokenised-deposit transfer nang walang correspondent risk. Ang unified ledger ang coordination plane, hindi isang payment system sa sarili nito — ang central bank pa rin ang nag-iisyu ng settlement asset at ang commercial bank pa rin ang nag-bo-book ng deposit liability.
+Atomic ang settlement sa pamamagitan ng konstruksyon: parehong kumikilos ang dalawang leg o parehong umuurong. Ang settlement finality sa wholesale-CBDC leg ang nagpapaepektibo sa commercial-bank tokenised-deposit transfer nang walang correspondent risk. Ang unified ledger ang coordination plane, hindi isang payment system sa sarili nito: ang central bank pa rin ang nag-iisyu ng settlement asset at ang commercial bank pa rin ang nag-bo-book ng deposit liability.
 
 ## Ang Bagong Wholesale Payment Product
 

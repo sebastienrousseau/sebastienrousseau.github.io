@@ -135,7 +135,7 @@ def test_main_today_checks_the_picked_article(
     monkeypatch.setattr(cv, "ROOT", tmp_path)
     monkeypatch.setattr(sys, "argv", ["check_voice", "--today", "--no-network"])
     assert cv.main() == 0
-    assert capsys.readouterr().out.strip() == f"check_voice: {path.name} — OK"
+    assert capsys.readouterr().out.strip() == f"check_voice: {path.name}: OK"
 
 
 def test_main_clean_path_reports_ok_with_network_stubbed(
@@ -145,7 +145,7 @@ def test_main_clean_path_reports_ok_with_network_stubbed(
     seen = _record_urlopen(monkeypatch)
     monkeypatch.setattr(sys, "argv", ["check_voice", str(path), "--check-links"])
     assert cv.main() == 0
-    assert "— OK" in capsys.readouterr().out
+    assert "OK" in capsys.readouterr().out
     assert "https://example.com/a" in seen
 
 

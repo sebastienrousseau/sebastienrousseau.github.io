@@ -1,7 +1,7 @@
 ---
 title: 'Kỹ thuật agentic: bản thiết kế ngân hàng 2026'
 subtitle: 'Cách các đội kỹ thuật ngân hàng tích hợp các tác tử AI vào sản xuất'
-description: 'Kỹ thuật agentic — sử dụng các tác tử AI tự chủ để hoàn thành các tác vụ phức tạp. Một bản thiết kế cho việc tích hợp vào hạ tầng ngân hàng.'
+description: 'Kỹ thuật agentic: sử dụng các tác tử AI tự chủ để hoàn thành các tác vụ phức tạp. Một bản thiết kế cho việc tích hợp vào hạ tầng ngân hàng.'
 date: 'May 17, 2026'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,7 +12,7 @@ keywords: 'tác tử AI, kỹ thuật agentic, ngân hàng, tự động hoá, C
 
 ![Kỹ thuật agentic trong ngân hàng](https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Kỹ thuật agentic — sử dụng các tác tử AI tự chủ để hoàn thành các tác vụ phức tạp nhiều bước — đã chuyển từ trình diễn ý tưởng năm 2024 sang triển khai sản xuất năm 2026. Bản thiết kế này phác hoạ cách các đội kỹ thuật ngân hàng tích hợp các tác tử một cách an toàn và có quản trị.
+> **TL;DR.** Kỹ thuật agentic, sử dụng các tác tử AI tự chủ để hoàn thành các tác vụ phức tạp nhiều bước, đã chuyển từ trình diễn ý tưởng năm 2024 sang triển khai sản xuất năm 2026. Bản thiết kế này phác hoạ cách các đội kỹ thuật ngân hàng tích hợp các tác tử một cách an toàn và có quản trị.
 >
 > **Điểm chính**
 >
@@ -32,9 +32,9 @@ Một tác tử AI khác với một chatbot:
 
 Năm 2024-2025 chứng kiến các đột phá:
 
-- **Devin của Cognition** — kỹ sư phần mềm AI.
-- **Computer Use của Anthropic** — Claude điều khiển một máy tính.
-- **Model Context Protocol (MCP)** — chuẩn mở cho công cụ.
+- **Devin của Cognition**: kỹ sư phần mềm AI.
+- **Computer Use của Anthropic**: Claude điều khiển một máy tính.
+- **Model Context Protocol (MCP)**: chuẩn mở cho công cụ.
 
 ## Mô hình kiến trúc
 
@@ -121,4 +121,4 @@ MCP (do Anthropic công bố cuối năm 2024) chuẩn hoá cách các tác tử
 
 ## Kết luận
 
-Kỹ thuật agentic là kỹ năng kỹ thuật quan trọng nhất cho các đội ngân hàng năm 2026. Các tổ chức làm chủ nó — với các bảo vệ phù hợp — sẽ thấy năng suất tăng đáng kể. Các tổ chức bỏ qua nó hoặc triển khai mà không quản trị sẽ phải đối mặt với các sự cố vận hành và quy định.
+Kỹ thuật agentic là kỹ năng kỹ thuật quan trọng nhất cho các đội ngân hàng năm 2026. Các tổ chức làm chủ nó, với các bảo vệ phù hợp, sẽ thấy năng suất tăng đáng kể. Các tổ chức bỏ qua nó hoặc triển khai mà không quản trị sẽ phải đối mặt với các sự cố vận hành và quy định.

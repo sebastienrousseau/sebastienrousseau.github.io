@@ -25,7 +25,7 @@ keywords: 'IBM Qiskit, QFT, biến đổi Fourier lượng tử, tỉ lệ tín 
 
 ### Rủi ro tín dụng và Monte Carlo
 
-Các ngân hàng dành phần lớn năng lực tính toán để mô phỏng Monte Carlo cho rủi ro tín dụng. Sai số của Monte Carlo cổ điển giảm như `1/√N` (N = số mẫu). QFT cho phép giảm như `1/N` — một sự tăng tốc bậc hai.
+Các ngân hàng dành phần lớn năng lực tính toán để mô phỏng Monte Carlo cho rủi ro tín dụng. Sai số của Monte Carlo cổ điển giảm như `1/√N` (N = số mẫu). QFT cho phép giảm như `1/N`: một sự tăng tốc bậc hai.
 
 ## Thuật toán
 

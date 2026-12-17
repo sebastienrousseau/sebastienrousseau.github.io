@@ -1,21 +1,21 @@
 {
-  "_comment": "Hausa (ha) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Hausa (ha) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Yi rajistar wasiƙar labarai\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — bayanan bincike kan biyan kuɗi, AI da kiriftografi bayan kwantum. Babu spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: bayanan bincike kan biyan kuɗi, AI da kiriftografi bayan kwantum. Babu spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"kai@banki.com.ng\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Yi rajistar wasiƙar labarai — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Yi rajistar wasiƙar labarai · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

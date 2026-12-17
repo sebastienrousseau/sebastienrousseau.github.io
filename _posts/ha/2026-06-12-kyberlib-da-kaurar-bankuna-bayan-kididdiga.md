@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hoton sama na City of London da yamma — alama ce ta ƙaurar bayan ƙididdiga da bankuna ke buƙatar gudanarwa daga matakan NIST zuwa lambar ɓoyewa da ana iya bincika"
+banner_alt: "Hoton sama na City of London da yamma: alama ce ta ƙaurar bayan ƙididdiga da bankuna ke buƙatar gudanarwa daga matakan NIST zuwa lambar ɓoyewa da ana iya bincika"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika — FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
+description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika: FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika — FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
+item_description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika: FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika — FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
+twitter_description: "KyberLib na mai da ƙaurar bankuna bayan ƙididdiga zuwa Rust mai amincin ƙwaƙwalwa da ana iya bincika: FIPS 203 ML-KEM, musafahar cakuda, da sassaucin ɓoyewa."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib da Ƙaurar Bankuna Bayan Ƙididdiga"
 twitter_url: "https://sebastienrousseau.com/ha/2026-06-12-kyberlib-da-kaurar-bankuna-bayan-kididdiga"
-excerpt: "KyberLib na juya ƙaurar bankuna bayan ƙididdiga daga takardar manufofi zuwa Rust da ana iya bincika — kunshe makullai na FIPS 203 ML-KEM, musafahar cakuda ta gargajiya da bayan ƙididdiga, tattarawar no_std don HSMs, iyakokin abstraction masu sassaucin ɓoyewa, da shaidar gudanarwa ta DORA Article 5 da hukumomin gudanarwa ke buƙata yanzu."
+excerpt: "KyberLib na juya ƙaurar bankuna bayan ƙididdiga daga takardar manufofi zuwa Rust da ana iya bincika: kunshe makullai na FIPS 203 ML-KEM, musafahar cakuda ta gargajiya da bayan ƙididdiga, tattarawar no_std don HSMs, iyakokin abstraction masu sassaucin ɓoyewa, da shaidar gudanarwa ta DORA Article 5 da hukumomin gudanarwa ke buƙata yanzu."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ababen more rayuwa na banki a 2026 na fuskantar barazana ta tsari mai sananniyar ƙarshe: lissafi a matakin quantum zai karya musayar makullai ta RSA da ECC da ke kare zirga-zirgar bayanai a kan hanya a yau. Matakan tarayya da takardun manufofin masu sa-ido sun wayar da kai; aiwatarwar fasaha har yanzu tana warwatse. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> tsari ne na injiniya na buɗaɗɗen tushe da ke ƙaura da labarin bayan ƙididdiga zuwa lambar Rust ta zahiri mai amincin ƙwaƙwalwa — yana aiwatar da ML-KEM da NIST ya tsara (FIPS 203) a bayan iyakokin abstraction masu sassaucin ɓoyewa, don cibiyoyi su inganta tsaron sufuri da kunshe makullai kafin hare-haren "Store Now, Decrypt Later" su kai ga ma'ajiyarsu.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ababen more rayuwa na banki a 2026 na fuskantar barazana ta tsari mai sananniyar ƙarshe: lissafi a matakin quantum zai karya musayar makullai ta RSA da ECC da ke kare zirga-zirgar bayanai a kan hanya a yau. Matakan tarayya da takardun manufofin masu sa-ido sun wayar da kai; aiwatarwar fasaha har yanzu tana warwatse. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> tsari ne na injiniya na buɗaɗɗen tushe da ke ƙaura da labarin bayan ƙididdiga zuwa lambar Rust ta zahiri mai amincin ƙwaƙwalwa: yana aiwatar da ML-KEM da NIST ya tsara (FIPS 203) a bayan iyakokin abstraction masu sassaucin ɓoyewa, don cibiyoyi su inganta tsaron sufuri da kunshe makullai kafin hare-haren "Store Now, Decrypt Later" su kai ga ma'ajiyarsu.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan ɗauka</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Daga manufofi zuwa lambar da ana iya bincika.</strong> KyberLib na ƙaura da ɓoyewar bayan ƙididdiga daga taswirorin dabara marasa zahiri zuwa aiwatarwar Rust ta zahiri, mai saurin aiki, da ana iya yin awo da bincike a kanta.</li>
-  <li><strong>Aiwatar da FIPS 203 ML-KEM da aka tsara.</strong> Ɗakin karatun na aiwatar da ML-KEM — algorithm na kafa makulli da aka kammala a ƙarƙashin NIST FIPS 203 — yana riƙe dacewa daidai da tsammanin hukumomin duniya.</li>
+  <li><strong>Aiwatar da FIPS 203 ML-KEM da aka tsara.</strong> Ɗakin karatun na aiwatar da ML-KEM, algorithm na kafa makulli da aka kammala a ƙarƙashin NIST FIPS 203, yana riƙe dacewa daidai da tsammanin hukumomin duniya.</li>
   <li><strong>Sassaucin ɓoyewa ta ƙira.</strong> Tsayayyun iyakokin abstraction na bawa aikace-aikacen banki damar musanya tushen ɓoyewa ba tare da sake rubutu mai tsada da saurin kuskure ba.</li>
   <li><strong>Amincin ƙwaƙwalwa ta ƙarfin Rust.</strong> Dokokin mallaka na lokacin tattarawa na kawar da buffer overflow da ɗigon ƙwaƙwalwa da ke addabar tsofaffin ɗakunan karatu na ɓoyewa na tushen C, a gudun zero-cost abstraction.</li>
   <li><strong>Rage alhakin amana.</strong> Shaidar ƙaura da ana iya gani da gwadawa na bawa daraktoci rikodin "matakan da suka dace" da binciken alhakin kai na DORA Article 5 ke buƙata.</li>
@@ -110,23 +110,23 @@ site_software: "Static Site Generator, Rust"
 > **Taƙaitaccen Hukumar Gudanarwa / Manyan Abubuwan Ɗauka**
 >
 > - **Barazanar ta riga ta fara aiki.** Maƙiya na gudanar da girbin "Store Now, Decrypt Later" a yau; sirrin bayanai zai rushe baya-baya ranar da kwamfutar quantum mai ƙarfin karya ɓoyewa ta iso.
-> - **An kammala matakan.** NIST FIPS 203 (ML-KEM) da FIPS 204 (ML-DSA) na bawa kwamitocin bincike ma'auni bayyananne da ana iya gwadawa — babu sauran hujjar "muna jiran matakai".
+> - **An kammala matakan.** NIST FIPS 203 (ML-KEM) da FIPS 204 (ML-DSA) na bawa kwamitocin bincike ma'auni bayyananne da ana iya gwadawa: babu sauran hujjar "muna jiran matakai".
 > - **KyberLib shi ne tsarin injiniya.** Rust mai amincin ƙwaƙwalwa, tattarawar `no_std` don HSMs da katunan smart, da tsare-tsaren musafahar cakuda da ke kiyaye haɗin kai da tsarukan gargajiya.
-> - **Sassaucin ɓoyewa ita ce manufa mai ɗorewa.** Tsayayyun iyakokin abstraction na bawa tushen ɓoyewa damar canzawa ba tare da sake rubuta aikace-aikace ba — darasin da ya fi kowane algorithm guda rayuwa.
+> - **Sassaucin ɓoyewa ita ce manufa mai ɗorewa.** Tsayayyun iyakokin abstraction na bawa tushen ɓoyewa damar canzawa ba tare da sake rubuta aikace-aikace ba: darasin da ya fi kowane algorithm guda rayuwa.
 > - **Hukumar gudanarwa ce ke ɗauke da alhakin.** DORA Article 5 na ɗora wa daraktoci alhaki na kai; lambar ƙaura da ana iya bincika da gani ita ce shaidar da ke biyan wannan buƙata.
 >
 ---
 
 ## Me Yasa Wannan Aikin Buɗaɗɗen Tushe Ke Da Muhimmanci a 2026
 
-Yayin da ɓoyewar asymmetric ke gabatowa tsufa, barazanar ba ta jiran a gina kwamfutar quantum mai ƙarfin karya ɓoyewa ba. Maƙiya na aiwatar da hare-haren **"Store Now, Decrypt Later" (SNDL)** yanzu — suna girbin zirga-zirgar da aka ɓoye ta mu'amalar bankunan kamfanoni, sirrin kasuwanci, da sadarwar cibiyoyi, da nufin warware su da zarar ƙarfin quantum ya kammala. Ga banki, kowace musafaha ta gargajiya a kan layi a yau keta sirri ce mai ranar fashewa da aka jinkirta.
+Yayin da ɓoyewar asymmetric ke gabatowa tsufa, barazanar ba ta jiran a gina kwamfutar quantum mai ƙarfin karya ɓoyewa ba. Maƙiya na aiwatar da hare-haren **"Store Now, Decrypt Later" (SNDL)** yanzu: suna girbin zirga-zirgar da aka ɓoye ta mu'amalar bankunan kamfanoni, sirrin kasuwanci, da sadarwar cibiyoyi, da nufin warware su da zarar ƙarfin quantum ya kammala. Ga banki, kowace musafaha ta gargajiya a kan layi a yau keta sirri ce mai ranar fashewa da aka jinkirta.
 
 Hukumomin sa-ido sun mayar da martani da wajibai na zahiri:
 
-1. **DORA Article 6 (gudanar da haɗarin ICT)** na buƙatar cibiyoyi su zana taswira, su gano, su kuma rage raunuka a duk faɗin kadarorin ɓoyewarsu — har da musayar makullai ta asymmetric da ke ɓoye cikin middleware da babu wanda ya yi wa lissafi.
+1. **DORA Article 6 (gudanar da haɗarin ICT)** na buƙatar cibiyoyi su zana taswira, su gano, su kuma rage raunuka a duk faɗin kadarorin ɓoyewarsu: har da musayar makullai ta asymmetric da ke ɓoye cikin middleware da babu wanda ya yi wa lissafi.
 2. **NIST FIPS 203 da 204** na kafa matakan hukuma na bayan ƙididdiga don kunshe makullai (ML-KEM) da sa hannun dijital (ML-DSA), suna bawa kwamitocin bincike ma'auni da aka tsara wanda ake auna ci gaban ƙaura da shi.
 
-Aiwatar da wannan ƙaura ba tare da kawo cikas ga ayyuka masu gudana ba na buƙatar wuce takardun manufofi zuwa **ababen more rayuwa na ɓoyewa na buɗaɗɗen tushe da ana iya bincika**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") na bayar da daidai wannan: ɗakin karatu na Rust mai amincin ƙwaƙwalwa da ya dace da FIPS 203 wanda ke mai da sauyin bayan ƙididdiga zuwa bututun injiniya da ana iya aunawa da tabbatarwa — ya kuma karkatar da tattaunawar saka hannun jari ta fasaha zuwa Return on Resilience na zahiri.
+Aiwatar da wannan ƙaura ba tare da kawo cikas ga ayyuka masu gudana ba na buƙatar wuce takardun manufofi zuwa **ababen more rayuwa na ɓoyewa na buɗaɗɗen tushe da ana iya bincika**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") na bayar da daidai wannan: ɗakin karatu na Rust mai amincin ƙwaƙwalwa da ya dace da FIPS 203 wanda ke mai da sauyin bayan ƙididdiga zuwa bututun injiniya da ana iya aunawa da tabbatarwa, ya kuma karkatar da tattaunawar saka hannun jari ta fasaha zuwa Return on Resilience na zahiri.
 
 ## Ruwan Tabarau na Gine-gine
 
@@ -138,7 +138,7 @@ KyberLib na zama a bayan tsayayyun iyakokin API, yana kare manyan aikace-aikacen
 | **Harshe** | Aiwatarwar Rust mai amincin ƙwaƙwalwa | Yana kawar da raunukan lalacewar ƙwaƙwalwa (buffer overflow, use-after-free) da suka zama ruwan dare a C/C++ | Yawaitar dogaro da ke lalata amincin sarkar ginin |
 | **Abstraction** | Tsayayyun iyakoki masu sassaucin ɓoyewa | Aikace-aikace na canza algorithm a bayan interface guda yayin da matakai ke girma | Tushen da aka ɗaure da ƙarfi yana tilasta sake rubutu da hannu a kowace ƙaura ta gaba |
 | **Tura** | Musafahohin ɓoyewa ta cakuda | Yana haɗa KEMs na bayan ƙididdiga da algorithms na gargajiya cikin ambulan mai naɗi biyu | Asarar haɗin kai da tsofaffin tsaruka ko ɓatan daidaitawa a shiru |
-| **Tabbaci** | Asalin SLSA Level 3 da gwaje-gwaje da ana iya bincika | Yana tabbatar da tushen lamba da asalinta; ana iya bincika misalai layi-layi | Wasan kwaikwayo na tsaro — ɗakunan karatu na baƙin akwati waɗanda kurakuran aiwatarwarsu ke bayyana a samarwa |
+| **Tabbaci** | Asalin SLSA Level 3 da gwaje-gwaje da ana iya bincika | Yana tabbatar da tushen lamba da asalinta; ana iya bincika misalai layi-layi | Wasan kwaikwayo na tsaro: ɗakunan karatu na baƙin akwati waɗanda kurakuran aiwatarwarsu ke bayyana a samarwa |
 
 ## Alamomin Aiki da Za A Bi
 
@@ -154,17 +154,17 @@ Nuna bin ƙa'idar bayan ƙididdiga ga hukumomin gudanarwa da masu sa-ido na nufi
 
 ## Me Yasa Rust Ke Da Muhimmanci ga Ɓoyewar Bayan Ƙididdiga
 
-Aiwatar da algorithms na bayan ƙididdiga irin su ML-KEM na buƙatar hadaddun ayyukan lissafi na ƙananan matakai a kan zoben polynomial. A tarihi, gudanar da waɗannan ayyuka a gudun samarwa na nufin C/C++ ko assembly da aka rubuta da hannu — babban filin hari na lalacewar ƙwaƙwalwa, a daidai lambar da banki ba zai iya ɗaukar kuskurenta ba.
+Aiwatar da algorithms na bayan ƙididdiga irin su ML-KEM na buƙatar hadaddun ayyukan lissafi na ƙananan matakai a kan zoben polynomial. A tarihi, gudanar da waɗannan ayyuka a gudun samarwa na nufin C/C++ ko assembly da aka rubuta da hannu: babban filin hari na lalacewar ƙwaƙwalwa, a daidai lambar da banki ba zai iya ɗaukar kuskurenta ba.
 
 Rust na canza matsayin tsaro na injiniyancin ɓoyewa ta hanyoyi uku na zahiri:
 
 1. **Amincin ƙwaƙwalwa na lokacin tattarawa.** Tsarin mallaka na Rust na tabbatar da cewa an hana buffer overflow, double free, da kurakuran use-after-free tun a lokacin tattarawa. Wannan na da muhimmanci sosai ga ɗakunan karatu na bayan ƙididdiga, inda girman makullai da ciphertexts ya fi na takwarorinsu na gargajiya yawa.
 2. **Abstraction marasa tsada kuma tabbatattu.** Rust na tattarawa zuwa lambar inji ta asali ba tare da garbage collector ba, don haka gudun aiki da sawun ƙwaƙwalwa na kai ko wuce na ɗakunan karatu na tushen C tare da kiyaye aminci.
-3. **Dacewar `no_std`.** KyberLib na tattarawa ba tare da daidaitaccen ɗakin karatu na Rust ba, don haka yana gudana a yanayi masu ƙayyadewa na bare-metal — har da Hardware Security Modules da katunan smart — yana riƙe ɓoyewa ta matakin banki cikin iyakokin tsaro na zahiri.
+3. **Dacewar `no_std`.** KyberLib na tattarawa ba tare da daidaitaccen ɗakin karatu na Rust ba, don haka yana gudana a yanayi masu ƙayyadewa na bare-metal, har da Hardware Security Modules da katunan smart, yana riƙe ɓoyewa ta matakin banki cikin iyakokin tsaro na zahiri.
 
 ## Ƙirƙirar Gine-gine Mai Sassaucin Ɓoyewa
 
-Halin gazawa na gargajiya a ƙaurar ɓoyewa shi ne ɗaurin lamba da ƙarfi: zato na musamman na algorithm da aka saka kai tsaye cikin dabarar aikace-aikace, wanda ake sake ganowa cikin zafi a kowane sauyi. Manufa mai ɗorewa ta 2026 ita ce **sassaucin ɓoyewa** — shimfiɗar abstraction da ke ɗaukar algorithms a matsayin modules masu musanyuwa a bayan tsayayyen interface, don ƙaurar gaba ta zama sauyin daidaitawa maimakon sake rubuta dukan kadarori.
+Halin gazawa na gargajiya a ƙaurar ɓoyewa shi ne ɗaurin lamba da ƙarfi: zato na musamman na algorithm da aka saka kai tsaye cikin dabarar aikace-aikace, wanda ake sake ganowa cikin zafi a kowane sauyi. Manufa mai ɗorewa ta 2026 ita ce **sassaucin ɓoyewa**: shimfiɗar abstraction da ke ɗaukar algorithms a matsayin modules masu musanyuwa a bayan tsayayyen interface, don ƙaurar gaba ta zama sauyin daidaitawa maimakon sake rubuta dukan kadarori.
 
 Jerin da ke ƙasa na nuna yadda naɗin sassaucin ɓoyewa na KyberLib ke daidaita musafahar musayar makullai ta cakuda (ta gargajiya tare da ta bayan ƙididdiga):
 
@@ -213,7 +213,7 @@ Ambulan cakuda shi ne dalla-dallar da ke da muhimmanci a aikace. Har sai tushen 
 
 Tsaron bayan ƙididdiga ba batun ɓoyewa na ofishin baya ba ne; batun gudanarwa ne na hukumar gudanarwa mai hannun jari na kai. Ya kamata manyan manajoji su tsara ƙaurar ta fuskar alhakin amana:
 
-- **DORA Article 5 (gudanarwa da ƙungiya)** na ɗora wa hukumar daraktoci alhaki na kai kan tsaron ICT. Gwaje-gwajen buɗaɗɗen tushe da ana iya gani su ne shaidar kai tsaye da binciken alhakin kai ke nema — "mun zaɓi aiwatarwar FIPS 203 da ana iya bincika kuma ga sakamakon gwajin dacewarta" amsa ce da za a iya karewa; "mai sayar mana ya tabbatar mana" ba haka ba ce.
+- **DORA Article 5 (gudanarwa da ƙungiya)** na ɗora wa hukumar daraktoci alhaki na kai kan tsaron ICT. Gwaje-gwajen buɗaɗɗen tushe da ana iya gani su ne shaidar kai tsaye da binciken alhakin kai ke nema: "mun zaɓi aiwatarwar FIPS 203 da ana iya bincika kuma ga sakamakon gwajin dacewarta" amsa ce da za a iya karewa; "mai sayar mana ya tabbatar mana" ba haka ba ce.
 - **Gudanar da haɗarin model (US Fed SR 11-7 / UK PRA SS1/23)** na shafar gine-ginen naɗin ɓoyewa kamar yadda yake shafar models na farashi. Ya kamata shimfiɗoyin abstraction su bi ta tabbatarwar MRM, har da aiki a ƙarƙashin yanayin tarwatsewa mai tsanani.
 - **Jarin haɗarin aiki na Basel III** na sakawa balagar sarrafawa da aka nuna lada. Musafahohin cakuda da aka gwada na rage bayanin haɗarin aiki na cibiyar na dogon lokaci, suna rage ƙarin jari da kuma sako ƙarfin ma'auni don amfanin baitulmali mai aiki.
 
@@ -225,7 +225,7 @@ G-SIBs na gudanar da kadarorin mu'amala masu cike da tsofaffin tsaruka, don haka
 
 ### Bankunan Mu'amala da na Kamfanoni
 
-Sirri a kan hanyoyin biyan kuɗi shi ne jigon kasuwancin. Saboda KyberLib na tattarawa zuwa na'urorin bare-metal na `no_std`, bankunan mu'amala za su iya tura musafahohin bayan ƙididdiga kai tsaye cikin na'urorin tuƙin biyan kuɗi na gefe da na gudanar da liquidity — ba a shimfiɗar aikace-aikace kawai ba.
+Sirri a kan hanyoyin biyan kuɗi shi ne jigon kasuwancin. Saboda KyberLib na tattarawa zuwa na'urorin bare-metal na `no_std`, bankunan mu'amala za su iya tura musafahohin bayan ƙididdiga kai tsaye cikin na'urorin tuƙin biyan kuɗi na gefe da na gudanar da liquidity: ba a shimfiɗar aikace-aikace kawai ba.
 
 ### Bankunan Yanki da Ƙanana
 

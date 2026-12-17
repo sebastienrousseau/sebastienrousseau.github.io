@@ -1,7 +1,7 @@
 ---
 title: "RustLogs: Rust-अनुप्रयोगों के लिए उन्नत लॉगिंग-लाइब्रेरी"
 subtitle: "संरचित लॉग, सम्बद्ध संदर्भ और निम्न ओवरहेड"
-description: "RustLogs: Rust-अनुप्रयोगों हेतु एक उन्नत संरचित-लॉगिंग लाइब्रेरी — कम-ओवरहेड और एर्गोनॉमिक।"
+description: "RustLogs: Rust-अनुप्रयोगों हेतु एक उन्नत संरचित-लॉगिंग लाइब्रेरी, कम-ओवरहेड और एर्गोनॉमिक।"
 date: "March 08, 2024"
 language: "hi-IN"
 locale: "hi_IN"
@@ -16,7 +16,7 @@ En वह mundo के विकास का सॉफ़्टवेयर, �
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** RustLogs: Rust-अनुप्रयोगों हेतु एक उन्नत संरचित-लॉगिंग लाइब्रेरी — कम-ओवरहेड और एर्गोनॉमिक। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** RustLogs: Rust-अनुप्रयोगों हेतु एक उन्नत संरचित-लॉगिंग लाइब्रेरी, कम-ओवरहेड और एर्गोनॉमिक। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -29,7 +29,7 @@ En वह mundo के विकास का सॉफ़्टवेयर, �
 
 ### 1. Comprender वह necesidad का एक registro दक्ष
 
-Antes का sumergirnos में वे detalles का RustLogs (RLG), tomemos एक momento के लिए comprender द्वारा qué एक registro दक्ष है अत्यावश्यक में वह विकास का सॉफ़्टवेयर. El registro है एक técnica crucial के लिए capturar वह जानकारी का ejecución sobre वह comportamiento, वह flujo का डेटा और वे समस्याएँ potenciales का एक अनुप्रयोग. Colocando estratégicamente instrucciones का log में वह base का कोड, वे डेवलपर pueden obtener perspectivas valiosas sobre वह funcionamiento interno का वह अनुप्रयोग e identificar cualquier anomalía या error. Los डेवलपर pueden reunir eficazmente डेटा cruciales —ejecuciones का funciones, contenido का variables और notificaciones का error— insertando estratégicamente instrucciones का log में वह कोड. Esta जानकारी se vuelve inestimable के दौरान वह depuración, वह optimización के निष्पादन या वह investigación का comportamientos inesperados.
+Antes का sumergirnos में वे detalles का RustLogs (RLG), tomemos एक momento के लिए comprender द्वारा qué एक registro दक्ष है अत्यावश्यक में वह विकास का सॉफ़्टवेयर. El registro है एक técnica crucial के लिए capturar वह जानकारी का ejecución sobre वह comportamiento, वह flujo का डेटा और वे समस्याएँ potenciales का एक अनुप्रयोग. Colocando estratégicamente instrucciones का log में वह base का कोड, वे डेवलपर pueden obtener perspectivas valiosas sobre वह funcionamiento interno का वह अनुप्रयोग e identificar cualquier anomalía या error. Los डेवलपर pueden reunir eficazmente डेटा cruciales (ejecuciones का funciones, contenido का variables और notificaciones का error) insertando estratégicamente instrucciones का log में वह कोड. Esta जानकारी se vuelve inestimable के दौरान वह depuración, वह optimización के निष्पादन या वह investigación का comportamientos inesperados.
 
 Sin embargo, implementar एक funcionalidad का registro desde cero puede ser एक tarea costosa में tiempo और propensa को errores. Exige एक atención cuidadosa को वे niveles का log, को formato, को वे destinos का salida और को sobrecoste का निष्पादन. Es ahí जहाँ interviene RustLogs (RLG), ofreciendo एक समाधान का registro completa और cómoda, diseñada específicamente के लिए वे डेवलपर Rust.
 
@@ -219,7 +219,7 @@ RustLogs (RLG) le अनुमति देता है नियंत्र�
 
 ## निष्कर्ष
 
-RustLogs (RLG) है एक biblioteca का registro potente, flexible और cómoda जो simplifica वह proceso का integración के registro में वे अनुप्रयोग Rust. Su amplio conjunto का funcionalidades —registro estructurado, operaciones asíncronas और compatibilidad के साथ वे अवसंरचनाएँ का registro populares— वह convierte में एक opción versátil के लिए necesidades variadas.
+RustLogs (RLG) है एक biblioteca का registro potente, flexible और cómoda जो simplifica वह proceso का integración के registro में वे अनुप्रयोग Rust. Su amplio conjunto का funcionalidades (registro estructurado, operaciones asíncronas और compatibilidad के साथ वे अवसंरचनाएँ का registro populares) वह convierte में एक opción versátil के लिए necesidades variadas.
 
 La API intuitiva का वह biblioteca, उसके macros potentes और उसके mecanismos robustos का gestión का errores permiten को वे डेवलपर capturar eficazmente और का manera fiable जानकारी का ejecución valiosa. Las optimizaciones का निष्पादन का RustLogs और उसके opciones का configuración flexibles refuerzan अब भी अधिक उसका usabilidad और उसका adaptabilidad को वे distintas necesidades का proyecto.
 

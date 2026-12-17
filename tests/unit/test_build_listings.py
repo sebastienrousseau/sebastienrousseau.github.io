@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""The article listing generator — pagination, cards, share rails, archives.
+"""The article listing generator: pagination, cards, share rails, archives.
 
 scripts/generators/build_listings.py had 219 uncovered statements. It builds
 every paged listing and year archive, in English and in 34 locales, so an

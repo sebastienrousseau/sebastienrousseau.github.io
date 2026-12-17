@@ -16,10 +16,10 @@ keywords: "Alien Studio, IA generativa, fotografia, arte, Midjourney, DALL-E, St
 >
 > **Punti chiave**
 >
-> - **Workflow professionale** — combinazione di prompting, iterazione e post-produzione.
-> - **Coerenza stilistica** — tecniche per mantenere identità visiva tra immagini.
-> - **Strumenti** — Midjourney, DALL-E, Stable Diffusion e l'ecosistema di plugin emergente.
-> - **Etica e diritti** — questioni aperte su copyright e attribuzione che il settore deve ancora risolvere.
+> - **Workflow professionale**: combinazione di prompting, iterazione e post-produzione.
+> - **Coerenza stilistica**: tecniche per mantenere identità visiva tra immagini.
+> - **Strumenti**: Midjourney, DALL-E, Stable Diffusion e l'ecosistema di plugin emergente.
+> - **Etica e diritti**: questioni aperte su copyright e attribuzione che il settore deve ancora risolvere.
 
 ---
 

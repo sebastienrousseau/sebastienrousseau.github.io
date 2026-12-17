@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/lang-router.js — pure-logic + integrated fetch handler.
+ * Tests for workers/lang-router.js: pure-logic + integrated fetch handler.
  *
  * Run from repo root:
  *   node --test --experimental-test-coverage \
@@ -63,7 +63,7 @@ function resetLog() {
 }
 
 function makeRequest(url, opts = {}) {
-  // The Worker only reads .method, .url, .headers — Node's Request honours
+  // The Worker only reads .method, .url, .headers: Node's Request honours
   // GET-with-Body restrictions, so build manually when we need POST with
   // a header-only payload.
   const headers = new Headers(opts.headers || {});
@@ -246,7 +246,7 @@ test('ACTIVE_LANGS_FALLBACK is the same Set as ACTIVE_LANGS', () => {
 });
 
 // ---------------------------------------------------------------------------
-// getActiveLangs — ASSETS-binding-aware lookup with fallback
+// getActiveLangs: ASSETS-binding-aware lookup with fallback
 // ---------------------------------------------------------------------------
 
 test('getActiveLangs: no env → fallback set', async () => {
@@ -341,7 +341,7 @@ test('getActiveLangs: ASSETS.fetch returns falsy → falls back', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// recordRedirect — Analytics Engine telemetry, fire-and-forget
+// recordRedirect: Analytics Engine telemetry, fire-and-forget
 // ---------------------------------------------------------------------------
 
 test('recordRedirect: no env.AE → no-op (no throw)', () => {
@@ -612,7 +612,7 @@ test('withSecurityHeaders works on a 302 redirect response', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Integrated handler.fetch — covers every branch of the routing decision tree.
+// Integrated handler.fetch: covers every branch of the routing decision tree.
 // ---------------------------------------------------------------------------
 
 test('handler: POST request passes through with security headers', async () => {
@@ -807,7 +807,7 @@ test('handler: formspree.io is allowlisted by every response CSP', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// ActivityPub delegation — exercised via /actor (the AP route that needs
+// ActivityPub delegation: exercised via /actor (the AP route that needs
 // no origin fetch, so the lang-router test stays origin-free). The
 // activitypub.js module owns its own coverage; this only verifies the
 // router's truthy fast-path branch.
@@ -886,8 +886,8 @@ test('handler: /actor delegates to ActivityPub handler, skips locale + CSP path'
   resetLog();
   const res = await callHandler(makeRequest('https://sebastienrousseau.com/actor'));
   // While PUBLIC_KEY_PEM is the placeholder, activitypub.js short-circuits to
-  // 503 + text/plain (see commit e9caa541cd). The router's responsibility —
-  // delegate to AP, never pass to origin — is still what we assert. When a
+  // 503 + text/plain (see commit e9caa541cd). The router's responsibility (
+  // delegate to AP, never pass to origin) is still what we assert. When a
   // real RSA-2048 key replaces the PEM, flip these back to 200 + /activity\+json/.
   assert.equal(res.status, 503);
   assert.match(res.headers.get('content-type'), /text\/plain/);

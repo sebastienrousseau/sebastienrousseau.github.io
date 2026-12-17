@@ -12,7 +12,7 @@
     {
       "name": "list_message_types",
       "title": "List pain message types",
-      "description": "List every supported ISO 20022 pain message type and its human name.\n\nUse this first, before any generation or validation call, to discover\nthe exact ``message_type`` strings this server accepts. Do not use it to\nfetch a type's fields or schema — call ``get_required_fields`` or\n``get_input_schema`` for that.\n\nReturns a list of ``{\"message_type\": ..., \"name\": ...}`` dictionaries,\none per supported message type (e.g. ``pain.001.001.09``).\n",
+      "description": "List every supported ISO 20022 pain message type and its human name.\n\nUse this first, before any generation or validation call, to discover\nthe exact ``message_type`` strings this server accepts. Do not use it to\nfetch a type's fields or schema: call ``get_required_fields`` or\n``get_input_schema`` for that.\n\nReturns a list of ``{\"message_type\": ..., \"name\": ...}`` dictionaries,\none per supported message type (e.g. ``pain.001.001.09``).\n",
       "inputSchema": {
         "properties": {},
         "title": "list_message_typesArguments",
@@ -194,7 +194,7 @@
             "type": "string"
           },
           "value": {
-            "description": "The identifier string to check — an IBAN or BIC/SWIFT code matching the chosen kind.",
+            "description": "The identifier string to check: an IBAN or BIC/SWIFT code matching the chosen kind.",
             "title": "Value",
             "type": "string"
           }
@@ -428,7 +428,7 @@
     {
       "name": "parse_camt053",
       "title": "Parse camt.053 statement file",
-      "description": "Parse a camt.053 bank-statement XML file on disk into structured data.\n\nUse this to read a bank's account statement (the reply that confirms\nsettlement) into a header + entry list. Reads ``xml_file_path`` from the\nlocal filesystem. For the payment-status reply (accepted/rejected per\ntransaction) use ``parse_pain002`` instead; to validate a camt.053\nstring you already hold, this is not it — this tool needs a file path.\n\nWraps :func:`pain001.parse_camt053_statement`. When ``xsd_file_path``\nis provided, the document is first validated against that XSD; on a\nschema or parse error the tool returns ``{\"error\": ...}`` rather than\nraising.\n\nArgs:\n    xml_file_path: Filesystem path to the camt.053 XML statement.\n    xsd_file_path: Optional path to a camt.053 XSD for upfront\n        validation.\n\nReturns:\n    A compact dict with the statement header and entry list, or an\n    ``{\"error\": ...}`` payload on failure.\n",
+      "description": "Parse a camt.053 bank-statement XML file on disk into structured data.\n\nUse this to read a bank's account statement (the reply that confirms\nsettlement) into a header + entry list. Reads ``xml_file_path`` from the\nlocal filesystem. For the payment-status reply (accepted/rejected per\ntransaction) use ``parse_pain002`` instead; to validate a camt.053\nstring you already hold, this is not it: this tool needs a file path.\n\nWraps :func:`pain001.parse_camt053_statement`. When ``xsd_file_path``\nis provided, the document is first validated against that XSD; on a\nschema or parse error the tool returns ``{\"error\": ...}`` rather than\nraising.\n\nArgs:\n    xml_file_path: Filesystem path to the camt.053 XML statement.\n    xsd_file_path: Optional path to a camt.053 XSD for upfront\n        validation.\n\nReturns:\n    A compact dict with the statement header and entry list, or an\n    ``{\"error\": ...}`` payload on failure.\n",
       "inputSchema": {
         "properties": {
           "xml_file_path": {
@@ -466,7 +466,7 @@
     {
       "name": "parse_pain002",
       "title": "Parse pain.002 status report file",
-      "description": "Parse a pain.002 payment-status report file on disk into structured data.\n\nUse this to read the bank's acknowledgement of a submitted pain.001 —\nthe per-transaction accepted/rejected status and reason codes. Reads\n``xml_file_path`` from the local filesystem. For the account statement\nthat later confirms booked entries, use ``parse_camt053`` instead.\n\nWraps :func:`pain001.parse_pain002_report`. When ``xsd_file_path`` is\nprovided, the document is first validated against that XSD; on a\nschema or parse error the tool returns ``{\"error\": ...}`` rather than\nraising.\n\nArgs:\n    xml_file_path: Filesystem path to the pain.002 XML report.\n    xsd_file_path: Optional path to a pain.002 XSD for upfront\n        validation.\n\nReturns:\n    A dict with the group header and transaction statuses, or an\n    ``{\"error\": ...}`` payload on failure.\n",
+      "description": "Parse a pain.002 payment-status report file on disk into structured data.\n\nUse this to read the bank's acknowledgement of a submitted pain.001: \nthe per-transaction accepted/rejected status and reason codes. Reads\n``xml_file_path`` from the local filesystem. For the account statement\nthat later confirms booked entries, use ``parse_camt053`` instead.\n\nWraps :func:`pain001.parse_pain002_report`. When ``xsd_file_path`` is\nprovided, the document is first validated against that XSD; on a\nschema or parse error the tool returns ``{\"error\": ...}`` rather than\nraising.\n\nArgs:\n    xml_file_path: Filesystem path to the pain.002 XML report.\n    xsd_file_path: Optional path to a pain.002 XSD for upfront\n        validation.\n\nReturns:\n    A dict with the group header and transaction statuses, or an\n    ``{\"error\": ...}`` payload on failure.\n",
       "inputSchema": {
         "properties": {
           "xml_file_path": {
@@ -577,7 +577,7 @@
     {
       "name": "migrate_records",
       "title": "Migrate records between versions",
-      "description": "Migrate flat payment records between two pain.001 schema versions.\n\nUse this to upgrade/downgrade records when your bank requires a\ndifferent pain.001 version than your source data uses (e.g. move\n``.03`` rows to ``.09``); it reports which fields were renamed, derived,\nor dropped. This transforms records only — run ``validate_records``\nafterwards, then ``generate_message`` to emit XML.\n\nWraps :class:`pain001.migration.VersionMapper`. Returns the\nmigrated rows plus a summary of which fields were renamed,\nderived, or dropped; ``{\"error\": ...}`` if either version is\nunsupported.\n\nArgs:\n    records: Records in the ``from_version`` shape.\n    from_version: Source pain.001 version (e.g. ``\"pain.001.001.03\"``).\n    to_version: Target pain.001 version (e.g. ``\"pain.001.001.09\"``).\n\nReturns:\n    ``{\"records\": [...], \"migrated\": int, \"from\": str, \"to\": str}``\n    or ``{\"error\": ...}``.\n",
+      "description": "Migrate flat payment records between two pain.001 schema versions.\n\nUse this to upgrade/downgrade records when your bank requires a\ndifferent pain.001 version than your source data uses (e.g. move\n``.03`` rows to ``.09``); it reports which fields were renamed, derived,\nor dropped. This transforms records only: run ``validate_records``\nafterwards, then ``generate_message`` to emit XML.\n\nWraps :class:`pain001.migration.VersionMapper`. Returns the\nmigrated rows plus a summary of which fields were renamed,\nderived, or dropped; ``{\"error\": ...}`` if either version is\nunsupported.\n\nArgs:\n    records: Records in the ``from_version`` shape.\n    from_version: Source pain.001 version (e.g. ``\"pain.001.001.03\"``).\n    to_version: Target pain.001 version (e.g. ``\"pain.001.001.09\"``).\n\nReturns:\n    ``{\"records\": [...], \"migrated\": int, \"from\": str, \"to\": str}``\n    or ``{\"error\": ...}``.\n",
       "inputSchema": {
         "properties": {
           "records": {
@@ -590,12 +590,12 @@
             "type": "array"
           },
           "from_version": {
-            "description": "Source pain.001 schema version the records currently use, e.g. 'pain.001.001.03' — see list_message_types.",
+            "description": "Source pain.001 schema version the records currently use, e.g. 'pain.001.001.03': see list_message_types.",
             "title": "From Version",
             "type": "string"
           },
           "to_version": {
-            "description": "Target pain.001 schema version to migrate the records to, e.g. 'pain.001.001.09' — see list_message_types.",
+            "description": "Target pain.001 schema version to migrate the records to, e.g. 'pain.001.001.09': see list_message_types.",
             "title": "To Version",
             "type": "string"
           }
@@ -687,11 +687,11 @@
     {
       "name": "convert_mt101",
       "title": "Convert MT101 to pain.001 records",
-      "description": "Convert a legacy SWIFT MT101 message into pain.001-ready records.\n\nUse this to bridge the Nov-2025+ SWIFT MT→MX migration: parse an MT101\n(*Request for Transfer*) into the flat records the other tools consume —\nfeed the result straight to ``validate_records`` /\n``validate_payment_scheme`` and then ``generate_message`` to emit\npain.001.001.09 XML. An MT101 can request many transfers (repeating\nsequence B), so this returns *one record per transaction*. Operates on\nthe supplied text only; no file is read or written.\n\nWraps :func:`pain001_loader_mt101.loader.parse_mt101`. Sequence-A\nordering-customer / account-servicing fields apply to every transaction\nunless a sequence-B block overrides them; fields the MT101 does not\ncarry are synthesised to schema defaults (``payment_method`` ``\"TRF\"``,\n``service_level_code`` ``\"SEPA\"``, etc.).\n\nArgs:\n    mt101_text: The MT101 payload as a string.\n\nReturns:\n    A list of flat pain.001 records (one per transaction), or an\n    ``{\"error\": ...}`` dict if the MT101 is missing a mandatory field\n    (``:20:``, ``:30:``, or per transaction ``:21:`` / ``:32B:`` /\n    a named beneficiary) or is otherwise malformed.\n",
+      "description": "Convert a legacy SWIFT MT101 message into pain.001-ready records.\n\nUse this to bridge the Nov-2025+ SWIFT MT→MX migration: parse an MT101\n(*Request for Transfer*) into the flat records the other tools consume, \nfeed the result straight to ``validate_records`` /\n``validate_payment_scheme`` and then ``generate_message`` to emit\npain.001.001.09 XML. An MT101 can request many transfers (repeating\nsequence B), so this returns *one record per transaction*. Operates on\nthe supplied text only; no file is read or written.\n\nWraps :func:`pain001_loader_mt101.loader.parse_mt101`. Sequence-A\nordering-customer / account-servicing fields apply to every transaction\nunless a sequence-B block overrides them; fields the MT101 does not\ncarry are synthesised to schema defaults (``payment_method`` ``\"TRF\"``,\n``service_level_code`` ``\"SEPA\"``, etc.).\n\nArgs:\n    mt101_text: The MT101 payload as a string.\n\nReturns:\n    A list of flat pain.001 records (one per transaction), or an\n    ``{\"error\": ...}`` dict if the MT101 is missing a mandatory field\n    (``:20:``, ``:30:``, or per transaction ``:21:`` / ``:32B:`` /\n    a named beneficiary) or is otherwise malformed.\n",
       "inputSchema": {
         "properties": {
           "mt101_text": {
-            "description": "A legacy SWIFT MT101 (Request for Transfer) message as text — a bare ':tag:' field list or a raw '{4:...-}' block-4 envelope. An MT101 may carry several sequence-B transfers; each becomes its own record.",
+            "description": "A legacy SWIFT MT101 (Request for Transfer) message as text: a bare ':tag:' field list or a raw '{4:...-}' block-4 envelope. An MT101 may carry several sequence-B transfers; each becomes its own record.",
             "title": "Mt101 Text",
             "type": "string"
           }

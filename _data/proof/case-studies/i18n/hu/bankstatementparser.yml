@@ -1,5 +1,5 @@
-title: BankStatementParser — egységes tranzakciós intelligencia a treasury számára
-banner_alt: Modern pénzügyi iroda éjszaka — az egységes tranzakciós intelligenciát jelképezi a CAMT, MT940,
+title: BankStatementParser, egységes tranzakciós intelligencia a treasury számára
+banner_alt: Modern pénzügyi iroda éjszaka, az egységes tranzakciós intelligenciát jelképezi a CAMT, MT940,
   OFX és CSV bankkivonat-formátumokon át
 sector: Nyílt forráskód · Vállalati treasury · Kockázati adatok összesítése
 role: Szerző és karbantartó
@@ -12,7 +12,7 @@ outcome_highlights:
 - label: A kockázati adatok összesítéséhez igazítva
 - label: Szabadon használható, forkolható, auditálható
 pull_quote: „Sémával ellenőrzött CAMT / MT940 / PAIN értelmezők, OCR tartalék a beszkennelt PDF-ekhez,
-  determinisztikus mezőleképezés, SR 11-7 szintű auditbizonyíték — minden átalakítási lépés rögzítve és
+  determinisztikus mezőleképezés, SR 11-7 szintű auditbizonyíték, minden átalakítási lépés rögzítve és
   reprodukálható.”
 problem: A vállalati treasury csapatok CAMT, PAIN.001, MT940, OFX, CSV és beszkennelt PDF formátumban
   kapnak bankkivonatokat több tucat banktól. Minden formátum más mezőjelentéseket, kódolásokat és kétértelműségeket
@@ -28,7 +28,7 @@ rigour:
 - metric: Egységesítés
   value: Egyetlen, egységes tranzakciós rekordséma
 - metric: Auditnyom
-  value: Mezőnkénti eredet — a forrásformátum és az értelmező verziója soronként naplózva
+  value: Mezőnkénti eredet, a forrásformátum és az értelmező verziója soronként naplózva
 - metric: Licenc
 validation:
 - 'Szerepel a 2026. 06. 14-i írásban: From Bank Statements to Unified Transaction Intelligence'

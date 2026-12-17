@@ -43,8 +43,8 @@ def test_load_studies_skips_bad_yaml_and_missing_slug(
     assert bcs._load_studies() == [{"slug": "good", "title": "Good"}]
     err = capsys.readouterr().err
     assert "skip b-broken.yml" in err
-    assert "skip c-noslug.yml — missing slug" in err
-    assert "skip d-empty.yml — missing slug" in err
+    assert "skip c-noslug.yml: missing slug" in err
+    assert "skip d-empty.yml: missing slug" in err
 
 
 def test_load_overlay_missing_and_broken(

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Wurin aikin ofishin kuɗi na zamani da daddare — alamar samfurin mu'amala mai haɗin kai da BankStatementParser ke ginawa daga CAMT, PAIN.001, MT940, OFX, CSV, da PDF da aka duba"
+banner_alt: "Wurin aikin ofishin kuɗi na zamani da daddare: alamar samfurin mu'amala mai haɗin kai da BankStatementParser ke ginawa daga CAMT, PAIN.001, MT940, OFX, CSV, da PDF da aka duba"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser da Fahimtar Mu'amala"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser kayan aiki ne na Python na buɗaɗɗen tushe da ke mai da CAMT, PAIN.001, MT940, OFX/QFX, CSV, da PDF da aka duba zuwa samfurin mu'amala mai haɗin kai wanda ma'aikatar kuɗi za ta iya bincika — bincike na musamman, madadin LLM, OCR, tabbatar da ma'auni, da bita."
+excerpt: "BankStatementParser kayan aiki ne na Python na buɗaɗɗen tushe da ke mai da CAMT, PAIN.001, MT940, OFX/QFX, CSV, da PDF da aka duba zuwa samfurin mu'amala mai haɗin kai wanda ma'aikatar kuɗi za ta iya bincika: bincike na musamman, madadin LLM, OCR, tabbatar da ma'auni, da bita."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -89,13 +89,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="A taƙaice">
 
-**TL;DR.** Bayanan banki shaida ce ta aiki — amma suna zuwa cikin CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF na asali, da PDF da aka duba, kowanne da nasa keɓancewar. BankStatementParser kayan aiki ne na Python na buɗaɗɗen tushe da ke haɗa su zuwa samfurin mu'amala guda mai cin gashin bincike: bincike na musamman na ISO 20022, madadin LLM ga PDF masu rikitarwa, OCR ga abubuwan da aka duba, tabbatar da ma'auni, rabe-rabe, da yanayin bita mai mu'amala wanda ma'aikatar kuɗi za ta iya amfani da shi da gaske.
+**TL;DR.** Bayanan banki shaida ce ta aiki: amma suna zuwa cikin CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF na asali, da PDF da aka duba, kowanne da nasa keɓancewar. BankStatementParser kayan aiki ne na Python na buɗaɗɗen tushe da ke haɗa su zuwa samfurin mu'amala guda mai cin gashin bincike: bincike na musamman na ISO 20022, madadin LLM ga PDF masu rikitarwa, OCR ga abubuwan da aka duba, tabbatar da ma'auni, rabe-rabe, da yanayin bita mai mu'amala wanda ma'aikatar kuɗi za ta iya amfani da shi da gaske.
 
 **Manyan abubuwan ɗauka:**
 
 - **Samfurin mu'amala mai haɗin kai shi ne kayan aiki.** Bincike hanya ce; daidaitawa, hasashe, da bincike su ne sakamako.
 - **Na musamman tukuna, AI bayan.** Tsare-tsaren da aka tsara ana binciken su ta hanyar musamman; PDF masu rikitarwa kawai ke kaiwa ga madadin LLM/OCR.
-- **Tabbatar da ma'auni shi ne ƙofar amincewa.** Buɗewa + jimillar(motsi) = rufewa — ko an ƙi fayil ɗin, ba a shigo da shi a hankali ba.
+- **Tabbatar da ma'auni shi ne ƙofar amincewa.** Buɗewa + jimillar(motsi) = rufewa: ko an ƙi fayil ɗin, ba a shigo da shi a hankali ba.
 - **Rabe-rabe tafiyar aiki ce, ba samfuri ba.** Dokoki, shawarwari, da bita ta mutum sun fi rabe-rabe na ƙarshe-zuwa-ƙarshe mara haske.
 - **Buɗaɗɗen tushe shi ne hanyar bincike.** Ma'aikatar kuɗi da haɗari za su iya bincika kowace dokar bincike, kowane madadin, kowane umarni.
 

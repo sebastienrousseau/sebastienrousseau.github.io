@@ -1,5 +1,5 @@
-title: "BankStatementParser — intelijen transaksi terpadu untuk treasury"
-banner_alt: "Kantor keuangan modern di malam hari — melambangkan intelijen transaksi terpadu lintas format rekening koran CAMT, MT940, OFX, dan CSV"
+title: "BankStatementParser: intelijen transaksi terpadu untuk treasury"
+banner_alt: "Kantor keuangan modern di malam hari: melambangkan intelijen transaksi terpadu lintas format rekening koran CAMT, MT940, OFX, dan CSV"
 sector: "Sumber terbuka · Treasury korporat · Agregasi data risiko"
 role: "Penulis dan pengelola"
 status: "Produksi, dikelola aktif"
@@ -16,8 +16,8 @@ outcome_highlights:
 
 pull_quote: >
   "Parser CAMT / MT940 / PAIN tervalidasi skema, fallback OCR untuk PDF
-  hasil pindai, pemetaan kolom deterministik, bukti audit setara SR 11-7
-  — setiap langkah transformasi tercatat dan dapat direproduksi."
+  hasil pindai, pemetaan kolom deterministik, bukti audit setara SR 11-7:
+  setiap langkah transformasi tercatat dan dapat direproduksi."
 
 problem: >
   Tim treasury korporat menerima rekening koran dalam format CAMT,
@@ -40,7 +40,7 @@ rigour:
   - metric: "Target normalisasi"
     value: "Skema catatan transaksi tunggal yang terpadu"
   - metric: "Jejak audit"
-    value: "Provenans per kolom — format sumber + versi parser tercatat per baris"
+    value: "Provenans per kolom: format sumber + versi parser tercatat per baris"
   - metric: "Lisensi"
     value: "Apache-2.0 / MIT"
 

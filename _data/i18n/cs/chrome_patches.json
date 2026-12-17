@@ -1,21 +1,21 @@
 {
-  "_comment": "Czech chrome patches — DRAFT pending native review.",
+  "_comment": "Czech chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Přihlášení k odběru newsletteru\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — výzkumné poznámky o platbách, AI a postkvantové kryptografii. Žádný spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: výzkumné poznámky o platbách, AI a postkvantové kryptografii. Žádný spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vy@banka.cz\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Přihlášení k odběru newsletteru — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Přihlášení k odběru newsletteru · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

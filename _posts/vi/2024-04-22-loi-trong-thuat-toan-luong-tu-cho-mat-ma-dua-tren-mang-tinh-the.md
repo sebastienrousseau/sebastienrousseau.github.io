@@ -12,7 +12,7 @@ keywords: 'LWE, mạng tinh thể, mật mã, Chen, Kyber, PQC, hậu lượng t
 
 ![Mạng tinh thể an toàn](https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Một tuần sau khi Yilei Chen công bố một thuật toán lượng tử có khả năng phá vỡ Lattice-LWE, các nhà mật mã đã tìm thấy một lỗi nghiêm trọng. Tuyên bố đã được rút lại; CRYSTALS-Kyber an toàn — bây giờ.
+> **TL;DR.** Một tuần sau khi Yilei Chen công bố một thuật toán lượng tử có khả năng phá vỡ Lattice-LWE, các nhà mật mã đã tìm thấy một lỗi nghiêm trọng. Tuyên bố đã được rút lại; CRYSTALS-Kyber an toàn: bây giờ.
 >
 > **Điểm chính**
 >
@@ -33,7 +33,7 @@ Vào ngày 10 tháng 4 năm 2024, Yilei Chen của Tsinghua University đã đă
 
 ### Phát hiện lỗi
 
-Sau một tuần kiểm tra cẩn thận, các nhà mật mã — bao gồm Hongxun Wu (Berkeley) và những người khác — đã tìm thấy một lỗi trong các bằng chứng của Chen. Cụ thể, một bước trong các phân tích lấy mẫu Gaussian phụ thuộc vào một giả định không được biện minh.
+Sau một tuần kiểm tra cẩn thận, các nhà mật mã, bao gồm Hongxun Wu (Berkeley) và những người khác, đã tìm thấy một lỗi trong các bằng chứng của Chen. Cụ thể, một bước trong các phân tích lấy mẫu Gaussian phụ thuộc vào một giả định không được biện minh.
 
 Vào ngày 18 tháng 4, Chen đã thừa nhận lỗi và rút lại tuyên bố.
 
@@ -64,9 +64,9 @@ Sự kiện này không có nghĩa là Lattice-LWE an toàn vĩnh viễn. Nó ch
 
 Các ngân hàng triển khai PQC nên:
 
-1. **Tiếp tục triển khai Kyber** — nó vẫn an toàn theo hiểu biết hiện tại.
+1. **Tiếp tục triển khai Kyber**: nó vẫn an toàn theo hiểu biết hiện tại.
 2. **Sử dụng các sơ đồ hybrid** kết hợp Kyber với các giải pháp thay thế (ví dụ: McEliece dựa trên mã).
-3. **Xây dựng tính linh hoạt mật mã** — đảm bảo các giao thức có thể đàm phán các bộ mật mã.
+3. **Xây dựng tính linh hoạt mật mã**: đảm bảo các giao thức có thể đàm phán các bộ mật mã.
 4. **Theo dõi nghiên cứu** thường xuyên, không phải hàng năm.
 
 ## Triển vọng

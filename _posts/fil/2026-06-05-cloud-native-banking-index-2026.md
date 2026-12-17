@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Pattern ng circuit board na nagiging skyline ng siyudad — ang biswal na rehistro para sa cloud-native banking: platform-engineering primitives na itinahi sa operational fabric ng bangko."
+banner_alt: "Pattern ng circuit board na nagiging skyline ng siyudad: ang biswal na rehistro para sa cloud-native banking: platform-engineering primitives na itinahi sa operational fabric ng bangko."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Ang Cloud Native Banking Index 2026"
 short_name: "sebastienrousseau"
-subtitle: "Audit phase na ang DORA cloud resilience. Ang mga platform-engineering desisyong ginawa noong 2024-2025 ang pinag-aaralan ng 2026 supervisory cycle — Kubernetes paved roads, Backstage portal, GitOps, Open Policy Agent sa admission, OpenTelemetry end-to-end — ebidensiya ng Article 8 register bilang deployment artefact, hindi sa oras ng exam."
-excerpt: "Engineering blueprint para sa cloud-native banking sa DORA audit phase. Limang platform-engineering primitives — Kubernetes paved roads, Backstage portal, GitOps sa pamamagitan ng ArgoCD, Open Policy Agent admission, OpenTelemetry end-to-end — nagpoprodyus ng ebidensiya ng Article 8 register sa bilis ng pipeline. Taunang exit-execution test para sa CTPP-dependent na CIF batay sa BIA-derived RTO targets. Sovereign-cloud bilang engineering, hindi branding."
+subtitle: "Audit phase na ang DORA cloud resilience. Ang mga platform-engineering desisyong ginawa noong 2024-2025 ang pinag-aaralan ng 2026 supervisory cycle (Kubernetes paved roads, Backstage portal, GitOps, Open Policy Agent sa admission, OpenTelemetry end-to-end) ebidensiya ng Article 8 register bilang deployment artefact, hindi sa oras ng exam."
+excerpt: "Engineering blueprint para sa cloud-native banking sa DORA audit phase. Limang platform-engineering primitives (Kubernetes paved roads, Backstage portal, GitOps sa pamamagitan ng ArgoCD, Open Policy Agent admission, OpenTelemetry end-to-end) nagpoprodyus ng ebidensiya ng Article 8 register sa bilis ng pipeline. Taunang exit-execution test para sa CTPP-dependent na CIF batay sa BIA-derived RTO targets. Sovereign-cloud bilang engineering, hindi branding."
 tags: "cloud native banking, DORA, platform engineering, cloud resilience, sovereign cloud, katatagan sa operasyon, ISO 20022, post-quantum cryptography, AI, open source"
 theme-color: "0, 83, 191"
 title: "Ang Cloud Native Banking Index sa 2026: DORA, Platform Engineering, Sovereign Cloud, at Operational Resilience"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang cloud-native banking sa 2026 ay nasa DORA audit phase na, hindi na sa preparation phase. Ipinapatupad na ang regime mula 17 Enero 2025; bumubukas ang CTPP designation regime sa ilalim ng Articles 28-44 sa buong 2025-2026; ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay lahat nasa loob o malapit sa designation perimeter; ang [supervisory priorities 2026-28 ng ECB ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") ay may eksaktong programa sa cloud-disruption preparedness at threat-led penetration testing. Ang mahalagang engineering work ay ang platform-engineering primitives — paved roads sa Kubernetes plus Backstage plus OPA plus OpenTelemetry — na nagpoprodyus ng ebidensiya para sa DORA Article 8 register sa bilis ng deployment pipeline, kasama ang nasubok na exit-execution evidence na naghihiwalay sa kapani-paniwalang substitutability mula sa documentation theatre.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang cloud-native banking sa 2026 ay nasa DORA audit phase na, hindi na sa preparation phase. Ipinapatupad na ang regime mula 17 Enero 2025; bumubukas ang CTPP designation regime sa ilalim ng Articles 28-44 sa buong 2025-2026; ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay lahat nasa loob o malapit sa designation perimeter; ang [supervisory priorities 2026-28 ng ECB ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") ay may eksaktong programa sa cloud-disruption preparedness at threat-led penetration testing. Ang mahalagang engineering work ay ang platform-engineering primitives, paved roads sa Kubernetes plus Backstage plus OPA plus OpenTelemetry, na nagpoprodyus ng ebidensiya para sa DORA Article 8 register sa bilis ng deployment pipeline, kasama ang nasubok na exit-execution evidence na naghihiwalay sa kapani-paniwalang substitutability mula sa documentation theatre.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Aktibong ipinapatupad na ang DORA cloud resilience.</strong> Article 6 (ICT risk-management framework), Article 8 (register of information + ITS), Article 18 (4-hour incident reporting), Article 26 (TIBER-EU-aligned TLPT), Articles 28-44 (CTPP regime) — lahat ipinapatupad mula 17 Enero 2025. Ang framing na "naghahanda para sa DORA" ay dalawang regulatory cycle nang luma.</li>
+  <li><strong>Aktibong ipinapatupad na ang DORA cloud resilience.</strong> Article 6 (ICT risk-management framework), Article 8 (register of information + ITS), Article 18 (4-hour incident reporting), Article 26 (TIBER-EU-aligned TLPT), Articles 28-44 (CTPP regime): lahat ipinapatupad mula 17 Enero 2025. Ang framing na "naghahanda para sa DORA" ay dalawang regulatory cycle nang luma.</li>
   <li><strong>Bumubukas na ang CTPP designation regime.</strong> Ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay nasa loob o malapit sa designation perimeter. Binibigyan ng designation ang European Supervisory Authorities ng direktang oversight: information requests, on-site inspections, supervisory recommendations. Ang cloud-provider concentration ay regulated supervisory metric na ngayon.</li>
   <li><strong>Ang platform engineering ang operating-model deliverable.</strong> Limang pinangalanang runtime primitives: Kubernetes-based paved roads, Backstage (o katumbas) na developer portal, GitOps sa pamamagitan ng ArgoCD o Flux, Open Policy Agent sa admission, OpenTelemetry end-to-end. Mas matibay ang ebidensiya sa bilis ng pipeline kaysa documentation packets sa oras ng exam.</li>
   <li><strong>Engineered ang sovereign cloud, hindi branded.</strong> Ang AWS European Sovereign Cloud, Microsoft EU Data Boundary, Google Cloud sovereign partnerships (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, at Gaia-X-aligned options ay bawat isa ay tumutugon sa eksaktong Schrems II + DORA Article 28 + EBA/GL/2019/02 outsourcing dimension. Walang turnkey na sagot.</li>
-  <li><strong>Ang nasubok na exit evidence ang differentiator.</strong> Hinihingi ng EBA/GL/2019/02 paragraphs 81 at 113-117 ang substitutability assessment at exit-strategy execution evidence — hindi lang exit plan PDF. Hindi sapat ang quarterly tabletop; inaasahan ng mga supervisor ng kahit isang taunang end-to-end exit-execution test para sa bawat critical o important function.</li>
-  <li><strong>Galing sa CIF inventory ang RTO at RPO numbers, hindi sa engineering convenience.</strong> Bawat critical o important function (CIF) ay may tier-based RTO / RPO target — karaniwang 2h / 15min para sa Tier 1, 4h / 1h para sa Tier 2, 24h / 4h para sa Tier 3 — galing sa business-impact analysis ng institusyon, hindi sa kayang ibigay ng platform team.</li>
+  <li><strong>Ang nasubok na exit evidence ang differentiator.</strong> Hinihingi ng EBA/GL/2019/02 paragraphs 81 at 113-117 ang substitutability assessment at exit-strategy execution evidence: hindi lang exit plan PDF. Hindi sapat ang quarterly tabletop; inaasahan ng mga supervisor ng kahit isang taunang end-to-end exit-execution test para sa bawat critical o important function.</li>
+  <li><strong>Galing sa CIF inventory ang RTO at RPO numbers, hindi sa engineering convenience.</strong> Bawat critical o important function (CIF) ay may tier-based RTO / RPO target (karaniwang 2h / 15min para sa Tier 1, 4h / 1h para sa Tier 2, 24h / 4h para sa Tier 3) galing sa business-impact analysis ng institusyon, hindi sa kayang ibigay ng platform team.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Audit phase na ang cloud-native banking sa 2026. Ipinapatupad ang [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act") mula 17 Enero 2025. Bumubukas ang critical third-party provider (CTPP) designation regime sa ilalim ng Articles 28-44 sa buong 2025-2026, kung saan ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay nasa loob o malapit sa designation perimeter. Inilathala ng European Supervisory Authorities (EBA, EIOPA, ESMA) ang final RTS at ITS sa [Register of Information ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") noong 2024. Ang ECB Banking Supervision team ay may eksaktong programa sa cloud-disruption preparedness at threat-led penetration testing sa [supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Hindi tanong ng institusyon kung dapat i-align ang cloud strategy sa DORA — tapos na iyon — kundi kung ang platform-engineering primitives ng institusyon ay nagpoprodyus ng ebidensiya sa bilis ng deployment pipeline sa halip na sa PDFs na binuo isang linggo bago ang exam.
+Audit phase na ang cloud-native banking sa 2026. Ipinapatupad ang [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act") mula 17 Enero 2025. Bumubukas ang critical third-party provider (CTPP) designation regime sa ilalim ng Articles 28-44 sa buong 2025-2026, kung saan ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay nasa loob o malapit sa designation perimeter. Inilathala ng European Supervisory Authorities (EBA, EIOPA, ESMA) ang final RTS at ITS sa [Register of Information ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") noong 2024. Ang ECB Banking Supervision team ay may eksaktong programa sa cloud-disruption preparedness at threat-led penetration testing sa [supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Hindi tanong ng institusyon kung dapat i-align ang cloud strategy sa DORA, tapos na iyon, kundi kung ang platform-engineering primitives ng institusyon ay nagpoprodyus ng ebidensiya sa bilis ng deployment pipeline sa halip na sa PDFs na binuo isang linggo bago ang exam.
 
 ---
 
 > **Executive Summary / Mga Pangunahing Punto**
 >
 > - **Aktibong ipinapatupad ang DORA cloud resilience mula 17 Enero 2025.** Lahat ng Articles 6, 8, 18, 26 at 28-44 ay ipinapatupad. Lumapag ang supervisory findings mula sa unang exam wave noong Q4 2025. Dalawang cycle nang luma ang framing ng "paghahanda".
-> - **Bumubukas ang CTPP designation regime.** AWS, Microsoft, Google, Salesforce — nasa loob o malapit. Binibigyan ng designation ang ESAs ng direktang oversight rights, kabilang ang information requests, on-site inspections, at supervisory recommendations.
+> - **Bumubukas ang CTPP designation regime.** AWS, Microsoft, Google, Salesforce: nasa loob o malapit. Binibigyan ng designation ang ESAs ng direktang oversight rights, kabilang ang information requests, on-site inspections, at supervisory recommendations.
 > - **Ang platform engineering ang deliverable.** Kubernetes paved roads (EKS / AKS / GKE / OpenShift), Backstage-style developer portal, GitOps (ArgoCD o Flux), Open Policy Agent sa admission, OpenTelemetry end-to-end. Limang pinangalanang primitives; anumang nawawala ay finding.
-> - **Engineering ang sovereign cloud, hindi branding.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — bawat isa ay tumutugon sa eksaktong Schrems II + DORA Article 28 dimension; walang turnkey na sagot.
+> - **Engineering ang sovereign cloud, hindi branding.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: bawat isa ay tumutugon sa eksaktong Schrems II + DORA Article 28 dimension; walang turnkey na sagot.
 > - **Kailangan ng nasubok na exit evidence.** EBA/GL/2019/02 paragraphs 81 at 113-117. Hindi sapat ang quarterly tabletop; inaasahan ng supervisors ang taunang end-to-end exit-execution testing para sa bawat critical o important function.
 > - **Galing sa CIF inventory ang RTO / RPO.** Tier 1: 2h / 15min. Tier 2: 4h / 1h. Tier 3: 24h / 4h. Galing sa business-impact analysis, hindi sa kakayahan ng platform team.
 >
@@ -120,7 +120,7 @@ Audit phase na ang cloud-native banking sa 2026. Ipinapatupad ang [Regulation (E
 
 Tatlong dahilan kung bakit mali sa 2026 ang framing ng "paghahanda".
 
-**Una, ang timeline.** Inilathala ang DORA noong Disyembre 2022. Sumara ang 24-month application period noong 17 Enero 2025. Inilathala sa buong 2024 ang final RTS at ITS ng ESAs — kabilang ang ITS sa Register of Information na ginagamit para sa CTPP designation. Tumakbo ang unang wave ng supervisory exams sa buong 2025; lumapag ang findings sa Article 6 ICT risk-management framework completeness at Article 8 register reconciliation noong Q4 2025 sa maraming tier-1 institutions.
+**Una, ang timeline.** Inilathala ang DORA noong Disyembre 2022. Sumara ang 24-month application period noong 17 Enero 2025. Inilathala sa buong 2024 ang final RTS at ITS ng ESAs: kabilang ang ITS sa Register of Information na ginagamit para sa CTPP designation. Tumakbo ang unang wave ng supervisory exams sa buong 2025; lumapag ang findings sa Article 6 ICT risk-management framework completeness at Article 8 register reconciliation noong Q4 2025 sa maraming tier-1 institutions.
 
 **Pangalawa, ang CTPP designation regime.** Itinakda ng Article 31 ang criteria para sa designation bilang critical third-party provider: systemic impact kung sakaling mabigo, criticality ng services na ibinibigay, scale at complexity ng services, substitutability. Pinapanatili ng ESAs ang register at inilalathala ang designation decisions. Ang AWS, Microsoft (Azure), Google (GCP), at Salesforce ay nasa loob o malapit sa designation perimeter, depende sa financial-services market share kada member state. Binibigyan ng designation ang lead overseer (isa sa ESAs, inilalaan kada provider) ng direktang oversight authority: information requests sa ilalim ng Article 37, on-site inspections sa ilalim ng Article 38, recommendations sa ilalim ng Article 35, at public-disclosure regime sa ilalim ng Article 41. Ang mga bangkong supervised sa mga CTPP na iyon ay napapailalim sa kaukulang supervisory expectations kung paano nila pinamamahalaan ang designated dependency na iyon.
 
@@ -144,11 +144,11 @@ Ang framing para sa 2026 ay hindi "darating ang DORA"; kundi "dumarating sa mail
 | Signal | Ano ang Ibig Sabihin Para sa Bangko | Pinagmulan |
 |---|---|---|
 | **Aktibong ipinapatupad ang DORA mula 17 Ene 2025** | Lumapag ang first-wave supervisory findings noong Q4 2025; inaasahan ang second-wave findings sa buong 2026 H2 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Bumubukas ang CTPP designation sa buong 2025-2026** | AWS, Microsoft, Google, Salesforce nasa loob o malapit sa perimeter; binibigyan ng designation ang ESAs ng direktang oversight rights | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight") |
+| **Bumubukas ang CTPP designation sa buong 2025-2026** | AWS, Microsoft, Google, Salesforce nasa loob o malapit sa perimeter; binibigyan ng designation ang ESAs ng direktang oversight rights | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight") |
 | **Pinapangalanan ng supervisory priorities 2026-28 ng ECB ang cloud disruption** | Sinusubukan ng modelled supervisory scenarios ang kakayahang sumalo ng sustained designated-CTPP outage | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") |
 | **Naka-align ang TIBER-EU sa DORA Article 26** | Saklaw ng TLPT scope ang critical / important functions kasama ang cloud-hosted services | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Magkakaugnay ang EBA outsourcing guidelines (EBA/GL/2019/02) at DORA Article 28** | Substantive presence (¶64), substitutability assessment (¶81), exit strategy (¶113-117) — ang mga talata na talagang sinusubok ng supervisors | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
-| **Sumusulong ang draft ng EU Cloud Services Scheme (EUCS)** | Future Sovereign-cloud certification scheme sa ilalim ng EU Cybersecurity Act; ENISA-published na draft | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Cybersecurity Scheme for Cloud Services") |
+| **Magkakaugnay ang EBA outsourcing guidelines (EBA/GL/2019/02) at DORA Article 28** | Substantive presence (¶64), substitutability assessment (¶81), exit strategy (¶113-117): ang mga talata na talagang sinusubok ng supervisors | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
+| **Sumusulong ang draft ng EU Cloud Services Scheme (EUCS)** | Future Sovereign-cloud certification scheme sa ilalim ng EU Cybersecurity Act; ENISA-published na draft | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Cybersecurity Scheme for Cloud Services") |
 
 ## Platform Engineering: Ang Limang Pinangalanang Primitives
 
@@ -156,15 +156,15 @@ Ang cloud-native maturity sa 2026 ay napupunta sa limang engineering primitives 
 
 ### 1. Kubernetes-Based Paved Roads
 
-Bawat CIF ay tumatakbo sa managed Kubernetes platform — EKS, AKS, GKE, o OpenShift sa designated CTPP, o vendor-managed alternative. Pinapatakbo ng platform team ang isang golden cluster pattern na may controlled deviation: nodes mula sa documented base image; namespace-per-team isolation; pod-security-standards-restricted profile; network policies; service-mesh injection (Istio o Linkerd) para sa inter-service authentication at observability. Ang mga bagong service ay sumasali sa paved road sa pamamagitan ng templated onboarding workflow na nagpoprodyus ng Article 8 register entry bilang deployment artefact.
+Bawat CIF ay tumatakbo sa managed Kubernetes platform: EKS, AKS, GKE, o OpenShift sa designated CTPP, o vendor-managed alternative. Pinapatakbo ng platform team ang isang golden cluster pattern na may controlled deviation: nodes mula sa documented base image; namespace-per-team isolation; pod-security-standards-restricted profile; network policies; service-mesh injection (Istio o Linkerd) para sa inter-service authentication at observability. Ang mga bagong service ay sumasali sa paved road sa pamamagitan ng templated onboarding workflow na nagpoprodyus ng Article 8 register entry bilang deployment artefact.
 
 ### 2. Backstage-Style Developer Portal
 
-Ang sentral na developer portal — open-source [Backstage ⧉](https://backstage.io/ "Backstage developer portal") ng Spotify ang reference implementation, na may iba't ibang enterprise alternatives — ang nagbibigay ng system of record kung ano ang tumatakbo saan. Inililista ng catalogue ang bawat service, owner, dependency, criticality classification, runbook, on-call rotation. Nag-iinterlock ang portal sa Article 8 register: bawat catalogue entry ay nai-mapa sa register entry; ang entries na walang register references ay nagti-trigger ng CI failure; ang register entries na walang catalogue presence ay nagti-trigger ng supervisor-pre-empting alerts.
+Ang sentral na developer portal: open-source [Backstage ⧉](https://backstage.io/ "Backstage developer portal") ng Spotify ang reference implementation, na may iba't ibang enterprise alternatives: ang nagbibigay ng system of record kung ano ang tumatakbo saan. Inililista ng catalogue ang bawat service, owner, dependency, criticality classification, runbook, on-call rotation. Nag-iinterlock ang portal sa Article 8 register: bawat catalogue entry ay nai-mapa sa register entry; ang entries na walang register references ay nagti-trigger ng CI failure; ang register entries na walang catalogue presence ay nagti-trigger ng supervisor-pre-empting alerts.
 
 ### 3. GitOps Deployment sa Pamamagitan ng ArgoCD o Flux
 
-Ang production deployment ay tumatakbo sa pamamagitan ng GitOps controller — ang ArgoCD o Flux ang production standard sa 2026 — na nire-reconcile ang Git-versioned declarative state sa tumatakbong cluster. Naka-disable ang manual `kubectl apply`; ang tanging daan papunta sa production ay merged pull request. Ang Git repository ang audit trail; ang mga supervisors na nagtatanong ng "ipakita mo sa akin ang configuration ng service X sa petsang Y" ay nakakakuha ng Git tag, hindi screenshot.
+Ang production deployment ay tumatakbo sa pamamagitan ng GitOps controller, ang ArgoCD o Flux ang production standard sa 2026, na nire-reconcile ang Git-versioned declarative state sa tumatakbong cluster. Naka-disable ang manual `kubectl apply`; ang tanging daan papunta sa production ay merged pull request. Ang Git repository ang audit trail; ang mga supervisors na nagtatanong ng "ipakita mo sa akin ang configuration ng service X sa petsang Y" ay nakakakuha ng Git tag, hindi screenshot.
 
 ### 4. Open Policy Agent sa Admission
 
@@ -172,7 +172,7 @@ Ang Open Policy Agent (OPA) ay nakaupo sa cluster admission chain na nagpapatupa
 
 ### 5. OpenTelemetry End-to-End
 
-Bawat service ay nag-eemit ng OpenTelemetry traces, metrics, at logs. Pinapatakbo ng platform team ang centralised observability pipeline — karaniwang Tempo o Jaeger para sa traces, Prometheus para sa metrics, Loki o OpenSearch para sa logs — na nagpapakita ng end-to-end CIF health, dependency mapping, at incident-classification inputs. Nagsisimula sa detection ang 4-hour Article 18 classification window; pinapaikli ng OTel pipeline ang daan mula detection hanggang classification papuntang queryable lookup, hindi triage meeting.
+Bawat service ay nag-eemit ng OpenTelemetry traces, metrics, at logs. Pinapatakbo ng platform team ang centralised observability pipeline (karaniwang Tempo o Jaeger para sa traces, Prometheus para sa metrics, Loki o OpenSearch para sa logs) na nagpapakita ng end-to-end CIF health, dependency mapping, at incident-classification inputs. Nagsisimula sa detection ang 4-hour Article 18 classification window; pinapaikli ng OTel pipeline ang daan mula detection hanggang classification papuntang queryable lookup, hindi triage meeting.
 
 ## Sovereign Cloud Bilang Engineering, Hindi Branding
 
@@ -217,21 +217,21 @@ Bawat critical o important function ay nai-mapa sa tier classification galing sa
 | **Tier 3 (important)** | Reporting at regulatory submission, customer-facing knowledge bases, internal collaboration platforms | 24 oras | 4 oras |
 | **Tier 4 (non-critical)** | Internal HR systems, marketing tooling, non-customer-facing reporting | 72 oras | 24 oras |
 
-Pawang halimbawa lamang ang mga numerong ito — ang BIA ng institusyon ang nagpoprodyus ng sarili nito. Ang platform engineering deliverable ay regression-tested capability na maabot ang BIA-derived targets, na-evidence sa pamamagitan ng automated DR testing kada service at na-validate sa pamamagitan ng taunang exit-execution test para sa CTPP-dependent CIFs.
+Pawang halimbawa lamang ang mga numerong ito: ang BIA ng institusyon ang nagpoprodyus ng sarili nito. Ang platform engineering deliverable ay regression-tested capability na maabot ang BIA-derived targets, na-evidence sa pamamagitan ng automated DR testing kada service at na-validate sa pamamagitan ng taunang exit-execution test para sa CTPP-dependent CIFs.
 
 ## Ano ang Ibig Sabihin Nito Kada Uri ng Bangko
 
 ### Global Systemically Important Banks
 
-Ang mahirap na problema ay scale sa lahat ng business lines: libu-libong services, daan-daang CIFs, maraming designated-CTPP exposures sa lahat ng produkto, hurisdiksyon at resilience profiles. Ang investment ay ang sentral na platform-engineering capability — Kubernetes paved roads, Backstage portal, GitOps, OPA, OTel — na nagpoprodyus ng Article 8 register reconciliation, ng CTPP concentration map, at ng CIF-by-CIF exit-execution capability nang walang per-business-line bespoke construction.
+Ang mahirap na problema ay scale sa lahat ng business lines: libu-libong services, daan-daang CIFs, maraming designated-CTPP exposures sa lahat ng produkto, hurisdiksyon at resilience profiles. Ang investment ay ang sentral na platform-engineering capability (Kubernetes paved roads, Backstage portal, GitOps, OPA, OTel) na nagpoprodyus ng Article 8 register reconciliation, ng CTPP concentration map, at ng CIF-by-CIF exit-execution capability nang walang per-business-line bespoke construction.
 
 ### Universal at Mid-Sized Banks
 
-Makatuwiran ang platform-engineering investment sa tier na ito ngunit limitado ang scope: piliin ang dalawa o tatlong pinakamataas-criticality na CIFs, ipakita ang paved-road pattern sa paligid nila, tanggaping nagpapatuloy ang legacy estate sa existing controls para sa medium term. Mas mahalaga ang supervisory positioning kaysa platform breadth — ang kakayahang mag-evidence ng DORA Article 8 register integrity at nasubok na exit para sa top three CIFs ay sumasakop sa primary concerns ng supervisor.
+Makatuwiran ang platform-engineering investment sa tier na ito ngunit limitado ang scope: piliin ang dalawa o tatlong pinakamataas-criticality na CIFs, ipakita ang paved-road pattern sa paligid nila, tanggaping nagpapatuloy ang legacy estate sa existing controls para sa medium term. Mas mahalaga ang supervisory positioning kaysa platform breadth: ang kakayahang mag-evidence ng DORA Article 8 register integrity at nasubok na exit para sa top three CIFs ay sumasakop sa primary concerns ng supervisor.
 
 ### Regional at Smaller Banks
 
-Vendor selection sa halip na internal build. Pumili ng banking-platform vendor na dokumentado ang Kubernetes-native architecture, naka-built-in ang Article 8 register integration, at malinaw ang DORA Article 28 contractual content commitments. Ang internal engineering capability ay nasa paligid ng configuration, monitoring, at incident response — hindi platform construction.
+Vendor selection sa halip na internal build. Pumili ng banking-platform vendor na dokumentado ang Kubernetes-native architecture, naka-built-in ang Article 8 register integration, at malinaw ang DORA Article 28 contractual content commitments. Ang internal engineering capability ay nasa paligid ng configuration, monitoring, at incident response: hindi platform construction.
 
 ### Fintechs, PSPs, at SaaS Providers na Nagsisilbi sa Bangko
 
@@ -239,7 +239,7 @@ Ang produkto-tanong para sa vendors na nagtitinda sa EU banks sa 2026 ay kung na
 
 ## Konklusyon
 
-Audit phase na ang DORA cloud resilience. Ang mga platform-engineering desisyong ginawa noong 2024-2025 ang pinag-aaralan ng 2026 supervisory cycle. Ang mga institusyon na mukhang kapani-paniwala sa ECB at EBA sa 2026-2028 ay ang mga nagpapatakbo ng Kubernetes paved roads na may Backstage-style portals at GitOps deployment sa ilalim ng Open Policy Agent admission na may OpenTelemetry end-to-end — nagpoprodyus ng Article 8 register evidence bilang deployment artefact at nasubok na exit-execution evidence bilang taunang cycle, hindi bilang tugon sa supervisory request.
+Audit phase na ang DORA cloud resilience. Ang mga platform-engineering desisyong ginawa noong 2024-2025 ang pinag-aaralan ng 2026 supervisory cycle. Ang mga institusyon na mukhang kapani-paniwala sa ECB at EBA sa 2026-2028 ay ang mga nagpapatakbo ng Kubernetes paved roads na may Backstage-style portals at GitOps deployment sa ilalim ng Open Policy Agent admission na may OpenTelemetry end-to-end: nagpoprodyus ng Article 8 register evidence bilang deployment artefact at nasubok na exit-execution evidence bilang taunang cycle, hindi bilang tugon sa supervisory request.
 
 Ang mga institusyon na hindi gumawa ng mga investment na iyon ay matutuklasan kung kaya ng kanilang second-line compliance team na sumalo ng unang round ng supervisory findings bago dumating ang pangalawang round.
 
@@ -265,13 +265,13 @@ Limang nag-iinterlock na platform-engineering primitives: Kubernetes paved roads
 
 **Gaano kadalas dapat subukin ang exit execution?**
 
-Taunang end-to-end exit-execution testing kada CIF na dependent sa designated CTPP. Hindi sapat ang tabletop exercises at document reviews. Dapat magprodyus ang test ng time-to-restore, data-portability evidence, functional equivalence, at cost evidence — sinukat laban sa BIA-derived RTO at RPO targets.
+Taunang end-to-end exit-execution testing kada CIF na dependent sa designated CTPP. Hindi sapat ang tabletop exercises at document reviews. Dapat magprodyus ang test ng time-to-restore, data-portability evidence, functional equivalence, at cost evidence: sinukat laban sa BIA-derived RTO at RPO targets.
 
 ## Mga Sanggunian
 
-- European Union, (2022). [Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
-- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight").
+- European Union, (2022). [Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight").
 - European Supervisory Authorities, (2024). [Final Report on the ITS on the Register of Information under DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB priorities 2026-28").
 - European Central Bank, (2024). [TIBER-EU framework ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

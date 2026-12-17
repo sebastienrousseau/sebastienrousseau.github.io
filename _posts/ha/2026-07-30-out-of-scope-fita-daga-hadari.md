@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "July 30, 2026"
-description: "Sabuntawar model risk management na Afrilu 2026 ta sanya generative da agentic AI a fili out of scope. Fita daga scope ba fita daga haɗari ba — Birtaniya ta ƙi bi."
+description: "Sabuntawar model risk management na Afrilu 2026 ta sanya generative da agentic AI a fili out of scope. Fita daga scope ba fita daga haɗari ba: Birtaniya ta ƙi bi."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Out of Scope Ba Fita Daga Haɗari Ba: SR 26-2 da GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Karatun shugabanci ga manyan jami'an haɗari da shugabannin model risk: hukumomin Amurka sun sake rubuta model risk management a Afrilu 2026 kuma sun cire generative da agentic AI a fili, yayin da sanarwar kulawa ta Birtaniya mai tsaka-tsaki kan fasaha ke ci gaba da jawo waɗannan samfuran a ciki — hakan ya bar bankunan ƙungiya suna gudanar da samfuri guda ƙarƙashin amsoshi biyu."
+subtitle: "Karatun shugabanci ga manyan jami'an haɗari da shugabannin model risk: hukumomin Amurka sun sake rubuta model risk management a Afrilu 2026 kuma sun cire generative da agentic AI a fili, yayin da sanarwar kulawa ta Birtaniya mai tsaka-tsaki kan fasaha ke ci gaba da jawo waɗannan samfuran a ciki, hakan ya bar bankunan ƙungiya suna gudanar da samfuri guda ƙarƙashin amsoshi biyu."
 tags: "model risk, generative AI, shugabancin AI, SR 26-2, PRA SS1/23, EU AI Act, kulawar banki, bin ka'idoji, tantancewa, third-party risk, banki"
 theme-color: "0, 83, 191"
 title: "Out of Scope Ba Fita Daga Haɗari Ba: Sabuntawar Model Risk ta 2026 Ta Bar Samfuran da Bankuna Ke Aiwatarwa"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-07-30-model-risk-management-gener
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Sabuntawar model risk management na Afrilu 2026 ta sanya generative da agentic AI a fili out of scope. Fita daga scope ba fita daga haɗari ba — Birtaniya ta ƙi bi."
+item_description: "Sabuntawar model risk management na Afrilu 2026 ta sanya generative da agentic AI a fili out of scope. Fita daga scope ba fita daga haɗari ba: Birtaniya ta ƙi bi."
 item_guid: "https://sebastienrousseau.com/2026-07-30-model-risk-management-generative-ai-out-of-scope-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-07-30-model-risk-management-generative-ai-out-of-scope-2026/rss.xml"
 item_pub_date: "Thu, 30 Jul 2026 07:07:07 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Hukumomin Amurka sun sake rubuta model risk management a Afrilu 2026 kuma sun cire generative da agentic AI a fili. Fita daga scope ba fita daga haɗari ba — sanarwar Birtaniya mai tsaka-tsaki kan fasaha ta ƙi bi."
+twitter_description: "Hukumomin Amurka sun sake rubuta model risk management a Afrilu 2026 kuma sun cire generative da agentic AI a fili. Fita daga scope ba fita daga haɗari ba: sanarwar Birtaniya mai tsaka-tsaki kan fasaha ta ƙi bi."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Tambarin Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Out of Scope Ba Fita Daga Haɗari Ba: Sabuntawar Model Risk ta 2026 Ta Bar Samfuran da Bankuna Ke Aiwatarwa
 
-**An sake rubuta koyarwar model risk ta shekara goma sha biyar a watan Afrilu, kuma sakin layi da ya fi nauyi shi ne wanda ya faɗi abin da guidance ba ta rufe ba.** A ranar 17 ga Afrilu 2026 Federal Reserve, OCC da FDIC sun fitar da guidance da aka sabunta kan model risk management, wadda ta maye gurbin tsarin 2011 da masana'antar ta shirya kanta a kansa tsawon shekaru goma sha biyar. Sabuntawar tana da tsanaki, tana kan haɗari, kuma galibi abin maraba ce. Ta kuma faɗa a fili cewa samfuran generative AI da agentic AI ba sa cikin scope ɗinta — tare da request for information da za ta biyo baya. Saboda haka bankuna suna cikin wani lokaci na tsaka mai wuya: suna aiwatar da samfuran da tsarin ya cire, ƙarƙashin tsarin da ba a rubuta ba tukuna.
+**An sake rubuta koyarwar model risk ta shekara goma sha biyar a watan Afrilu, kuma sakin layi da ya fi nauyi shi ne wanda ya faɗi abin da guidance ba ta rufe ba.** A ranar 17 ga Afrilu 2026 Federal Reserve, OCC da FDIC sun fitar da guidance da aka sabunta kan model risk management, wadda ta maye gurbin tsarin 2011 da masana'antar ta shirya kanta a kansa tsawon shekaru goma sha biyar. Sabuntawar tana da tsanaki, tana kan haɗari, kuma galibi abin maraba ce. Ta kuma faɗa a fili cewa samfuran generative AI da agentic AI ba sa cikin scope ɗinta: tare da request for information da za ta biyo baya. Saboda haka bankuna suna cikin wani lokaci na tsaka mai wuya: suna aiwatar da samfuran da tsarin ya cire, ƙarƙashin tsarin da ba a rubuta ba tukuna.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Taƙaitawa ga Manyan Jami'ai**
 >
-> - **An yi ritayar yarjejeniyar 2011.** SR 26-2 da OCC Bulletin 2026-13, dukkansu masu kwanan wata 17 ga Afrilu 2026, sun maye gurbin guidance ta 2011 da abokiyar ta ta 2021. Gine-ginen ginshiƙai uku — ci gaba mai kyau, effective challenge, ongoing monitoring — sun ci gaba.
+> - **An yi ritayar yarjejeniyar 2011.** SR 26-2 da OCC Bulletin 2026-13, dukkansu masu kwanan wata 17 ga Afrilu 2026, sun maye gurbin guidance ta 2011 da abokiyar ta ta 2021. Gine-ginen ginshiƙai uku (ci gaba mai kyau, effective challenge, ongoing monitoring) sun ci gaba.
 > - **Proportionality yanzu a bayyane take.** Hukumomin sun ce ana sa ran guidance ɗin za ta fi dacewa da ƙungiyoyin banki masu sama da dala biliyan 30 na jimlar dukiya, yayin da take ci gaba da dacewa da ƙananan cibiyoyi masu model risk mai muhimmanci. Wannan canjin nauyi ne mai ma'ana, ba keɓancewa ba.
 > - **An jinkirta tambayar AI, ba a amsa ta ba.** An cire generative da agentic AI daga wannan guidance, tare da request for information da za ta biyo baya wadda ta shafi model risk management gaba ɗaya da kuma amfanin bankuna da AI musamman.
-> - **Jinkiri ba izini ba ne.** Karatun daidai shi ne cewa hukumomin ba su yanke shawara ba tukuna kan yadda za su kula da waɗannan samfuran — abin da ya sha bamban sosai da yanke shawarar cewa ba sa buƙatar shugabanci.
+> - **Jinkiri ba izini ba ne.** Karatun daidai shi ne cewa hukumomin ba su yanke shawara ba tukuna kan yadda za su kula da waɗannan samfuran: abin da ya sha bamban sosai da yanke shawarar cewa ba sa buƙatar shugabanci.
 
 ## Abin da Hukumomin Suka Canza da Gaske
 
@@ -153,7 +153,7 @@ Kuskuren karatu mafi tsada a 2026 shi ne cewa cirewa daga guidance kan model ris
 | Yana taɓa shawarar bashi ko farashi | Kariyar mabukaci da fair lending | Za ka iya nuna cewa sakamakon ba wariya ba ne, kuma ka sake gina dalilin da ya sa aka kai ga shi? |
 | Yana zaune a cikin tsarin da ke fuskantar abokin ciniki ko na aiki | Haɗarin aiki da juriya | Me zai faru idan ya lalace, kuma wa zai lura? |
 | Yana samar da sakamakon da ma'aikata suka dogara da shi | Shugabanci da alhakin manyan jami'ai | Wa ya mallaki wannan tsarin, kuma me aka gaya masa kan iyakokinsa? |
-| An aiwatar da shi a EU ko Birtaniya | EU AI Act; PRA SS1/23 | Amsar scope a nan ta bambanta — duba ƙasa |
+| An aiwatar da shi a EU ko Birtaniya | EU AI Act; PRA SS1/23 | Amsar scope a nan ta bambanta: duba ƙasa |
 
 Babu wani daga cikin waɗannan da ke sabon wajibi ba. Wannan shi ne ainihin abin: guidance ta Afrilu ta rage abin da *ita* take rufewa, kuma ba ta cire komai daga kowane wani ba.
 
@@ -163,7 +163,7 @@ Akwai kuma rashin daidaito a supervisory expectations da ya cancanci a faɗe shi
 
 Ga cibiyar da ke aiki a bangarorin biyu na Tekun Atlantika, shawarar Afrilu ta haifar da rarrabuwa mai rai.
 
-Sanarwar kulawa ta Birtaniya kan ka'idojin model risk management ga bankuna, SS1/23, ta fara aiki a 17 ga Mayu 2024. An gina ta kan ka'idoji biyar — ganowa da model inventory, shugabanci, ci gaba da aiwatarwa da amfani, tantancewa mai zaman kanta, da matakan rage haɗari ga samfuran da ke da gazawa — kuma tana tsaka-tsaki kan fasaha da gangan. Ba a keɓe hankali na wucin gadi da machine learning ba; an tsammace su.
+Sanarwar kulawa ta Birtaniya kan ka'idojin model risk management ga bankuna, SS1/23, ta fara aiki a 17 ga Mayu 2024. An gina ta kan ka'idoji biyar (ganowa da model inventory, shugabanci, ci gaba da aiwatarwa da amfani, tantancewa mai zaman kanta, da matakan rage haɗari ga samfuran da ke da gazawa) kuma tana tsaka-tsaki kan fasaha da gangan. Ba a keɓe hankali na wucin gadi da machine learning ba; an tsammace su.
 
 Don haka samfuri guda na generative, wanda aka aiwatar a ƙungiya ɗaya, a layin kasuwanci ɗaya, yana cikin iyakar model risk na Birtaniya kuma yana wajen wanda Amurka ta sabunta. Ƙara wajibin EU AI Act ga aiwatarwa a Turai kuma amsoshi uku ne, ba biyu ba.
 
@@ -171,7 +171,7 @@ Cibiyoyi suna da amsoshi biyu kaɗai masu ma'ana.
 
 **Gudanar da tsari guda bisa ma'auni mafi tsanani.** Yi shugabancin generative AI kamar yana cikin scope a ko'ina, domin yana cikin scope a wani wuri kuma zai kasance cikin scope da faɗi bayan RFI ta warware. Wannan yana kashe kuɗi da yawa yanzu kuma yana da kariya a kowace hurumi.
 
-**Gudanar da iyakoki daban-daban da gaske.** Yana yiwuwa a doka, amma yana da wahala a aiki. Yana nufin lissafi biyu, ma'aunin tantancewa biyu da tarin shaida biyu ga samfuri guda — da fallasa ga suna wajen bayyanawa, bayan wani lamari, cewa nau'in kula da zai kama shi shi ne wanda aka yi amfani da shi a ɗayan hurumin.
+**Gudanar da iyakoki daban-daban da gaske.** Yana yiwuwa a doka, amma yana da wahala a aiki. Yana nufin lissafi biyu, ma'aunin tantancewa biyu da tarin shaida biyu ga samfuri guda: da fallasa ga suna wajen bayyanawa, bayan wani lamari, cewa nau'in kula da zai kama shi shi ne wanda aka yi amfani da shi a ɗayan hurumin.
 
 Na farko shi ne amsar da ta dace ga kusan kowace cibiya mai girman da ya sa wannan ya zama tambaya. Na biyu shi ne abin da ke faruwa ta atomatik idan babu wanda ya yanke shawara.
 
@@ -181,7 +181,7 @@ RFI tana zuwa. Taga tsakanin yanzu da tsarin da aka warware shi ne ɓangaren da 
 
 Alƙawura uku sun sa wannan lokacin ya zama abin jurewa.
 
-**Yi lissafi yanzu, rarrabawa daga baya.** Kayan aikin da ya fi daraja shi ne cikakken rajistar inda tsarukan generative da agentic suke gudana da gaske — ciki har da waɗanda aka saya a matsayin fasali cikin kayan SaaS, inda yawancinsu ke ɓoyewa. Ko kowanne a hukumance "samfuri" ne ƙarƙashin wani ma'ana na gaba tambaya ce da za ka iya amsa da zarar ka san suna nan. Ba za ka iya rarraba abin da ba ka samu ba.
+**Yi lissafi yanzu, rarrabawa daga baya.** Kayan aikin da ya fi daraja shi ne cikakken rajistar inda tsarukan generative da agentic suke gudana da gaske: ciki har da waɗanda aka saya a matsayin fasali cikin kayan SaaS, inda yawancinsu ke ɓoyewa. Ko kowanne a hukumance "samfuri" ne ƙarƙashin wani ma'ana na gaba tambaya ce da za ka iya amsa da zarar ka san suna nan. Ba za ka iya rarraba abin da ba ka samu ba.
 
 **Rubuta hanyar tantancewa da za ka kare.** Backtesting na gargajiya ba ya canjawa da kyau zuwa tsarin da ba shi da tabbas, wanda shi ne ainihin dalilin da ya sa hukumomin suka jinkirta. Wannan ba dalili ba ne na rashin samun kowace hanya. Gwajin samarwa bisa lamurran da aka ajiye a gefe, bin diddigin sauyawar da mutum ya yi, nazarin sakamako a layi ɗaya bisa tsarin da ake amfani da shi, da ƙofofin karɓa da aka rubuta duk suna nan yau kuma duk mai kulawa zai iya karanta su.
 
@@ -192,7 +192,7 @@ Alƙawura uku sun sa wannan lokacin ya zama abin jurewa.
 1. **Sake auna kanka bisa guidance da aka sabunta yanzu.** Tabbatar da waɗanne daga cikin samfuranka na yanzu suka koma ƙarƙashin harshen proportionality a bayyane, a bangarori biyu. Wasu za su buƙaci ƙasa; wasu za su buƙaci ƙari.
 2. **Kada ka cire komai daga model inventory saboda cirewar AI.** Cirewa shawara ce da za ta yi mummunan karatu a nan gaba, kuma sake ganowa yana kashe fiye da riƙewa.
 3. **Yi wa kowane tsarin generative da agentic alama a lissafin a matsayin mai jiran rarrabawa.** Sanya lokacin tsaka mai wuya ya bayyana a rajista maimakon ya ɓace daga cikinta.
-4. **Haɗa kowanne da tsarukan da yake amsawa gare su** — third-party, aiki, kariyar mabukaci, fair lending — kuma tabbatar da kowanne yana da mai shi da aka ambaci sunansa ƙarƙashin waɗannan.
+4. **Haɗa kowanne da tsarukan da yake amsawa gare su** (third-party, aiki, kariyar mabukaci, fair lending) kuma tabbatar da kowanne yana da mai shi da aka ambaci sunansa ƙarƙashin waɗannan.
 5. **Karɓi ma'auni mafi tsanani na bangarorin biyu na Tekun Atlantika a matsayin manufar ƙungiya.** Lissafi guda, ma'aunin tantancewa guda, tarin shaida guda.
 6. **Shirya amsar RFI.** Ita ce hanya mafi arha ta yin tasiri kan ma'aunin da za a bincike ka bisa shi.
 
@@ -204,7 +204,7 @@ Hukumomin sun yi wani abu mai ma'ana a Afrilu: sun ƙi rubuta ƙa'ida ga fasahar
 A'a. Tana nufin samfuran generative da agentic AI suna wajen scope na *wannan guidance ta musamman*. Waɗannan tsarukan sun ci gaba da kasancewa ƙarƙashin third-party risk management, haɗarin aiki, kariyar mabukaci, fair lending da tsammanin aminci da ƙarfi na gaba ɗaya. Hukumomin sun kuma ɗaura alƙawarin request for information da ta shafi amfanin bankuna da AI, ciki har da generative da agentic AI.
 
 **Me daidai aka maye gurbinsa?**  
-Guidance da aka sabunta, wadda Federal Reserve, OCC da FDIC suka fitar a 17 ga Afrilu 2026, ta maye gurbin guidance kan model risk management ta 2011 da abokiyar ta ta 2021. Gine-ginen tushe — ci gaba mai kyau, effective challenge, ongoing monitoring — ya ci gaba.
+Guidance da aka sabunta, wadda Federal Reserve, OCC da FDIC suka fitar a 17 ga Afrilu 2026, ta maye gurbin guidance kan model risk management ta 2011 da abokiyar ta ta 2021. Gine-ginen tushe (ci gaba mai kyau, effective challenge, ongoing monitoring) ya ci gaba.
 
 **Shin ƙofar dala biliyan 30 tana nufin ƙananan bankuna za su iya yin watsi da wannan?**  
 A'a. Guidance ɗin ta faɗi cewa ana sa ran za ta fi dacewa da ƙungiyoyi masu girma sama da haka, kuma ta ƙara da cewa tana iya dacewa da ƙananan ƙungiyoyi masu babban fallasa ga model risk saboda yawa da rikitarwar samfuransu, ko ayyuka a wajen bankin al'umma na gargajiya. Bayanin proportionality ne, ba layin keɓancewa ba.
@@ -213,7 +213,7 @@ A'a. Guidance ɗin ta faɗi cewa ana sa ran za ta fi dacewa da ƙungiyoyi masu g
 Ta rabu da ita. SS1/23, wadda ta fara aiki a 17 ga Mayu 2024, tana tsaka-tsaki kan fasaha kuma ba ta cire AI ko machine learning ba. Bankin ƙungiya da ke gudanar da samfuri guda a hurumi biyu yanzu yana fuskantar amsoshin scope daban-daban, wanda shi ne dalilin da ya sa yin shugabanci bisa ma'auni mafi tsanani shi ne hanyar aiki.
 
 **Shin ya kamata mu cire kayan aikin generative AI daga model inventory ɗinmu tunda suna out of scope?**  
-A'a — kuma wannan ita ce shawarar da za a fi yin nadama a kanta. Cikar lissafi tana da arha wajen kiyayewa kuma tana da tsada wajen sake ginawa. A maimakon haka, yi wa waɗannan tsarukan alama a matsayin masu jiran rarrabawa, don rajista ta nuna abin da aka aiwatar da gaske lokacin da tsarin ya zo.
+A'a: kuma wannan ita ce shawarar da za a fi yin nadama a kanta. Cikar lissafi tana da arha wajen kiyayewa kuma tana da tsada wajen sake ginawa. A maimakon haka, yi wa waɗannan tsarukan alama a matsayin masu jiran rarrabawa, don rajista ta nuna abin da aka aiwatar da gaske lokacin da tsarin ya zo.
 
 ## Manazarta
 

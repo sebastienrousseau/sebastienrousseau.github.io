@@ -18,10 +18,10 @@ keywords: "Static Site Generator, SSG, Rust, generatore di siti statici, prestaz
 >
 > **Punti chiave**
 >
-> - **Compilazione ultraveloce** — la base Rust offre tempi di build dell'ordine dei millisecondi per pagina.
-> - **SEO nativo** — supporto JSON-LD integrato, sitemap automatica e meta-dati corretti per impostazione predefinita.
-> - **Accessibilità prioritaria** — output HTML pulito e semantico, conforme alle WCAG 2.2 AA.
-> - **Architettura pluggable** — temi, template e processori personalizzabili senza ricompilare il binario.
+> - **Compilazione ultraveloce**: la base Rust offre tempi di build dell'ordine dei millisecondi per pagina.
+> - **SEO nativo**: supporto JSON-LD integrato, sitemap automatica e meta-dati corretti per impostazione predefinita.
+> - **Accessibilità prioritaria**: output HTML pulito e semantico, conforme alle WCAG 2.2 AA.
+> - **Architettura pluggable**: temi, template e processori personalizzabili senza ricompilare il binario.
 
 ---
 

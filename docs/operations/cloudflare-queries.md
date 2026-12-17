@@ -1,4 +1,4 @@
-# Cloudflare operations — observability cheat sheet
+# Cloudflare operations: observability cheat sheet
 
 Reference queries for Cloudflare KV write-budget monitoring, Workers
 Analytics Engine (AE) telemetry, and DO storage health. Pair with the
@@ -8,7 +8,7 @@ Policy: `docs/adr/0001-kv-free-tier-policy.md`
 
 ---
 
-## 1. KV write budget — daily counts (GraphQL)
+## 1. KV write budget: daily counts (GraphQL)
 
 Cloudflare GraphQL API root: `https://api.cloudflare.com/client/v4/graphql`.
 Token needs **Account › Account Analytics › Read**. Account ID is the

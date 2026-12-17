@@ -27,12 +27,12 @@ keywords: "Àkàndé, OpenAI GPT-4, Whisper STT, SQLite कॅशिंग, fpdf
 
 एकच Àkàndé संवाद या क्रमाने घडतो:
 
-1. **ऑडिओ कॅप्चर** — वापरकर्ता बोलतो; अनुप्रयोग `sounddevice` किंवा सुसंगत ऑडिओ लायब्ररी वापरून ऑडिओ एका तात्पुरत्या WAV फाईलमध्ये रेकॉर्ड करतो.
-2. **स्पीच-टू-टेक्स्ट** — WAV फाईल `openai.audio.transcriptions.create()` (Whisper API) ला सादर केली जाते; ट्रान्सक्रिप्ट एक साध्या स्ट्रिंगच्या स्वरूपात परत मिळतो.
-3. **कॅशे लुकअप** — ट्रान्सक्रिप्ट सामान्यीकृत केला जातो (लोअरकेस केला जातो, व्हाईटस्पेस संकुचित केली जाते) आणि SHA-256 हॅश केला जातो; हा हॅश स्थानिक SQLite `response_cache` टेबलमध्ये शोधला जातो.
-4. **API कॉल किंवा कॅशे हिट** — मिस झाल्यास, ट्रान्सक्रिप्ट सत्राच्या `messages` यादीत जोडला जातो आणि `openai.chat.completions.create()` ला पाठवला जातो; रिस्पॉन्स टेक्स्ट कॅशेमध्ये साठवला जातो.
-5. **टेक्स्ट-टू-स्पीच** — रिस्पॉन्स टेक्स्ट `openai.audio.speech.create()` एंडपॉइंट (TTS) किंवा स्थानिक TTS लायब्ररी वापरून ऑडिओमध्ये रूपांतरित केला जातो, आणि परत वाजवला जातो.
-6. **PDF एक्सपोर्ट** (मागणीनुसार) — संपूर्ण `messages` यादी एका स्वरूपित fpdf2 दस्तऐवजात रूपांतरित केली जाते आणि डिस्कवर लिहिली जाते.
+1. **ऑडिओ कॅप्चर**: वापरकर्ता बोलतो; अनुप्रयोग `sounddevice` किंवा सुसंगत ऑडिओ लायब्ररी वापरून ऑडिओ एका तात्पुरत्या WAV फाईलमध्ये रेकॉर्ड करतो.
+2. **स्पीच-टू-टेक्स्ट**: WAV फाईल `openai.audio.transcriptions.create()` (Whisper API) ला सादर केली जाते; ट्रान्सक्रिप्ट एक साध्या स्ट्रिंगच्या स्वरूपात परत मिळतो.
+3. **कॅशे लुकअप**: ट्रान्सक्रिप्ट सामान्यीकृत केला जातो (लोअरकेस केला जातो, व्हाईटस्पेस संकुचित केली जाते) आणि SHA-256 हॅश केला जातो; हा हॅश स्थानिक SQLite `response_cache` टेबलमध्ये शोधला जातो.
+4. **API कॉल किंवा कॅशे हिट**: मिस झाल्यास, ट्रान्सक्रिप्ट सत्राच्या `messages` यादीत जोडला जातो आणि `openai.chat.completions.create()` ला पाठवला जातो; रिस्पॉन्स टेक्स्ट कॅशेमध्ये साठवला जातो.
+5. **टेक्स्ट-टू-स्पीच**: रिस्पॉन्स टेक्स्ट `openai.audio.speech.create()` एंडपॉइंट (TTS) किंवा स्थानिक TTS लायब्ररी वापरून ऑडिओमध्ये रूपांतरित केला जातो, आणि परत वाजवला जातो.
+6. **PDF एक्सपोर्ट** (मागणीनुसार): संपूर्ण `messages` यादी एका स्वरूपित fpdf2 दस्तऐवजात रूपांतरित केली जाते आणि डिस्कवर लिहिली जाते.
 
 ## OpenAI एकात्मता: चॅट कम्प्लीशन्स आणि Whisper
 
@@ -136,7 +136,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -180,7 +180,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 
 ## संदर्भ
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

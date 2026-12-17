@@ -18,7 +18,7 @@ En el mundo del desarrollo de software, el registro desempeña un papel crucial 
 
 ### 1. Comprender la necesidad de un registro eficiente
 
-Antes de sumergirnos en los detalles de RustLogs (RLG), tomemos un momento para comprender por qué un registro eficiente es esencial en el desarrollo de software. El registro es una técnica crucial para capturar la información de ejecución sobre el comportamiento, el flujo de datos y los problemas potenciales de una aplicación. Colocando estratégicamente instrucciones de log en la base de código, los desarrolladores pueden obtener perspectivas valiosas sobre el funcionamiento interno de la aplicación e identificar cualquier anomalía o error. Los desarrolladores pueden reunir eficazmente datos cruciales —ejecuciones de funciones, contenido de variables y notificaciones de error— insertando estratégicamente instrucciones de log en el código. Esta información se vuelve inestimable durante la depuración, la optimización del rendimiento o la investigación de comportamientos inesperados.
+Antes de sumergirnos en los detalles de RustLogs (RLG), tomemos un momento para comprender por qué un registro eficiente es esencial en el desarrollo de software. El registro es una técnica crucial para capturar la información de ejecución sobre el comportamiento, el flujo de datos y los problemas potenciales de una aplicación. Colocando estratégicamente instrucciones de log en la base de código, los desarrolladores pueden obtener perspectivas valiosas sobre el funcionamiento interno de la aplicación e identificar cualquier anomalía o error. Los desarrolladores pueden reunir eficazmente datos cruciales (ejecuciones de funciones, contenido de variables y notificaciones de error) insertando estratégicamente instrucciones de log en el código. Esta información se vuelve inestimable durante la depuración, la optimización del rendimiento o la investigación de comportamientos inesperados.
 
 Sin embargo, implementar una funcionalidad de registro desde cero puede ser una tarea costosa en tiempo y propensa a errores. Exige una atención cuidadosa a los niveles de log, al formato, a los destinos de salida y al sobrecoste de rendimiento. Es ahí donde interviene RustLogs (RLG), ofreciendo una solución de registro completa y cómoda, diseñada específicamente para los desarrolladores Rust.
 
@@ -208,7 +208,7 @@ RustLogs (RLG) le permite controlar el nivel de detalle en sus logs. Puede elegi
 
 ## Conclusión
 
-RustLogs (RLG) es una biblioteca de registro potente, flexible y cómoda que simplifica el proceso de integración del registro en las aplicaciones Rust. Su amplio conjunto de funcionalidades —registro estructurado, operaciones asíncronas y compatibilidad con las infraestructuras de registro populares— la convierte en una opción versátil para necesidades variadas.
+RustLogs (RLG) es una biblioteca de registro potente, flexible y cómoda que simplifica el proceso de integración del registro en las aplicaciones Rust. Su amplio conjunto de funcionalidades (registro estructurado, operaciones asíncronas y compatibilidad con las infraestructuras de registro populares) la convierte en una opción versátil para necesidades variadas.
 
 La API intuitiva de la biblioteca, sus macros potentes y sus mecanismos robustos de gestión de errores permiten a los desarrolladores capturar eficazmente y de manera fiable información de ejecución valiosa. Las optimizaciones de rendimiento de RustLogs y sus opciones de configuración flexibles refuerzan aún más su usabilidad y su adaptabilidad a las distintas necesidades de proyecto.
 

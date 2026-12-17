@@ -1,5 +1,5 @@
 {
-  "_comment": "Yorùbá (yo) topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change.",
+  "_comment": "Yorùbá (yo) topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change.",
   "post-quantum-cryptography": {
     "title": "Kírípítógíráfì lẹ́yìn-kuántọ́mù",
     "lede": "Kírípítógíráfì tó dá lórí lattice, àwọn ìlànà NIST PQC, ìsanwó tó dáàbò bo kuántọ́mù àti ìhalẹ̀ “kó nísinsin, tú lẹ́yìn”. Àkíyèsí ìwádìí, àwọn ilé-ìkàwé orisun-ìṣí àti ìwé ìtọsọ́nà fún àwọn ẹgbẹ́ ààbò iṣẹ́ ìnáwó."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "AI Ìlò nínú Báńkì",
-    "lede": "AI tó ń ṣẹ̀dá, LLM olómùlọ́pọ̀, ohùn àti àwọn àpẹrẹ ọ̀rọ̀ — àti bí wọ́n ṣe ń tún àwọn ètò báńkì, ìránṣẹ́ oníbàárà àti ìmọ̀ ẹ̀rọ ọjà ṣe ní àwọn ilé-iṣẹ́ olórí."
+    "lede": "AI tó ń ṣẹ̀dá, LLM olómùlọ́pọ̀, ohùn àti àwọn àpẹrẹ ọ̀rọ̀: àti bí wọ́n ṣe ń tún àwọn ètò báńkì, ìránṣẹ́ oníbàárà àti ìmọ̀ ẹ̀rọ ọjà ṣe ní àwọn ilé-iṣẹ́ olórí."
   },
   "rust-open-source": {
     "title": "Kóòdù ṣíṣí àti àwọn irinṣẹ́ olùgbéejáde",

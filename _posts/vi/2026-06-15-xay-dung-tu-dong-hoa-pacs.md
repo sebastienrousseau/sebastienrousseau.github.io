@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Nhân viên văn phòng với trợ lý giọng nói và máy tính xách tay — biểu trưng cho các thông điệp thanh toán liên ngân hàng có cấu trúc, đọc được bằng máy mà tự động hóa pacs.008 biến thành lập trình được"
+banner_alt: "Nhân viên văn phòng với trợ lý giọng nói và máy tính xách tay: biểu trưng cho các thông điệp thanh toán liên ngân hàng có cấu trúc, đọc được bằng máy mà tự động hóa pacs.008 biến thành lập trình được"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 là thư viện Python mã nguồn mở tự động hóa việc tạo và xác thực thông điệp ISO 20022 pacs.008 FI-to-FI chuyển khoản tín dụng khách hàng — địa chỉ có cấu trúc, đóng gói BAH head.001, mã kiểm tra BIC/LEI/IBAN, truy vết UETR qua OpenTelemetry — sẵn sàng cho mốc SWIFT tháng 11 năm 2026."
+description: "pacs008 là thư viện Python mã nguồn mở tự động hóa việc tạo và xác thực thông điệp ISO 20022 pacs.008 FI-to-FI chuyển khoản tín dụng khách hàng: địa chỉ có cấu trúc, đóng gói BAH head.001, mã kiểm tra BIC/LEI/IBAN, truy vết UETR qua OpenTelemetry: sẵn sàng cho mốc SWIFT tháng 11 năm 2026."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Tự động hóa pacs.008 cho kỷ nguyên ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 là bộ công cụ Python mã nguồn mở biến thông điệp ISO 20022 FI-to-FI chuyển khoản tín dụng khách hàng thành lập trình được — địa chỉ có cấu trúc, xác thực, định tuyến, móc tuân thủ và hạn chót SWIFT tháng 11 năm 2026 đều được tích hợp sẵn làm mặc định."
+excerpt: "pacs008 là bộ công cụ Python mã nguồn mở biến thông điệp ISO 20022 FI-to-FI chuyển khoản tín dụng khách hàng thành lập trình được: địa chỉ có cấu trúc, xác thực, định tuyến, móc tuân thủ và hạn chót SWIFT tháng 11 năm 2026 đều được tích hợp sẵn làm mặc định."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Bắc cầu giữa dữ liệu tài chính kế thừa và thông điệp liên ngân hàng có cấu trúc thông qua một pipeline Python đã được xác thực lược đồ và có thể kiểm toán.
 
-Điểm tham chiếu mã nguồn mở cho bài viết này là [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — thư viện Python mã nguồn mở"). Kho lưu trữ được định vị là một thư viện Python để tự động hóa các thông điệp XML ISO 20022 pacs.008 FI-to-FI chuyển khoản tín dụng khách hàng.
+Điểm tham chiếu mã nguồn mở cho bài viết này là [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: thư viện Python mã nguồn mở"). Kho lưu trữ được định vị là một thư viện Python để tự động hóa các thông điệp XML ISO 20022 pacs.008 FI-to-FI chuyển khoản tín dụng khách hàng.
 
 ## Vì sao dự án mã nguồn mở này quan trọng trong năm 2026
 
@@ -146,7 +146,7 @@ kết hợp đó lý giải hình hài của thư viện này, nên tốt hơn l
 **Việc kiểm tra chạy trước khi sinh thông điệp, không phải sau.** Bản năng ở phần
 lớn hệ thống thanh toán là sinh thông điệp rồi mới kiểm tra, vì quy trình rà soát
 được định hình như vậy: một tệp được tạo ra, ai đó xem xét, ngoại lệ đi vào hàng
-đợi. Trật tự ấy bảo đảm rằng lỗi được phát hiện ở điểm ít đòn bẩy nhất — sau khi
+đợi. Trật tự ấy bảo đảm rằng lỗi được phát hiện ở điểm ít đòn bẩy nhất: sau khi
 công việc lắp ráp thông điệp đã xong, và thường là sau khi nó đã rời khỏi tổ
 chức. Kiểm tra trước nghĩa là một địa chỉ không tuân thủ hay một IBAN sai định
 dạng trở thành lỗi build chứ không phải một lần từ chối trên mạng lưới.
@@ -164,7 +164,7 @@ khác là nguồn chân lý thứ hai đang chờ để mâu thuẫn.
 
 **Nó nhắm tới CI chứ không phải một bước rà soát.** Một trình kiểm tra mà con
 người phải nhớ để chạy là một trình kiểm tra sẽ thôi được chạy dưới áp lực thời
-hạn — đúng lúc nó quan trọng nhất.
+hạn: đúng lúc nó quan trọng nhất.
 
 Những gì thư viện cố ý không làm cũng có chủ đích không kém. Đây là bộ công cụ ở
 tầng thông điệp. Nó không thay thế một hệ thống thanh toán lõi, một hệ thống rà
@@ -207,7 +207,7 @@ Bằng cách tận dụng thư viện Python mã nguồn mở, các định ch�
 
 ## Thiết kế một pipeline liên ngân hàng có ranh giới
 
-Một lỗ hổng lớn trong thanh toán bù trừ liên ngân hàng là "sinh lô không kiểm soát" — sinh tệp mà không có vòng xác minh rõ ràng, có ranh giới. pacs008 được thiết kế để hoạt động như engine xác thực lõi bên trong một pipeline giao dịch nhiều giai đoạn, được kiểm soát chặt chẽ.
+Một lỗ hổng lớn trong thanh toán bù trừ liên ngân hàng là "sinh lô không kiểm soát": sinh tệp mà không có vòng xác minh rõ ràng, có ranh giới. pacs008 được thiết kế để hoạt động như engine xác thực lõi bên trong một pipeline giao dịch nhiều giai đoạn, được kiểm soát chặt chẽ.
 
 Luồng vận hành dưới đây cho thấy dữ liệu giao dịch thô đi qua pipeline pacs008 ra sao để tạo ra một tệp pacs.008 an toàn về mật mã, tuân thủ lược đồ và được đóng gói trong phong bì BAH:
 
@@ -302,7 +302,7 @@ pacs008 đi kèm bộ xác thực tích hợp cho Bank Identifier Code (BIC) và
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Thanh toán bán buôn toàn cầu năm 2026: ISO 20022, đổi mới RTGS và kinh tế của khả năng tương tác" tabindex="-1"><img alt="Bản đồ kiến trúc thanh toán bán buôn toàn cầu năm 2026 thể hiện ISO 20022, đổi mới RTGS, các hành lang xuyên biên giới, cửa sổ thanh khoản và thí điểm thanh toán DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Thanh toán bán buôn toàn cầu năm 2026: ISO 20022, đổi mới RTGS và kinh tế của khả năng tương tác</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI như hệ điều hành của thanh toán: gian lận, định tuyến, khả năng phục hồi và tuân thủ trong năm 2026" tabindex="-1"><img alt="Sơ đồ hệ điều hành thanh toán AI thể hiện chấm điểm gian lận, định tuyến đa rail, dự báo thanh khoản, dữ liệu ISO 20022, sàng lọc tuân thủ và sửa chữa ngoại lệ" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI như hệ điều hành của thanh toán: gian lận, định tuyến, khả năng phục hồi và tuân thủ trong năm 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Hạn chót địa chỉ có cấu trúc pacs.008 tháng 11 năm 2026: tầm nhìn sáu tháng" tabindex="-1"><img alt="Sơ đồ địa chỉ có cấu trúc ISO 20022 pacs.008 — các trường thông điệp thanh toán xuyên biên giới với TwnNm và Ctry được làm nổi bật" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Hạn chót địa chỉ có cấu trúc pacs.008 tháng 11 năm 2026: tầm nhìn sáu tháng</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Hạn chót địa chỉ có cấu trúc pacs.008 tháng 11 năm 2026: tầm nhìn sáu tháng" tabindex="-1"><img alt="Sơ đồ địa chỉ có cấu trúc ISO 20022 pacs.008: các trường thông điệp thanh toán xuyên biên giới với TwnNm và Ctry được làm nổi bật" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Hạn chót địa chỉ có cấu trúc pacs.008 tháng 11 năm 2026: tầm nhìn sáu tháng</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

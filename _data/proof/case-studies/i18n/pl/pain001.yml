@@ -1,5 +1,5 @@
-title: "pain001 — automatyzacja plików płatniczych ISO 20022"
-banner_alt: "Panorama miasta o zmierzchu z lotu ptaka — symbolizuje automatyzację strukturyzowanych plików płatniczych ISO 20022 w globalnych sieciach rozliczeniowych"
+title: "pain001: automatyzacja plików płatniczych ISO 20022"
+banner_alt: "Panorama miasta o zmierzchu z lotu ptaka: symbolizuje automatyzację strukturyzowanych plików płatniczych ISO 20022 w globalnych sieciach rozliczeniowych"
 sector: "Open source · Skarb korporacyjny · ISO 20022"
 role: "Autor i opiekun projektu"
 status: "Produkcja, aktywnie utrzymywane"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   "Cytowane w białej księdze EPAA Quantum-Safe Payments (wrzesień 2025).
-  Open source, audytowane od pierwszego dnia — bez zastrzeżonego
+  Open source, audytowane od pierwszego dnia: bez zastrzeżonego
   translatora między systemem ERP a siecią rozliczeniową."
 
 problem: >
@@ -27,7 +27,7 @@ what_i_built: >
   ISO 20022 pain.001 (Customer Credit Transfer Initiation) z plików
   CSV / SQLite / Parquet. Walidacja XSD przed wysyłką, sumy kontrolne
   IBAN / BIC, maskowanie danych osobowych oraz pełna zgodność ze
-  schematem XSD — wszystko w przepływie Pythona wpinającym się
+  schematem XSD: wszystko w przepływie Pythona wpinającym się
   w istniejące pipeline’y ERP i skarbu.
 
 rigour:
@@ -38,7 +38,7 @@ rigour:
   - metric: "Dostarczone walidatory"
     value: "Cyfra kontrolna IBAN + suma kontrolna BIC + LEI (ISO 7064 Modulo 97-10)"
   - metric: "Licencja"
-    value: "Apache-2.0 / MIT — wolne do użytku, forkowania i audytu"
+    value: "Apache-2.0 / MIT: wolne do użytku, forkowania i audytu"
 
 validation:
   - "Cytowane w białej księdze EPAA Quantum-Safe Payments (wrzesień 2025)"

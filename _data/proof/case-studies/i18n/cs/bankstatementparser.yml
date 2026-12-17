@@ -1,5 +1,5 @@
-title: "BankStatementParser — jednotná transakční inteligence pro treasury"
-banner_alt: "Moderní finanční kancelář v noci — symbolizuje jednotnou transakční inteligenci napříč formáty bankovních výpisů CAMT, MT940, OFX a CSV"
+title: "BankStatementParser: jednotná transakční inteligence pro treasury"
+banner_alt: "Moderní finanční kancelář v noci: symbolizuje jednotnou transakční inteligenci napříč formáty bankovních výpisů CAMT, MT940, OFX a CSV"
 sector: "Open-source · Korporátní treasury · Agregace rizikových dat"
 role: "Autor a správce projektu"
 status: "Produkční nasazení, aktivně udržováno"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   "Parsery CAMT / MT940 / PAIN validované proti schématu, OCR záloha pro
   skenovaná PDF, deterministické mapování polí, auditní důkazy úrovně
-  SR 11-7 — každý krok transformace zaznamenán a reprodukovatelný."
+  SR 11-7: každý krok transformace zaznamenán a reprodukovatelný."
 
 problem: >
   Korporátní treasury týmy přijímají bankovní výpisy ve formátech CAMT,
@@ -40,7 +40,7 @@ rigour:
   - metric: "Cíl normalizace"
     value: "Jednotné sjednocené schéma záznamu transakce"
   - metric: "Auditní stopa"
-    value: "Sledování původu na úrovni pole — zdrojový formát + verze parseru zaznamenány u každého řádku"
+    value: "Sledování původu na úrovni pole: zdrojový formát + verze parseru zaznamenány u každého řádku"
   - metric: "Licence"
     value: "Apache-2.0 / MIT"
 

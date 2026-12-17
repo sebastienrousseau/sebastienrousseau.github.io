@@ -1,6 +1,6 @@
 ---
 title: "ERC-20 代幣標準"
-subtitle: "以太坊上最常見的代幣型別——通常被稱為智慧合約數字契約"
+subtitle: "以太坊上最常見的代幣型別：通常被稱為智慧合約數字契約"
 description: "ERC-20 標準為以太坊代幣定義了一套通用規則與功能，是 DeFi 興起和以太坊廣泛採用的關鍵推動力。"
 date: "January 24, 2018"
 language: "zh-Hant"

@@ -1,21 +1,21 @@
 {
-  "_comment": "Ukrainian chrome_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
+  "_comment": "Ukrainian chrome_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Підписка на розсилку\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — дослідницькі нотатки про платежі, ШІ та постквантову криптографію. Без спаму."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: дослідницькі нотатки про платежі, ШІ та постквантову криптографію. Без спаму."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vy@bank.ua\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Підписка на розсилку — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Підписка на розсилку · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

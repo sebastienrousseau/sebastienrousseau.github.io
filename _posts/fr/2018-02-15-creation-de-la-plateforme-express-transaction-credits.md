@@ -25,7 +25,7 @@ keywords: "Ethereum, ERC-223, ERC-20, EXTC, Express Transaction Credits, blockch
 
 ## Le problème de conception : pourquoi la norme ERC-20 s'est-elle révélée insuffisante ?
 
-La norme ERC-20, proposée en 2015 et officialisée dans la proposition d'amélioration d'Ethereum n° 20, a défini l'interface canonique des jetons fongibles qui a alimenté le boom des ICO de 2017-2018. Ses six fonctions principales — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve` et `allowance` — suffisaient pour l'émission et l'échange de jetons simples.
+La norme ERC-20, proposée en 2015 et officialisée dans la proposition d'amélioration d'Ethereum n° 20, a défini l'interface canonique des jetons fongibles qui a alimenté le boom des ICO de 2017-2018. Ses six fonctions principales (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve` et `allowance`) suffisaient pour l'émission et l'échange de jetons simples.
 
 Pour une plateforme de paiement, cependant, le standard ERC-20 présentait une faille critique en production. La fonction `transfer(address _to, uint256 _value)` permettait de transférer des jetons vers n'importe quelle adresse, y compris des adresses de contrats, sans déclencher le moindre code dans le contrat destinataire. Un contrat qui n'était pas spécifiquement programmé pour suivre les transferts ERC-20 entrants n'avait aucun moyen de les détecter. Les jetons envoyés de cette manière étaient bloqués de manière définitive, sans aucun mécanisme de récupération.
 
@@ -40,7 +40,7 @@ La propriété essentielle : si le contrat destinataire n'implémentait pas `tok
 Pour EXTC, cela signifiait :
 
 - **Les paiements versés aux contrats intelligents étaient sécurisés de par leur conception.** Les contrats d'entiercement, les portefeuilles multi-signatures et les contrats de prêt pouvaient recevoir des jetons EXTC sans aucun risque de perte irréversible des fonds.
-- **Le champ `_data` permettait d'inclure des métadonnées de paiement enrichies.** La charge utile en octets pouvait contenir des références de facture, des codes d'acheminement ou des attestations de conformité — des informations qu'un simple transfert ERC-20 ne pouvait pas transmettre.
+- **Le champ `_data` permettait d'inclure des métadonnées de paiement enrichies.** La charge utile en octets pouvait contenir des références de facture, des codes d'acheminement ou des attestations de conformité : des informations qu'un simple transfert ERC-20 ne pouvait pas transmettre.
 - **Les coûts en gas ont légèrement augmenté.** L'appel de `tokenFallback` a entraîné une augmentation d'environ 2 000 à 5 000 gas par transfert, ce qui représentait une charge mineure compte tenu des prix du gas en 2018.
 
 ## L'architecture contractuelle EXTC
@@ -59,7 +59,7 @@ Avec dix-huit décimales, l'EXTC offrait une précision au sous-cent près, ce q
 
 ### 2. Offre totale fixe
 
-L'offre totale a été fixée lors du déploiement du contrat et ne pouvait pas être augmentée par des émissions ultérieures. Ce choix de conception a rendu l'EXTC déflationniste : tout jeton retiré définitivement de la circulation — par le biais d'opérations de destruction irréversibles — réduisait l'offre sans être remplacé. Ce modèle d'offre fixe était la norme dans la conception des jetons de paiement en 2018, reflétant l'hypothèse, influencée par le Bitcoin, selon laquelle la pression déflationniste constituait une caractéristique propre à un moyen d'échange.
+L'offre totale a été fixée lors du déploiement du contrat et ne pouvait pas être augmentée par des émissions ultérieures. Ce choix de conception a rendu l'EXTC déflationniste : tout jeton retiré définitivement de la circulation, par le biais d'opérations de destruction irréversibles, réduisait l'offre sans être remplacé. Ce modèle d'offre fixe était la norme dans la conception des jetons de paiement en 2018, reflétant l'hypothèse, influencée par le Bitcoin, selon laquelle la pression déflationniste constituait une caractéristique propre à un moyen d'échange.
 
 ### 3. Solde et virement conformes à la norme ERC-223
 
@@ -77,7 +77,7 @@ Cela a permis d'éliminer le risque de « point de défaillance unique » pour l
 
 ### 5. Ordres permanents indexés sur la hauteur de bloc et la date-heure
 
-Les paiements récurrents — salaires, abonnements, remboursements de prêts programmés — nécessitaient une fonctionnalité de virement permanent. EXTC a mis cela en œuvre sous la forme d'un verrouillage temporel : un enregistrement de virement était stocké dans le contrat avec un paramètre `releaseBlock`. Le virement ne pouvait être exécuté tant que la hauteur du bloc Ethereum n'avait pas atteint `releaseBlock`.
+Les paiements récurrents (salaires, abonnements, remboursements de prêts programmés) nécessitaient une fonctionnalité de virement permanent. EXTC a mis cela en œuvre sous la forme d'un verrouillage temporel : un enregistrement de virement était stocké dans le contrat avec un paramètre `releaseBlock`. Le virement ne pouvait être exécuté tant que la hauteur du bloc Ethereum n'avait pas atteint `releaseBlock`.
 
 L'utilisation de la hauteur de bloc comme indicateur de temps constituait un choix pragmatique en 2018. Ethereum visait un intervalle de 15 secondes entre chaque bloc, ce qui faisait de la hauteur de bloc un indicateur raisonnablement fiable du temps réel, à quelques minutes près. Des horodatages absolus (`block.timestamp`) étaient disponibles, mais susceptibles d'être manipulés par les mineurs dans une fourchette de ±900 secondes, ce qui faisait de la hauteur de bloc la référence la plus sûre pour les contrats financiers.
 
@@ -88,7 +88,7 @@ La primitive de prêt EXTC constituait l'élément le plus complexe. Sa concepti
 1. **L'emprunteur bloque ses garanties.** L'emprunteur a appelé la fonction `lockCollateral(uint256 _collateralAmount)`, transférant ainsi des jetons EXTC vers le compte séquestre du contrat de prêt via un appel de fonction ERC-223 `tokenFallback`.
 2. **Vérification du ratio prêt/valeur.** Le contrat prenait en compte un ratio prêt/valeur prédéfini (par exemple 50 %) et calculait le montant maximal du prêt en fonction de la garantie bloquée.
 3. **Versement instantané du prêt.** Si la garantie atteignait le seuil minimum, le contrat transférait immédiatement le montant du prêt vers l'adresse de l'emprunteur. Pas de file d'attente pour l'évaluation du dossier, pas de comité de crédit, pas de délai de règlement.
-4. **Remboursement et libération.** En cas de remboursement — capital majoré d'un taux d'intérêt fixe —, le contrat prévoyait la restitution de la garantie à l'emprunteur. En cas de défaut de paiement de la part de `releaseBlock`, une liquidation automatique était déclenchée : le contrat prévoyait alors le transfert de la garantie à l'adresse désignée par le prêteur.
+4. **Remboursement et libération.** En cas de remboursement, capital majoré d'un taux d'intérêt fixe, le contrat prévoyait la restitution de la garantie à l'emprunteur. En cas de défaut de paiement de la part de `releaseBlock`, une liquidation automatique était déclenchée : le contrat prévoyait alors le transfert de la garantie à l'adresse désignée par le prêteur.
 
 L'ensemble du processus était régi par un code contractuel. Aucune des deux parties n'avait besoin de faire confiance à l'autre ni de recourir à un intermédiaire pour faire respecter les clauses.
 
@@ -100,7 +100,7 @@ Deux contraintes sont apparues dans la pratique :
 
 **Coûts du gaz.** Au plus fort de la flambée de janvier 2018, les prix du gaz sur Ethereum ont atteint 50 à 100 gwei, ce qui faisait qu'un simple transfert de jeton ERC-223 coûtait entre 0,50 et 2,00 dollars. Pour les micropaiements ou les transferts de fonds d'un montant compris entre 10 et 50 dollars, ces frais étaient prohibitifs.
 
-**Débit.** Début 2018, la limite de gaz par bloc sur le réseau principal d'Ethereum était d'environ 8 millions de gaz. Un transfert ERC-223 consommait entre 50 000 et 80 000 gaz environ. Le réseau pouvait donc traiter environ 100 à 160 transferts de jetons EXTC par bloc, soit environ 7 à 11 par seconde avec un intervalle de 15 secondes entre les blocs. L'échelle d'un réseau de paiement — des centaines, voire des milliers de transactions par seconde — n'était pas réalisable sur le réseau public Ethereum sans une infrastructure de couche 2, qui n'existait pas encore en version opérationnelle.
+**Débit.** Début 2018, la limite de gaz par bloc sur le réseau principal d'Ethereum était d'environ 8 millions de gaz. Un transfert ERC-223 consommait entre 50 000 et 80 000 gaz environ. Le réseau pouvait donc traiter environ 100 à 160 transferts de jetons EXTC par bloc, soit environ 7 à 11 par seconde avec un intervalle de 15 secondes entre les blocs. L'échelle d'un réseau de paiement (des centaines, voire des milliers de transactions par seconde) n'était pas réalisable sur le réseau public Ethereum sans une infrastructure de couche 2, qui n'existait pas encore en version opérationnelle.
 
 Il s'agissait de contraintes liées à l'infrastructure, et non de défauts de conception d'EXTC. La logique contractuelle était correcte. La blockchain sous-jacente n'était pas encore en mesure de prendre en charge un volume de paiements à l'échelle du secteur financier.
 
@@ -108,13 +108,13 @@ Il s'agissait de contraintes liées à l'infrastructure, et non de défauts de c
 
 Plusieurs modèles de conception issus d'EXTC ont été validés par les phases de développement ultérieures :
 
-**Le transfert de jetons atomique avec notification au destinataire** — la propriété fondamentale de la norme ERC-223 — est devenu le fondement de la norme ERC-777 (2019), qui a étendu le modèle de notification et a ensuite été intégrée aux protocoles de prêt DeFi. Le modèle `tokenFallback` est présent dans toute l'architecture DeFi moderne.
+**Le transfert de jetons atomique avec notification au destinataire**, la propriété fondamentale de la norme ERC-223, est devenu le fondement de la norme ERC-777 (2019), qui a étendu le modèle de notification et a ensuite été intégrée aux protocoles de prêt DeFi. Le modèle `tokenFallback` est présent dans toute l'architecture DeFi moderne.
 
-**L'autorisation par signatures multiples pour les décaissements d'entreprise** — ce modèle consistant à exiger plusieurs signatures sur la chaîne avant l'exécution — est devenu la norme en matière de gestion de trésorerie des DAO et de solutions de conservation institutionnelles. Gnosis Safe, lancé en 2018, a popularisé ce modèle à grande échelle.
+**L'autorisation par signatures multiples pour les décaissements d'entreprise**, ce modèle consistant à exiger plusieurs signatures sur la chaîne avant l'exécution, est devenu la norme en matière de gestion de trésorerie des DAO et de solutions de conservation institutionnelles. Gnosis Safe, lancé en 2018, a popularisé ce modèle à grande échelle.
 
-**Les prêts instantanés garantis par des actifs, sans intermédiaires** — dont le mécanisme consiste à bloquer les garanties sur un compte séquestre et à débloquer le montant du prêt de manière atomique — constituent le principe fondamental des protocoles de prêt DeFi tels que Compound (2018) et Aave (2020).
+**Les prêts instantanés garantis par des actifs, sans intermédiaires**, dont le mécanisme consiste à bloquer les garanties sur un compte séquestre et à débloquer le montant du prêt de manière atomique, constituent le principe fondamental des protocoles de prêt DeFi tels que Compound (2018) et Aave (2020).
 
-**Les verrous temporels liés à la hauteur de bloc pour les paiements programmés** — cette technique consistant à encoder dans le contrat le moment de l'exécution future — apparaissent dans les contrats de déblocage de jetons, les propositions de gouvernance différées et les conceptions d'oracles de prix moyen pondéré dans le temps (TWAP) à travers l'écosystème DeFi.
+**Les verrous temporels liés à la hauteur de bloc pour les paiements programmés**, cette technique consistant à encoder dans le contrat le moment de l'exécution future, apparaissent dans les contrats de déblocage de jetons, les propositions de gouvernance différées et les conceptions d'oracles de prix moyen pondéré dans le temps (TWAP) à travers l'écosystème DeFi.
 
 L'expérience EXTC n'a pas atteint l'échelle industrielle. Il a fallu encore trois à cinq ans pour que l'infrastructure nécessaire à la viabilité de ce concept arrive à maturité. Les questions conceptuelles qu'elle soulevait étaient tout à fait pertinentes pour 2018.
 
@@ -122,7 +122,7 @@ L'expérience EXTC n'a pas atteint l'échelle industrielle. Il a fallu encore tr
 
 **Pourquoi la norme ERC-223 n'a-t-elle jamais été adoptée comme norme dominante pour les jetons, alors qu'elle corrigeait la faille de la norme ERC-20 ?**
 
-La norme ERC-223 exigeait que les contrats destinataires implémentent `tokenFallback`, ce qui rompait la compatibilité ascendante avec les milliers de contrats déjà déployés pour les jetons ERC-20. L'écosystème ERC-20 existant était trop vaste pour être migré. Des propositions ultérieures — notamment les normes ERC-777 et ERC-1363 — ont abordé le même problème en proposant différents compromis en matière de compatibilité, mais la norme ERC-20 est restée dominante grâce à une combinaison d'effets de réseau et à l'introduction de modèles de jetons « wrapped » qui permettaient d'éviter le scénario de perte silencieuse.
+La norme ERC-223 exigeait que les contrats destinataires implémentent `tokenFallback`, ce qui rompait la compatibilité ascendante avec les milliers de contrats déjà déployés pour les jetons ERC-20. L'écosystème ERC-20 existant était trop vaste pour être migré. Des propositions ultérieures, notamment les normes ERC-777 et ERC-1363, ont abordé le même problème en proposant différents compromis en matière de compatibilité, mais la norme ERC-20 est restée dominante grâce à une combinaison d'effets de réseau et à l'introduction de modèles de jetons « wrapped » qui permettaient d'éviter le scénario de perte silencieuse.
 
 **Qu'est-il advenu du token EXTC et de la plateforme ?**
 
@@ -140,5 +140,5 @@ Le contrat EXTC a été écrit pour Solidity 0.4.x, la version dominante au déb
 
 - Fondation Ethereum, (2015). [EIP-20 : Norme relative aux jetons ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, GitHub d'Ethereum, (2017). [Proposition de norme de jeton ERC-223 ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [Contrats OpenZeppelin — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [Contrats OpenZeppelin : SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Fondation Ethereum, (2014). [Livre blanc Ethereum ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").

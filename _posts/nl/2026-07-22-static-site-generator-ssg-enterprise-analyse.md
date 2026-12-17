@@ -262,12 +262,12 @@ Het vullen van de `DepGraph` en het koppelen van de `--incremental`-flag. Increm
 
 ## Referenties
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML-rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML-rewriter") ⧉. [De streaming, zero-copy HTML-rewriter die is voorgesteld om de fragiele stringmanipulatie in de 0.1.0-fase te vervangen.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [De succescriteria van niveau AA die door de toegankelijkheidsgate op compile-time worden afgedwongen.]
-- [Europese Unie, *Verordening (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [De artikelen over ICT-risicobeheer en veerkracht waarop de beveiligingshouding aansluit.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0-specificatie") ⧉. [Het build-provenance-framework dat wordt beoogd voor verifieerbare Level 3-attestatie bij 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimale Jinja2-engine voor Rust") ⧉. [De dependency-lichte engine die Tera verving en de transitieve boom uitdunde.]
-- [CycloneDX, *Software Bill of Materials-specificatie v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM-specificatie v1.5") ⧉. [Het SBOM-formaat dat bij elke build wordt uitgevoerd voor audit van de toeleveringsketen.]
-- [Europese Unie, *Richtlijn (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [De toegankelijkheidsverplichting waaraan de WCAG-gate tijdens de build is ontworpen te voldoen.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML-rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML-rewriter") ⧉. [De streaming, zero-copy HTML-rewriter die is voorgesteld om de fragiele stringmanipulatie in de 0.1.0-fase te vervangen.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [De succescriteria van niveau AA die door de toegankelijkheidsgate op compile-time worden afgedwongen.]
+- [Europese Unie, *Verordening (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [De artikelen over ICT-risicobeheer en veerkracht waarop de beveiligingshouding aansluit.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0-specificatie") ⧉. [Het build-provenance-framework dat wordt beoogd voor verifieerbare Level 3-attestatie bij 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimale Jinja2-engine voor Rust") ⧉. [De dependency-lichte engine die Tera verving en de transitieve boom uitdunde.]
+- [CycloneDX, *Software Bill of Materials-specificatie v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM-specificatie v1.5") ⧉. [Het SBOM-formaat dat bij elke build wordt uitgevoerd voor audit van de toeleveringsketen.]
+- [Europese Unie, *Richtlijn (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [De toegankelijkheidsverplichting waaraan de WCAG-gate tijdens de build is ontworpen te voldoen.]
 
 *Laatst herzien in juli 2026. Oorspronkelijke analyse gebaseerd op inspectie van de `static-site-generator`-codebase op v0.0.41; bronnen worden geciteerd, niet gereproduceerd. Versienummers en functiestatus veranderen snel; verifieer deze tegen de repository vóór herpublicatie. Gelicentieerd onder CC-BY-4.0.*

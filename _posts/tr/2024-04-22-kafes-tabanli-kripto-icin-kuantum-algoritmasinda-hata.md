@@ -17,10 +17,10 @@ keywords: "kuantum, kafes tabanlı, kriptografi, LWE, Yilei Chen, hata, post-kua
 >
 > **Önemli Çıkarımlar**
 >
-> - **Errore identificato** — peer review ha individuato un difetto nell'algoritmo originale.
-> - **Reticoli in sicurezza** — Kyber e altri schemi NIST restano sicuri allo stato attuale.
-> - **Lezione di processo** — la PQC richiede verifica continua e diversificazione algoritmica.
-> - **Strategia ibrida** — combinare PQC con crittografia tradizionale resta best practice.
+> - **Errore identificato**: peer review ha individuato un difetto nell'algoritmo originale.
+> - **Reticoli in sicurezza**: Kyber e altri schemi NIST restano sicuri allo stato attuale.
+> - **Lezione di processo**: la PQC richiede verifica continua e diversificazione algoritmica.
+> - **Strategia ibrida**: combinare PQC con crittografia tradizionale resta best practice.
 
 ---
 

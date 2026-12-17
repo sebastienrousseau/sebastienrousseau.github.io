@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Spazio di lavoro finanziario moderno di notte — simbolo dell'intelligenza transazionale unificata che BankStatementParser costruisce da CAMT, PAIN.001, MT940, OFX, CSV e PDF scansionati"
+banner_alt: "Spazio di lavoro finanziario moderno di notte: simbolo dell'intelligenza transazionale unificata che BankStatementParser costruisce da CAMT, PAIN.001, MT940, OFX, CSV e PDF scansionati"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo di Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser e intelligenza transazionale di tesoreria"
 twitter_url: "https://sebastienrousseau.com/it/2026-06-14-bankstatementparser-intelligenza-transazionale-tesoreria-open-source-2026"
-excerpt: "BankStatementParser è un toolkit Python open source che trasforma CAMT, PAIN.001, MT940, OFX/QFX, CSV e PDF scansionati in un modello unificato di transazioni che la tesoreria può sottoporre ad audit — parser deterministici, fallback LLM, OCR, verifica del saldo e revisione interattiva."
+excerpt: "BankStatementParser è un toolkit Python open source che trasforma CAMT, PAIN.001, MT940, OFX/QFX, CSV e PDF scansionati in un modello unificato di transazioni che la tesoreria può sottoporre ad audit: parser deterministici, fallback LLM, OCR, verifica del saldo e revisione interattiva."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Sintesi dell'articolo">
 
-**In sintesi.** Gli estratti conto sono evidenze operative — ma arrivano in CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nativi e PDF scansionati, ciascuno con le proprie peculiarità. BankStatementParser è il toolkit Python open source che li riduce a un unico modello di transazioni sottoponibile ad audit: parser ISO 20022 deterministici, fallback LLM per i PDF disordinati, OCR per le scansioni, verifica del saldo, categorizzazione e una modalità di revisione interattiva che la tesoreria può effettivamente utilizzare.
+**In sintesi.** Gli estratti conto sono evidenze operative: ma arrivano in CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nativi e PDF scansionati, ciascuno con le proprie peculiarità. BankStatementParser è il toolkit Python open source che li riduce a un unico modello di transazioni sottoponibile ad audit: parser ISO 20022 deterministici, fallback LLM per i PDF disordinati, OCR per le scansioni, verifica del saldo, categorizzazione e una modalità di revisione interattiva che la tesoreria può effettivamente utilizzare.
 
 **Punti chiave:**
 
 - **Il modello unificato di transazioni è il prodotto.** Il parsing è il mezzo; riconciliazione, previsione e audit sono il fine.
 - **Prima il deterministico, poi l'AI.** I formati strutturati si parsificano in modo deterministico; solo i PDF disordinati raggiungono il fallback LLM/OCR.
-- **La verifica del saldo è la soglia di fiducia.** Saldo iniziale + somma(movimenti) = saldo finale — oppure il file viene rifiutato, non importato silenziosamente.
+- **La verifica del saldo è la soglia di fiducia.** Saldo iniziale + somma(movimenti) = saldo finale: oppure il file viene rifiutato, non importato silenziosamente.
 - **La categorizzazione è un workflow, non un modello.** Regole, suggerimenti e revisione umana battono una classificazione end-to-end opaca.
 - **L'open source è la pista di audit.** Tesoreria e rischio possono ispezionare ogni regola di parsing, ogni fallback, ogni prompt.
 

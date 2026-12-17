@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Masă abstractă de consiliu digital dizolvându-se în rețele cuantice — vizualizând guvernanța strategică necesară pentru migrarea infrastructurii bancare de bază către FIPS 203 și 204"
+banner_alt: "Masă abstractă de consiliu digital dizolvându-se în rețele cuantice: vizualizând guvernanța strategică necesară pentru migrarea infrastructurii bancare de bază către FIPS 203 și 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Concluzie
 
-Patrimoniul criptografic al unei bănci de prim rang nu mai este o preocupare a CISO. Este infrastructură fiduciară. NIST FIPS 203 și 204 fixează algoritmii; Articolul 5 din DORA fixează suprafața de responsabilitate; SM&CR o atribuie unui manager superior nominalizat. Scorecard-ul de mai sus — Completitudinea Inventarului, Expunerea HNDL, Progresul Migrării, Agilitatea Criptografică — îi oferă consiliului cele patru cifre de care are nevoie pentru a guverna acest patrimoniu fără să citească codul criptografic.
+Patrimoniul criptografic al unei bănci de prim rang nu mai este o preocupare a CISO. Este infrastructură fiduciară. NIST FIPS 203 și 204 fixează algoritmii; Articolul 5 din DORA fixează suprafața de responsabilitate; SM&CR o atribuie unui manager superior nominalizat. Scorecard-ul de mai sus (Completitudinea Inventarului, Expunerea HNDL, Progresul Migrării, Agilitatea Criptografică) îi oferă consiliului cele patru cifre de care are nevoie pentru a guverna acest patrimoniu fără să citească codul criptografic.
 
 Cifra care contează cel mai mult este expunerea HNDL. Fiecare evidență criptată cu algoritmi moșteniți, aflată astăzi într-o arhivă de plăți wholesale, va fi lizibilă în ziua în care va fi livrat primul computer cuantic relevant criptografic. Numărătoarea inversă este tăcută și asimetrică: apărătorii pot acționa doar asupra datelor pe care le dețin, adversarii pot acționa pe date pe care le-au exfiltrat deja cu ani în urmă. Un contract de obligațiuni corporative pe 30 de ani criptat cu RSA-2048 în 2024 este un contract care își pierde garanția de confidențialitate în ziua în care un CRQC intră în funcțiune.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) și colegele sale transformă această problemă dintr-o rescriere de platformă pe mai mulți ani într-o modificare de configurare. Sarcina consiliului nu este să scrie codul. Sarcina consiliului este să ceară ca Crypto-Agility Readiness Index — proporția aplicațiilor de bază aflate în spatele unei interfețe criptografice abstractizate — să treacă pragul de 85 % în douăsprezece luni și să citească scorecard-ul trimestrial.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) și colegele sale transformă această problemă dintr-o rescriere de platformă pe mai mulți ani într-o modificare de configurare. Sarcina consiliului nu este să scrie codul. Sarcina consiliului este să ceară ca Crypto-Agility Readiness Index, proporția aplicațiilor de bază aflate în spatele unei interfețe criptografice abstractizate, să treacă pragul de 85 % în douăsprezece luni și să citească scorecard-ul trimestrial.
 
 <aside class="author-card" aria-label="Despre autor"><img alt="Portret al lui Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tehnolog bancar senior care scrie despre AI aplicată, migrarea ISO 20022, criptografia post-cuantică pentru servicii financiare și transformarea structurală a plăților wholesale.</span><span class="author-credentials">Peste 20 de ani la HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Revizuit ultima dată <time datetime="2026-06-29">2026-06-29</time>.</p>

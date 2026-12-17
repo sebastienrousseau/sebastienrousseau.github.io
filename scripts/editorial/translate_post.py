@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 """Scaffold per-locale stubs + slug-map entries for a newly-promoted
-EN post. *Body translation is intentionally NOT done here* — that step
+EN post. *Body translation is intentionally NOT done here*: that step
 runs inside Claude Code on your laptop, using your Claude subscription,
 so no Anthropic API key ever lives in this repo.
 
@@ -18,7 +18,7 @@ Workflow:
           map so the i18n-parity + hreflang-reciprocity gates pass.
 
   2. Then in Claude Code on your laptop you say "translate today's
-     article" — Claude reads each ``_posts/<lang>/<slug>.md``, rewrites
+     article": Claude reads each ``_posts/<lang>/<slug>.md``, rewrites
      the placeholder body into a real native-language translation
      (using the tone-of-voice + markdown-preservation rules in
      ``.claude/commands/publish-today.md``), and writes it back. The
@@ -32,14 +32,14 @@ Usage::
     python3 scripts/editorial/translate_post.py <slug> --langs fr es de ja   # subset
     python3 scripts/editorial/translate_post.py <slug> --dry-run             # plan only
 
-Idempotent — re-running on an already-translated post leaves real
+Idempotent: re-running on an already-translated post leaves real
 translations alone (only files whose body still starts with the
 ``<!-- translation-stub -->`` marker get overwritten).
 """
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -127,7 +127,7 @@ _SLUG_DICT: dict[str, dict[str, str]] = {
         "payments": "pagamentos",
         "economics": "economia",
     },
-    # Other 22 locales fall through to the EN slug — slug shape is
+    # Other 22 locales fall through to the EN slug: slug shape is
     # acceptable per test_i18n_parity, hreflang uses the slug-map for
     # routing regardless.
 }
@@ -244,7 +244,7 @@ def scaffold_one(
     if out_path.is_file():
         existing = out_path.read_text(encoding="utf-8")
         if STUB_MARKER not in existing:
-            return f"  [{lang_code}] keep — already translated: {rel_out}"
+            return f"  [{lang_code}] keep: already translated: {rel_out}"
 
     if dry_run:
         return f"  [{lang_code}] would scaffold: {rel_out}"
@@ -259,7 +259,7 @@ def scaffold_one(
 
     placeholder = (
         f"{STUB_MARKER}\n\n"
-        f"> _Translation pending — read the "
+        f"> _Translation pending: read the "
         f"[English original](/{en_slug}/) while we localise._\n\n"
         + localise_furniture_labels(body, lang_code)
     )

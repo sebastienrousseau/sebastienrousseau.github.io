@@ -7,7 +7,7 @@
 The SSG derives ``<meta name="description">``, ``og:description`` and
 ``twitter:description`` by scraping the rendered ``<body>``, which used
 to leave double-escaped markup ("&amp;lt;div lang=&quot;en&quot; …") in
-the social-share card — the exact string that renders when someone
+the social-share card: the exact string that renders when someone
 shares the URL. ``postbuild_lib.seo.clean_meta_description`` rewrites the
 three tags with a clean, attribute-escaped summary. This gate asserts the
 fix held: every page's description tags are free of HTML markup and
@@ -51,7 +51,7 @@ def _defects(html: str) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
 
     bad: dict[str, list[str]] = {}
@@ -76,7 +76,7 @@ def main() -> int:
             print(f"  …and {len(bad) - 30} more pages", file=sys.stderr)
         return 1
 
-    print(f"ok: description metadata clean — {scanned} pages scanned")
+    print(f"ok: description metadata clean, {scanned} pages scanned")
     return 0
 
 

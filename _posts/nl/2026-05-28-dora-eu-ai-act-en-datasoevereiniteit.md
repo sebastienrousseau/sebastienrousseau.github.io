@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, datasoevereiniteit banken, operationele veerkracht, concentratierisico cloud, AI-compliance financiële sector, hoog-risico AI"
 language: "nl"
-excerpt: "DORA, EU AI Act, GDPR, concentratierisico cloud en datasoevereiniteit smelten in 2026 samen tot één compliance-stack voor banken. De strategische vraag is ontwerpdiscipline — compliance, AI-governance, bewijs van ICT-veerkracht en soevereine datakeuzes draaien als één architectuur, niet vijf parallelle programma's."
+excerpt: "DORA, EU AI Act, GDPR, concentratierisico cloud en datasoevereiniteit smelten in 2026 samen tot één compliance-stack voor banken. De strategische vraag is ontwerpdiscipline: compliance, AI-governance, bewijs van ICT-veerkracht en soevereine datakeuzes draaien als één architectuur, niet vijf parallelle programma's."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "nl_NL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "De compliance-stack 2026 voor banken — DORA-veerkracht, EU AI Act-transparantie, soevereine datacontrole, AI-logs, concentratierisico cloud en bewijs van derde partijen."
+item_description: "De compliance-stack 2026 voor banken: DORA-veerkracht, EU AI Act-transparantie, soevereine datacontrole, AI-logs, concentratierisico cloud en bewijs van derde partijen."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De compliance-stack 2026 voor banken — DORA-veerkracht, EU AI Act-transparantie, soevereine datacontrole, AI-logs, concentratierisico cloud en bewijs van derde partijen."
+twitter_description: "De compliance-stack 2026 voor banken: DORA-veerkracht, EU AI Act-transparantie, soevereine datacontrole, AI-logs, concentratierisico cloud en bewijs van derde partijen."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, de EU AI Act, GDPR, concentratierisico cloud en regels voor datasoevereiniteit smelten in 2026 samen tot één compliance-stack voor banken. De strategische vraag is verschoven van "welk kader implementeren we" naar "welke architectuur orkestreert alle vijf" — bewijs van ICT-veerkracht, AI-risicoclassificatie, registratie van rechtsgronden, concentratielimieten voor derde partijen en soevereine datakeuzes draaien via één operating model dat toezichthouders kunnen auditen. Vijf parallelle programma's bouwen het operationeel risico van het komende decennium; één orkestratielaag met meetbaar bewijs wint.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, de EU AI Act, GDPR, concentratierisico cloud en regels voor datasoevereiniteit smelten in 2026 samen tot één compliance-stack voor banken. De strategische vraag is verschoven van "welk kader implementeren we" naar "welke architectuur orkestreert alle vijf": bewijs van ICT-veerkracht, AI-risicoclassificatie, registratie van rechtsgronden, concentratielimieten voor derde partijen en soevereine datakeuzes draaien via één operating model dat toezichthouders kunnen auditen. Vijf parallelle programma's bouwen het operationeel risico van het komende decennium; één orkestratielaag met meetbaar bewijs wint.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>De vijf regimes vormen één architectuurvraagstuk.</strong> DORA (ICT-veerkracht) + AI Act (modelrisico) + GDPR (data) + concentratierisico cloud + soevereiniteit zijn verschillende invalshoeken op dezelfde toezichtsvraag: kunt u controle end-to-end aantonen?</li>
-  <li><strong>Bewijs is het product, niet beleid.</strong> Toezichthouders willen auditeerbare artefacten — risicoclassificaties, incidentlogs, modeldocumentatie, subverwerker-overzichten — als bijproduct van de operatie, niet in paniek samengesteld voor een inspectie.</li>
+  <li><strong>Bewijs is het product, niet beleid.</strong> Toezichthouders willen auditeerbare artefacten (risicoclassificaties, incidentlogs, modeldocumentatie, subverwerker-overzichten) als bijproduct van de operatie, niet in paniek samengesteld voor een inspectie.</li>
   <li><strong>Soevereiniteit is nu een ontwerprandvoorwaarde.</strong> Beslissingen over dataresidentie, exitstrategie en jurisdictionele routering landen in 2026 in de platformarchitectuur, niet in juridische voetnoten.</li>
-  <li><strong>AI-governance is realtime.</strong> Hoog-risicoclassificatie van de AI Act, post-marktmonitoring en incidentmelding vragen om bewijs op workflowsnelheid — batchrapporten houden het tempo niet bij.</li>
+  <li><strong>AI-governance is realtime.</strong> Hoog-risicoclassificatie van de AI Act, post-marktmonitoring en incidentmelding vragen om bewijs op workflowsnelheid: batchrapporten houden het tempo niet bij.</li>
   <li><strong>Fragmentatie is de vijand.</strong> Vijf complianceteams, vijf tools, vijf bewijsrepository's = toekomstige auditfaal. Eén orkestratielaag met meetbare economie wint.</li>
 </ul>
 </aside>

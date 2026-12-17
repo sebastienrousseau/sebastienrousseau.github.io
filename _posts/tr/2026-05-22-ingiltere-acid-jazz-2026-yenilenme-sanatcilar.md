@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 UK acid jazz yenilenmesi kolajı — Hammond org, vinil plaklar, Ronnie Scott's, Acid Jazz Records, caz-funk festival sahneleri ve Londra groove kültürü"
+banner_alt: "2026 UK acid jazz yenilenmesi kolajı: Hammond org, vinil plaklar, Ronnie Scott's, Acid Jazz Records, caz-funk festival sahneleri ve Londra groove kültürü"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "İngiltere acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, İngiltere jazz canlanması, jazz funk, soul jazz, Londra jazz konserleri"
 language: "tr"
-excerpt: "2026 İngiltere acid jazz yenilenmesi plak şirketi yayınlarını, ilk kuşak isimlerinin canlı konserlerini ve festival programlamayı kapsıyor — Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet ve Mostly Jazz Funk & Soul Festival'in tamamı aynı anda sahnede."
+excerpt: "2026 İngiltere acid jazz yenilenmesi plak şirketi yayınlarını, ilk kuşak isimlerinin canlı konserlerini ve festival programlamayı kapsıyor: Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet ve Mostly Jazz Funk & Soul Festival'in tamamı aynı anda sahnede."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "tr_TR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 İngiltere acid jazz yenilenmesi — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival ve groove odaklı İngiliz cazı."
+item_description: "2026 İngiltere acid jazz yenilenmesi: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival ve groove odaklı İngiliz cazı."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 İngiltere acid jazz yenilenmesi — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival ve groove odaklı İngiliz cazı."
+twitter_description: "2026 İngiltere acid jazz yenilenmesi: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival ve groove odaklı İngiliz cazı."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> 2026’da İngiltere acid jazz canlanması nostalji değil — Acid Jazz Records, ilk kuşak isimler, jazz funk festivalleri ve genç groove odaklı müzisyenlerin aynı anda etkin olduğu canlı bir ekosistemdir.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> 2026’da İngiltere acid jazz canlanması nostalji değil: Acid Jazz Records, ilk kuşak isimler, jazz funk festivalleri ve genç groove odaklı müzisyenlerin aynı anda etkin olduğu canlı bir ekosistemdir.</p>
 <p class="post-lead-heading"><strong>Öne çıkan noktalar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Plak şirketi.</strong> Acid Jazz Records’ın 2026 Bandcamp derlemesi Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ve Mama Terra’yı kapsıyor.</li>
@@ -107,7 +107,7 @@ site_software: "Static Site Generator, Rust"
 > **Yönetici Özeti / Öne Çıkan Noktalar**
 >
 > - **Acid Jazz Records etkin bir kültürel çapa olmayı sürdürüyor.** 2026 derlemesi Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ve Mama Terra’yı kapsıyor ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot, plak şirketinin özgün dilini yayın kültürüne geri taşıdı.** Presto Music, Bangs & Talbot’ın *Smokin’ Aces*’ini 23 Ocak 2026 tarihli bir Acid Jazz yayını olarak listeliyor; bu albüm, acid jazz öncüsü Chris Bangs ile klavyeci Mick Talbot’ı groove, funk, soul ve küresel füzyon renkleriyle yeniden buluşturuyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları — 2 Ocak 2026")).
+> - **Bangs & Talbot, plak şirketinin özgün dilini yayın kültürüne geri taşıdı.** Presto Music, Bangs & Talbot’ın *Smokin’ Aces*’ini 23 Ocak 2026 tarihli bir Acid Jazz yayını olarak listeliyor; bu albüm, acid jazz öncüsü Chris Bangs ile klavyeci Mick Talbot’ı groove, funk, soul ve küresel füzyon renkleriyle yeniden buluşturuyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları: 2 Ocak 2026")).
 > - **The Brand New Heavies ve Galliano İngiliz seyircisinin karşısına yeniden çıkıyor.** The Glasshouse, 18 Mart 2026’da Sage One’da özel konuk Galliano ile The Brand New Heavies konserini duyurdu ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies - The Glasshouse’da")).
 > - **James Taylor Quartet, Hammond org destekli canlı performansın referans noktası olmayı sürdürüyor.** Songkick, JTQ’yu 30 Mayıs 2026’da Ronnie Scott’s’ta listeli olarak gösteriyor ve grubu funky acid jazz ile Hammond B3’ün yeniden yükselişinin merkezinde konumlandırıyor ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "James Taylor Quartet - Ronnie Scott’s Jazz Club’da")).
 > - **Festival programları jazz funk ve soul’u kamusal alanda tutuyor.** Mostly Jazz Funk & Soul Festival, 10–12 Temmuz 2026’da Moseley Park’ta Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls ve Sampa The Great gibi isimlerle sahne alıyor ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Plak şirketinin rolü salt arşivsel değildir. İlk dalga ile bugün arasında
 
 ### 2. Bangs & Talbot Stüdyo Argümanını Ortaya Koyuyor
 
-Presto Music, Bangs & Talbot’ın *Smokin’ Aces*’ini 23 Ocak 2026 tarihli bir Acid Jazz yayını olarak öne çıkarıyor; albümü Chris Bangs ve Mick Talbot’ın Avrupa, Afrika, Asya ve Amerika’dan füzyon renkleriyle groove, funk ve soul’u yeniden buluşturması olarak tanımlıyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları — 2 Ocak 2026")).
+Presto Music, Bangs & Talbot’ın *Smokin’ Aces*’ini 23 Ocak 2026 tarihli bir Acid Jazz yayını olarak öne çıkarıyor; albümü Chris Bangs ve Mick Talbot’ın Avrupa, Afrika, Asya ve Amerika’dan füzyon renkleriyle groove, funk ve soul’u yeniden buluşturması olarak tanımlıyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları: 2 Ocak 2026")).
 
 Bu önemlidir; çünkü acid jazz yenilenmesi, yalnızca yıldönümü turlarına değil yeni stüdyo ürünlerine de ihtiyaç duyar. *Smokin’ Aces* gibi bir yayın, dinleyicilere bu sesin bugün de bestelenebildiğini, düzenlenebildiğini, kaydedilebildiğini ve küratörlüğünün yapılabildiğini söyler.
 
@@ -163,7 +163,7 @@ JTQ’nun Hammond org dili, en anında tanınan acid jazz seslerinden biri olmay
 
 ### Bangs & Talbot
 
-Chris Bangs ve Mick Talbot derin bir soy ağacını taşıyor. *Smokin’ Aces* önemlidir; çünkü acid jazz’ı, uluslararası etkileri özümseme kapasitesini hâlâ koruyan bir kompozisyon ve prodüksiyon dili olarak konumlandırıyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları — 2 Ocak 2026")).
+Chris Bangs ve Mick Talbot derin bir soy ağacını taşıyor. *Smokin’ Aces* önemlidir; çünkü acid jazz’ı, uluslararası etkileri özümseme kapasitesini hâlâ koruyan bir kompozisyon ve prodüksiyon dili olarak konumlandırıyor ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları: 2 Ocak 2026")).
 
 ### Mama Terra ve Genç Plak Şirketi Ağı
 
@@ -224,7 +224,7 @@ Bağlantı groove’dadır, katı tür etiketlemesinde değil. Mostly Jazz Funk 
 ## Kaynaklar
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Yaklaşan Jazz Yayınları — 2 Ocak 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları").
+- Presto Music, (2026). [Yaklaşan Jazz Yayınları: 2 Ocak 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Yaklaşan Jazz Yayınları").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott’s Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ - Ronnie Scott’s’ta").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

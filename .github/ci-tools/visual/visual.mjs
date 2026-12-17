@@ -112,8 +112,8 @@ async function newConfiguredPage(context, baseHost) {
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
   // Hermetic rendering: block every request that does not target the
   // local fixture server. Remote CDN images (cloudcdn.pro banners,
-  // card art) load non-deterministically — measured 8.6% pixel churn
-  // between two back-to-back local runs — and a CI runner's network
+  // card art) load non-deterministically: measured 8.6% pixel churn
+  // between two back-to-back local runs, and a CI runner's network
   // must never decide whether the gate passes. The trade-off is that
   // remote image CONTENT is not regression-tested; layout, chrome,
   // typography and every locally-served asset are.
@@ -123,7 +123,7 @@ async function newConfiguredPage(context, baseHost) {
     try {
       host = new URL(req.url()).host;
     } catch {
-      /* data:/about: URLs — allow */
+      /* data:/about: URLs, allow */
     }
     if (host === '' || host === baseHost) req.continue();
     else req.abort('blockedbyclient');
@@ -224,7 +224,7 @@ async function shoot() {
       const width = typeof spec === 'object' && spec.width ? spec.width : VIEWPORT.width;
       const url = `${base}/${rel}`;
       // A transient teardown of the execution context is not a
-      // regression — retry the page from a fresh tab. A real failure
+      // regression: retry the page from a fresh tab. A real failure
       // (wrong theme, a genuinely broken page) is not TRANSIENT_ERROR
       // and rethrows on the first attempt, so the gate still fails fast.
       const MAX_ATTEMPTS = 3;

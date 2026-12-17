@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Dompet Tiba Disember. Bank Wajib Menerimanya Setahun Kemudian.
 
-**Selama sedekad, bank memiliki proses log masuk.** Institusi mengeluarkan kelayakan identiti, menjalankan pengesahan, memegang jejak audit dan memutuskan apa erti "disahkan". Peraturan Identiti Digital Eropah menamatkan susunan itu tanpa pernah menyatakannya secara terus. Ia mewajibkan setiap Negara Anggota menyediakan dompet kepada warganya menjelang Disember 2026, dan ia mewajibkan bank — dinamakan mengikut sektor, bukan melalui inferens — menerima dompet itu untuk pengesahan pengguna yang kukuh menjelang Disember 2027. Antara dua tarikh itu terbentang satu tahun apabila kelayakan identiti sudah wujud, pelanggan memegangnya, dan kewajipan belum lagi menggigit. Kebanyakan institusi menganggap tahun itu sebagai ruang lapang. Itulah tetingkap pembinaan.
+**Selama sedekad, bank memiliki proses log masuk.** Institusi mengeluarkan kelayakan identiti, menjalankan pengesahan, memegang jejak audit dan memutuskan apa erti "disahkan". Peraturan Identiti Digital Eropah menamatkan susunan itu tanpa pernah menyatakannya secara terus. Ia mewajibkan setiap Negara Anggota menyediakan dompet kepada warganya menjelang Disember 2026, dan ia mewajibkan bank (dinamakan mengikut sektor, bukan melalui inferens) menerima dompet itu untuk pengesahan pengguna yang kukuh menjelang Disember 2027. Antara dua tarikh itu terbentang satu tahun apabila kelayakan identiti sudah wujud, pelanggan memegangnya, dan kewajipan belum lagi menggigit. Kebanyakan institusi menganggap tahun itu sebagai ruang lapang. Itulah tetingkap pembinaan.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 menulis semula eIDAS. Dua tarikh yang penting: menjelang <strong>24 Disember 2026</strong> setiap Negara Anggota wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet, dan menjelang <strong>24 Disember 2027</strong> pihak bergantung bersaiz besar dan sederhana dalam sektor tersenarai — perbankan dan perkhidmatan kewangan antaranya — wajib menerimanya untuk pengesahan pengguna yang kukuh apabila pengguna memintanya. Peranan bank berubah daripada pengeluar kelayakan identiti kepada pihak bergantung berdaftar, dan pendaftaran itu prasyarat undang-undang, bukan prasyarat teknikal. Kerja kejuruteraannya biasa sahaja. Akibat tadbir urus, liabiliti dan pembuktian identitinya tidak.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 menulis semula eIDAS. Dua tarikh yang penting: menjelang <strong>24 Disember 2026</strong> setiap Negara Anggota wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet, dan menjelang <strong>24 Disember 2027</strong> pihak bergantung bersaiz besar dan sederhana dalam sektor tersenarai, perbankan dan perkhidmatan kewangan antaranya, wajib menerimanya untuk pengesahan pengguna yang kukuh apabila pengguna memintanya. Peranan bank berubah daripada pengeluar kelayakan identiti kepada pihak bergantung berdaftar, dan pendaftaran itu prasyarat undang-undang, bukan prasyarat teknikal. Kerja kejuruteraannya biasa sahaja. Akibat tadbir urus, liabiliti dan pembuktian identitinya tidak.</p>
 <p class="post-lead-heading"><strong>Intipati utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Penerimaan berlaku atas terma pengguna.</strong> Kewajipan itu tercetus atas permintaan sukarela pengguna. Bank tidak berhak memilih pelanggan mana yang boleh membentangkan dompet, hanya sama ada ia bersedia apabila mereka berbuat demikian.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ini undang-undang yang muktamad, tidak seperti kebanyakan fail 2026.** Regulation (EU) 2024/1183 sudah berkuat kuasa. Tarikhnya tetap dalam teks, bukan tergantung dalam trilog, dan itu menjadikannya salah satu daripada sedikit program yang boleh dirancang dengan yakin.
 > - **Bank menjadi pihak bergantung.** Itu peranan undang-undang yang tertakrif, dengan kewajipan pendaftaran terlekat padanya. Inilah rejim identiti pertama yang mewajibkan bank mengisytiharkan secara formal, kepada badan pendaftaran awam, apa yang hendak dimintanya daripada pelanggan.
-> - **Penerimaan bukan strategi pengesahan.** Kewajipannya ialah menerima pembentangan dompet apabila pengguna menawarkannya. Apa yang bank buat dengan jaminan yang terhasil — dan bagaimana ia menyelaraskannya dengan model risikonya sendiri — terserah kepada bank.
+> - **Penerimaan bukan strategi pengesahan.** Kewajipannya ialah menerima pembentangan dompet apabila pengguna menawarkannya. Apa yang bank buat dengan jaminan yang terhasil, dan bagaimana ia menyelaraskannya dengan model risikonya sendiri, terserah kepada bank.
 > - **Bahagian sukar berlaku selepas kelayakan identiti disahkan.** Pembentangan yang sah secara kriptografi memberitahu anda bahawa pemegangnya ialah orang yang diakui negara. Ia tidak memberitahu anda sama ada dia orang yang membuka akaun itu pada 2014.
 
 ## Dua Tarikh, Satu Jurang
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 meminda Peraturan eIDAS asal, Regulation (EU) No 910/2
 
 Yang pertama jatuh ke atas Negara Anggota. Menjelang **24 Disember 2026**, setiap satu wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet kepada warganegara dan pemastautinnya. Itu kewajipan bekalan: negara, atau pihak yang ditetapkannya, menyediakan dompet itu, dan orang perseorangan tidak dikenakan bayaran.
 
-Yang kedua jatuh ke atas pihak bergantung. Menjelang **24 Disember 2027**, di bawah Article 5f, pihak bergantung bersaiz besar dan sederhana yang dikehendaki dari segi undang-undang atau kontrak menggunakan pengesahan pengguna yang kukuh untuk pengenalpastian — dan yang beroperasi dalam salah satu sektor tersenarai, termasuk perbankan dan perkhidmatan kewangan — wajib menerima dompet itu apabila pengguna secara sukarela meminta untuk menggunakannya.
+Yang kedua jatuh ke atas pihak bergantung. Menjelang **24 Disember 2027**, di bawah Article 5f, pihak bergantung bersaiz besar dan sederhana yang dikehendaki dari segi undang-undang atau kontrak menggunakan pengesahan pengguna yang kukuh untuk pengenalpastian (dan yang beroperasi dalam salah satu sektor tersenarai, termasuk perbankan dan perkhidmatan kewangan) wajib menerima dompet itu apabila pengguna secara sukarela meminta untuk menggunakannya.
 
 Kedua-duanya berselang dua belas bulan, dan turutannya penting. Kelayakan identiti tiba dahulu. Kewajipan menerimanya tiba setahun kemudian.
 
-Kebanyakan pelan program yang saya lihat berlabuh pada tarikh 2027, satu bacaan yang munasabah bagi tarikh akhir pematuhan tetapi bacaan yang lemah bagi risiko sebenar. Mulai Disember 2026, pelanggan sebuah bank boleh memegang kelayakan identiti digital terbitan negara yang belum boleh diguna pakai oleh bank itu. Pesaing yang mampu akan menggunakannya — untuk masa pembukaan hubungan pelanggan yang diukur dalam saat dan bukan hari, dan untuk perjalanan pengesahan semula yang melangkau muat naik dokumen sepenuhnya. Tarikh akhirnya 2027. Pendedahan persaingan bermula pada 2026.
+Kebanyakan pelan program yang saya lihat berlabuh pada tarikh 2027, satu bacaan yang munasabah bagi tarikh akhir pematuhan tetapi bacaan yang lemah bagi risiko sebenar. Mulai Disember 2026, pelanggan sebuah bank boleh memegang kelayakan identiti digital terbitan negara yang belum boleh diguna pakai oleh bank itu. Pesaing yang mampu akan menggunakannya: untuk masa pembukaan hubungan pelanggan yang diukur dalam saat dan bukan hari, dan untuk perjalanan pengesahan semula yang melangkau muat naik dokumen sepenuhnya. Tarikh akhirnya 2027. Pendedahan persaingan bermula pada 2026.
 
 ## Pihak Bergantung Ialah Peranan Undang-Undang, Bukan Corak Integrasi
 
 Inilah peruntukan yang paling kerap dilangkau dalam bacaan teknikal, dan inilah yang mempunyai masa pendahuluan paling panjang.
 
-Di bawah Article 5b, pihak yang berhasrat bergantung pada European Digital Identity Wallet wajib mendaftar di Negara Anggota tempat ia ditubuhkan. Pendaftaran ini bukan pendaftaran portal pembangun. Ia mengenal pasti institusi, merekodkan Negara Anggota penubuhan dan nombor pendaftaran, dan — yang paling penting — merangkumi kegunaan yang dihasratkan, termasuk atribut yang akan diminta oleh pihak bergantung itu.
+Di bawah Article 5b, pihak yang berhasrat bergantung pada European Digital Identity Wallet wajib mendaftar di Negara Anggota tempat ia ditubuhkan. Pendaftaran ini bukan pendaftaran portal pembangun. Ia mengenal pasti institusi, merekodkan Negara Anggota penubuhan dan nombor pendaftaran, dan, yang paling penting, merangkumi kegunaan yang dihasratkan, termasuk atribut yang akan diminta oleh pihak bergantung itu.
 
 Tiga akibat menyusul, dan tiada satu pun daripadanya masalah kejuruteraan.
 
@@ -135,7 +135,7 @@ Tiga akibat menyusul, dan tiada satu pun daripadanya masalah kejuruteraan.
 
 **Perubahan produk memperoleh kebergantungan pendaftaran.** Perjalanan baharu yang memerlukan atribut di luar skop berdaftar bukan item sprint. Apa pun tempoh pusingan pentadbiran di setiap Negara Anggota, ia bukan hari yang sama.
 
-**Bank berbilang bidang kuasa mendaftar di lebih daripada satu tempat.** Institusi yang ditubuhkan di beberapa Negara Anggota berurusan dengan beberapa badan pendaftaran. Dompet itu direka untuk merentas sempadan — dompet Jerman berfungsi dengan pihak bergantung Perancis — tetapi kewajipan pendaftaran terlekat pada penubuhan, dan struktur kumpulan menentukan berapa banyak perbualan yang terlibat.
+**Bank berbilang bidang kuasa mendaftar di lebih daripada satu tempat.** Institusi yang ditubuhkan di beberapa Negara Anggota berurusan dengan beberapa badan pendaftaran. Dompet itu direka untuk merentas sempadan, dompet Jerman berfungsi dengan pihak bergantung Perancis, tetapi kewajipan pendaftaran terlekat pada penubuhan, dan struktur kumpulan menentukan berapa banyak perbualan yang terlibat.
 
 ### Jadual 1: Kedudukan bank sebelum dan selepas
 
@@ -166,7 +166,7 @@ Pembentangan dompet memberi jaminan kriptografi bahawa satu set atribut telah di
 
 Ia tidak memberitahu anda bahawa orang ini ialah pelanggan yang membuka akaun itu.
 
-Bagi pembukaan hubungan pelanggan, perbezaan itu tidak banyak bermakna — dompet hampir ideal, dan pembuktian identiti yang kini memerlukan imbasan dokumen, pemeriksaan kehidupan dan semakan manual mengecut menjadi satu pembentangan tunggal. Bagi buku pelanggan sedia ada, ia amat bermakna. Mengikat identiti digital terbitan negara kepada akaun yang dibuka pada 2014 berdasarkan pasport yang sudah luput, di bawah nama yang mungkin telah bertukar, ialah masalah pemautan rekod. Ia kerja resolusi entiti yang sama yang terus ditemui semula oleh program kewangan terbuka dan data pelanggan, dan ia tidak menjadi lebih mudah hanya kerana kelayakan identiti yang masuk itu cemerlang dari segi kriptografi.
+Bagi pembukaan hubungan pelanggan, perbezaan itu tidak banyak bermakna: dompet hampir ideal, dan pembuktian identiti yang kini memerlukan imbasan dokumen, pemeriksaan kehidupan dan semakan manual mengecut menjadi satu pembentangan tunggal. Bagi buku pelanggan sedia ada, ia amat bermakna. Mengikat identiti digital terbitan negara kepada akaun yang dibuka pada 2014 berdasarkan pasport yang sudah luput, di bawah nama yang mungkin telah bertukar, ialah masalah pemautan rekod. Ia kerja resolusi entiti yang sama yang terus ditemui semula oleh program kewangan terbuka dan data pelanggan, dan ia tidak menjadi lebih mudah hanya kerana kelayakan identiti yang masuk itu cemerlang dari segi kriptografi.
 
 Institusi yang menganggap integrasi dompet sebagai projek saluran akan membina aliran pembentangan yang berfungsi, kemudian mendapati bahawa kegagalan yang menarik ialah kadar padanan terhadap induk pelanggan mereka sendiri. Kerja itu bermasa pendahuluan panjang dan tiada kebergantungan pada mana-mana akta pelaksanaan. Ia boleh bermula sekarang.
 
@@ -176,7 +176,7 @@ Institusi yang menganggap integrasi dompet sebagai projek saluran akan membina a
 |---|---|---|
 | Pendaftaran pihak bergantung di setiap Negara Anggota penubuhan | Badan pendaftaran beroperasi | Tentukan skop atribut yang akan anda isytiharkan |
 | Pengesahan pembentangan, senarai kepercayaan dan pengendalian pembatalan | Ya, untuk ujian hujung ke hujung | Pemilihan protokol dan reka bentuk perkhidmatan |
-| Mengikat identiti yang disahkan kepada rekod pelanggan sedia ada | Tidak | Ya — inilah tiang paling panjang |
+| Mengikat identiti yang disahkan kepada rekod pelanggan sedia ada | Tidak | Ya: inilah tiang paling panjang |
 | Menyelaraskan penerimaan dompet dengan kewajipan SCA | Tidak | Ya |
 | Liabiliti, insiden dan pengendalian pertikaian bagi kelayakan identiti yang bukan anda keluarkan | Tidak | Ya |
 | Semakan peminimuman atribut bagi perjalanan sedia ada | Tidak | Ya |

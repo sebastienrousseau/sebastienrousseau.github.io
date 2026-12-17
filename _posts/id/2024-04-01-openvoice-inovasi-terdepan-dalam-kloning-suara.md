@@ -1,7 +1,7 @@
 ---
 title: "OpenVoice: Inovasi Terdepan dalam Teknologi Kloning Suara"
 subtitle: "Alat Kloning Suara Open-Source Generasi Berikutnya"
-description: "OpenVoice from MIT, Tsinghua and MyShell: production-grade voice cloning with tone, accent and emotion control — and the trade-offs worth knowing."
+description: "OpenVoice from MIT, Tsinghua and MyShell: production-grade voice cloning with tone, accent and emotion control, and the trade-offs worth knowing."
 date: "Apr 01, 2024"
 language: "id-ID"
 locale: "id_ID"

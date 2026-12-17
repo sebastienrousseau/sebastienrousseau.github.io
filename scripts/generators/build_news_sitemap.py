@@ -50,7 +50,7 @@ def iso8601(d: datetime) -> str:
 def _resolve_pub_name(lang_code: str) -> str:
     """Localised publication name from `feeds.channelTitle` if present;
     fall back to the canonical English brand string. Tolerates a missing
-    or partial strings.json — the news sitemap is a syndication surface,
+    or partial strings.json: the news sitemap is a syndication surface,
     not a place to fail the build."""
     with contextlib.suppress(Exception):
         strings = _lang_registry.load_strings(lang_code)

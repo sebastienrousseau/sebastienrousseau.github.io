@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
-// <index-scorecard> — a reusable, data-driven self-assessment Web Component.
+// <index-scorecard>: a reusable, data-driven self-assessment Web Component.
 //
 // Progressive enhancement contract (see ADR 0001):
 //   - The article ships the full static maturity tables. Those are the JS-off
@@ -13,7 +13,7 @@
 //     tables above stand on their own.
 //   - When JS runs, we attach a Shadow DOM (which hides the light-DOM
 //     fallback) and build the interactive scorecard there. Styling is applied
-//     via a constructable stylesheet — no inline <style>, no style="" — so the
+//     via a constructable stylesheet (no inline <style>, no style="") so the
 //     page's hash-strict `style-src` is untouched. No inline event handlers;
 //     every listener is attached with addEventListener. CSP stays clean.
 //
@@ -95,7 +95,7 @@ const SHEET_CSS = `
 .score { text-align: center; margin-block-end: 1rem; }
 .score .n { font-size: clamp(2.5rem, 12cqw, 3.75rem); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 .score .of { font-size: 1.1rem; }
-/* Band is conveyed by its descriptive text, not colour alone — text colour
+/* Band is conveyed by its descriptive text, not colour alone: text colour
    stays the high-contrast page foreground so it clears WCAG2AAA (7:1); the
    semantic hue is carried only by the (non-text) inline-start marker. */
 .band {
@@ -228,7 +228,7 @@ class IndexScorecard extends HTMLElement {
       url.searchParams.set(this._paramName, encodeState(this._spec, this._scores));
       window.history.replaceState(null, "", url.toString());
     } catch {
-      /* history unavailable (e.g. sandboxed) — scoring still works in-page */
+      /* history unavailable (e.g. sandboxed): scoring still works in-page */
     }
   }
 
@@ -431,9 +431,9 @@ class IndexScorecard extends HTMLElement {
       const lvl = levelFor(dim, score);
       const lvlLabel = lvl ? lvl.label : "";
       this._valOuts[i].textContent = String(score);
-      this._lvlOuts[i].textContent = lvl ? `${lvl.label}${lvl.hint ? " — " + lvl.hint : ""}` : "";
+      this._lvlOuts[i].textContent = lvl ? `${lvl.label}${lvl.hint ? ": " + lvl.hint : ""}` : "";
       const input = this._inputs[i];
-      input.setAttribute("aria-valuetext", `${score} — ${lvlLabel}`);
+      input.setAttribute("aria-valuetext", `${score}: ${lvlLabel}`);
       this._equivBody.append(
         h(
           "tr",

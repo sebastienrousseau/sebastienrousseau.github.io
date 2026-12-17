@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract digital boardroom table na natutunaw papuntang quantum lattice — pagpapakita ng strategic governance na kailangan upang ilipat ang core banking infrastructure tungo sa FIPS 203 at 204"
+banner_alt: "Abstract digital boardroom table na natutunaw papuntang quantum lattice: pagpapakita ng strategic governance na kailangan upang ilipat ang core banking infrastructure tungo sa FIPS 203 at 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Konklusyon
 
-Ang cryptographic estate ng isang Tier-1 bank ay hindi na isang CISO concern. Ito ay fiduciary infrastructure. Itinakda ng NIST FIPS 203 at 204 ang mga algorithm; itinakda ng DORA Article 5 ang accountability surface; pina-pin ito ng SM&CR sa isang named senior manager. Ang scorecard sa itaas — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — ay nagbibigay sa isang board ng apat na numero na kailangan nito upang pamahalaan ang estate na iyon nang hindi kailangang basahin ang cryptographic code.
+Ang cryptographic estate ng isang Tier-1 bank ay hindi na isang CISO concern. Ito ay fiduciary infrastructure. Itinakda ng NIST FIPS 203 at 204 ang mga algorithm; itinakda ng DORA Article 5 ang accountability surface; pina-pin ito ng SM&CR sa isang named senior manager. Ang scorecard sa itaas (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) ay nagbibigay sa isang board ng apat na numero na kailangan nito upang pamahalaan ang estate na iyon nang hindi kailangang basahin ang cryptographic code.
 
 Ang numerong pinakamahalaga ay ang HNDL Exposure. Bawat legacy-encrypted record na nakaupo sa isang wholesale-payments archive ngayon ay magiging readable sa araw na maibibigay ang unang cryptographically relevant quantum computer. Tahimik at asymmetric ang countdown: mga defender lamang ang nakakakilos sa data na hawak nila, ang mga kalaban ay maaaring kumilos sa data na ilang taon na nilang naipuslit. Ang isang 30-taong corporate bond contract na na-encrypt gamit ang RSA-2048 noong 2024 ay isang kontrata na nawawalan ng confidentiality guarantee sa araw na mag-go-live ang isang CRQC.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) at ang mga katulad nito ay nagpapalit nito mula sa isang multi-year platform rewrite tungong isang configuration change. Ang trabaho ng board ay hindi ang magsulat ng code. Ang trabaho ng board ay igiit na ang Crypto-Agility Readiness Index — ang bahagi ng mga core application sa likod ng abstracted cryptographic interface — ay lumagpas sa 85% sa loob ng labindalawang buwan, at basahin ang quarterly scorecard.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) at ang mga katulad nito ay nagpapalit nito mula sa isang multi-year platform rewrite tungong isang configuration change. Ang trabaho ng board ay hindi ang magsulat ng code. Ang trabaho ng board ay igiit na ang Crypto-Agility Readiness Index, ang bahagi ng mga core application sa likod ng abstracted cryptographic interface, ay lumagpas sa 85% sa loob ng labindalawang buwan, at basahin ang quarterly scorecard.
 
 <aside class="author-card" aria-label="Tungkol sa may-akda"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist na nagsusulat tungkol sa applied AI, ISO 20022 migration, post-quantum cryptography para sa financial services, at ang structural transformation ng wholesale payments.</span><span class="author-credentials">20+ taon sa HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Huling sinuri <time datetime="2026-06-29">2026-06-29</time>.</p>

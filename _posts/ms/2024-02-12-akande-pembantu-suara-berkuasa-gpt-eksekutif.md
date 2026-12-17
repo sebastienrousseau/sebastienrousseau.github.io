@@ -27,12 +27,12 @@ Artikel ini menerangkan seni bina teknikal setiap komponen, keputusan reka bentu
 
 Satu interaksi Àkàndé mengikut urutan ini:
 
-1. **Tangkapan audio** — pengguna bercakap; aplikasi merakam audio ke fail WAV sementara menggunakan `sounddevice` atau pustaka audio yang serasi.
-2. **Pertuturan-ke-teks** — fail WAV dihantar ke `openai.audio.transcriptions.create()` (API Whisper); transkrip dikembalikan sebagai rentetan biasa.
-3. **Carian cache** — transkrip dinormalkan (dijadikan huruf kecil, ruang putih diringkaskan) dan dicincang SHA-256; cincangan itu dicari dalam jadual `response_cache` SQLite tempatan.
-4. **Panggilan API atau hit cache** — apabila tiada padanan, transkrip dilampirkan pada senarai `messages` sesi dan dihantar ke `openai.chat.completions.create()`; teks respons disimpan dalam cache.
-5. **Teks-ke-pertuturan** — teks respons ditukar kepada audio menggunakan titik akhir `openai.audio.speech.create()` (TTS) atau pustaka TTS tempatan, dan dimainkan semula.
-6. **Eksport PDF** (atas permintaan) — keseluruhan senarai `messages` disirikan kepada dokumen fpdf2 berformat dan ditulis ke cakera.
+1. **Tangkapan audio**: pengguna bercakap; aplikasi merakam audio ke fail WAV sementara menggunakan `sounddevice` atau pustaka audio yang serasi.
+2. **Pertuturan-ke-teks**: fail WAV dihantar ke `openai.audio.transcriptions.create()` (API Whisper); transkrip dikembalikan sebagai rentetan biasa.
+3. **Carian cache**: transkrip dinormalkan (dijadikan huruf kecil, ruang putih diringkaskan) dan dicincang SHA-256; cincangan itu dicari dalam jadual `response_cache` SQLite tempatan.
+4. **Panggilan API atau hit cache**: apabila tiada padanan, transkrip dilampirkan pada senarai `messages` sesi dan dihantar ke `openai.chat.completions.create()`; teks respons disimpan dalam cache.
+5. **Teks-ke-pertuturan**: teks respons ditukar kepada audio menggunakan titik akhir `openai.audio.speech.create()` (TTS) atau pustaka TTS tempatan, dan dimainkan semula.
+6. **Eksport PDF** (atas permintaan): keseluruhan senarai `messages` disirikan kepada dokumen fpdf2 berformat dan ditulis ke cakera.
 
 ## Penyepaduan OpenAI: Chat Completions dan Whisper
 
@@ -136,7 +136,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -180,7 +180,7 @@ Ya. Fungsi eksport fpdf2 menerima senarai `messages` sebagai satu-satunya input 
 
 ## Rujukan
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

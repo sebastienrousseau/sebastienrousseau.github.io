@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "עובד משרד עם עוזר קולי ומחשב נייד — סמל להודעות התשלום הבין-בנקאיות המובְנות וקריאות-המכונה שאוטומציית pacs.008 הופכת לתכנותיות"
+banner_alt: "עובד משרד עם עוזר קולי ומחשב נייד: סמל להודעות התשלום הבין-בנקאיות המובְנות וקריאות-המכונה שאוטומציית pacs.008 הופכת לתכנותיות"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 היא ספריית Python בקוד פתוח לאוטומציית ייצור ואימות הודעות pacs.008 של ISO 20022 — כתובות מובְנות, עטיפת BAH head.001, סיכומי ביקורת BIC/LEI/IBAN ומעקב UETR ב-OpenTelemetry — לקראת מועד SWIFT בנובמבר 2026."
+description: "pacs008 היא ספריית Python בקוד פתוח לאוטומציית ייצור ואימות הודעות pacs.008 של ISO 20022: כתובות מובְנות, עטיפת BAH head.001, סיכומי ביקורת BIC/LEI/IBAN ומעקב UETR ב-OpenTelemetry: לקראת מועד SWIFT בנובמבר 2026."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "אוטומציית pacs.008 לעידן ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 היא ערכת כלים בקוד פתוח ב-Python שהופכת הודעות pacs.008 של ISO 20022 להעברה אשראית של לקוח בין מוסדות פיננסיים לתכנותיות — כתובות מובְנות, אימות, ניתוב, וו ציות והמועד האחרון של SWIFT בנובמבר 2026 מובנים כברירות מחדל."
+excerpt: "pacs008 היא ערכת כלים בקוד פתוח ב-Python שהופכת הודעות pacs.008 של ISO 20022 להעברה אשראית של לקוח בין מוסדות פיננסיים לתכנותיות: כתובות מובְנות, אימות, ניתוב, וו ציות והמועד האחרון של SWIFT בנובמבר 2026 מובנים כברירות מחדל."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 גישור על הפער בין נתונים פיננסיים מדור קודם להעברת הודעות בין-בנקאיות מובְנות באמצעות צינור Python בר-ביקורת ומאומת-סכמה.
 
-נקודת הייחוס בקוד פתוח למאמר הזה היא [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — ספריית Python בקוד פתוח"). המאגר ממוצב כספריית Python לאוטומציית הודעות XML של pacs.008 של ISO 20022 להעברה אשראית של לקוח בין מוסדות פיננסיים.
+נקודת הייחוס בקוד פתוח למאמר הזה היא [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: ספריית Python בקוד פתוח"). המאגר ממוצב כספריית Python לאוטומציית הודעות XML של pacs.008 של ISO 20022 להעברה אשראית של לקוח בין מוסדות פיננסיים.
 
 ## מדוע פרויקט הקוד הפתוח הזה חשוב ב-2026
 
@@ -134,7 +134,7 @@ site_software: "Static Site Generator, Rust"
 1. **קנס דחייה בגבול.** תשלומים שלא יעמדו בקריטריוני הכתובת המובְנית יתקלו בדחיות רשת מיידיות, ויעוררו עיכובים בעסקאות, חסימות נזילות ופיגורים תפעוליים.
 2. **SEPA Verification of Payee (VoP).** מחייבת את כל ספקי שירותי התשלום (PSPs) באזור ה-SEPA לאמת את ההתאמה בין שם המוטב לבין ה-IBAN לפני ביצוע העברה אשראית, ומוסיפה שער אימות נוסף ביזימת ההודעה.
 
-[pacs008](https://github.com/sebastienrousseau/pacs008) פותרת את הבעיה הזו. זוהי ספריית Python קלת משקל בקוד פתוח שמבצעת אוטומציה של המרת נתונים פיננסיים גולמיים להודעות pacs.008 להעברה אשראית של לקוח בין מוסדות פיננסיים — מאומתות במלואן ותואמות לסכמה. על ידי גישור על פער הנתונים בין מדור קודם למובְנה, pacs008 מספקת Return on Resilience (RoR) גבוה, שמר על הון חוזר ומאבטח ביצוע בזמן אמת על פני מסלולים גלובליים.
+[pacs008](https://github.com/sebastienrousseau/pacs008) פותרת את הבעיה הזו. זוהי ספריית Python קלת משקל בקוד פתוח שמבצעת אוטומציה של המרת נתונים פיננסיים גולמיים להודעות pacs.008 להעברה אשראית של לקוח בין מוסדות פיננסיים: מאומתות במלואן ותואמות לסכמה. על ידי גישור על פער הנתונים בין מדור קודם למובְנה, pacs008 מספקת Return on Resilience (RoR) גבוה, שמר על הון חוזר ומאבטח ביצוע בזמן אמת על פני מסלולים גלובליים.
 
 ## למה בניתי את pacs008 כך
 
@@ -146,7 +146,7 @@ site_software: "Static Site Generator, Rust"
 **האימות רץ לפני ההפקה, לא אחריה.** האינסטינקט ברוב מערכות התשלומים הוא לייצר
 תחילה את ההודעה ורק אז לבדוק אותה, מפני שמחזור הביקורת עוצב כך: נוצר קובץ, מישהו
 מעיף בו מבט, והחריגים נכנסים לתור. הסדר הזה מבטיח שהפגמים יימצאו בנקודה בעלת
-המינוף הנמוך ביותר — אחרי שמלאכת הרכבת ההודעה כבר הסתיימה, ולעיתים קרובות אחרי
+המינוף הנמוך ביותר: אחרי שמלאכת הרכבת ההודעה כבר הסתיימה, ולעיתים קרובות אחרי
 שההודעה כבר יצאה מהמוסד. אימות מוקדם פירושו שכתובת שאינה תואמת או IBAN פגום הופכים
 לכישלון בנייה במקום לדחייה מצד הרשת.
 
@@ -160,7 +160,7 @@ site_software: "Static Site Generator, Rust"
 החוזה; כל דבר אחר הוא מקור אמת שני שממתין לסתור אותה.
 
 **היא מכוונת ל-CI ולא לשלב ביקורת.** מאמת שאדם צריך לזכור להריץ הוא מאמת שיפסיק
-לרוץ תחת לחץ לוחות זמנים — בדיוק ברגע שבו הוא חשוב יותר מכול.
+לרוץ תחת לחץ לוחות זמנים: בדיוק ברגע שבו הוא חשוב יותר מכול.
 
 מה שהספרייה נמנעת מלעשות מכוון באותה מידה. זוהי ערכת כלים בשכבת ההודעה. היא אינה
 מחליפה מנוע תשלומים, מערכת סינון סנקציות, או את תיקון נתוני האב של הלקוחות שעל
@@ -202,7 +202,7 @@ site_software: "Static Site Generator, Rust"
 
 ## תכנון צינור בין-בנקאי תחום
 
-פגיעות מרכזית בסליקה הבין-בנקאית היא "ייצור אצוות לא מבוקר" — ייצור קבצים ללא לולאת אימות ברורה ותחומה. pacs008 מתוכננת לפעול כמנוע האימות המרכזי בתוך צינור עסקאות מבוקר היטב ורב-שלבי.
+פגיעות מרכזית בסליקה הבין-בנקאית היא "ייצור אצוות לא מבוקר": ייצור קבצים ללא לולאת אימות ברורה ותחומה. pacs008 מתוכננת לפעול כמנוע האימות המרכזי בתוך צינור עסקאות מבוקר היטב ורב-שלבי.
 
 הזרימה התפעולית להלן מראה כיצד נתוני עסקה גולמיים עוברים דרך צינור ה-pacs008 לייצור קובץ pacs.008 מאובטח קריפטוגרפית ותואם-סכמה, עטוף במעטפת BAH:
 
@@ -297,7 +297,7 @@ pacs008 מגיעה עם מאמתים מובְנים ל-Bank Identifier Codes (BI
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="תשלומים סיטונאיים גלובליים ב-2026: ISO 20022, חידוש RTGS וכלכלת האינטראופרביליות" tabindex="-1"><img alt="מפת ארכיטקטורת תשלומים סיטונאיים גלובליים ל-2026 המציגה ISO 20022, חידוש RTGS, מסדרונות חוצי גבולות, חלונות נזילות ופיילוטים של סליקה ב-DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">תשלומים סיטונאיים גלובליים ב-2026: ISO 20022, חידוש RTGS וכלכלת האינטראופרביליות</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="בינה מלאכותית כמערכת ההפעלה של התשלומים: הונאה, ניתוב, חוסן וציות ב-2026" tabindex="-1"><img alt="דיאגרמת מערכת הפעלה של תשלומים מבוססת בינה מלאכותית המציגה ניקוד הונאה, ניתוב רב-מסלולי, חיזוי נזילות, נתוני ISO 20022, סינון ציות ותיקון חריגות" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">בינה מלאכותית כמערכת ההפעלה של התשלומים: הונאה, ניתוב, חוסן וציות ב-2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="המועד האחרון לכתובת מובְנית של pacs.008 בנובמבר 2026: מבט של שישה חודשים" tabindex="-1"><img alt="דיאגרמת כתובת מובְנית של ISO 20022 pacs.008 — שדות הודעת תשלום חוצה גבולות עם הדגשת TwnNm ו-Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">המועד האחרון לכתובת מובְנית של pacs.008 בנובמבר 2026: מבט של שישה חודשים</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="המועד האחרון לכתובת מובְנית של pacs.008 בנובמבר 2026: מבט של שישה חודשים" tabindex="-1"><img alt="דיאגרמת כתובת מובְנית של ISO 20022 pacs.008: שדות הודעת תשלום חוצה גבולות עם הדגשת TwnNm ו-Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">המועד האחרון לכתובת מובְנית של pacs.008 בנובמבר 2026: מבט של שישה חודשים</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

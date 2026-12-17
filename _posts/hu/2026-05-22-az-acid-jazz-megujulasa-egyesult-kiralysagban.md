@@ -20,7 +20,7 @@ Az acid jazz 2026-os brit megújulása nem nosztalgikus múzeumi darab. Élő ö
 > **Vezetői összefoglaló / Legfontosabb tanulságok**
 >
 > - **Az Acid Jazz Records továbbra is aktív kulturális horgony.** 2026-os válogatása többek között Matt Berryt, Kevin Fingiert, a The Brand New Heaviest, Billy Valentine-t és Mama Terrát tartalmazza ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **A Bangs & Talbot visszahozza a kiadó eredeti nyelvezetét a kiadói kultúrába.** A Presto Music a Bangs & Talbot *Smokin’ Aces* című lemezét 2026. január 23-i Acid Jazz-kiadványként sorolja fel, amely az acid jazz úttörőjét, Chris Bangst és Mick Talbot billentyűst egyesíti újra a groove, funk, soul és globális fúziós hangzásokkal ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **A Bangs & Talbot visszahozza a kiadó eredeti nyelvezetét a kiadói kultúrába.** A Presto Music a Bangs & Talbot *Smokin’ Aces* című lemezét 2026. január 23-i Acid Jazz-kiadványként sorolja fel, amely az acid jazz úttörőjét, Chris Bangst és Mick Talbot billentyűst egyesíti újra a groove, funk, soul és globális fúziós hangzásokkal ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **A The Brand New Heavies és a Galliano ismét brit közönség előtt áll.** A The Glasshouse a The Brand New Heaviest a Galliano különleges vendégekkel a Sage One színpadán tünteti fel 2026. március 18-án ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **A James Taylor Quartet marad a Hammond-hajtotta élő referenciapont.** A Songkick a JTQ-t a Ronnie Scott’sban tünteti fel 2026. május 30-án, és a zenekart a funkos acid jazz és a Hammond B3 újjáéledésének középpontjaként írja le ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")).
 > - **A fesztiválprogramok a köztéren tartják a jazz-funköt és a soult.** A Mostly Jazz Funk & Soul Festival 2026. július 10-12. között zajlik a Moseley Parkban, olyan előadókkal, mint a Soul II Soul, a Cymande, Jordan Rakei, Jalen Ngonda, a Thee Sacred Souls és Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -44,7 +44,7 @@ A kiadó szerepe nem pusztán archiváló. Folytonosságot biztosít az első hu
 
 ### 2. A Bangs & Talbot a stúdió mellett érvel
 
-A Presto Music a Bangs & Talbot *Smokin’ Aces* című lemezét 2026. január 23-i Acid Jazz-kiadványként emeli ki, Chris Bangs és Mick Talbot újraegyesülésének írva le, amely groove, funk, soul és fúziós színeket hoz Európából, Afrikából, Ázsiából és Amerikából ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+A Presto Music a Bangs & Talbot *Smokin’ Aces* című lemezét 2026. január 23-i Acid Jazz-kiadványként emeli ki, Chris Bangs és Mick Talbot újraegyesülésének írva le, amely groove, funk, soul és fúziós színeket hoz Európából, Afrikából, Ázsiából és Amerikából ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 Ez azért számít, mert az acid jazz megújulásához új stúdióalkotások kellenek, nem csupán évfordulós turnék. Egy olyan kiadvány, mint a *Smokin’ Aces*, azt mondja a közönségnek, hogy a hangzás ma is komponálható, hangszerelhető, felvehető és gondozható.
 
@@ -76,7 +76,7 @@ A JTQ Hammond orgonás nyelvezete továbbra is az egyik legazonnal felismerhető
 
 ### Bangs & Talbot
 
-Chris Bangs és Mick Talbot mély leszármazást hordoz. A *Smokin’ Aces* azért fontos, mert az acid jazzt olyan kompozíciós és produkciós nyelvként keretezi, amely még mindig képes nemzetközi hatásokat magába szívni ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Chris Bangs és Mick Talbot mély leszármazást hordoz. A *Smokin’ Aces* azért fontos, mert az acid jazzt olyan kompozíciós és produkciós nyelvként keretezi, amely még mindig képes nemzetközi hatásokat magába szívni ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Mama Terra és az újabb kiadói pálya
 
@@ -137,7 +137,7 @@ A kapcsolat a groove, nem a szigorú műfaji címkézés. Az olyan fesztiválok,
 ## Hivatkozások
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

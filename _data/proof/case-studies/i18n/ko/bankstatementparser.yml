@@ -1,5 +1,5 @@
-title: "BankStatementParser — 트레저리를 위한 통합 거래 인텔리전스"
-banner_alt: "야간의 현대적 금융 사무실 — CAMT, MT940, OFX, CSV 은행 명세서 형식 전반에 걸친 통합 거래 인텔리전스를 상징"
+title: "BankStatementParser: 트레저리를 위한 통합 거래 인텔리전스"
+banner_alt: "야간의 현대적 금융 사무실: CAMT, MT940, OFX, CSV 은행 명세서 형식 전반에 걸친 통합 거래 인텔리전스를 상징"
 sector: "오픈소스 · 기업 트레저리 · 리스크 데이터 집계"
 role: "저자 및 메인테이너"
 status: "프로덕션, 적극적으로 유지 관리 중"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "스키마 검증된 CAMT / MT940 / PAIN 파서, 스캔된 PDF용 OCR 폴백,
-  결정론적 필드 매핑, SR 11-7 수준의 감사 증거 — 모든 변환
+  결정론적 필드 매핑, SR 11-7 수준의 감사 증거: 모든 변환
   단계가 기록되고 재현 가능합니다."
 
 problem: >
@@ -38,7 +38,7 @@ rigour:
   - metric: "정규화 대상"
     value: "단일 통합 거래 레코드 스키마"
   - metric: "감사 추적"
-    value: "필드별 출처 기록 — 원본 형식 및 파서 버전을 행 단위로 로깅"
+    value: "필드별 출처 기록: 원본 형식 및 파서 버전을 행 단위로 로깅"
   - metric: "라이선스"
     value: "Apache-2.0 / MIT"
 

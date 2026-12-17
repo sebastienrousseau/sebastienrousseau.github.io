@@ -10,7 +10,7 @@ guards were not exercised at all.
 They are the reason a corrupt or half-written data file stops the build
 instead of flowing onward. Without them a `labels.json` that parsed as a list
 would return a list, and the first generator to call `.get()` on it would
-fail somewhere unrelated — or worse, a loader returning an empty mapping
+fail somewhere unrelated, or worse, a loader returning an empty mapping
 would render 34 locales with silently missing chrome and no error anywhere.
 
 These tests are cheap: write a bad file to a tmp directory, assert the loader
@@ -56,7 +56,7 @@ def locale_dir(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
 def test_loader_rejects_a_wrongly_shaped_file(
     locale_dir: Path, loader: str, filename: str, bad: object
 ) -> None:
-    """Parses as JSON, wrong shape — the case a schema-less load lets through."""
+    """Parses as JSON, wrong shape: the case a schema-less load lets through."""
     (locale_dir / filename).write_text(json.dumps(bad), encoding="utf-8")
     fn = getattr(reg, loader)
     if hasattr(fn, "cache_clear"):
@@ -82,7 +82,7 @@ def test_loader_reports_a_missing_file(
 
 def test_load_slugs_requires_both_static_and_articles(locale_dir: Path) -> None:
     """Either key missing means every URL for that locale would fall back to
-    English silently — the loader refuses rather than let that ship."""
+    English silently: the loader refuses rather than let that ship."""
     for payload in ({"static": {}}, {"articles": {}}, {"static": {}, "articles": []}):
         (locale_dir / "slugs.json").write_text(json.dumps(payload), encoding="utf-8")
         if hasattr(reg.load_slugs, "cache_clear"):

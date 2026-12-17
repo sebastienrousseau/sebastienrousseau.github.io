@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so OpenAI Whisper, GPT-4 chat completions, àti SQLite cache agbegbe papọ̀ — tí ń ṣẹ̀dá àkópọ̀ PDF láti ìtàn ìfọ̀rọ̀wérọ̀ àti títọ́jú dátà agbegbe."
+description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so OpenAI Whisper, GPT-4 chat completions, àti SQLite cache agbegbe papọ̀: tí ń ṣẹ̀dá àkópọ̀ PDF láti ìtàn ìfọ̀rọ̀wérọ̀ àti títọ́jú dátà agbegbe."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revo
 category: "AI"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so Whisper, GPT-4, àti SQLite cache papọ̀ — tí ń ṣẹ̀dá àkópọ̀ PDF àti títọ́jú dátà agbegbe."
+item_description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so Whisper, GPT-4, àti SQLite cache papọ̀: tí ń ṣẹ̀dá àkópọ̀ PDF àti títọ́jú dátà agbegbe."
 item_guid: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_pub_date: "Mon, 12 Feb 2024 11:12:12 +0000"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so Whisper, GPT-4, àti SQLite cache papọ̀ — tí ń ṣẹ̀dá àkópọ̀ PDF àti títọ́jú dátà agbegbe."
+twitter_description: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so Whisper, GPT-4, àti SQLite cache papọ̀: tí ń ṣẹ̀dá àkópọ̀ PDF àti títọ́jú dátà agbegbe."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2024-02-12"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so OpenAI Whisper ìmọ̀ ọ̀rọ̀, GPT-4 chat completions, àti SQLite cache agbegbe papọ̀ — tí ń ṣẹ̀dá àkópọ̀ PDF láti ìtàn ìfọ̀rọ̀wérọ̀ nípa fpdf2 àti títọ́jú gbogbo dátà agbegbe láì lo cloud."
+excerpt: "Àkàndé jẹ́ olùrànlọ́wọ́ ohùn Python tí a ṣí silẹ̀ tí ó so OpenAI Whisper ìmọ̀ ọ̀rọ̀, GPT-4 chat completions, àti SQLite cache agbegbe papọ̀: tí ń ṣẹ̀dá àkópọ̀ PDF láti ìtàn ìfọ̀rọ̀wérọ̀ nípa fpdf2 àti títọ́jú gbogbo dátà agbegbe láì lo cloud."
 last_reviewed: "2026-05-24"
 ---
 
@@ -99,8 +99,8 @@ last_reviewed: "2026-05-24"
 <ul class="post-lead-takeaways">
   <li><strong>Àpèjọ SQLite yọ àwọn ìpè API tí ò ṣe pàtàkì kúrò.</strong> A tọ́jú àwọn ìdáhùn ibeere labẹ hash SHA-256 ti okun ibeere tí a ṣe idiwọn; àwọn àbáwọ̀n àpèjọ padà wá ní ìsàlẹ̀ 10 ms dipo ~600–900 ms fún ìrìnàjò àwọn ìpè API GPT-4 tààrà, tí wọ́n kò sì ná token kankan.</li>
   <li><strong>Whisper ń ṣàkóso àwọn àgbàwò èdè pupọ láìsí àwòdàlẹ̀ ìbílẹ̀.</strong> A fi àmì sí ohun sí endpoint <code>openai.audio.transcriptions.create()</code>, tí ó ń ṣètìlẹyìn fún àwọn ede 99; ìgbasilẹ ń ṣiṣẹ́ ní ẹgbẹ́ olupin nítorí naa kò nilo àwòdàlẹ̀ ASR tó tóbi lórí ẹ̀rọ agbalejo.</li>
-  <li><strong>A ń ṣàkóso ọ̀rọ̀ àsọye ìlọ-padà ní ẹgbẹ́ afarabale.</strong> Àkàndé ń tọ́jú àtòjọ <code>messages</code> ní ìrántí fún ìgbà ìpàdé, tí ó ń fi ìtàn ìfọ̀rọ̀wérọ̀ kíkún rán Chat Completions API lórí gbogbo ìyípadà — àpẹẹrẹ ìdiwọnwọn fún mimu ọ̀rọ̀ àsọye ní ìlà fún ìfọ̀rọ̀wérọ̀ GPT.</li>
-  <li><strong>Ìgbé jáde PDF ń lo fpdf2 pẹ̀lú ìdìpò ìwé àdáṣe.</strong> A ṣe ìdìpò ìwé ìgbasilẹ ìpàdé kíkún lilo ọ̀nà <code>multi_cell()</code> fpdf2, tí ó ń tọ́jú àwọn àmì agbọrọsọ, àwọn àmì àkókò, àti àwọn àwòrán tí a lè ṣe ìtò, lẹ́yìn náà a kọ sí diski — kò nilo gbígbe sí àwọsanma.</li>
+  <li><strong>A ń ṣàkóso ọ̀rọ̀ àsọye ìlọ-padà ní ẹgbẹ́ afarabale.</strong> Àkàndé ń tọ́jú àtòjọ <code>messages</code> ní ìrántí fún ìgbà ìpàdé, tí ó ń fi ìtàn ìfọ̀rọ̀wérọ̀ kíkún rán Chat Completions API lórí gbogbo ìyípadà: àpẹẹrẹ ìdiwọnwọn fún mimu ọ̀rọ̀ àsọye ní ìlà fún ìfọ̀rọ̀wérọ̀ GPT.</li>
+  <li><strong>Ìgbé jáde PDF ń lo fpdf2 pẹ̀lú ìdìpò ìwé àdáṣe.</strong> A ṣe ìdìpò ìwé ìgbasilẹ ìpàdé kíkún lilo ọ̀nà <code>multi_cell()</code> fpdf2, tí ó ń tọ́jú àwọn àmì agbọrọsọ, àwọn àmì àkókò, àti àwọn àwòrán tí a lè ṣe ìtò, lẹ́yìn náà a kọ sí diski: kò nilo gbígbe sí àwọsanma.</li>
 </ul>
 <p class="post-lead-related"><strong>Kíkà tí ó jọmọ:</strong> <a href="https://sebastienrousseau.com/2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper/">Ìdámọ̀ Ọ̀rọ̀ Àkóko-Gidi Lórí macOS: OpenAI Whisper</a>, <a href="https://sebastienrousseau.com/2024-01-29-ai-powered-audio-insights-analysis-translations/">Audio Analyser: Azure Speech, NLP, àti Ìlànà Ìtumọ̀</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">Ẹ̀kọ́ Ìmọ̀ Àmì AI 2024: Àwọn Ọgbọ́n Tí Ó Ṣiṣẹ́</a>.</p>
 </aside>
@@ -110,9 +110,9 @@ last_reviewed: "2026-05-24"
 >
 > - **[Àkàndé ⧉][00]** jẹ olùrànlọ́wọ́ ohùn Python orisun ṣíṣí tí ó ṣe ìjọpọ OpenAI Whisper ọrọ-sí-ọrọ-kíkọ, GPT-4 chat completions, àpèjọ ìdáhùn SQLite ìbílẹ̀, àti ìgbé jáde PDF fpdf2 sínú ìlànà iṣẹ́ ìdánilọ́kàn ohùn ẹyọkan tí kò nilo àkójọpọ àwọsanma àti iwuwo àwòdàlẹ̀ AI ìbílẹ̀.
 > - **Àpèjọ SQLite** ń tọ́jú SHA-256 hashes ti awọn okun ibeere tí a ṣe idiwọn tí a ya sọ́tọ̀ pẹ̀lú ọrọ ìdáhùn API aise; àwọn àbáwọ̀n àpèjọ kò ná token àti padà wá ní ìsàlẹ̀ 10 ms, tí ó ṣe àwọn ibeere tí a tún ṣe (bí àtúnyẹwò ìpinnu láti ìbẹ̀rẹ̀ ìpàdé) ní pàtó ọ̀fẹ́.
-> - **Ìfọ̀rọ̀wérọ̀ ìlọ-padà** ni a tọ́jú nípa ṣíṣẹ̀dá àtòjọ `messages` ní ìrántí àti ṣíṣe ì fún rẹ̀ lórí gbogbo ìpè Chat Completions API — àwòdàlẹ̀ n gba ìtàn ìpàdé kíkún kí ó le tọ̀ka sí àwọn pàṣipọ̀ iṣájú, ní ìdíyelé ìlọsíwájú ìlọ sókè lílò token nígbà gbogbo ìyípadà.
+> - **Ìfọ̀rọ̀wérọ̀ ìlọ-padà** ni a tọ́jú nípa ṣíṣẹ̀dá àtòjọ `messages` ní ìrántí àti ṣíṣe ì fún rẹ̀ lórí gbogbo ìpè Chat Completions API: àwòdàlẹ̀ n gba ìtàn ìpàdé kíkún kí ó le tọ̀ka sí àwọn pàṣipọ̀ iṣájú, ní ìdíyelé ìlọsíwájú ìlọ sókè lílò token nígbà gbogbo ìyípadà.
 > - **Ìpilẹ̀ṣẹ̀ àkopọ PDF** ń ṣe jẹ́jẹ́ àtòjọ `messages` ìpàdé sí ìwé fpdf2 tí a ṣàfọ̀mọ̀: a fi àmì sí àwọn ìyípadà olùmúlò àti olùrànlọ́wọ́, a fi àwọn àmì àkókò sínú, àti ìdìpò ìwé àdáṣe ń bójú tó àwọn ìpàdé tí ó pọ̀ to; a kọ fáìlì sí ètò fáìlì ìbílẹ̀, a kò gbé e sókè.
-> - **Ààlà ìkọ̀kọ̀:** ibeere tààrà nìkan (àti ìtàn ìpàdé sí ààlà fèrèsé ọ̀rọ̀ àsọye) ń kúrò ní ẹ̀rọ — a kò rán àwọn gbàdúrà ohùn, ìgbasilẹ, àti àwọn ìdáhùn tí a tọ́jú ní àpèjọ sí iṣẹ́ ìjìnnà kankan fàìsí API OpenAI.
+> - **Ààlà ìkọ̀kọ̀:** ibeere tààrà nìkan (àti ìtàn ìpàdé sí ààlà fèrèsé ọ̀rọ̀ àsọye) ń kúrò ní ẹ̀rọ, a kò rán àwọn gbàdúrà ohùn, ìgbasilẹ, àti àwọn ìdáhùn tí a tọ́jú ní àpèjọ sí iṣẹ́ ìjìnnà kankan fàìsí API OpenAI.
 
 [**Àkàndé ⧉**][00] jẹ olùrànlọ́wọ́ ohùn Python orisun ṣíṣí tí a ṣe ní àyíká ẹ̀ka mẹta tí a lè ṣe ìjọpọ: OpenAI Whisper fún ìdámọ̀ ọrọ, GPT-4 Chat Completions API fún agbọye àti ṣíṣe ede, àti àkójọpọ ìdáhùn SQLite ìbílẹ̀ fún àpèjọ ìdáhùn àti ìdúró ìpàdé. Àbájáde jẹ ìlànà iṣẹ́ ìdánilọ́kàn ohùn tí a lè ṣe nínú kọmputa lápi láìsí iwuwo àwòdàlẹ̀ ìbílẹ̀, àwọn àwọn ẹ̀rọ àkójọpọ àti ẹ̀rọ aféfé.
 
@@ -122,12 +122,12 @@ last_reviewed: "2026-05-24"
 
 Ìbáṣepọ̀ Àkàndé ẹyọkan ń tẹle ọ̀nà àtẹle yìí:
 
-1. **Àṣàpamọ́ ohùn** — olùmúlò ń sọ; ohun èlò ń gbàsilẹ ohùn sí fáìlì WAV ìgbàní ní lílo `sounddevice` tàbí ibi ìkóhun ohùn tó bá mu.
-2. **Ọrọ-sí-ọrọ-kíkọ** — a fi fáìlì WAV sí `openai.audio.transcriptions.create()` (Whisper API); a pada ìgbasilẹ gẹ́gẹ́ bí okun aṣa.
-3. **Ìwádìí àpèjọ** — a ṣe idiwọn ìgbasilẹ (a ṣe lẹta kékeré, a ṣe àmúkò àlàfo) àti SHA-256 hashed; a wá hash ní tábìlì SQLite `response_cache` ìbílẹ̀.
-4. **Ìpè API tàbí àbáwọ̀n àpèjọ** — lórí àdánù, a ṣafikun ìgbasilẹ sí àtòjọ `messages` ìpàdé àti fún un sí `openai.chat.completions.create()`; a tọ́jú ọrọ ìdáhùn ní àpèjọ.
-5. **Ọrọ-sí-ohùn** — a yí ọrọ ìdáhùn padà sí ohùn ní lílo endpoint `openai.audio.speech.create()` (TTS) tàbí ibi ìkóhun TTS ìbílẹ̀, a sì tún ṣe.
-6. **Ìgbé jáde PDF** (lórí ìbéèrè) — a ṣe jẹ́jẹ́ àtòjọ `messages` kíkún sí ìwé fpdf2 tí a ṣàfọ̀mọ̀ àti kọ sí diski.
+1. **Àṣàpamọ́ ohùn**: olùmúlò ń sọ; ohun èlò ń gbàsilẹ ohùn sí fáìlì WAV ìgbàní ní lílo `sounddevice` tàbí ibi ìkóhun ohùn tó bá mu.
+2. **Ọrọ-sí-ọrọ-kíkọ**: a fi fáìlì WAV sí `openai.audio.transcriptions.create()` (Whisper API); a pada ìgbasilẹ gẹ́gẹ́ bí okun aṣa.
+3. **Ìwádìí àpèjọ**: a ṣe idiwọn ìgbasilẹ (a ṣe lẹta kékeré, a ṣe àmúkò àlàfo) àti SHA-256 hashed; a wá hash ní tábìlì SQLite `response_cache` ìbílẹ̀.
+4. **Ìpè API tàbí àbáwọ̀n àpèjọ**: lórí àdánù, a ṣafikun ìgbasilẹ sí àtòjọ `messages` ìpàdé àti fún un sí `openai.chat.completions.create()`; a tọ́jú ọrọ ìdáhùn ní àpèjọ.
+5. **Ọrọ-sí-ohùn**: a yí ọrọ ìdáhùn padà sí ohùn ní lílo endpoint `openai.audio.speech.create()` (TTS) tàbí ibi ìkóhun TTS ìbílẹ̀, a sì tún ṣe.
+6. **Ìgbé jáde PDF** (lórí ìbéèrè): a ṣe jẹ́jẹ́ àtòjọ `messages` kíkún sí ìwé fpdf2 tí a ṣàfọ̀mọ̀ àti kọ sí diski.
 
 ## Ìṣọpọ OpenAI: Chat Completions àti Whisper
 
@@ -174,7 +174,7 @@ messages = [
 ]
 ```
 
-Ṣíṣeto `temperature=0.2` ń pàṣipàṣi ìyípadà ìdásílẹ̀ fún ìpinnu — pàtàkì fún àwọn ibeere àlàyé bí iranti ìpinnu láti ìbẹ̀rẹ̀ ìpàdé.
+Ṣíṣeto `temperature=0.2` ń pàṣipàṣi ìyípadà ìdásílẹ̀ fún ìpinnu: pàtàkì fún àwọn ibeere àlàyé bí iranti ìpinnu láti ìbẹ̀rẹ̀ ìpàdé.
 
 ## Àpèjọ Ìdáhùn SQLite
 
@@ -231,7 +231,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -254,10 +254,10 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 Ààlà ìkọ̀kọ̀ ní Àkàndé jẹ asọye nípasẹ̀ àwọn otítọ́ mẹta:
 
 1. A fi ohùn sí Whisper API lórí HTTPS àti OpenAI kò tọ́jú rẹ̀ lẹ́yìn ìpè API (gẹ́gẹ́ bí ìlànà lílò data API OpenAI bí ó ti wà ní Kínní 2024).
-2. Àwọn ìpè Chat Completions API ń tan àtòjọ `messages` ìpàdé jáde — èyí tí ó lè ní ìtàn ìfọ̀rọ̀wérọ̀ kíkún fún àwọn ìpàdé ìlọ-padà.
+2. Àwọn ìpè Chat Completions API ń tan àtòjọ `messages` ìpàdé jáde: èyí tí ó lè ní ìtàn ìfọ̀rọ̀wérọ̀ kíkún fún àwọn ìpàdé ìlọ-padà.
 3. Àkójọpọ ìdáhùn SQLite àti àwọn fáìlì PDF ń gbé ní pàtàpàtà lórí ètò fáìlì ìbílẹ̀; kò sí ìmúdójúìwọ̀n ẹ̀yìn sí iṣẹ́ àwọsanma kankan.
 
-Fún àwọn ọ̀ràn lílo alàgbà tí ó kan àwọn àbájáde àfọwọ́kọ — àwọn ìjíròrò M&A, àwọn ọ̀rọ̀ ẹgbẹ́ iṣẹ́, ìlànà ìṣèlò — ìtàn ìpàdé tí a fi ránṣẹ́ sí API yẹ kí a tú àtúnyẹwò rẹ̀ gẹ́gẹ́ bí ìlànà lílò AI ti àjọ ṣáájú ìmúṣẹ. A lè lo ààlà `max_tokens` lórí ìbéèrè ètò láti dènà ìfún ọ̀rọ̀ àsọye tí kò wọpọ tí ó ju ìwọ̀n ìfihàn tí a pinnu lọ.
+Fún àwọn ọ̀ràn lílo alàgbà tí ó kan àwọn àbájáde àfọwọ́kọ (àwọn ìjíròrò M&A, àwọn ọ̀rọ̀ ẹgbẹ́ iṣẹ́, ìlànà ìṣèlò) ìtàn ìpàdé tí a fi ránṣẹ́ sí API yẹ kí a tú àtúnyẹwò rẹ̀ gẹ́gẹ́ bí ìlànà lílò AI ti àjọ ṣáájú ìmúṣẹ. A lè lo ààlà `max_tokens` lórí ìbéèrè ètò láti dènà ìfún ọ̀rọ̀ àsọye tí kò wọpọ tí ó ju ìwọ̀n ìfihàn tí a pinnu lọ.
 
 ## Àwọn Ìbéèrè Tí A Máa Ń Béèrè
 
@@ -275,7 +275,7 @@ Bẹ́ẹ̀ni. Iṣẹ́ ìgbé jáde fpdf2 gba àtòjọ `messages` gẹ́gẹ�
 
 ## Àwọn Ìtọkàsí
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

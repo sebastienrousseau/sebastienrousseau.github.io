@@ -1,7 +1,7 @@
 slug: hsbc-treasury-apis
-title: "HSBC Treasury APIs — payments and Banking-as-a-Service"
+title: "HSBC Treasury APIs: payments and Banking-as-a-Service"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
-banner_alt: "City of London skyline — symbolising the treasury API programme at HSBC Commercial & Investment Bank"
+banner_alt: "City of London skyline: symbolising the treasury API programme at HSBC Commercial & Investment Bank"
 category: "Banking-as-a-Service"
 category_slug: "banking-as-a-service"
 kicker: "TIER-1 BANK · TREASURY · BAAS"
@@ -22,7 +22,7 @@ outcome_highlights:
 
 pull_quote: >
   "Product and technology leadership on payment, balance, and liquidity
-  APIs within the bank's regulatory perimeter — across architecture,
+  APIs within the bank's regulatory perimeter: across architecture,
   vendor integration, supervisory evidence, and the operational-resilience
   controls DORA and SR 11-7 now mandate."
 
@@ -31,7 +31,7 @@ pull_quote: >
 # verifiable: public role / public LinkedIn record / public bank disclosures.
 problem: >
   Corporate treasury teams demand programmable access to cash management,
-  liquidity, and payments rails inside a Tier-1 bank — without giving up
+  liquidity, and payments rails inside a Tier-1 bank, without giving up
   the regulatory evidence layer the bank itself has to produce.
 
 what_i_built: >
@@ -42,7 +42,7 @@ what_i_built: >
   integration, supervisory evidence, and the operational-resilience
   controls that DORA and SR 11-7 now mandate.
 
-# Engineering rigour — described, not quantified with internal numbers.
+# Engineering rigour: described, not quantified with internal numbers.
 rigour:
   - metric: "Role scope"
     value: "Senior product / technology leadership inside CIB"
@@ -54,10 +54,10 @@ rigour:
     value: "Corporate treasurers at multinational and Tier-2 banks"
 
 validation:
-  - "Public role at HSBC Commercial & Investment Bank — verifiable via LinkedIn"
+  - "Public role at HSBC Commercial & Investment Bank: verifiable via LinkedIn"
   - "Programme scope referenced in About / Experience section"
 
-# No standards block — programme spans many internal standards we are not
+# No standards block: programme spans many internal standards we are not
 # free to enumerate publicly.
 
 links:

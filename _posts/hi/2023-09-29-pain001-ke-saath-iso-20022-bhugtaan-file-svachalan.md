@@ -1,7 +1,7 @@
 ---
 title: "pain001 के साथ ISO 20022-अनुपालक भुगतान-फ़ाइलों का स्वचालन"
 subtitle: "बैंकिंग पे-इन-डायरेक्शन-फ़ाइलों को कोड से निर्मित करना"
-description: "pain001 Python लाइब्रेरी से ISO 20022-अनुपालक भुगतान-फ़ाइलें कैसे उत्पन्न करें — एक व्यावहारिक गाइड।"
+description: "pain001 Python लाइब्रेरी से ISO 20022-अनुपालक भुगतान-फ़ाइलें कैसे उत्पन्न करें: एक व्यावहारिक गाइड।"
 date: "September 29, 2023"
 language: "hi-IN"
 locale: "hi_IN"
@@ -12,7 +12,7 @@ keywords: "ISO 20022, pain.001, Python, भुगतान, स्वचाल�
 
 ![Un edificio muy उच्च perforado के साथ numerosas aberturas](https://cloudcdn.pro/stocks/images/andrea-de-santis-T3Qen8vVgRc.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** pain001 Python लाइब्रेरी से ISO 20022-अनुपालक भुगतान-फ़ाइलें कैसे उत्पन्न करें — एक व्यावहारिक गाइड। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** pain001 Python लाइब्रेरी से ISO 20022-अनुपालक भुगतान-फ़ाइलें कैसे उत्पन्न करें, एक व्यावहारिक गाइड। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

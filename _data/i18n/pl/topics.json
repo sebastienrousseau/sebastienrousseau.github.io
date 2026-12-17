@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the Polish edition. DRAFT — pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
+  "_comment": "Topic-cluster titles + ledes for the Polish edition. DRAFT: pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
   "post-quantum-cryptography": {
     "title": "Kryptografia postkwantowa",
     "lede": "Kryptografia oparta na kratach, standardy NIST PQC, płatności odporne na kwanty oraz zagrożenie typu „zbieraj teraz, odszyfruj później”. Notatki badawcze, biblioteki open source i playbooki migracyjne dla zespołów bezpieczeństwa w usługach finansowych."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "Stosowana AI w bankowości",
-    "lede": "Generatywna AI, multimodalne LLM-y, modele językowe i głosowe — oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1."
+    "lede": "Generatywna AI, multimodalne LLM-y, modele językowe i głosowe: oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1."
   },
   "rust-open-source": {
     "title": "Otwarte oprogramowanie i narzędzia programistów",

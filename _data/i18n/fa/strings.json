@@ -1,5 +1,5 @@
 {
-  "_comment": "Persian (فارسی) UI strings — RTL, formal register. Key set MUST stay in sync with _data/i18n/en/strings.json — CI gate test_i18n_strings.py enforces parity.",
+  "_comment": "Persian (فارسی) UI strings: RTL, formal register. Key set MUST stay in sync with _data/i18n/en/strings.json: CI gate test_i18n_strings.py enforces parity.",
   "nav.aria.skipToMain": "پرش به محتوای اصلی",
   "nav.aria.toggleNav": "تغییر وضعیت ناوبری",
   "nav.aria.toggleNavTitle": "تغییر وضعیت ناوبری",

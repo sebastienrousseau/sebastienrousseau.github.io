@@ -86,10 +86,10 @@ last_reviewed: "2026-05-24"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Idinetalye ng artikulong ito ang teknikal na pagtatayo ng Express Transaction Credits (EXTC) na plataporma sa unang bahagi ng 2018 — partikular ang arkitektura ng kontrata ng token na itinayo sa ERC-223, ang lohika ng multi-signature na disbursement, mga primitibo ng time-locked na standing order, at ang mekanismo ng instant na pautang na siniguradong may collateral. Ito ay isang talaan ng kinailangan ng disenyo, kung ano ang nalutas ng ERC-223 na hindi nagawa ng ERC-20, at kung saan ang mga on-chain na network ng pagbabayad ay natuklasan ang mga mahirap na limitasyon ng pampublikong Ethereum noong 2018.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Idinetalye ng artikulong ito ang teknikal na pagtatayo ng Express Transaction Credits (EXTC) na plataporma sa unang bahagi ng 2018: partikular ang arkitektura ng kontrata ng token na itinayo sa ERC-223, ang lohika ng multi-signature na disbursement, mga primitibo ng time-locked na standing order, at ang mekanismo ng instant na pautang na siniguradong may collateral. Ito ay isang talaan ng kinailangan ng disenyo, kung ano ang nalutas ng ERC-223 na hindi nagawa ng ERC-20, at kung saan ang mga on-chain na network ng pagbabayad ay natuklasan ang mga mahirap na limitasyon ng pampublikong Ethereum noong 2018.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Bakit partikular ang ERC-223.</strong> Ang silent-loss na depekto ng ERC-20 — ang mga token na ipinadala sa mga kontrata nang walang function na <code>tokenFallback</code> ay permanenteng nawasak — ay nagpahiwatig na hindi ito angkop para sa isang plataporma ng pagbabayad sa produksyon. Ginawa ng ERC-223 ang mga paglipat na atomic at nababaligtad sa kabiguan.</li>
+  <li><strong>Bakit partikular ang ERC-223.</strong> Ang silent-loss na depekto ng ERC-20, ang mga token na ipinadala sa mga kontrata nang walang function na <code>tokenFallback</code> ay permanenteng nawasak, ay nagpahiwatig na hindi ito angkop para sa isang plataporma ng pagbabayad sa produksyon. Ginawa ng ERC-223 ang mga paglipat na atomic at nababaligtad sa kabiguan.</li>
   <li><strong>Ang limang primitibo ng kontrata.</strong> Ang kontrata ng Solidity ng EXTC ay nagpatupad ng pagkakakilanlan ng pangalan/simbolo/decimal, nakapirming kabuuang supply, ERC-223 na katugmang balanse at paglipat, multi-signature na pahintulot para sa mga corporate disbursement, at mga time lock batay sa taas ng bloke para sa mga standing order.</li>
   <li><strong>Ang limitasyon ng scaling.</strong> Ang Ethereum mainnet sa Q1 2018 ay nag-average ng 15 transaksyon bawat segundo sa isang bloke gas limit na ~8 milyon. Ang dami ng pagbabayad sa anumang materyal na sukat ay magbubusog sa network.</li>
   <li><strong>Kung ano ang inaasahan ng disenyo.</strong> Ang modelong token na naka-embed ang compliance, atomic na settlement, at mga maprogramang panuntunan ng paglipat sa EXTC ay nauna sa mga desisyon sa disenyo na kalaunan ay pinagtibay sa mga DeFi lending protocol, ERC-1400 security token, at mga CBDC pilot na arkitektura.</li>
@@ -112,7 +112,7 @@ last_reviewed: "2026-05-24"
 
 ## Ang Problema sa Disenyo: Bakit Hindi Sapat ang ERC-20
 
-Ang pamantayan ng ERC-20, na iminungkahi noong 2015 at pormal na naitatag sa Ethereum Improvement Proposal 20, ay nagtatag ng canonical fungible token interface na nagpalakas sa ICO boom ng 2017–2018. Ang anim na pangunahing function nito — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, at `allowance` — ay sapat para sa simpleng pag-isyu ng token at palitan.
+Ang pamantayan ng ERC-20, na iminungkahi noong 2015 at pormal na naitatag sa Ethereum Improvement Proposal 20, ay nagtatag ng canonical fungible token interface na nagpalakas sa ICO boom ng 2017–2018. Ang anim na pangunahing function nito (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, at `allowance`) ay sapat para sa simpleng pag-isyu ng token at palitan.
 
 Para sa isang plataporma ng pagbabayad, gayunpaman, ang ERC-20 ay may kritikal na depekto sa produksyon. Ang function na `transfer(address _to, uint256 _value)` ay naglipat ng mga token sa anumang address, kabilang ang mga address ng kontrata, nang hindi nagpapalitaw ng anumang code sa tumatanggap na kontrata. Ang isang kontrata na hindi partikular na na-program upang subaybayan ang mga papasok na paglipat ng ERC-20 ay walang paraan upang matukoy ang mga ito. Ang mga token na ipinadala sa ganitong paraan ay permanenteng nabibigkis, nang walang mekanismo para sa pagbawi.
 
@@ -122,12 +122,12 @@ Tinantya ng komunidad ng Ethereum na sampung milyun-milyong dolyar na mga token 
 
 Ang ERC-223, na iminungkahi sa Ethereum EIPs GitHub issue tracker, ay natugunan ang problema ng tahimik na pagkawala sa pamamagitan ng pagbabago ng kung ano ang kinakailangan ng isang paglipat ng token na gawin. Sa ilalim ng ERC-223, ang `transfer(address _to, uint256 _value, bytes _data)` ay sinuri kung ang tatanggap na address ay naglalaman ng code ng kontrata. Kung gayon, ang paglipat ay tumawag ng `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-Ang kritikal na katangian: kung ang tatanggap na kontrata ay hindi nagpatupad ng `tokenFallback`, ang buong transaksyon ng paglipat ay nababaligtad. Walang token ang umalis sa balanse ng nagpadala. Walang token ang nabibigkis. Ang paglipat ay atomic — ito ay natapos na may code ng tatanggap na isinasagawa, o ganap na nabigo nang hindi nagbabago ang estado.
+Ang kritikal na katangian: kung ang tatanggap na kontrata ay hindi nagpatupad ng `tokenFallback`, ang buong transaksyon ng paglipat ay nababaligtad. Walang token ang umalis sa balanse ng nagpadala. Walang token ang nabibigkis. Ang paglipat ay atomic: ito ay natapos na may code ng tatanggap na isinasagawa, o ganap na nabigo nang hindi nagbabago ang estado.
 
 Para sa EXTC, nangangahulugan ito:
 
 - **Ang pagbabayad sa mga smart contract ay ligtas sa pamamagitan ng konstruksyon.** Ang mga escrow contract, multi-sig wallet, at lending contract ay maaaring tumanggap ng mga token ng EXTC nang walang anumang panganib ng mga pondo na permanenteng mawala.
-- **Pinagana ng field na `_data` ang mayamang metadata ng pagbabayad.** Ang bytes payload ay maaaring magdala ng mga sanggunian sa invoice, mga routing code, o mga testimonya ng compliance — impormasyon na hindi maaaring iparating ng simpleng paglipat ng ERC-20.
+- **Pinagana ng field na `_data` ang mayamang metadata ng pagbabayad.** Ang bytes payload ay maaaring magdala ng mga sanggunian sa invoice, mga routing code, o mga testimonya ng compliance: impormasyon na hindi maaaring iparating ng simpleng paglipat ng ERC-20.
 - **Ang mga gastos ng gas ay bahagyang mas mataas.** Ang pagtawag ng `tokenFallback` ay nagdagdag ng halos 2,000–5,000 gas bawat paglipat, isang maliit na overhead sa mga presyo ng gas noong 2018.
 
 ## Ang Arkitektura ng Kontrata ng EXTC
@@ -146,7 +146,7 @@ Labinwalong decimal na lugar ang nagbigay sa EXTC ng sub-cent na katumpakan, na 
 
 ### 2. Nakapirming Kabuuang Supply
 
-Ang kabuuang supply ay itinakda sa deployment ng kontrata at hindi maaaring palakihin ng mga kasunod na mint. Ang pagpipilian sa disenyong ito ay ginawang deflationary ang EXTC: ang anumang token na permanenteng inalis mula sa sirkulasyon — sa pamamagitan ng mga hindi maibabalik na operasyon ng burn — ay nagpababa ng supply nang walang kapalit. Ang modelo ng nakapirming supply ay pamantayan sa mga disenyo ng token ng pagbabayad noong 2018, na sumasalamin sa ipinapalagay na impluwensya ng Bitcoin na ang deflationary pressure ay isang tampok para sa isang midyum ng palitan.
+Ang kabuuang supply ay itinakda sa deployment ng kontrata at hindi maaaring palakihin ng mga kasunod na mint. Ang pagpipilian sa disenyong ito ay ginawang deflationary ang EXTC: ang anumang token na permanenteng inalis mula sa sirkulasyon, sa pamamagitan ng mga hindi maibabalik na operasyon ng burn, ay nagpababa ng supply nang walang kapalit. Ang modelo ng nakapirming supply ay pamantayan sa mga disenyo ng token ng pagbabayad noong 2018, na sumasalamin sa ipinapalagay na impluwensya ng Bitcoin na ang deflationary pressure ay isang tampok para sa isang midyum ng palitan.
 
 ### 3. ERC-223 na Katugmang Balanse at Paglipat
 
@@ -164,7 +164,7 @@ Inalis nito ang panganib ng single-point-of-failure para sa mga corporate accoun
 
 ### 5. Block-Height na Time-Locked Standing Order
 
-Ang mga paulit-ulit na pagbabayad — mga sahod, subscription, nakatakdang pagbabayad ng utang — ay nangangailangan ng isang standing-order primitive. Isinagawa ng EXTC ito bilang isang time-lock: isang tala ng paglipat ang nakaimbak sa kontrata na may parameter na `releaseBlock`. Hindi maaaring maisakatuparan ang paglipat hanggang ang taas ng bloke ng Ethereum ay maabot ang `releaseBlock`.
+Ang mga paulit-ulit na pagbabayad (mga sahod, subscription, nakatakdang pagbabayad ng utang) ay nangangailangan ng isang standing-order primitive. Isinagawa ng EXTC ito bilang isang time-lock: isang tala ng paglipat ang nakaimbak sa kontrata na may parameter na `releaseBlock`. Hindi maaaring maisakatuparan ang paglipat hanggang ang taas ng bloke ng Ethereum ay maabot ang `releaseBlock`.
 
 Ang taas ng bloke bilang isang proxy ng oras ay isang pragmatikong pagpipilian noong 2018. Naka-target ang Ethereum ng 15-segundo na agwat ng bloke, na ginagawang isang medyo maaasahang proxy ang taas ng bloke para sa oras ng relo sa loob ng ilang minuto. Ang mga ganap na timestamp (`block.timestamp`) ay available ngunit madaling mamanipula ng mga miner sa loob ng isang ±900-segundo na window, na ginagawang mas ligtas na sanggunian ang taas ng bloke para sa mga kontratang pinansyal.
 
@@ -175,7 +175,7 @@ Ang EXTC lending primitive ay ang pinaka-kumplikadong bahagi. Ang disenyo:
 1. **Nag-lock ng collateral ang nanghihiram.** Tinawag ng nanghihiram ang `lockCollateral(uint256 _collateralAmount)`, na naglilipat ng mga token ng EXTC sa lending contract escrow sa pamamagitan ng ERC-223 `tokenFallback`.
 2. **Pagsusuri ng loan-to-value ratio.** Binasa ng kontrata ang isang pre-configured na LTV ratio (hal. 50%) at kinakalkula ang pinakamataas na halaga ng pautang laban sa naka-lock na collateral.
 3. **Atomic na loan disbursement.** Kung natugunan ng collateral ang minimum na threshold, agad na inilipat ng kontrata ang halaga ng pautang sa address ng nanghihiram. Walang underwriting queue, walang credit committee, walang pagkaantala ng settlement.
-4. **Pagbabayad at pagpapalaya.** Sa pagbabayad — punong-utang kasama ang isang nakapirming rate ng interes — inilabas ng kontrata ang collateral pabalik sa nanghihiram. Ang kabiguan na bayaran ng `releaseBlock` ay nag-trigger ng awtomatikong liquidasyon: inilipat ng kontrata ang collateral sa itinalagang address ng nagpapautang.
+4. **Pagbabayad at pagpapalaya.** Sa pagbabayad, punong-utang kasama ang isang nakapirming rate ng interes, inilabas ng kontrata ang collateral pabalik sa nanghihiram. Ang kabiguan na bayaran ng `releaseBlock` ay nag-trigger ng awtomatikong liquidasyon: inilipat ng kontrata ang collateral sa itinalagang address ng nagpapautang.
 
 Ang buong daloy ay isinagawa ng code ng kontrata. Hindi kailangan ng alinmang partido na magtiwala sa isa pang partido o umasa sa isang intermediary upang ipatupad ang mga tuntunin.
 
@@ -187,7 +187,7 @@ Dalawang limitasyon ang nabunyag sa pagsasanay:
 
 **Mga gastos ng gas.** Sa pinakamataas ng Enero 2018, ang mga presyo ng gas ng Ethereum ay umabot sa 50–100 gwei, na ginagawang ang isang paglipat ng token ng ERC-223 ay nagkakahalaga ng $0.50–$2.00. Para sa mga micro-payment o remittance na $10–$50, ang mga bayad na iyon ay napakalaki.
 
-**Throughput.** Ang Ethereum mainnet block gas limit sa unang bahagi ng 2018 ay halos 8 milyong gas. Ang isang paglipat ng ERC-223 ay gumamit ng halos 50,000–80,000 gas. Kaya naman ang network ay maaaring magproseso ng halos 100–160 na paglipat ng token ng EXTC bawat bloke, o halos 7–11 bawat segundo sa 15-segundo na agwat ng bloke. Ang sukat ng network ng pagbabayad — daan-daan o libu-libong transaksyon bawat segundo — ay hindi makamit sa pampublikong Ethereum nang walang Layer-2 na imprastraktura na hindi pa umiiral sa anyo ng produksyon.
+**Throughput.** Ang Ethereum mainnet block gas limit sa unang bahagi ng 2018 ay halos 8 milyong gas. Ang isang paglipat ng ERC-223 ay gumamit ng halos 50,000–80,000 gas. Kaya naman ang network ay maaaring magproseso ng halos 100–160 na paglipat ng token ng EXTC bawat bloke, o halos 7–11 bawat segundo sa 15-segundo na agwat ng bloke. Ang sukat ng network ng pagbabayad, daan-daan o libu-libong transaksyon bawat segundo, ay hindi makamit sa pampublikong Ethereum nang walang Layer-2 na imprastraktura na hindi pa umiiral sa anyo ng produksyon.
 
 Ang mga ito ay mga limitasyon ng imprastraktura, hindi mga depekto sa disenyo sa EXTC. Ang lohika ng kontrata ay tama. Hindi pa kayang suportahan ng pinagbabatayan na blockchain ang dami ng pagbabayad sa sukat ng industriya ng pananalapi.
 
@@ -195,13 +195,13 @@ Ang mga ito ay mga limitasyon ng imprastraktura, hindi mga depekto sa disenyo sa
 
 Ilang pattern ng disenyo mula sa EXTC ang napatunayan ng kasunod na pag-unlad:
 
-**Ang atomic token transfer na may abiso ng tatanggap** — ang pangunahing katangian ng ERC-223 — ay naging batayan ng ERC-777 (2019), na nagpalawak ng modelo ng abiso at kalaunan ay isinama sa mga DeFi lending protocol. Ang pattern na `tokenFallback` ay lumalabas sa buong modernong arkitektura ng DeFi.
+**Ang atomic token transfer na may abiso ng tatanggap**, ang pangunahing katangian ng ERC-223, ay naging batayan ng ERC-777 (2019), na nagpalawak ng modelo ng abiso at kalaunan ay isinama sa mga DeFi lending protocol. Ang pattern na `tokenFallback` ay lumalabas sa buong modernong arkitektura ng DeFi.
 
-**Ang multi-signature na pahintulot para sa mga corporate disbursement** — ang pattern ng pag-aatas ng maraming on-chain na lagda bago ang pagpapatupad — ay naging pamantayang modelo para sa pamamahala ng kayamanan ng DAO at mga solusyon sa institutional custody. Ang Gnosis Safe, na inilunsad noong 2018, ay nagsikat ng pattern na ito sa malaking sukat.
+**Ang multi-signature na pahintulot para sa mga corporate disbursement**, ang pattern ng pag-aatas ng maraming on-chain na lagda bago ang pagpapatupad, ay naging pamantayang modelo para sa pamamahala ng kayamanan ng DAO at mga solusyon sa institutional custody. Ang Gnosis Safe, na inilunsad noong 2018, ay nagsikat ng pattern na ito sa malaking sukat.
 
-**Ang mga instant na pautang na siniguradong may collateral nang walang intermediaries** — ang mekanismo ng pag-lock ng collateral sa escrow at paglabas ng mga kita ng pautang nang atomic — ay ang pangunahing disenyo ng mga DeFi lending protocol tulad ng Compound (2018) at Aave (2020).
+**Ang mga instant na pautang na siniguradong may collateral nang walang intermediaries**, ang mekanismo ng pag-lock ng collateral sa escrow at paglabas ng mga kita ng pautang nang atomic, ay ang pangunahing disenyo ng mga DeFi lending protocol tulad ng Compound (2018) at Aave (2020).
 
-**Ang mga time lock batay sa taas ng bloke para sa mga nakatakdang pagbabayad** — ang pattern ng pag-encode ng timing ng pagsasagawa sa hinaharap sa kontrata — ay lumalabas sa mga token vesting contract, naantalang mga panukala sa pamamahala, at mga disenyo ng oracle ng time-weighted average price (TWAP) sa buong DeFi ecosystem.
+**Ang mga time lock batay sa taas ng bloke para sa mga nakatakdang pagbabayad**, ang pattern ng pag-encode ng timing ng pagsasagawa sa hinaharap sa kontrata, ay lumalabas sa mga token vesting contract, naantalang mga panukala sa pamamahala, at mga disenyo ng oracle ng time-weighted average price (TWAP) sa buong DeFi ecosystem.
 
 Ang eksperimento ng EXTC ay hindi umabot sa sukat ng produksyon. Ang imprastrakturang kinakailangan upang gawing posible ang disenyo ay tumagal ng tatlo hanggang limang taon pa upang lumago. Ang mga tanong sa disenyo na itinataon nito ay ang tamang mga tanong para sa 2018.
 
@@ -209,7 +209,7 @@ Ang eksperimento ng EXTC ay hindi umabot sa sukat ng produksyon. Ang imprastrakt
 
 **Bakit hindi kailanman pinagtibay ang ERC-223 bilang nangunguna na pamantayan ng token sa kabila ng pag-aayos ng depekto ng ERC-20?**
 
-Hiniling ng ERC-223 sa mga kontrata ng tatanggap na ipatupad ang `tokenFallback`, na sinasaklaw ang backwards compatibility sa libu-libong kontratang naka-deploy na para sa mga token ng ERC-20. Ang umiiral na ecosystem ng ERC-20 ay masyadong malaki para ma-migrate. Ang mga kasunod na panukala — partikular na ang ERC-777 at ERC-1363 — ay tinutugunan ang parehong problema sa iba't ibang trade-off ng compatibility, ngunit nanaig ang ERC-20 sa pamamagitan ng kumbinasyon ng mga epekto ng network at pagpapakilala ng mga pattern ng wrapped token na umiiwas sa senaryo ng tahimik na pagkawala.
+Hiniling ng ERC-223 sa mga kontrata ng tatanggap na ipatupad ang `tokenFallback`, na sinasaklaw ang backwards compatibility sa libu-libong kontratang naka-deploy na para sa mga token ng ERC-20. Ang umiiral na ecosystem ng ERC-20 ay masyadong malaki para ma-migrate. Ang mga kasunod na panukala, partikular na ang ERC-777 at ERC-1363, ay tinutugunan ang parehong problema sa iba't ibang trade-off ng compatibility, ngunit nanaig ang ERC-20 sa pamamagitan ng kumbinasyon ng mga epekto ng network at pagpapakilala ng mga pattern ng wrapped token na umiiwas sa senaryo ng tahimik na pagkawala.
 
 **Ano ang nangyari sa token at plataporma ng EXTC?**
 
@@ -227,7 +227,7 @@ Ang kontrata ng EXTC ay isinulat para sa Solidity 0.4.x, ang nangunguna na bersy
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").
 
 <!-- enrich-start -->

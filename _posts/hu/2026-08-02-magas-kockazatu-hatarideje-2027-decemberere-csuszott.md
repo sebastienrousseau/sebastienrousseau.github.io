@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A magas kockázatú határideje 2027 decemberére csúszott. A chatbotjáé nem.
 
-**Kilenc napja lépett hatályba az MI-omnibusz, és tizenhat hónapot adott vissza a bankoknak.** A III. melléklet szerinti rendszerek magas kockázatú kötelezettségei — azok, amelyek a hitelképesség értékelését és a biztosítási díjszabást fedik le, vagyis azok a rendelkezések, amelyek köré minden banki MI-program épült — a mai napról 2027. december 2-ára csúsztak. Az I. melléklet szerinti szabályozott termékekbe ágyazott rendszerek 2028. augusztus 2-ára kerültek. Ez valódi könnyítés a dosszié legdrágább részén. Egyben a jó hír legveszélyesebb fajtája is, mert egy bekezdésben bejelentett halasztást mindennek a halasztásaként olvasnak. Az Article 50 nem mozdult. Átláthatósági kötelezettségei ma lépnek hatályba, és nem a hitelmotorra szállnak. A mobilalkalmazás chatbotjára, az MI által fogalmazott levélre és az ügyfélszolgálat szintetikus hangjára szállnak.
+**Kilenc napja lépett hatályba az MI-omnibusz, és tizenhat hónapot adott vissza a bankoknak.** A III. melléklet szerinti rendszerek magas kockázatú kötelezettségei (azok, amelyek a hitelképesség értékelését és a biztosítási díjszabást fedik le, vagyis azok a rendelkezések, amelyek köré minden banki MI-program épült) a mai napról 2027. december 2-ára csúsztak. Az I. melléklet szerinti szabályozott termékekbe ágyazott rendszerek 2028. augusztus 2-ára kerültek. Ez valódi könnyítés a dosszié legdrágább részén. Egyben a jó hír legveszélyesebb fajtája is, mert egy bekezdésben bejelentett halasztást mindennek a halasztásaként olvasnak. Az Article 50 nem mozdult. Átláthatósági kötelezettségei ma lépnek hatályba, és nem a hitelmotorra szállnak. A mobilalkalmazás chatbotjára, az MI által fogalmazott levélre és az ügyfélszolgálat szintetikus hangjára szállnak.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **A könnyítés valódi és szűk.** Tizenhat hónap a III. mellékletnél érdemben megváltoztatja a program gazdaságtanát. A magas kockázatú besorolási munkára vonatkozik, nem az átláthatóságra.
 > - **A mai nap élő megfelelési dátum.** Az Article 50 2026. augusztus 2-a óta alkalmazandó. A szöveg nem ad türelmi időt az omnibusz-megállapodás után piacra hozott rendszereknek.
 > - **Az átmeneti rendelkezés szűkebb, mint amilyennek hangzik.** Az omnibusz-megállapodás előtt már piacon lévő generatív rendszereknek 2026. december 2-áig van idejük a géppel olvasható jelölésre. Az új bevezetések ezt nem öröklik.
-> - **Ez csatornaprobléma modellkockázati jelvénnyel.** Szinte minden érintett felület a digitálishoz, a marketinghez vagy az ügyfélszolgálathoz tartozik — olyan funkciókhoz, amelyeknek nincs helyük az AI Act irányítóbizottságában.
+> - **Ez csatornaprobléma modellkockázati jelvénnyel.** Szinte minden érintett felület a digitálishoz, a marketinghez vagy az ügyfélszolgálathoz tartozik: olyan funkciókhoz, amelyeknek nincs helyük az AI Act irányítóbizottságában.
 
 ## Mi mozdult és mi nem
 
 A pontosság itt a szokásosnál is többet számít, mert a címsor és a hatályos szöveg elválik egymástól.
 
-Maga az AI Act a Regulation (EU) 2024/1689. Az MI-omnibuszként ismert egyszerűsítő csomagot 2025 novemberében terjesztették elő, 2026 májusában született róla politikai megállapodás, és 2026. július 27-én lépett hatályba — kilenc nappal a cikk dátuma előtt.
+Maga az AI Act a Regulation (EU) 2024/1689. Az MI-omnibuszként ismert egyszerűsítő csomagot 2025 novemberében terjesztették elő, 2026 májusában született róla politikai megállapodás, és 2026. július 27-én lépett hatályba: kilenc nappal a cikk dátuma előtt.
 
 Amit elhalasztott:
 
 - **A III. melléklet magas kockázatú kötelezettségei** **2027. december 2-ára** kerülnek. Ez az a blokk, amely a természetes személyek hitelképességének értékelését és hitelpontozását, valamint az élet- és egészségbiztosítás kockázatértékelését és díjszabását tartalmazza. A legtöbb bank számára ez volt az egész program.
-- **Az I. melléklet szerinti magas kockázat** — az uniós termékjog által már lefedett termékekbe biztonsági alkatrészként beépített rendszerek — **2028. augusztus 2-ára** kerül.
+- **Az I. melléklet szerinti magas kockázat**, az uniós termékjog által már lefedett termékekbe biztonsági alkatrészként beépített rendszerek, **2028. augusztus 2-ára** kerül.
 
 Amit nem halasztott el:
 
 - **Az Article 50 átláthatósági kötelezettségei** **2026. augusztus 2-a** óta alkalmazandók.
 
-E két tény közötti távolság az egész írás tárgya. Az a bank, amely tizennyolc hónapot töltött egy pontozási modell megfelelőségértékelésének, műszaki dokumentációjának és nyilvántartásba vételi képességének felépítésével, éppen tizenhat hónap mozgásteret kapott arra a munkára. Ugyanannak a banknak nagy valószínűséggel van egy ügyfélnek kitett asszisztense a mobilalkalmazásában, amely ma jogi kötelezettséget szerzett — más igazgató alatt, más költségvetésből finanszírozva, és teljesen hiányozva az AI Act programtervéből.
+E két tény közötti távolság az egész írás tárgya. Az a bank, amely tizennyolc hónapot töltött egy pontozási modell megfelelőségértékelésének, műszaki dokumentációjának és nyilvántartásba vételi képességének felépítésével, éppen tizenhat hónap mozgásteret kapott arra a munkára. Ugyanannak a banknak nagy valószínűséggel van egy ügyfélnek kitett asszisztense a mobilalkalmazásában, amely ma jogi kötelezettséget szerzett: más igazgató alatt, más költségvetésből finanszírozva, és teljesen hiányozva az AI Act programtervéből.
 
 A hibamód nem az engedetlenség. Egy szervezeti ábra.
 
@@ -138,7 +138,7 @@ Az Article 50 rövid, és érdemes konkrétan megmondani, mit követel valójáb
 
 **Érzelemfelismerés és biometrikus kategorizálás.** Az alkalmazóknak tájékoztatniuk kell a rendszernek kitett személyeket. Az ügyfélszolgálati hangulatelemzés a kézenfekvő jelölt, és gyakran minőségbiztosítási eszközként, nem MI-rendszerként szerzik be.
 
-**Deepfake-ek és közérdekű szövegek.** Azoknak az alkalmazóknak, akik deepfake-et megvalósító képet, hangot vagy videót állítanak elő vagy módosítanak, ezt nyilvánosságra kell hozniuk. A közérdekű ügyekben a nyilvánosság tájékoztatására közzétett szöveg is nyilvánosságra hozatali kötelezettséget hordoz — és ez mélyebben ér a vállalati kommunikációba és a kutatási publikációba, mint azt a bankok többsége modellezte.
+**Deepfake-ek és közérdekű szövegek.** Azoknak az alkalmazóknak, akik deepfake-et megvalósító képet, hangot vagy videót állítanak elő vagy módosítanak, ezt nyilvánosságra kell hozniuk. A közérdekű ügyekben a nyilvánosság tájékoztatására közzétett szöveg is nyilvánosságra hozatali kötelezettséget hordoz: és ez mélyebben ér a vállalati kommunikációba és a kutatási publikációba, mint azt a bankok többsége modellezte.
 
 ### 1. táblázat: Hová esik valójában az egyes kötelezettségek
 
@@ -148,7 +148,7 @@ Az Article 50 rövid, és érdemes konkrétan megmondani, mit követel valójáb
 | Géppel olvasható jelölés | Marketingtartalom, MI által fogalmazott levelezés | Marketing, működés | Szinte soha |
 | Érzelemfelismerési tájékoztatás | Ügyfélszolgálati hangulatelemzés | Ügyfélműködés | Nem |
 | Deepfake-ek és közérdekű szövegek | Vállalati kommunikáció, kutatás | Kommunikáció | Nem |
-| Magas kockázatú megfelelés (halasztva) | Hitelpontozás, biztosítási díjszabás | Modellkockázat | Igen — és épp most csúszott |
+| Magas kockázatú megfelelés (halasztva) | Hitelpontozás, biztosítási díjszabás | Modellkockázat | Igen: és épp most csúszott |
 
 A jobb oldali oszlop mintázata a felismerés. Az egyetlen ma élő kötelezettség az, amelyre senki nincs beállítva.
 
@@ -156,11 +156,11 @@ A jobb oldali oszlop mintázata a felismerés. Az egyetlen ma élő kötelezetts
 
 A négy kötelezettség közül a jelölési követelmény az egyetlen, amely mérnöki program, nem szövegmódosítás.
 
-Egy látható «MI-vel készült» felirat ésszerű lépés, és nem elégít ki olyan kötelezettséget, amely a géppel olvashatóság köré épül. A követelmény lényege, hogy egy alárendelt rendszer — platform, böngésző, ellenőrző eszköz — emberi olvasás nélkül tudja megállapítani az eredetet. A vízjelezés, a beágyazott metaadat, a kriptográfiai eredet és az ujjlenyomat mind megnevezett technika, és eltérően viselkednek azokban a körülményekben, amelyekkel a tartalom valóban találkozik: újrakódolás, levágás, képernyőkép, formátumkonverzió, és áthaladás olyan harmadik felek platformjain, amelyek elvből eltávolítják a metaadatot.
+Egy látható «MI-vel készült» felirat ésszerű lépés, és nem elégít ki olyan kötelezettséget, amely a géppel olvashatóság köré épül. A követelmény lényege, hogy egy alárendelt rendszer (platform, böngésző, ellenőrző eszköz) emberi olvasás nélkül tudja megállapítani az eredetet. A vízjelezés, a beágyazott metaadat, a kriptográfiai eredet és az ujjlenyomat mind megnevezett technika, és eltérően viselkednek azokban a körülményekben, amelyekkel a tartalom valóban találkozik: újrakódolás, levágás, képernyőkép, formátumkonverzió, és áthaladás olyan harmadik felek platformjain, amelyek elvből eltávolítják a metaadatot.
 
 Ebből három kérdés adódik egy bank számára, és egyik sem jogi.
 
-Mely tartalmi láncok állítanak elő egyáltalán szintetikus kimenetet — beleértve azokat, amelyek irányítás nélkül keletkeztek, például az MI által fogalmazott ügyféllevelezést és a marketingképek előállítását. Melyik jelölési technika éli túl azt a terjesztési útvonalat, amelyet az adott lánc használ. És támogatják-e a készletben lévő eszközök, mert egy jelölési kötelezettség csak annyit ér, amennyit a lánc leggyengébb rendszere, amely a létrehozás után hozzáér az elemhez.
+Mely tartalmi láncok állítanak elő egyáltalán szintetikus kimenetet: beleértve azokat, amelyek irányítás nélkül keletkeztek, például az MI által fogalmazott ügyféllevelezést és a marketingképek előállítását. Melyik jelölési technika éli túl azt a terjesztési útvonalat, amelyet az adott lánc használ. És támogatják-e a készletben lévő eszközök, mert egy jelölési kötelezettség csak annyit ér, amennyit a lánc leggyengébb rendszere, amely a létrehozás után hozzáér az elemhez.
 
 Van egy átmeneti rendelkezés, amelyet inkább gondosan, mint derűlátóan érdemes olvasni. A 2026. májusi omnibusz-megállapodás előtt már piacon lévő generatív rendszereknek **2026. december 2-áig** van idejük az Article 50(2) szerinti géppel olvasható jelölési kötelezettség teljesítésére. Egy meglévő bevezetés számára ez valódi levegővétel. Nem általános türelmi idő, és nem terjed ki arra, amit a bank a jövő hónapban állít fel.
 
@@ -168,13 +168,13 @@ Van egy átmeneti rendelkezés, amelyet inkább gondosan, mint derűlátóan ér
 
 A kötelezettségek szerep szerint oszlanak meg, és ez a megosztás az a pont, ahol a beszerzési feltételezések rendszerint megdőlnek.
 
-Nagyjából a szintetikus kimenet jelölése az előállítás pontján a **szolgáltatót** terheli — azt a felet, amely a rendszert fejleszti és piacra hozza. Az érintett személyek tájékoztatása általában az **alkalmazót** terheli — azt a bankot, amely a rendszert saját hatáskörében használja. Az a bank, amely társalgási asszisztensre szerez licencet, alkalmazó. Szolgáltatóvá is válhat, ha nevét a rendszerre teszi vagy azt lényegesen módosítja — és pontosan ez történik, amikor egy intézmény alapmodellt csomagol saját márkás asszisztensbe.
+Nagyjából a szintetikus kimenet jelölése az előállítás pontján a **szolgáltatót** terheli: azt a felet, amely a rendszert fejleszti és piacra hozza. Az érintett személyek tájékoztatása általában az **alkalmazót** terheli: azt a bankot, amely a rendszert saját hatáskörében használja. Az a bank, amely társalgási asszisztensre szerez licencet, alkalmazó. Szolgáltatóvá is válhat, ha nevét a rendszerre teszi vagy azt lényegesen módosítja: és pontosan ez történik, amikor egy intézmény alapmodellt csomagol saját márkás asszisztensbe.
 
 Ebből két következmény adódik.
 
 A szállítói igazolás nem szünteti meg az alkalmazó kötelezettségét. A «platformunk megfelel az AI Act-nek» a szállító kötelezettségeiről szóló állítás, nem arról, hogy a bank mit közöl saját ügyfeleivel a saját felületén.
 
-A fehér címkézés pedig átviheti a bankot a határon. Minél alaposabban teszi magáévá egy intézmény a harmadik fél rendszerét — név, hangnem, finomhangolás —, annál valószínűbb, hogy olyan szolgáltatói kötelezettségeket visel, amelyekre soha nem szerződött.
+A fehér címkézés pedig átviheti a bankot a határon. Minél alaposabban teszi magáévá egy intézmény a harmadik fél rendszerét (név, hangnem, finomhangolás), annál valószínűbb, hogy olyan szolgáltatói kötelezettségeket visel, amelyekre soha nem szerződött.
 
 ### 2. táblázat: Mit kell tisztázni a következő kiadás előtt
 
@@ -191,7 +191,7 @@ A fehér címkézés pedig átviheti a bankot a határon. Minél alaposabban tes
 
 Az Article 50 megsértése abba a sávba esik, amely legfeljebb **15 millió euró vagy a teljes világszintű éves árbevétel 3 %-a** összegű közigazgatási bírságot von maga után, amelyik magasabb.
 
-Ezt a számot érdemes a szükséges ráfordítás mellé olvasni. Közölni, hogy a chatbot chatbot, kis munka. A szintetikus tartalom géppel olvasható megjelölése valódi, de körülhatárolt mérnöki program. Egyik sem hasonlítható költségben ahhoz a megfelelőségértékelési rendszerhez, amely most csúszott 2027 decemberére. A kitettség és a helyreállítási költség közötti aszimmetria az érv amellett, hogy most csinálják meg — és szokatlanul könnyű érv az igazgatóság elé vinni.
+Ezt a számot érdemes a szükséges ráfordítás mellé olvasni. Közölni, hogy a chatbot chatbot, kis munka. A szintetikus tartalom géppel olvasható megjelölése valódi, de körülhatárolt mérnöki program. Egyik sem hasonlítható költségben ahhoz a megfelelőségértékelési rendszerhez, amely most csúszott 2027 decemberére. A kitettség és a helyreállítási költség közötti aszimmetria az érv amellett, hogy most csinálják meg: és szokatlanul könnyű érv az igazgatóság elé vinni.
 
 ## Működési kézikönyv
 
@@ -199,7 +199,7 @@ Ezt a számot érdemes a szükséges ráfordítás mellé olvasni. Közölni, ho
 
 1. **A felületeket vegyék leltárba, ne a modelleket.** Kérdezzenek meg minden ügyfélnek kitett funkciót: melyik MI ér ügyfelet? A modellkockázat által épített AI Act-nyilvántartás nem fogja tartalmazni sem a marketing képgenerátorát, sem az ügyfélszolgálat fogalmazó asszisztensét.
 2. **Rendszerenként osztályozzák a szolgáltatót az alkalmazóval szemben.** Rendszerenként tegyék, ne szállítónként, mert ugyanaz a szállító különböző szerepekben hagyhatja önöket attól függően, meddig vitték a márkázást és a finomhangolást azon, amit eladott.
-3. **Teszteljék, túléli-e a jelölésük.** Vigyenek át egy megjelölt elemet a valódi terjesztési útvonalon — CMS, levelezőplatform, közösségi csatorna —, és ellenőrizzék, ott van-e még a végén az eredetjelzés. A metaadatok többsége nem éli túl ezt az utat.
+3. **Teszteljék, túléli-e a jelölésük.** Vigyenek át egy megjelölt elemet a valódi terjesztési útvonalon (CMS, levelezőplatform, közösségi csatorna), és ellenőrizzék, ott van-e még a végén az eredetjelzés. A metaadatok többsége nem éli túl ezt az utat.
 4. **Nevezzenek ki felelőst a kiadási kapura.** Az Article 50 szerinti megfelelés egy csatorna kiadásonkénti tulajdonsága, nem egyszeri tanúsítás. Megnevezett jóváhagyó nélkül visszaesik az első alkalommal, amikor egy csapat határidő alatt szállít.
 5. **Tartsák melegen a halasztott programot.** Tizenhat hónap nem törlés. A 2026 augusztusában feloszlatott csapatokat 2027-ben drágábban építik újra, és az a besorolási munka, amely eldönti, hogy egy rendszer egyáltalán a III. melléklet alá esik-e, semmivel sem lett könnyebb.
 
@@ -211,19 +211,19 @@ A szabályozói könnyítés ritkán egyenletes, és szinte soha nem úgy egyenl
 Részben. A 2026. július 27-e óta hatályos MI-omnibusz a III. melléklet magas kockázatú kötelezettségeit 2027. december 2-ára, az I. mellékletét 2028. augusztus 2-ára halasztotta. Az Article 50-et nem halasztotta el; annak átláthatósági kötelezettségei 2026. augusztus 2-a óta alkalmazandók.
 
 **Csak harmadik féltől származó chatbotot használunk. Hatálya alá esünk?**  
-Alkalmazóként szinte biztosan igen. Az alkalmazói kötelezettségek — köztük annak közlése, hogy a személyek MI-rendszerrel lépnek kapcsolatba — azt a bankot terhelik, amely a rendszert saját hatáskörében üzemelteti, és nem szünteti meg őket a szállító megfelelőségi nyilatkozata. Ha az asszisztenst saját márkájukkal látták el vagy lényegesen módosították, szolgáltatói kötelezettségeket is viselhetnek.
+Alkalmazóként szinte biztosan igen. Az alkalmazói kötelezettségek (köztük annak közlése, hogy a személyek MI-rendszerrel lépnek kapcsolatba) azt a bankot terhelik, amely a rendszert saját hatáskörében üzemelteti, és nem szünteti meg őket a szállító megfelelőségi nyilatkozata. Ha az asszisztenst saját márkájukkal látták el vagy lényegesen módosították, szolgáltatói kötelezettségeket is viselhetnek.
 
 **Elég egy látható «MI által előállított» címke?**  
-A jelölési kötelezettséghez nem. Az Article 50(2) géppel olvasható jelölés köré épül, hogy az alárendelt rendszerek emberi olvasás nélkül észleljék a szintetikus eredetet — vízjelek, metaadatok, kriptográfiai eredetjelzők, ujjlenyomatok. A látható felirat efölött jó gyakorlat, nem helyettesítő.
+A jelölési kötelezettséghez nem. Az Article 50(2) géppel olvasható jelölés köré épül, hogy az alárendelt rendszerek emberi olvasás nélkül észleljék a szintetikus eredetet: vízjelek, metaadatok, kriptográfiai eredetjelzők, ujjlenyomatok. A látható felirat efölött jó gyakorlat, nem helyettesítő.
 
 **Mi az átmeneti szabály a tartalomjelölésre?**  
 A 2026. májusi omnibusz-megállapodás előtt már piacon lévő generatív rendszereknek 2026. december 2-áig van idejük a géppel olvasható jelölési követelmény teljesítésére. Ez arra a körre jellemző; a később bevezetett rendszer nem örökli a többletidőt.
 
 **Le kell építenünk a magas kockázatú programot, ha egyszer csúszott?**  
-Nem. Tizenhat hónap könnyítés alkalom arra, hogy a besorolási munkát rendesen elvégezzék, nem ok a leállásra. Annak eldöntése, hogy egy adott rendszer egyáltalán a III. melléklet alá esik-e, az a rész, amelyet az intézmények következetesen alábecsülnek, és ez nehézségben nem halasztódott — csak határidőben.
+Nem. Tizenhat hónap könnyítés alkalom arra, hogy a besorolási munkát rendesen elvégezzék, nem ok a leállásra. Annak eldöntése, hogy egy adott rendszer egyáltalán a III. melléklet alá esik-e, az a rész, amelyet az intézmények következetesen alábecsülnek, és ez nehézségben nem halasztódott: csak határidőben.
 
 **Mennyibe kerül, ha tévedünk?**  
-Az Article 50 megsértése abba a sávba esik, amely legfeljebb 15 millió euró vagy a teljes világszintű éves árbevétel 3 %-a összegű közigazgatási bírságot von maga után, amelyik magasabb. A helyreállítási ráfordításhoz — közlési szövegek és egy tartalomjelölő lánc — mérve épp ez az arány az ok, hogy ebben a negyedévben mozduljanak.
+Az Article 50 megsértése abba a sávba esik, amely legfeljebb 15 millió euró vagy a teljes világszintű éves árbevétel 3 %-a összegű közigazgatási bírságot von maga után, amelyik magasabb. A helyreállítási ráfordításhoz, közlési szövegek és egy tartalomjelölő lánc, mérve épp ez az arány az ok, hogy ebben a negyedévben mozduljanak.
 
 ## Hivatkozások
 

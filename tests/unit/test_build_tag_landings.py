@@ -9,7 +9,7 @@ The risky part is not the HTML assembly, it is the frontmatter parsing and
 link rewriting: a tag string mis-split, an alias unresolved, or an article
 href rewritten too eagerly all produce pages that look right and point wrong.
 
-These tests pin that layer — the parsing, the alias resolution, the pillar
+These tests pin that layer: the parsing, the alias resolution, the pillar
 ordering, and the deliberate strictness of the article-slug rewrite.
 """
 
@@ -157,7 +157,7 @@ def test_post_pillars_deduplicates_two_tags_sharing_a_pillar() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Locale link rewriting — the part that silently breaks URLs
+# Locale link rewriting: the part that silently breaks URLs
 # ---------------------------------------------------------------------------
 
 
@@ -195,7 +195,7 @@ def test_localise_maps_a_known_article_slug(fr_html: str) -> None:
 
 
 def test_localise_keeps_an_unmapped_slug_but_still_prefixes_the_locale(fr_html: str) -> None:
-    """No mapping is not licence to drop the link — prefix it and move on."""
+    """No mapping is not licence to drop the link: prefix it and move on."""
     assert 'href="/fr/2026-02-02-unmapped/"' in fr_html
 
 
@@ -210,7 +210,7 @@ def test_localise_updates_jsonld_inlanguage(fr_html: str) -> None:
 
 
 def test_localise_leaves_unrelated_hrefs_alone() -> None:
-    """The article rewrite is deliberately strict — dated slugs only."""
+    """The article rewrite is deliberately strict: dated slugs only."""
     html = '<a href="/about/">about</a><a href="/projects/index.html">p</a>'
     out = btl._localise_html_links(html, "fr", "payments", {})
     assert 'href="/about/"' in out

@@ -1,5 +1,5 @@
-title: "CloudCDN — Open-Source-Blaupause für den KI-nativen Edge"
-banner_alt: "KI-native Edge-Infrastruktur — Sinnbild für das Zero-Trust-MCP-Gateway, die atomare Durable-Objects-Ratenbegrenzung und den WebAuthn-Passkey-Perimeter, den CloudCDN als Referenzimplementierung bereitstellt"
+title: "CloudCDN: Open-Source-Blaupause für den KI-nativen Edge"
+banner_alt: "KI-native Edge-Infrastruktur: Sinnbild für das Zero-Trust-MCP-Gateway, die atomare Durable-Objects-Ratenbegrenzung und den WebAuthn-Passkey-Perimeter, den CloudCDN als Referenzimplementierung bereitstellt"
 sector: "Open Source · Edge · KI-Infrastruktur"
 role: "Autor und Maintainer"
 status: "Produktiv im Einsatz, aktiv gepflegt"
@@ -12,14 +12,14 @@ outcome_highlights:
 
 pull_quote: >
   „Eine Open-Source-Referenzimplementierung, die ein Security-Team lesen,
-  forken und signieren kann — statt eines Marketing-PDFs. Atomare
+  forken und signieren kann: statt eines Marketing-PDFs. Atomare
   Durable-Objects-Ratenbegrenzung, WebAuthn-Perimeter, SLSA-L3-Provenienz."
 
 problem: >
   Sobald KI-Agenten und MCP-Tools Edge-APIs in großem Maßstab aufrufen,
   brauchen Banken einen Perimeter, der autonomen Verkehr aushält, ohne
   Audit-Nachweise auf DORA-Niveau aufzugeben. Bestehende CDNs liefern
-  entweder Marketingsprache oder undurchsichtige Tarifmodelle — keines
+  entweder Marketingsprache oder undurchsichtige Tarifmodelle: keines
   davon produziert eine Referenzimplementierung, die ein Security-Team
   lesen, forken und signieren kann.
 
@@ -36,7 +36,7 @@ rigour:
   - metric: "Lieferketten-Provenienz"
     value: "SLSA-Level-3-Build-Provenienz und Sigstore-Signierung"
   - metric: "Ausgelieferte MCP-Tools"
-    value: "42 Tools — jeder Aufruf mit strukturierten Nachweisen audit-protokolliert"
+    value: "42 Tools: jeder Aufruf mit strukturierten Nachweisen audit-protokolliert"
   - metric: "Ratenbegrenzung"
     value: "Atomare Durable Objects (keine Race Conditions, keine Doppelzählungen)"
   - metric: "Authentifizierung"
@@ -45,5 +45,5 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "Behandelt im Artikel vom 11.06.2026: CloudCDN — eine Open-Source-Blaupause für den KI-nativen Edge"
+  - "Behandelt im Artikel vom 11.06.2026: CloudCDN, eine Open-Source-Blaupause für den KI-nativen Edge"
   - "Abgebildet auf DORA Artikel 5, BCBS 239 und das operationelle Risiko nach Basel III"

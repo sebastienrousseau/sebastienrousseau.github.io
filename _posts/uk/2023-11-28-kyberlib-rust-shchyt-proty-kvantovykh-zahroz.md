@@ -35,7 +35,7 @@ referrer: "no-referrer"
 revisit-after: "7 days"
 robots: "index, follow"
 short_name: "sebastienrousseau"
-subtitle: "KyberLib — надійна реалізація CRYSTALS-Kyber на Rust для квантової ери."
+subtitle: "KyberLib: надійна реалізація CRYSTALS-Kyber на Rust для квантової ери."
 tags: "KyberLib, Rust, CRYSTALS-Kyber, постквантова криптографія, криптографія на основі ґраток, механізм інкапсуляції ключів, NIST, libsignal, криптографія, ISO 20022, квантові обчислення, ШІ"
 theme-color: "0, 67, 165"
 title: "KyberLib: CRYSTALS-Kyber на Rust для постквантового захисту"
@@ -93,7 +93,7 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "KyberLib — це бібліотека на базі Rust, яка захищає ваші дані від потенційної загрози квантових обчислень. Створена на основі алгоритму CRYSTALS-Kyber, KyberLib забезпечує виняткову безпеку,..."
+excerpt: "KyberLib: це бібліотека на базі Rust, яка захищає ваші дані від потенційної загрози квантових обчислень. Створена на основі алгоритму CRYSTALS-Kyber, KyberLib забезпечує виняткову безпеку,..."
 last_reviewed: "2026-05-11"
 ---
 
@@ -113,7 +113,7 @@ last_reviewed: "2026-05-11"
 
 [![Зміцнення захищеного зв'язку в квантову еру за допомогою KyberLib](https://cloudcdn.pro/clients/kyberlib/v1/logos/kyberlib.svg).class=\"img-fluid clearfix\"][07]
 
-`KyberLib` — це бібліотека на базі Rust, яка захищає ваші дані від потенційної загрози квантових обчислень. Створена на основі **[алгоритму CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html)**, `KyberLib` забезпечує виняткову безпеку, ефективність та гнучкість, легко інтегруючись у різні платформи, зокрема в середовища `no-std`.
+`KyberLib`: це бібліотека на базі Rust, яка захищає ваші дані від потенційної загрози квантових обчислень. Створена на основі **[алгоритму CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html)**, `KyberLib` забезпечує виняткову безпеку, ефективність та гнучкість, легко інтегруючись у різні платформи, зокрема в середовища `no-std`.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -136,7 +136,7 @@ last_reviewed: "2026-05-11"
 
 Криптографія на основі ґраток (LBC) стає одним із головних претендентів на лідерство в QSC, пропонуючи перспективне постквантове криптографічне (PQC) рішення. LBC є універсальною, а її застосування охоплює механізми інкапсуляції ключів (KEM), цифрові підписи та схеми шифрування з відкритим ключем, що базуються на математичних ґратках.
 
-Ґратки є фундаментальним поняттям у математиці, яке знайшло застосування в різних галузях, зокрема в криптографії. Простіше кажучи, ґратка — це регулярне розташування точок у просторі, яке утворює сітчасту структуру. Ці точки з'єднані лініями, утворюючи мережу взаємопов'язаних комірок. Конкретне розташування точок і відстань між ними визначають унікальні характеристики ґратки.
+Ґратки є фундаментальним поняттям у математиці, яке знайшло застосування в різних галузях, зокрема в криптографії. Простіше кажучи, ґратка: це регулярне розташування точок у просторі, яке утворює сітчасту структуру. Ці точки з'єднані лініями, утворюючи мережу взаємопов'язаних комірок. Конкретне розташування точок і відстань між ними визначають унікальні характеристики ґратки.
 
 ### 3D-представлення ґратки з базисними векторами
 
@@ -146,7 +146,7 @@ last_reviewed: "2026-05-11"
 - `b2 = [0, 1, 0]` зеленим кольором та
 - `b3 = [0, 0, 1]` синім кольором.
 
-Кожна точка на ґратці формується шляхом поєднання цих базисних векторів у різних цілих пропорціях, створюючи сітчастий візерунок, який поширюється у всіх трьох просторових вимірах. Візуалізація передає суть 3D-ґратки — концепції, яка широко використовується у фізиці та математиці для представлення регулярного, повторюваного розташування точок у просторі.
+Кожна точка на ґратці формується шляхом поєднання цих базисних векторів у різних цілих пропорціях, створюючи сітчастий візерунок, який поширюється у всіх трьох просторових вимірах. Візуалізація передає суть 3D-ґратки: концепції, яка широко використовується у фізиці та математиці для представлення регулярного, повторюваного розташування точок у просторі.
 
 ![3D-представлення ґратки з базисними векторами][06].class=\"img-fluid mx-auto d-block\"
 
@@ -203,7 +203,7 @@ KyberLib використовує можливості [CRYSTALS-Kyber](/2023-11
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Супутнє читання</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2024-04-22-bug-discovered-in-quantum-algorithm-for-lattice-based-crypto/index.html" class="related-media" aria-label="Квантова криптографія на ґратках: помилка в атаці Чена на LWE" tabindex="-1"><img alt="Зображення, згенероване за допомогою MidJourney — мережа цифрових вузлів у червоних та синіх відтінках." src="https://cloudcdn.pro/stocks/images/digital-nodes.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2024-04-22-bug-discovered-in-quantum-algorithm-for-lattice-based-crypto/index.html">Квантова криптографія на ґратках: помилка в атаці Чена на LWE</a></h3><p><time datetime="2024-04-22">2024-04-22</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2024-04-22-bug-discovered-in-quantum-algorithm-for-lattice-based-crypto/index.html" class="related-media" aria-label="Квантова криптографія на ґратках: помилка в атаці Чена на LWE" tabindex="-1"><img alt="Зображення, згенероване за допомогою MidJourney, мережа цифрових вузлів у червоних та синіх відтінках." src="https://cloudcdn.pro/stocks/images/digital-nodes.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2024-04-22-bug-discovered-in-quantum-algorithm-for-lattice-based-crypto/index.html">Квантова криптографія на ґратках: помилка в атаці Чена на LWE</a></h3><p><time datetime="2024-04-22">2024-04-22</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html" class="related-media" aria-label="CRYSTALS-Kyber: алгоритм захисту у квантову еру" tabindex="-1"><img alt="Сучасний елегантний квантовий комп'ютер" src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html">CRYSTALS-Kyber: алгоритм захисту у квантову еру</a></h3><p><time datetime="2023-11-19">2023-11-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-11-05-mathematical-and-cryptographic-constants-for-rust-security/index.html" class="related-media" aria-label="Математичні та криптографічні константи для безпеки на Rust" tabindex="-1"><img alt="Математичні обчислення" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-11-05-mathematical-and-cryptographic-constants-for-rust-security/index.html">Математичні та криптографічні константи для безпеки на Rust</a></h3><p><time datetime="2023-11-05">2023-11-05</time></p></footer></article>
 </div>

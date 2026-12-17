@@ -5,7 +5,7 @@
 
 `_ingest_post` built its co-occurrence counter by iterating a `set`, whose
 order Python randomises per process, and `_render_related_tags` consumed it
-with `Counter.most_common()` — which breaks ties by INSERTION order. Tied
+with `Counter.most_common()`, which breaks ties by INSERTION order. Tied
 co-occurrence counts are the common case in this corpus, so the "related
 tags" chips came out in a different order on every build.
 

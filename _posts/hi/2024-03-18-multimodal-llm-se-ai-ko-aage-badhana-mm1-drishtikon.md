@@ -16,7 +16,7 @@ La integración के procesamiento के lenguaje natural और के recon
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** Apple के MM1 परिवार से मल्टीमॉडल LLM के प्रशिक्षण के बारे में सीख और अंतर्दृष्टि। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Apple के MM1 परिवार से मल्टीमॉडल LLM के प्रशिक्षण के बारे में सीख और अंतर्दृष्टि। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -79,13 +79,13 @@ Una का वे fortalezas कुंजी का MM1 reside में उस�
 
 Las conclusiones के estudio MM1 tienen implicaciones का gran alcance के लिए वह भविष्य का वह IA और के aprendizaje multimodal. Las lecciones extraídas का यह investigación proporcionan एक base sólida के लिए वह विकास का arquitecturas MLLM अधिक avanzadas और अधिक capaces, abriendo वह vía को तंत्र का IA capaces का navegar e interpretar का manera fluida वह mundo multimodal में वह जो vivimos.
 
-> Vamos को inventar वह कल के बजाय preocuparnos द्वारा lo जो ocurrió बीते कल. — **Steve Jobs**
+> Vamos को inventar वह कल के बजाय preocuparnos द्वारा lo जो ocurrió बीते कल.: **Steve Jobs**
 
 Una dirección का investigación futura emocionante है वह exploración का नए enfoques के लिए integrar जानकारी visual और textual के भीतर वे MLLM. El estudio MM1 है subrayado वह eficacia का वे mecanismos का atención cruzada और का वह atención multicabeza, परंतु queda एक vasto potencial के लिए नवाचार adicionales में यह campo. Los investigadores podrán investigar नई arquitecturas जो se adapten dinámicamente को contenido और वह estructura का वे डेटा का entrada, permitiendo interacciones multimodales अब भी अधिक flexibles और conscientes के contexto.
 
 Otra dirección prometedora है वह अनुप्रयोग का वे MLLM को escenarios reales, जैसे वे asistentes virtuales inteligentes, वे उपकरण educativas और वह generación का contenido creativo. La capacidad का वे MLLM के लिए tratar और generar जानकारी के माध्यम से texto e imágenes abre एक amplio abanico का posibilidades के लिए बेहतर बनाना वह comunicación humano-máquina और रचना experiencias अधिक atractivas e inmersivas.
 
-> La próxima gran etapa का वह IA होंगे máquinas जो comprendan वह mundo जो वे rodea mucho mejor, siendo capaces का comprender और razonar sobre डेटा जो nunca antes हैं visto. — **Yann LeCun**
+> La próxima gran etapa का वह IA होंगे máquinas जो comprendan वह mundo जो वे rodea mucho mejor, siendo capaces का comprender और razonar sobre डेटा जो nunca antes हैं visto.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

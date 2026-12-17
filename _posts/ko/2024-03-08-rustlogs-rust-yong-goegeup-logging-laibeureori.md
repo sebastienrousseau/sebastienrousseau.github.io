@@ -52,7 +52,7 @@ RustLogs는 요청, 트레이스, 스팬을 통하여 컨텍스트(요청 ID, �
 
 ### OpenTelemetry 통합
 
-RustLogs는 OpenTelemetry의 트레이싱, 메트릭, 로그와 원활히 통합되어 현대의 관측 가능성 스택 — Jaeger, Tempo, Grafana — 과 함께 동작합니다.
+RustLogs는 OpenTelemetry의 트레이싱, 메트릭, 로그와 원활히 통합되어 현대의 관측 가능성 스택 (Jaeger, Tempo, Grafana) 과 함께 동작합니다.
 
 ## 성능
 

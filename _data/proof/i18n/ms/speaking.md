@@ -149,7 +149,7 @@ faq:
   - q: Adakah anda menyesuaikan ceramah dengan institusi kami?
     a: Ya. Setiap ucaptama disusun semula untuk seni bina, pengawal selia dan peta jalan anda. Kita berbincang lebih awal, dan anda melihat susur ceramah sebelum hari kejadian.
   - q: Adakah anda berkecuali terhadap pembekal, atau ini jualan produk?
-    a: Berkecuali. Saya tidak menjual platform dan tidak naik pentas untuk mengangkat mana-mana pembekal. Apabila saya menyebut sesuatu alat, itu kerana ia sesuai di situ — dan jika ia milik saya, saya nyatakan.
+    a: Berkecuali. Saya tidak menjual platform dan tidak naik pentas untuk mengangkat mana-mana pembekal. Apabila saya menyebut sesuatu alat, itu kerana ia sesuai di situ, dan jika ia milik saya, saya nyatakan.
   - q: Bolehkah anda berucap di bawah perjanjian kerahsiaan atau tentang topik sensitif?
     a: Boleh. Saya selesa bekerja di bawah perjanjian kerahsiaan dan boleh memberi taklimat tentang perkara sulit. Beritahu saya apa yang tidak boleh keluar dari dewan.
   - q: Adakah anda mengembara, dan berapa lama notis diperlukan?

@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Build-output regression suite — walks the entire ``public/`` tree and
+"""Build-output regression suite: walks the entire ``public/`` tree and
 asserts the structural invariants that every published page must hold.
 
 This suite is the "100% regression on every page" gate. It does not
@@ -44,7 +44,7 @@ PUBLIC = ROOT / "public"
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 # ---------------------------------------------------------------------------
@@ -54,7 +54,7 @@ SKIP_IF_NO_BUILD = pytest.mark.skipif(
 # ---------------------------------------------------------------------------
 
 _PAGES: list[Path] = sorted(PUBLIC.rglob("index.html")) if PUBLIC.is_dir() else []
-# Skip the labs/* WASM demo pages — they're standalone HTML shells with
+# Skip the labs/* WASM demo pages: they're standalone HTML shells with
 # different head shape (no JSON-LD, no canonical).
 _PAGES = [p for p in _PAGES if "/labs/" not in p.as_posix()]
 
@@ -67,7 +67,7 @@ PAGE_IDS = [_rel(p) for p in _PAGES]
 
 
 # ---------------------------------------------------------------------------
-# 1. Per-page structural invariants — parametrised over every index.html.
+# 1. Per-page structural invariants: parametrised over every index.html.
 # ---------------------------------------------------------------------------
 
 
@@ -140,7 +140,7 @@ def test_page_has_main_js_reference(page: Path):
     # 404 and similar tiny pages skip the bundle; all the dated content
     # pages plus the site sections include it.
     if not re.search(r"<main\b", html, re.IGNORECASE):
-        pytest.skip("page has no <main> — main.js bundle not expected")
+        pytest.skip("page has no <main>: main.js bundle not expected")
     assert re.search(r'src=["\']?/main\.[a-f0-9]+\.js', html, re.IGNORECASE), (
         f"{_rel(page)}: fingerprinted /main.<hash>.js reference missing"
     )
@@ -153,7 +153,7 @@ def test_page_has_no_localhost_url(page: Path):
     # The CSP `inline-speculation-rules` description / JSON-LD comments
     # never reference localhost, so any hit is a real leak.
     leak = re.search(r"https?://(?:127\.0\.0\.1|localhost)\b", html, re.IGNORECASE)
-    assert not leak, f"{_rel(page)}: leaks localhost URL — {leak.group(0) if leak else ''}"
+    assert not leak, f"{_rel(page)}: leaks localhost URL, {leak.group(0) if leak else ''}"
 
 
 @SKIP_IF_NO_BUILD
@@ -172,7 +172,7 @@ _HTML_COMMENT_RE = re.compile(r"<!--[\s\S]*?-->")
 @pytest.mark.parametrize("page", _PAGES, ids=PAGE_IDS)
 def test_page_inline_jsonld_is_valid_json(page: Path):
     html = page.read_text(encoding="utf-8", errors="ignore")
-    # Strip HTML comments first — the on-page CSP-explanation comment
+    # Strip HTML comments first: the on-page CSP-explanation comment
     # in the layouts contains the literal string "JSON-LD blocks..." which
     # the regex would otherwise mis-classify as a JSON-LD script body.
     scannable = _HTML_COMMENT_RE.sub("", html)
@@ -187,13 +187,13 @@ def test_page_inline_jsonld_is_valid_json(page: Path):
         try:
             json.loads(body)
         except json.JSONDecodeError as exc:
-            pytest.fail(f"{_rel(page)}: inline JSON-LD invalid — {exc}: {body[:100]}...")
+            pytest.fail(f"{_rel(page)}: inline JSON-LD invalid, {exc}: {body[:100]}...")
 
 
 # ---------------------------------------------------------------------------
-# 2. Internal-link integrity — every absolute /path resolves to a real
+# 2. Internal-link integrity: every absolute /path resolves to a real
 # file on disk, every relative path resolves against the page's
-# directory. External URLs (http(s)://) are skipped here — that's
+# directory. External URLs (http(s)://) are skipped here: that's
 # scripts/audit_links.py's job.
 # ---------------------------------------------------------------------------
 
@@ -225,7 +225,7 @@ def _resolve_internal(page: Path, url: str) -> Path:
     if target.is_dir() or url.endswith("/"):
         target = target / "index.html"
     elif not target.suffix and not target.is_file():
-        # /foo (no slash, no extension, no extant file) — assume directory
+        # /foo (no slash, no extension, no extant file): assume directory
         # served at /foo/index.html.
         cand = target / "index.html"
         if cand.is_file():
@@ -238,7 +238,7 @@ def _resolve_internal(page: Path, url: str) -> Path:
 def test_page_internal_links_resolve(page: Path):
     html = page.read_text(encoding="utf-8", errors="ignore")
     misses: list[str] = []
-    # Routes served by workers/lang-router.js at request time (WS5+) —
+    # Routes served by workers/lang-router.js at request time (WS5+):
     # webmention POST, MCP JSON-RPC. No static asset exists
     # for them in public/, so the resolver must skip the prefixes.
     # Kept in sync with audit_links.WORKER_ROUTES.
@@ -251,7 +251,7 @@ def test_page_internal_links_resolve(page: Path):
         target = _resolve_internal(page, raw)
         if not target.is_file():
             # Some references are intentionally generated only when CI
-            # writes specific feeds — tolerate the well-known set.
+            # writes specific feeds: tolerate the well-known set.
             rel = (
                 target.relative_to(PUBLIC).as_posix()
                 if str(target).startswith(str(PUBLIC))
@@ -281,7 +281,7 @@ def test_page_internal_links_resolve(page: Path):
 
 
 # ---------------------------------------------------------------------------
-# 3. Feed integrity — every XML feed parses, every JSON feed parses.
+# 3. Feed integrity: every XML feed parses, every JSON feed parses.
 # ---------------------------------------------------------------------------
 
 
@@ -313,7 +313,7 @@ def test_xml_feed_parses(feed: Path):
     try:
         ET.parse(feed)
     except ET.ParseError as exc:
-        pytest.fail(f"{feed.name}: XML parse failed — {exc}")
+        pytest.fail(f"{feed.name}: XML parse failed, {exc}")
 
 
 @SKIP_IF_NO_BUILD
@@ -322,7 +322,7 @@ def test_json_feed_parses(feed: Path):
     try:
         json.loads(feed.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
-        pytest.fail(f"{feed.name}: JSON parse failed — {exc}")
+        pytest.fail(f"{feed.name}: JSON parse failed, {exc}")
 
 
 @SKIP_IF_NO_BUILD
@@ -336,7 +336,7 @@ def test_sitemap_has_entries():
 
 
 # ---------------------------------------------------------------------------
-# 4. Asset integrity — every fingerprinted /main.<hash>.js referenced
+# 4. Asset integrity: every fingerprinted /main.<hash>.js referenced
 # in HTML must exist on disk; integrity attribute must be base64-shaped.
 # ---------------------------------------------------------------------------
 
@@ -356,13 +356,13 @@ def test_service_worker_keeps_its_stable_alias():
     excludes that exact path.
     """
     assert list(PUBLIC.glob("sw.*.js")), "no fingerprinted /sw.<hash>.js in public/"
-    assert (PUBLIC / "sw.js").is_file(), "/sw.js alias missing — SW registration would break"
+    assert (PUBLIC / "sw.js").is_file(), "/sw.js alias missing: SW registration would break"
 
 
 @SKIP_IF_NO_BUILD
 def test_dead_asset_aliases_are_not_shipped():
     """The /main.js and /highlight.css aliases were referenced by 0 of 6,856
-    pages — postbuild rewrites every reference to the fingerprinted name — yet
+    pages, postbuild rewrites every reference to the fingerprinted name, yet
     shipped anyway, and with `max-age=0, must-revalidate` rather than the
     immutable caching their fingerprinted originals get. Pinned so the alias
     loop in build.sh cannot quietly start recreating them.
@@ -374,7 +374,7 @@ def test_dead_asset_aliases_are_not_shipped():
     """
     for dead in ("main.js", "highlight.css"):
         assert not (PUBLIC / dead).exists(), (
-            f"/{dead} is shipped but referenced by no page — see build.sh"
+            f"/{dead} is shipped but referenced by no page: see build.sh"
         )
 
 
@@ -399,7 +399,7 @@ def test_integrity_attributes_are_base64_shape():
     whole attribute value."""
     _TOKEN_RE = re.compile(r"sha256-([A-Za-z0-9+/=]+)")
     bad: list[str] = []
-    for page in _PAGES[:200]:  # representative slice — checking all 1878 is overkill
+    for page in _PAGES[:200]:  # representative slice, checking all 1878 is overkill
         html = page.read_text(encoding="utf-8", errors="ignore")
         for m in re.finditer(
             r'integrity=(["\'])([^"\']+)\1',
@@ -415,7 +415,7 @@ def test_integrity_attributes_are_base64_shape():
 
 
 # ---------------------------------------------------------------------------
-# 5. CSP shape — run the strict-CSP script as a pytest gate too.
+# 5. CSP shape: run the strict-CSP script as a pytest gate too.
 # ---------------------------------------------------------------------------
 
 
@@ -432,7 +432,7 @@ def test_csp_strict_passes():
 
 
 # ---------------------------------------------------------------------------
-# 6. JS / CSS minification — sanity that postbuild actually minified
+# 6. JS / CSS minification: sanity that postbuild actually minified
 # the on-disk assets.
 # ---------------------------------------------------------------------------
 
@@ -446,14 +446,14 @@ def test_main_js_is_minified():
     # rjsmin collapses to one-liners for the IIFEs; the original 16 KB
     # source had ~424 lines of JSDoc + indentation. Unminified would
     # have many "\n" newlines and JSDoc-style "/**" comments.
-    assert "/**" not in src, "/** comment survived in main.js — minify regressed"
+    assert "/**" not in src, "/** comment survived in main.js: minify regressed"
     # The minified body is one or a few lines; the threshold is a loose
     # proxy for "unminified", not a size budget. main.js legitimately
     # crossed 50 newlines when the nav disclosure + audience-selector
     # scripts landed (2026-07): template literals and license lines keep
     # real newlines through minification. 100 still catches a genuinely
     # unminified file (~424+ lines) with wide margin.
-    assert src.count("\n") < 100, f"main.js has {src.count(chr(10))} newlines — looks unminified"
+    assert src.count("\n") < 100, f"main.js has {src.count(chr(10))} newlines: looks unminified"
 
 
 @SKIP_IF_NO_BUILD
@@ -475,7 +475,7 @@ def test_csp_css_bundle_has_no_leading_comment_block():
 
 
 # ---------------------------------------------------------------------------
-# 7. Theme-init has been inlined — no page still loads /theme-init.js.
+# 7. Theme-init has been inlined: no page still loads /theme-init.js.
 # ---------------------------------------------------------------------------
 
 
@@ -487,13 +487,13 @@ def test_no_page_references_theme_init_externally():
         if re.search(r'<script\b[^>]*\bsrc=["\']?/theme-init\.js', html, re.IGNORECASE):
             misses.append(_rel(page))
     assert not misses, (
-        f"{len(misses)} page(s) still load /theme-init.js externally — "
+        f"{len(misses)} page(s) still load /theme-init.js externally: "
         f"inlining regressed:\n  " + "\n  ".join(misses[:5])
     )
 
 
 # ---------------------------------------------------------------------------
-# 8. LCP preload — pages with <main> + a non-lazy <img> get a preload.
+# 8. LCP preload: pages with <main> + a non-lazy <img> get a preload.
 # ---------------------------------------------------------------------------
 
 
@@ -504,7 +504,7 @@ _AS_IMAGE_RE = re.compile(r'\bas=["\']?image\b', re.IGNORECASE)
 
 def _has_image_preload(html: str) -> bool:
     """A <link rel=preload as=image> can appear in either attribute
-    order (SSG's minifier alphabetises) — match both."""
+    order (SSG's minifier alphabetises): match both."""
     for m in _LINK_RE.finditer(html):
         tag = m.group(0)
         if _REL_PRELOAD_RE.search(tag) and _AS_IMAGE_RE.search(tag):

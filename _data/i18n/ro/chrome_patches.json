@@ -1,21 +1,21 @@
 {
-  "_comment": "Română (ro) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Română (ro) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Abonare la newsletter\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — note de cercetare despre plăți, IA și criptografia post-cuantică. Fără spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: note de cercetare despre plăți, IA și criptografia post-cuantică. Fără spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"tu@banca.ro\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Abonare la newsletter — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Abonare la newsletter · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

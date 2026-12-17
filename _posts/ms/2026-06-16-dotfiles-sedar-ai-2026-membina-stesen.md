@@ -15,7 +15,7 @@ keywords: "dotfiles, Chezmoi, MCP, Model Context Protocol, SLSA, SOPS, penyulita
 
 Merapatkan jurang antara konfigurasi stesen kerja deklaratif dengan rantaian bekalan perisian yang selamat dalam era model AI tempatan dan alat pembangun agentik.
 
-Titik rujukan sumber terbuka untuk artikel ini ialah [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — konfigurasi stesen kerja deklaratif"). Repositori ini diposisikan sebagai: dotfiles deklaratif untuk macOS, Linux dan WSL, menawarkan pariti berbilang shell, permulaan bawah-saat, keluaran ditandatangani SLSA, dan konfigurasi sedar-AI/MCP.
+Titik rujukan sumber terbuka untuk artikel ini ialah [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: konfigurasi stesen kerja deklaratif"). Repositori ini diposisikan sebagai: dotfiles deklaratif untuk macOS, Linux dan WSL, menawarkan pariti berbilang shell, permulaan bawah-saat, keluaran ditandatangani SLSA, dan konfigurasi sedar-AI/MCP.
 
 ## Mengapa Projek Sumber Terbuka Ini Penting pada 2026
 
@@ -29,13 +29,13 @@ Landskap keselamatan persekitaran pembangunan telah berubah secara radikal denga
 
 Jika persekitaran tempatan pembangun tiada sempadan yang ketat, alat AI autonomi ini boleh secara tidak sengaja membaca data peribadi sensitif, membocorkan kelayakan awan kepada API LLM awam, atau melaksanakan pakej berniat jahat semasa binaan automatik.
 
-Di bawah Digital Operational Resilience Act (DORA) dan NIST Cybersecurity Framework (CSF) 2.0, institusi kewangan diwajibkan dari segi undang-undang untuk mengesahkan asal-usul dan integriti keselamatan setiap peranti yang mengakses rantaian bekalan perisian. "Komputer riba salji" — konfigurasi yang dikonfigur secara manual, tidak diaudit, dan bergeser — tidak lagi mematuhi piawaian perbankan global.
+Di bawah Digital Operational Resilience Act (DORA) dan NIST Cybersecurity Framework (CSF) 2.0, institusi kewangan diwajibkan dari segi undang-undang untuk mengesahkan asal-usul dan integriti keselamatan setiap peranti yang mengakses rantaian bekalan perisian. "Komputer riba salji" (konfigurasi yang dikonfigur secara manual, tidak diaudit, dan bergeser) tidak lagi mematuhi piawaian perbankan global.
 
 [Dotfiles Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) menyelesaikan masalah ini. Ia merupakan rangka kerja pengurusan stesen kerja deklaratif sumber terbuka yang mewujudkan stesen kerja pembangun yang selamat dan boleh dihasilkan semula. Dengan menguatkuasakan garis dasar konfigurasi yang piawai dan boleh diaudit, projek ini menyampaikan Pulangan atas Daya Tahan (RoR) yang tinggi, mengurangkan masa penyediaan pembangun daripada beberapa minggu kepada beberapa jam dan melindungi rantaian bekalan kewangan sensitif daripada kerentanan titik hujung.
 
 ## Kanta Seni Bina Stesen Kerja Sedar-AI 2026
 
-Rangka kerja dotfiles berfungsi sebagai pengurus persekitaran deklaratif yang selamat — semua shell tempatan, alat dan rahsia diurus, diaudit dan diasingkan secara sistematik:
+Rangka kerja dotfiles berfungsi sebagai pengurus persekitaran deklaratif yang selamat: semua shell tempatan, alat dan rahsia diurus, diaudit dan diasingkan secara sistematik:
 
 | Lapisan | Keputusan Reka Bentuk | Mengapa Ia Penting | Risiko Jika Tersalah Urus |
 |---|---|---|---|
@@ -59,7 +59,7 @@ Untuk mengekalkan keselamatan mutlak merentasi seluruh estet pembangunan, Ketua 
 
 ## Mengapa Konfigurasi Deklaratif Menjadi Teras Keselamatan Stesen Kerja
 
-Pendekatan tradisional untuk menyediakan stesen kerja pembangun sangat manual, mengakibatkan "komputer riba salji" — persekitaran yang konfigurasinya bergeser dari masa ke masa apabila pembangun memasang alat tersuai, melaraskan pemboleh ubah, dan mengubah suai skrip tempatan. Pergeseran ini mewujudkan beberapa kerentanan kritikal:
+Pendekatan tradisional untuk menyediakan stesen kerja pembangun sangat manual, mengakibatkan "komputer riba salji": persekitaran yang konfigurasinya bergeser dari masa ke masa apabila pembangun memasang alat tersuai, melaraskan pemboleh ubah, dan mengubah suai skrip tempatan. Pergeseran ini mewujudkan beberapa kerentanan kritikal:
 
 1. **Konfigurasi bayangan yang tidak dijejak.** Komputer riba yang bergeser sering menjalankan pakej perisian yang lapuk dan rentan atau skrip tempatan yang memintas alat keselamatan korporat.
 2. **Kebocoran rahsia.** Pembangun kerap menanam-keras kunci API, token GitHub, atau kelayakan AWS terus ke dalam skrip teks biasa atau profil shell, menjadikannya sangat rentan terhadap kecurian.
@@ -144,7 +144,7 @@ MCP ialah piawaian terbuka yang membolehkan model AI melaksanakan alat tempatan 
 
 **Shell manakah yang disokong oleh rangka kerja ini?**
 
-Bash, Zsh, Fish, Nushell dan PowerShell — dengan pariti merentasi macOS, Linux dan WSL supaya gelagat arahan kekal sama tidak kira terminal mana yang dibuka oleh pembangun.
+Bash, Zsh, Fish, Nushell dan PowerShell: dengan pariti merentasi macOS, Linux dan WSL supaya gelagat arahan kekal sama tidak kira terminal mana yang dibuka oleh pembangun.
 
 ## Rujukan
 

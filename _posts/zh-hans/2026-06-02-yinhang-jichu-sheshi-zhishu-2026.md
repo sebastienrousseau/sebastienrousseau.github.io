@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Miguel Sousa 拍摄的编辑级航拍构图,层叠交错的系统图像——为 2026 年银行基础设施指数选取的董事会级仪表盘视觉语言"
+banner_alt: "Miguel Sousa 拍摄的编辑级航拍构图,层叠交错的系统图像：为 2026 年银行基础设施指数选取的董事会级仪表盘视觉语言"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "2026 年的银行基础设施已经到了需要指数、而不是又一份趋势清单的阶段。一份受斯坦福 AI Index 启发的框架,把银行在自主式 AI、量子安全、云原生韧性与批发支付上的就绪度——作为同一套运营模型——一并度量。"
+excerpt: "2026 年的银行基础设施已经到了需要指数、而不是又一份趋势清单的阶段。一份受斯坦福 AI Index 启发的框架,把银行在自主式 AI、量子安全、云原生韧性与批发支付上的就绪度（作为同一套运营模型）一并度量。"
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-  <p class="post-lead-tldr"><strong>本文要点:</strong>一套对标斯坦福 AI Index 风格的框架,用于衡量银行在 2026 年四个已经必须协同推进的基础设施领域——自主式 AI、后量子密码学、云原生韧性与批发支付——的就绪度,外加把框架转化为运营能力的五项董事会级指标。</p>
+  <p class="post-lead-tldr"><strong>本文要点:</strong>一套对标斯坦福 AI Index 风格的框架,用于衡量银行在 2026 年四个已经必须协同推进的基础设施领域（自主式 AI、后量子密码学、云原生韧性与批发支付）的就绪度,外加把框架转化为运营能力的五项董事会级指标。</p>
   <p class="post-lead-takeaways"><strong>适合阅读的对象:</strong>银行 CTO、工程主管、首席风险与韧性官、支付主管、密码工程主管、负责科技治理的董事,以及对其实施监管的机构(PRA、ECB、FCA、OCC)。</p>
 </aside>
 <!-- lead-end -->
@@ -202,7 +202,7 @@ AI Index 给出的关键启示是:能力与可靠性并非同一件事。AI 系�
 
 **这份指数应多久更新一次?**
 
-战略对比按年度;对变化较快的指标——尤其是 AI 部署、云集中度与支付数据就绪度——按季度做内部刷新。
+战略对比按年度;对变化较快的指标（尤其是 AI 部署、云集中度与支付数据就绪度）按季度做内部刷新。
 
 ## 参考资料
 

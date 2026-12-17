@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "طاولة مجلس إدارة رقمية مجردة تتحلل إلى شبكات كمومية — تُجسِّد الحوكمة الاستراتيجية اللازمة لترحيل بنية المصرفية الجوهرية إلى FIPS 203 وFIPS 204"
+banner_alt: "طاولة مجلس إدارة رقمية مجردة تتحلل إلى شبكات كمومية: تُجسِّد الحوكمة الاستراتيجية اللازمة لترحيل بنية المصرفية الجوهرية إلى FIPS 203 وFIPS 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## الخاتمة
 
-المنشأة التشفيرية لمصرف Tier-1 لم تعد شأن مدير أمن المعلومات. هي بنية تحتية ائتمانية. NIST FIPS 203 وFIPS 204 يُحدّدان الخوارزميات؛ والمادة 5 من DORA تُحدّد سطح المساءلة؛ وSM&CR يُثبّتها على مدير تنفيذي بالاسم. وبطاقة الأداء أعلاه — اكتمال الجرد، وتعرّض HNDL، وتقدّم الترحيل، والمرونة التشفيرية — تمنح المجلس الأرقام الأربعة التي يحتاجها لحوكمة تلك المنشأة دون اضطراره إلى قراءة الشيفرة التشفيرية.
+المنشأة التشفيرية لمصرف Tier-1 لم تعد شأن مدير أمن المعلومات. هي بنية تحتية ائتمانية. NIST FIPS 203 وFIPS 204 يُحدّدان الخوارزميات؛ والمادة 5 من DORA تُحدّد سطح المساءلة؛ وSM&CR يُثبّتها على مدير تنفيذي بالاسم. وبطاقة الأداء أعلاه، اكتمال الجرد، وتعرّض HNDL، وتقدّم الترحيل، والمرونة التشفيرية، تمنح المجلس الأرقام الأربعة التي يحتاجها لحوكمة تلك المنشأة دون اضطراره إلى قراءة الشيفرة التشفيرية.
 
 الرقم الأهم هو تعرّض HNDL. كل سجل مُشفَّر بخوارزمية قديمة موجود في أرشيف مدفوعات بالجملة اليوم سيُصبح مقروءاً يوم شحن أول حاسوب كمومي ذي صلة تشفيرية. والعد التنازلي صامت وغير متماثل: المدافعون يستطيعون التصرف فقط على البيانات التي يحوزونها، والخصوم يستطيعون التصرف على بيانات سرّبوها قبل سنوات. عقد سندات شركة لثلاثين عاماً مُشفَّر بـ RSA-2048 في 2024 عقدٌ يفقد ضمان السرية يوم تشغيل CRQC.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) ونظائره يُحوّلون هذا من إعادة كتابة منصة متعددة السنوات إلى تغيير تهيئة. ووظيفة المجلس ليست كتابة الشيفرة. وظيفة المجلس مطالبة بأن مؤشر جاهزية المرونة التشفيرية — حصة التطبيقات الجوهرية خلف واجهة تشفيرية مُجرَّدة — يتجاوز 85% خلال اثني عشر شهراً، وقراءة بطاقة الأداء الفصلية.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) ونظائره يُحوّلون هذا من إعادة كتابة منصة متعددة السنوات إلى تغيير تهيئة. ووظيفة المجلس ليست كتابة الشيفرة. وظيفة المجلس مطالبة بأن مؤشر جاهزية المرونة التشفيرية، حصة التطبيقات الجوهرية خلف واجهة تشفيرية مُجرَّدة، يتجاوز 85% خلال اثني عشر شهراً، وقراءة بطاقة الأداء الفصلية.
 
 <aside class="author-card" aria-label="نبذة عن الكاتب"><img alt="صورة لـ Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">تقني مصرفي رفيع يكتب عن الذكاء الاصطناعي التطبيقي، وترحيل ISO 20022، وتشفير ما بعد الكم للخدمات المالية، والتحوّل البنيوي للمدفوعات بالجملة.</span><span class="author-credentials">أكثر من 20 عاماً عبر HSBC Commercial & Investment Bank، وPayPal، وBarclays، وShazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">آخر مراجعة <time datetime="2026-06-29">2026-06-29</time>.</p>

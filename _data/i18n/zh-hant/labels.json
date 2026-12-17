@@ -1,5 +1,5 @@
 {
-  "_comment": "Traditional Chinese (zh-hant) body-text labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
+  "_comment": "Traditional Chinese (zh-hant) body-text labels：DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
   "Published": "釋出於",
   "Updated": "更新於",
   "min read": "分鐘閱讀",

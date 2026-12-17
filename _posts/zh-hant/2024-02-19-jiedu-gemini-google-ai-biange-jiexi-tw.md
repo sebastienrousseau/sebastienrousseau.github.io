@@ -1,6 +1,6 @@
 ---
 title: "解讀 Gemini：Google AI 革命解析"
-subtitle: "Gemini 1.5——下一代 Google AI 模型的能力與意義"
+subtitle: "Gemini 1.5：下一代 Google AI 模型的能力與意義"
 description: "Gemini 1.5 透過新的 MoE 架構和擴充套件上下文視窗，重新定義大型語言模型的能力。"
 date: "February 19, 2024"
 language: "zh-Hant"

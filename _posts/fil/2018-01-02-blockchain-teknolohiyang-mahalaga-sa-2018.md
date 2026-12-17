@@ -83,7 +83,7 @@ Mukhang nakahanda ang blockchain para sa patuloy na eksponensiyal na paglago hab
 
 Inaasahang tatagos ang teknolohiya sa mga sektor ng ekonomiya, na may inaasahang mataas na paglago sa pinansiya, hanay ng suplay, pangangalagang pangkalusugan, at iba pa. Gayunman, mahalaga ang responsableng inobasyon.
 
-Sa tulong ng mga salik na nagpapadali — tulad ng suportadong patakaran, ng solusyon sa interoperabilidad, at ng disenyong nakasentro sa gumagamit upang malampasan ang kasalukuyang limitasyon — maaaring malalim na muling ikabit ng blockchain ang paraan ng pagtatala, paglilipat, at pamamahagi ng halaga sa lipunan.
+Sa tulong ng mga salik na nagpapadali (tulad ng suportadong patakaran, ng solusyon sa interoperabilidad, at ng disenyong nakasentro sa gumagamit upang malampasan ang kasalukuyang limitasyon) maaaring malalim na muling ikabit ng blockchain ang paraan ng pagtatala, paglilipat, at pamamahagi ng halaga sa lipunan.
 
 ## Pangwakas
 

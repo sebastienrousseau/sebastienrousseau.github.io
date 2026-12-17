@@ -33,7 +33,7 @@ Cho đến gần đây, nhân bản giọng nói chất lượng yêu cầu hàn
 
 OpenVoice tách giọng nói thành các thành phần:
 
-- **Timbre.** "Âm sắc" của giọng nói — danh tính.
+- **Timbre.** "Âm sắc" của giọng nói: danh tính.
 - **Nội dung.** Văn bản được nói.
 - **Ngữ điệu/Cảm xúc.** Tốc độ, cao độ, năng lượng.
 - **Ngôn ngữ.** Tiếng Anh, tiếng Việt, tiếng Pháp, v.v.
@@ -72,7 +72,7 @@ Mỗi thành phần có thể được kiểm soát độc lập, cho phép tổ
 
 ### Phòng chống lừa đảo
 
-Các ngân hàng phải nâng cấp xác minh giọng nói. Mật khẩu giọng nói tĩnh không còn an toàn — kẻ tấn công có thể tổng hợp chúng. Các phương pháp tiếp cận mới:
+Các ngân hàng phải nâng cấp xác minh giọng nói. Mật khẩu giọng nói tĩnh không còn an toàn: kẻ tấn công có thể tổng hợp chúng. Các phương pháp tiếp cận mới:
 
 - **Xác thực hành vi.** Phân tích các mẫu nói chung, không chỉ giọng nói.
 - **Câu hỏi thử thách.** Yêu cầu khách hàng phản hồi các câu hỏi không thể chuẩn bị trước.

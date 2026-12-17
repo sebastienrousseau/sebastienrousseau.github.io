@@ -12,7 +12,7 @@ keywords: "Rust, स्थिरांक, क्रिप्टोग्रा�
 
 ![गणितीय सूत्रों से सजी एक अमूर्त छवि](https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Rust हेतु एक क्रेट जो क्रिप्टोग्राफी और गणित के लिए सुरक्षित, संगत और परीक्षित स्थिरांकों का संग्रह प्रदान करती है। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Rust हेतु एक क्रेट जो क्रिप्टोग्राफी और गणित के लिए सुरक्षित, संगत और परीक्षित स्थिरांकों का संग्रह प्रदान करती है। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -27,7 +27,7 @@ keywords: "Rust, स्थिरांक, क्रिप्टोग्रा�
 
 ### El fundamento का वह comunicación segura
 
-Las matemáticas proporcionan constantes जो हैं वे piedras angulares का वह प्रौद्योगिकी और का वह comunicación segura. Constantes जैसे pi (π) और वह número का Euler (e) हैं cruciales में todo —desde वह geometría hasta वह क्रिप्टोग्राफी— garantizando nuestra सुरक्षा डिजिटल.
+Las matemáticas proporcionan constantes जो हैं वे piedras angulares का वह प्रौद्योगिकी और का वह comunicación segura. Constantes जैसे pi (π) और वह número का Euler (e) हैं cruciales में todo, desde वह geometría hasta वह क्रिप्टोग्राफी, garantizando nuestra सुरक्षा डिजिटल.
 
 En क्रिप्टोग्राफी, वे constantes tienen एक propósito único. Se eligen meticulosamente, नहीं का forma arbitraria, conformando वह fundamento का métodos का cifrado seguros जैसे RSA और वह क्रिप्टोग्राफी का curva elíptica. Estas constantes हैं कुंजियाँ में वह sentido अधिक literal, protegiendo nuestras comunicaciones, identidades digitales और लेनदेन electrónicas.
 

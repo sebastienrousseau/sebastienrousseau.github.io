@@ -88,18 +88,18 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Ang Audio Analyser ay isang open-source na Python tool na nag-uugnay ng Azure Cognitive Services speech-to-text, Text Analytics NLP, at Translator sa iisang CherryPy web application — ginagawang structured transcripts, sentiment scores, at multilingual na pagsasalin ang mga audio recording nang hindi ganap na nakatali sa cloud lampas sa Azure SDK."
+excerpt: "Ang Audio Analyser ay isang open-source na Python tool na nag-uugnay ng Azure Cognitive Services speech-to-text, Text Analytics NLP, at Translator sa iisang CherryPy web application: ginagawang structured transcripts, sentiment scores, at multilingual na pagsasalin ang mga audio recording nang hindi ganap na nakatali sa cloud lampas sa Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang Audio Analyser ay isang open-source na Python application na nagkokonekta ng Azure Cognitive Services — batch speech-to-text, Text Analytics NLP, at Translator — sa pamamagitan ng magaang na CherryPy web interface, na gumagawa ng mga nakabalangkas na transcript, mga marka ng damdamin, at mga pagsasalin mula sa mga audio file sa format na WAV, MP3, OGG, o FLAC.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang Audio Analyser ay isang open-source na Python application na nagkokonekta ng Azure Cognitive Services (batch speech-to-text, Text Analytics NLP, at Translator) sa pamamagitan ng magaang na CherryPy web interface, na gumagawa ng mga nakabalangkas na transcript, mga marka ng damdamin, at mga pagsasalin mula sa mga audio file sa format na WAV, MP3, OGG, o FLAC.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Neural ASR engine.</strong> Gumagamit ang Azure Batch Transcription API ng hybrid CTC/attention acoustic model na nakakamit ng mga rate ng error ng salita na mas mababa sa 6% sa broadcast speech at sumusuporta sa diarisation (paglalagay ng label sa tagapagsalita) sa pamamagitan ng isang JSON flag.</li>
   <li><strong>NLP sa isang tawag.</strong> Ang Azure Text Analytics API ay nagbabalik ng mga pangunahing parirala, mga pinangalanang entity, mga marka ng damdamin (positibo / negatibo / neutral / halo-halong may kumpiyansa bawat label), at pagtuklas ng wika sa isang kahilingang HTTP.</li>
-  <li><strong>Magaang na host.</strong> Ang ~3 MB na laki ng CherryPy ay humahawak ng pag-upload ng file, async na polling ng transcription, at pag-render ng template sa isang Python process — hindi kailangan ng container orchestration.</li>
+  <li><strong>Magaang na host.</strong> Ang ~3 MB na laki ng CherryPy ay humahawak ng pag-upload ng file, async na polling ng transcription, at pag-render ng template sa isang Python process: hindi kailangan ng container orchestration.</li>
   <li><strong>Pagsasalin sa 135 wika.</strong> Ang Azure Translator Neural Machine Translation ay sumasaklaw ng 135 na wika at diyalekto, inilalapat pagkatapos ng transcription na may awtomatikong pagtuklas ng wika kaya hindi kailangan ng flag para sa source language.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na pagbabasa:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">Generative AI sa Advertising: Amazon Rufus & Meta</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">AI Act ng EU: Pinagsisimulaan ang Etikal na Regulasyon ng AI sa Buong Mundo</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">AI Prompt Engineering 2024: Mga Teknik na Gumagana</a>.</p>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **Buod / Mga Pangunahing Punto**
 >
-> - **Azure Batch Transcription API** ay tumatanggap ng mga audio file na hanggang 2.5 oras (WAV/MP3/OGG/FLAC), pinoproseso ang mga ito nang asynchronously, at nagbabalik ng `recognizedPhrases` JSON array na may mga `nBest` candidate bawat parirala, mga marka ng kumpiyansa, inverse-text-normalised (ITN) na output, at opsyonal na diarisation ng tagapagsalita — hindi kailangan ng streaming connection (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** ay tumatanggap ng mga audio file na hanggang 2.5 oras (WAV/MP3/OGG/FLAC), pinoproseso ang mga ito nang asynchronously, at nagbabalik ng `recognizedPhrases` JSON array na may mga `nBest` candidate bawat parirala, mga marka ng kumpiyansa, inverse-text-normalised (ITN) na output, at opsyonal na diarisation ng tagapagsalita: hindi kailangan ng streaming connection (Microsoft Azure, 2024).
 > - **Ang mga neural acoustic model ng Microsoft** ay nagbawas ng rate ng error ng salita ng humigit-kumulang 50% kumpara sa mga naunang baseline ng hidden Markov model (HMM) sa Switchboard conversational benchmark, na umaabot sa kapantay ng mga propesyonal na transcriber ng tao sa dataset na iyon sa ~5.1% WER (Xiong et al., Microsoft Research, 2016/2021 na update).
-> - **Azure Text Analytics** (na ngayon ay bahagi ng Azure AI Language) ay nagpoproseso ng teksto ng transcript sa pamamagitan ng pagkuha ng pangunahing parirala, pagkilala ng pinangalanang entity (NER), pagsusuri ng damdamin na may opinion mining, at pagtuklas ng wika — lahat sa isang `analyze_sentiment` o `begin_analyze_actions` na tawag gamit ang Python SDK.
+> - **Azure Text Analytics** (na ngayon ay bahagi ng Azure AI Language) ay nagpoproseso ng teksto ng transcript sa pamamagitan ng pagkuha ng pangunahing parirala, pagkilala ng pinangalanang entity (NER), pagsusuri ng damdamin na may opinion mining, at pagtuklas ng wika: lahat sa isang `analyze_sentiment` o `begin_analyze_actions` na tawag gamit ang Python SDK.
 > - **CherryPy** ay nagbibigay ng web layer: URL routing, multipart upload handling, pamamahala ng session, at Jinja2 template rendering sa isang minimal na Python process na maaaring tumakbo sa isang mababang halaga na VM nang walang overhead ng orchestration.
 > - **Azure Translator NMT** ay awtomatikong nakakakita ng source language at nagsasalin ng mga transcript sa alinman sa 135 target na wika, na nagbibigay-daan sa downstream na pagsusuri ng NLP sa parehong orihinal at isinalin na teksto sa loob ng parehong pipeline run.
 
@@ -122,11 +122,11 @@ Inilalarawan ng artikulong ito ang teknikal na arkitektura ng bawat yugto ng pip
 
 Ang pipeline ay may limang magkakaibang yugto:
 
-1. **Pag-upload** — nagpapadala ang gumagamit ng audio file sa pamamagitan ng CherryPy web interface. Iniimbak ng CherryPy ang file sa isang pansamantalang direktoryo at nagbabalik ng job ID.
-2. **Transcription** — nagpapadala ang Audio Analyser ng file sa Azure Batch Transcription REST API. Dahil ang batch transcription ay asynchronous, ang application ay nagpo-poll sa job status endpoint sa mga pagitan at naghihintay para sa estado na `Succeeded` bago magpatuloy.
-3. **NLP** — ang raw na teksto ng transcript ay ipinasa sa Azure AI Language para sa pagkuha ng pangunahing parirala, NER, pagsusuri ng damdamin, at pagtuklas ng wika.
-4. **Pagsasalin** (opsyonal) — kung may tinukoy na target na wika, ang transcript ay ipapadala sa Azure Translator, at ang pagsusuri ng NLP ay muling tatakbo sa isinalin na teksto.
-5. **Output** — ang mga resulta ay isinusulat sa napiling output format (JSON, TXT, o SQLite) at ire-render sa CherryPy web UI.
+1. **Pag-upload**: nagpapadala ang gumagamit ng audio file sa pamamagitan ng CherryPy web interface. Iniimbak ng CherryPy ang file sa isang pansamantalang direktoryo at nagbabalik ng job ID.
+2. **Transcription**: nagpapadala ang Audio Analyser ng file sa Azure Batch Transcription REST API. Dahil ang batch transcription ay asynchronous, ang application ay nagpo-poll sa job status endpoint sa mga pagitan at naghihintay para sa estado na `Succeeded` bago magpatuloy.
+3. **NLP**: ang raw na teksto ng transcript ay ipinasa sa Azure AI Language para sa pagkuha ng pangunahing parirala, NER, pagsusuri ng damdamin, at pagtuklas ng wika.
+4. **Pagsasalin** (opsyonal): kung may tinukoy na target na wika, ang transcript ay ipapadala sa Azure Translator, at ang pagsusuri ng NLP ay muling tatakbo sa isinalin na teksto.
+5. **Output**: ang mga resulta ay isinusulat sa napiling output format (JSON, TXT, o SQLite) at ire-render sa CherryPy web UI.
 
 Ang mga runtime dependency lamang na nasa labas ng Python standard library ay `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, at `cherrypy`. Lahat ng Azure credentials ay binabasa mula sa mga environment variable.
 
@@ -152,11 +152,11 @@ Isang minimal na payload ng pagsusumite ng trabaho:
 
 Ang array na `recognizedPhrases` sa tugon ay naglalaman ng isang object bawat kinikilalang pahayag. Kasama sa bawat entry ang:
 
-- `nBest[0].confidence` — float sa pagitan ng 0 at 1
-- `nBest[0].lexical` — mga raw na salita gaya ng sinabi
-- `nBest[0].itn` — inverse-text-normalised na anyo (mga numero, petsa, pera na pinalawak)
-- `nBest[0].display` — na-format para sa pagbabasa, na may bantas
-- `speaker` — integer na speaker ID kapag pinagana ang diarisation
+- `nBest[0].confidence`: float sa pagitan ng 0 at 1
+- `nBest[0].lexical`: mga raw na salita gaya ng sinabi
+- `nBest[0].itn`: inverse-text-normalised na anyo (mga numero, petsa, pera na pinalawak)
+- `nBest[0].display`: na-format para sa pagbabasa, na may bantas
+- `speaker`: integer na speaker ID kapag pinagana ang diarisation
 
 Ang fine-tuning ng **Custom Speech** ay available para sa domain-specific na bokabularyo. Ang pag-upload ng pronunciation lexicon o adaptation corpus (isang set ng mga text sentence na kinakatawan ng domain) ay nag-a-adjust ng language model at maaaring makabuluhang bawasan ang WER sa espesyalisadong nilalaman tulad ng mga term sa pananalapi o medikal na jargon.
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 Pagkatapos ng pagsasalin, opsyonal na muling nagpapatakbo ang Audio Analyser ng Text Analytics NLP pass sa isinalin na teksto upang ang mga output ng pangunahing parirala at damdamin ay magagamit sa parehong source at target na wika.
 
-Ang pagpili ng output format (JSON, TXT, SQLite) ay itinakda sa pagsisimula. Iniimbak ng SQLite output ang bawat session ng pagsusuri bilang isang row na may mga column para sa job ID, timestamp, source language, transcript, isinalin na transcript, mga marka ng damdamin, at mga pangunahing parirala bilang JSON blob — na nagbibigay-daan sa mga SQL query sa mga session.
+Ang pagpili ng output format (JSON, TXT, SQLite) ay itinakda sa pagsisimula. Iniimbak ng SQLite output ang bawat session ng pagsusuri bilang isang row na may mga column para sa job ID, timestamp, source language, transcript, isinalin na transcript, mga marka ng damdamin, at mga pangunahing parirala bilang JSON blob: na nagbibigay-daan sa mga SQL query sa mga session.
 
 ## CherryPy bilang Web Layer
 
@@ -261,12 +261,12 @@ Oo. Ang pagsasalin ay isang opsyonal na yugto ng pipeline na kinokontrol ng `--t
 
 ## Mga Sanggunian
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-backed na kasangkapan sa pagsusuri ng speech"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Azure-backed na kasangkapan sa pagsusuri ng speech"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Tungkol sa may-akda"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

@@ -2,15 +2,15 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Paged article listing generator — `/articles/`, `/articles/page/N/`.
+"""Paged article listing generator: `/articles/`, `/articles/page/N/`.
 
 Runs after ssg, before build_translations + postbuild. Reads all
 dated posts under ``_posts/`` (slug starts ``YYYY-MM-DD-``), sorts by
 date descending, chunks into pages of 24, and writes:
 
-  - ``public/articles/index.html``        — page 1 (rewritten from
+  - ``public/articles/index.html``: page 1 (rewritten from
                                             the ssg-produced cover)
-  - ``public/articles/page/N/index.html`` — N >= 2
+  - ``public/articles/page/N/index.html``: N >= 2
 
 For each non-English locale, the same structure is replicated under
 ``public/<lang>/<localised-articles>/page/N/index.html``, using the
@@ -24,7 +24,7 @@ Each page renders:
   - Pagination nav (Prev / numbered / Next)
 
 Template skeleton comes from the ssg-emitted
-``public/articles/index.html`` — the same approach
+``public/articles/index.html``: the same approach
 ``build_tag_landings.py`` uses. The hero ``.ap-hero`` block is
 stripped to keep exactly one ``<h1>`` per page (AAA).
 """
@@ -124,7 +124,7 @@ def _load_taxonomy() -> tuple[dict, dict[str, str]]:
     return taxonomy, _alias_map(taxonomy)
 
 
-# Tiny per-card share rail — 5 monochrome SVG glyphs (X, LinkedIn, Facebook,
+# Tiny per-card share rail: 5 monochrome SVG glyphs (X, LinkedIn, Facebook,
 # WhatsApp, email). Shorter than the article-level rail (no Bluesky, no copy-
 # link) because cards are dense and the 5 anchors fit 16px row at 44px touch
 # target.
@@ -132,7 +132,7 @@ def _load_taxonomy() -> tuple[dict, dict[str, str]]:
 
 def _card_share_rail(url: str, title: str, desc: str) -> str:
     """Render a 6-icon per-card share rail (X / LinkedIn / Facebook /
-    WhatsApp / email / copy-link). Anchors only — CSP-safe — and the
+    WhatsApp / email / copy-link). Anchors only, CSP-safe, and the
     copy-link button is a ``<button data-copy-link>`` that main.js
     wires to ``navigator.clipboard.writeText(href)`` with a textarea
     fallback for insecure contexts."""
@@ -160,7 +160,7 @@ def _card_share_rail(url: str, title: str, desc: str) -> str:
         f'<li><button type="button" data-copy-link="{_esc(abs_url)}" '
         f'aria-label="Copy link">{_CARD_SVG_LINK}</button></li>'
     )
-    # `<div role="group">` instead of `<nav>` — every card emits a
+    # `<div role="group">` instead of `<nav>`: every card emits a
     # share rail, so 24 `<nav aria-label="Share this article">` landmarks
     # per page would all share the same accessible name and trip
     # landmark-unique. role="group" carries semantic intent without
@@ -190,7 +190,7 @@ def _post_card_fields(
     banner_alt_m = _BANNER_ALT_FM_RE.search(text)
     pillars = _post_pillars(text, taxonomy, amap) if taxonomy else []
     title = title_m.group(1) if title_m else path.stem
-    # Excerpt > description > "" — most posts have only description.
+    # Excerpt > description > "": most posts have only description.
     excerpt = excerpt_m.group(1) if excerpt_m else (desc_m.group(1) if desc_m else "")
     banner = banner_m.group(1) if banner_m else _DEFAULT_BANNER
     banner_alt = banner_alt_m.group(1) if banner_alt_m else title
@@ -236,7 +236,7 @@ def _render_card(
     eyebrow_override: str | None = None,
     featured: bool = False,
 ) -> str:
-    """Render one FT-tier ``article.tag-landing-card`` — image left,
+    """Render one FT-tier ``article.tag-landing-card``: image left,
     eyebrow + headline + date + excerpt right. Pillar-derived eyebrow
     is rendered in caps using the first pillar (or "Editorial" if the
     post has no canonical pillar). On locale forks, ``href_override``
@@ -250,7 +250,7 @@ def _render_card(
     href = href_override or f"/{slug}/"
     safe_alt = banner_alt or title
     # The featured card is the first <img> on the listing, so postbuild's
-    # stamp_image_dimensions stamps it fetchpriority="high" — which in turn
+    # stamp_image_dimensions stamps it fetchpriority="high", which in turn
     # makes add_responsive_srcset skip it (it assumes a width-matched
     # preload it must not fight). That leaves the LCP image on whatever
     # single variant `width` resolves to, so both attributes below matter:
@@ -263,7 +263,7 @@ def _render_card(
     #
     # Both stay square, and .card-media img is width/height:100% with
     # object-fit:cover over a 1/1 container, so these are aspect-ratio
-    # hints only — no layout or visual change.
+    # hints only: no layout or visual change.
     loading, box = ("eager", 600) if featured else ("lazy", 800)
     img_html = (
         f'<a class="card-media" href="{href}" tabindex="-1" aria-hidden="true">'
@@ -300,7 +300,7 @@ def _render_filter_form(
     year_opts = '<option value="">All years</option>' + "".join(
         f'<option value="{year}">{year}</option>' for year in year_options
     )
-    # `<div role="search">` rather than `<form>` — there's no submit
+    # `<div role="search">` rather than `<form>`: there's no submit
     # target (selects fire JS change events that mutate the list's
     # data attributes), and a form-without-submit-button trips
     # WCAG H32.2 AAA. The role keeps SR announcement as "search".
@@ -328,7 +328,7 @@ def _render_filter_form(
 
 def _render_pagination(page: int, total_pages: int, base_path: str) -> str:
     """Render a Prev/numbered/Next pagination nav. ``base_path`` is the
-    URL prefix (no trailing slash) — e.g. ``/articles`` for EN or
+    URL prefix (no trailing slash): e.g. ``/articles`` for EN or
     ``/fr/articles`` for FR locale. Page 1 lives at ``<base_path>/``;
     page N lives at ``<base_path>/page/N/``."""
     if total_pages <= 1:
@@ -478,7 +478,7 @@ def _swap_locale_cards(
     list">`` with the locale-translated card grid. Posts without a
     locale frontmatter fall back to the EN card (rendered with locale
     URL anyway). When ``feature_first`` is True, the newest card gets
-    the featured (2-column-spanning) treatment — used on page-1 paged
+    the featured (2-column-spanning) treatment: used on page-1 paged
     listings, not year archives."""
     body = "".join(
         _localised_card(card, lang, locale_index, featured=(feature_first and i == 0))
@@ -490,7 +490,7 @@ def _swap_locale_cards(
 def _translate_listing_body(lang: str, html: str) -> str:
     """Translate the listing body this generator emits itself.
 
-    ``_translate_chrome_for`` deliberately stops at ``<main>`` — its own
+    ``_translate_chrome_for`` deliberately stops at ``<main>``: its own
     docstring says body content "which we emit ourselves" is left alone.
     Nothing ever picked it up from there, so every locale listing shipped
     FEED / Page N of M / N visible / Category / Year / All categories /
@@ -540,7 +540,7 @@ def _translate_listing_body(lang: str, html: str) -> str:
     swap(f"&larr; {u['previous']}</a>", f"&larr; {_esc(ui.get('previous', ''))}</a>")
     swap(f"{u['next']} &rarr;</a>", f"{_esc(ui.get('next', ''))} &rarr;</a>")
 
-    # "Page 2 of 5" — rebuilt from the locale template so word order can move.
+    # "Page 2 of 5": rebuilt from the locale template so word order can move.
     m = re.search(r'<p class="tag-landing-meta">Page (\d+) of (\d+) ', html)
     if m and ui.get("pageLabel"):
         label = ui["pageLabel"].replace("{page}", m.group(1)).replace("{total}", m.group(2))
@@ -620,7 +620,7 @@ def _render_year_filter_form(
     nav_base: str = "/articles",
 ) -> str:
     """Filter form for year archives. Year select defaults to the
-    current archive's year and exposes "All articles" as the way out —
+    current archive's year and exposes "All articles" as the way out:
     picking it navigates back to ``<nav_base>/``."""
     pillar_opts = '<option value="">All categories</option>' + "".join(
         f'<option value="{slug}">{_esc(label)}</option>' for slug, label in pillar_options

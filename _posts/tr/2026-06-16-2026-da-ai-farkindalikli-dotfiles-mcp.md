@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Loş ışıkta geliştirici iş istasyonu — MCP sunucuları, SLSA imzalama, age/SOPS gizli anahtarları ve çoklu shell paritesi için AI farkındalıklı, yeniden üretilebilir ve güvenli dotfiles'ı simgeliyor"
+banner_alt: "Loş ışıkta geliştirici iş istasyonu: MCP sunucuları, SLSA imzalama, age/SOPS gizli anahtarları ve çoklu shell paritesi için AI farkındalıklı, yeniden üretilebilir ve güvenli dotfiles'ı simgeliyor"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI farkındalıklı dotfiles, MCP çağı için güvenli ve yeniden üretilebilir bir iş istasyonu modelidir — Chezmoi ile bildirimsel yapılandırma, SOPS/age gizli anahtarları, SLSA Seviye 3 köken kanıtı, çoklu shell paritesi ve yerel AI ajanları için sınırlı sandbox bölgeleri."
+description: "AI farkındalıklı dotfiles, MCP çağı için güvenli ve yeniden üretilebilir bir iş istasyonu modelidir: Chezmoi ile bildirimsel yapılandırma, SOPS/age gizli anahtarları, SLSA Seviye 3 köken kanıtı, çoklu shell paritesi ve yerel AI ajanları için sınırlı sandbox bölgeleri."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Güvenli Geliştirici İş İstasyonu için AI Farkındalıklı Dotfiles"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "2026'da AI farkındalıklı dotfiles, geliştirici iş istasyonunu tedarik zinciri altyapısı olarak ele alır — MCP farkındalığı, SLSA imzalı sürümler, age/SOPS gizli anahtarları, saniyenin altında başlangıç ve macOS/Linux/WSL paritesi ile bildirimsel, chezmoi tarafından yönetilen yapılandırma."
+excerpt: "2026'da AI farkındalıklı dotfiles, geliştirici iş istasyonunu tedarik zinciri altyapısı olarak ele alır: MCP farkındalığı, SLSA imzalı sürümler, age/SOPS gizli anahtarları, saniyenin altında başlangıç ve macOS/Linux/WSL paritesi ile bildirimsel, chezmoi tarafından yönetilen yapılandırma."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> Geliştirici iş istasyonu artık yalnızca bir uç nokta değildir; yazılım tedarik zincirinin aktif bir katılımcısı ve yerel AI kontrol düzleminin doğrudan arayüzüdür. Terminal tabanlı AI asistanları ve <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> sunucuları yerel shell komutlarını çalıştırır, depoları inceler ve hassas yapılandırma dosyalarını doğrudan okur. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a>, macOS, Linux ve Windows Subsystem for Linux (WSL) üzerinde güvenli, yeniden üretilebilir iş istasyonları kuran bildirimsel, açık kaynak bir çerçevedir — <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> ve SLSA Seviye 3 derleme köken kanıtını entegre ederek bellek güvenli gizli anahtar izolasyonu ve yerel AI modelleri için sınırlı yürütme yolları sağlar.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> Geliştirici iş istasyonu artık yalnızca bir uç nokta değildir; yazılım tedarik zincirinin aktif bir katılımcısı ve yerel AI kontrol düzleminin doğrudan arayüzüdür. Terminal tabanlı AI asistanları ve <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> sunucuları yerel shell komutlarını çalıştırır, depoları inceler ve hassas yapılandırma dosyalarını doğrudan okur. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a>, macOS, Linux ve Windows Subsystem for Linux (WSL) üzerinde güvenli, yeniden üretilebilir iş istasyonları kuran bildirimsel, açık kaynak bir çerçevedir: <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> ve SLSA Seviye 3 derleme köken kanıtını entegre ederek bellek güvenli gizli anahtar izolasyonu ve yerel AI modelleri için sınırlı yürütme yolları sağlar.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>İş istasyonları tedarik zinciri altyapısıdır.</strong> Geliştirici ortam yapılandırmaları, üretim sunucu dağıtımlarıyla aynı bildirimsel titizlikle ele alınmalı ve manuel yapılandırma kayması ortadan kaldırılmalıdır.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Yerel AI modelleri ve ajansal geliştirici araçları çağında, bildirimsel iş istasyonu yapılandırması ile güvenli yazılım tedarik zincirleri arasındaki boşluğu kapatmak.
 
-Bu makalenin açık kaynak referans noktası [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — bildirimsel iş istasyonu yapılandırması") deposudur. Depo şu şekilde konumlanmıştır: macOS, Linux ve WSL için bildirimsel dotfiles; çoklu shell paritesi, saniyenin altında başlangıç, SLSA imzalı sürümler ve AI/MCP farkındalıklı yapılandırma sunar.
+Bu makalenin açık kaynak referans noktası [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: bildirimsel iş istasyonu yapılandırması") deposudur. Depo şu şekilde konumlanmıştır: macOS, Linux ve WSL için bildirimsel dotfiles; çoklu shell paritesi, saniyenin altında başlangıç, SLSA imzalı sürümler ve AI/MCP farkındalıklı yapılandırma sunar.
 
 ## Bu Açık Kaynak Projesinin 2026'da Neden Önemli Olduğu
 
@@ -135,13 +135,13 @@ Geliştirme ortamının güvenlik koşulları, terminal tabanlı AI kodlama asis
 
 Geliştiricinin yerel ortamı katı sınırlardan yoksunsa, bu otonom AI araçları yanlışlıkla hassas kişisel verileri okuyabilir, bulut kimlik bilgilerini herkese açık LLM API'lerine sızdırabilir veya otomatik derlemeler sırasında kötü amaçlı paketleri çalıştırabilir.
 
-Dijital Operasyonel Dayanıklılık Yasası (DORA) ve NIST Siber Güvenlik Çerçevesi (CSF) 2.0 kapsamında, finansal kurumlar yazılım tedarik zincirine erişen her cihazın kökenini ve güvenlik bütünlüğünü doğrulamakla yasal olarak yükümlüdür. "Kar tanesi dizüstü bilgisayarlar" — manuel olarak yapılandırılmış, denetlenmemiş, kayan yapılandırmalar — artık küresel bankacılık standartlarıyla uyumlu değildir.
+Dijital Operasyonel Dayanıklılık Yasası (DORA) ve NIST Siber Güvenlik Çerçevesi (CSF) 2.0 kapsamında, finansal kurumlar yazılım tedarik zincirine erişen her cihazın kökenini ve güvenlik bütünlüğünü doğrulamakla yasal olarak yükümlüdür. "Kar tanesi dizüstü bilgisayarlar" (manuel olarak yapılandırılmış, denetlenmemiş, kayan yapılandırmalar) artık küresel bankacılık standartlarıyla uyumlu değildir.
 
 [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) bu sorunu çözer. Güvenli, yeniden üretilebilir geliştirici iş istasyonları kuran bildirimsel, açık kaynak bir iş istasyonu yönetim çerçevesidir. Standartlaştırılmış, denetlenebilir bir yapılandırma temeli uygulayan proje, yüksek Dayanıklılık Getirisi (Return on Resilience, RoR) sağlar; geliştirici onboarding süresini haftalardan saatlere indirir ve hassas finansal tedarik zincirlerini uç nokta zafiyetlerinden korur.
 
 ## AI Farkındalıklı İş İstasyonu 2026 Mimari Merceği
 
-Dotfiles çerçevesi güvenli, bildirimsel bir ortam yöneticisi olarak çalışır — tüm yerel shell'ler, araçlar ve gizli anahtarlar sistematik biçimde yönetilir, denetlenir ve izole edilir:
+Dotfiles çerçevesi güvenli, bildirimsel bir ortam yöneticisi olarak çalışır: tüm yerel shell'ler, araçlar ve gizli anahtarlar sistematik biçimde yönetilir, denetlenir ve izole edilir:
 
 | Katman | Tasarım Kararı | Neden Önemli | Yanlış Yönetilirse Risk |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Geliştirme alanı genelinde mutlak güvenliği sürdürmek için Bilgi Güvenli
 
 ## Bildirimsel Yapılandırmanın İş İstasyonu Güvenliğinin Çekirdeği Olmasının Nedeni
 
-Geliştirici iş istasyonu kurulumuna yönelik geleneksel yaklaşımlar yoğun biçimde manueldir ve sonuç "kar tanesi dizüstü bilgisayarlar"dır — geliştiriciler özel araçlar yükledikçe, değişkenleri ayarladıkça ve yerel komut dosyalarını değiştirdikçe yapılandırmaların zamanla kaydığı ortamlar. Bu kayma birkaç kritik zafiyet doğurur:
+Geliştirici iş istasyonu kurulumuna yönelik geleneksel yaklaşımlar yoğun biçimde manueldir ve sonuç "kar tanesi dizüstü bilgisayarlar"dır: geliştiriciler özel araçlar yükledikçe, değişkenleri ayarladıkça ve yerel komut dosyalarını değiştirdikçe yapılandırmaların zamanla kaydığı ortamlar. Bu kayma birkaç kritik zafiyet doğurur:
 
 1. **İzlenmeyen gölge yapılandırmalar.** Kayan dizüstü bilgisayarlar genellikle güncel olmayan, zafiyetli yazılım paketleri veya kurumsal güvenlik araçlarını atlatan yerel komut dosyaları çalıştırır.
 2. **Gizli anahtar sızıntısı.** Geliştiriciler API anahtarlarını, GitHub belirteçlerini veya AWS kimlik bilgilerini sıklıkla doğrudan düz metin komut dosyalarına ya da shell profillerine sabit kodlar; bu da hırsızlığa karşı yüksek savunmasızlık yaratır.
@@ -250,7 +250,7 @@ MCP, AI modellerinin yerel araçları güvenli biçimde çalıştırmasına ve d
 
 **Çerçeve hangi shell'leri destekler?**
 
-Bash, Zsh, Fish, Nushell ve PowerShell — macOS, Linux ve WSL genelinde paritesiyle, bir geliştirici hangi terminali açarsa açsın komut davranışı özdeş kalır.
+Bash, Zsh, Fish, Nushell ve PowerShell: macOS, Linux ve WSL genelinde paritesiyle, bir geliştirici hangi terminali açarsa açsın komut davranışı özdeş kalır.
 
 ## Kaynakça
 

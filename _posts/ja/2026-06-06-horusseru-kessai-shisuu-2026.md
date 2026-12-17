@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 年のホールセール決済シフトを示す可視化レジスター — メッセージング移行からプログラマブル決済へ。ISO 20022、トークン化預金、リアルタイムレール、国境を越えたアトミック性を横断。"
+banner_alt: "2026 年のホールセール決済シフトを示す可視化レジスター：メッセージング移行からプログラマブル決済へ。ISO 20022、トークン化預金、リアルタイムレール、国境を越えたアトミック性を横断。"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -136,11 +136,11 @@ Stanford AI Index が有用なのは、急速に進化する技術分野を計�
 
 | シグナル | G20 / SWIFT / BIS 出典 | 技術プラットフォーム実装 |
 |---|---|---|
-| **決済メッセージの 65% が依然として非構造化住所を含む** | [SWIFT SR 2026 — 構造化住所マイルストーン、2026 年 11 月 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | メッセージが SWIFTNet アダプターに到達する前に決済ミドルウェアでスキーマ検証を実施します。コーポレートチャネルおよびコルレス銀行入口で住所の自動解析を行います。 |
+| **決済メッセージの 65% が依然として非構造化住所を含む** | [SWIFT SR 2026：構造化住所マイルストーン、2026 年 11 月 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | メッセージが SWIFTNet アダプターに到達する前に決済ミドルウェアでスキーマ検証を実施します。コーポレートチャネルおよびコルレス銀行入口で住所の自動解析を行います。 |
 | **FSB G20 目標:2027 年までに国境を越えた決済の 75% を 1 時間以内に完了** | [FSB 国境を越えた決済ロードマップ、2026 年実装フェーズ ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | 事前合意済みの流動性ウィンドウを備えたリアルタイム FX 換算ゲートウェイ、クライアントポータルへ接続する T+0 確認フック、1 時間の封筒を満たせないコリドーを除外するレール・ルーティング・エンジンを実装します。 |
 | **FSB G20 目標:国境を越えた取引の平均コストを 1% 未満、リテールは 3% 未満に** | [FSB G20 定量的目標 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | すべてのコリドーに対するコスト配賦テレメトリ(FX スプレッド、コルレス手数料、リフティング・コスト)、見積もり前に非準拠の価格設定を可視化するマージン・ポリシー・レジスターを整備します。 |
 | **BIS Project Agorá が 7 中央銀行 + 41 商業銀行のプロトタイプ段階に入る** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | 統合台帳の連携仕様:トークン化預金台帳ノード + ホールセール CBDC 決済プレーン + KYC/AML フック。銀行のコリドー・シェアに合わせて規模設定したオンチェーン流動性プールを構築します。 |
-| **Deutsche Bank の「デジタルマネー」枠組みがクライアント・アーキテクチャで結晶化** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | 決済ごとにステーブルコイン / トークン化預金 / CBDC の選択を抽象化するウォレット非依存の決済 API を提供します。プログラマブルな条件は、クライアントではなく銀行のポリシーレジスターに対して評価されます。 |
+| **Deutsche Bank の「デジタルマネー」枠組みがクライアント・アーキテクチャで結晶化** | [Deutsche Bank：Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | 決済ごとにステーブルコイン / トークン化預金 / CBDC の選択を抽象化するウォレット非依存の決済 API を提供します。プログラマブルな条件は、クライアントではなく銀行のポリシーレジスターに対して評価されます。 |
 
 ## 決済データの変曲点
 

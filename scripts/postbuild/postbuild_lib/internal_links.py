@@ -5,7 +5,7 @@
 
 The site had 105 dated articles on six coherent pillars and almost nothing
 wiring them together: a median of 2 unique internal links per article inside
-``<main>``, 65 % of articles below three, and — on the pages sampled — zero
+``<main>``, 65 % of articles below three, and, on the pages sampled, zero
 contextual links in the prose itself. Meanwhile each article carried a median
 of 8 outbound links, so the corpus passed more authority out than it
 circulated. Topical clusters, which are how a focused corpus outranks a larger
@@ -24,7 +24,7 @@ For a given article: find sibling articles sharing canonical tags, rank them
 by shared-tag count then recency, and link the first in-prose occurrence of a
 tag's alias to the best sibling carrying that tag.
 
-Safety — a link is only ever placed inside a ``<p>`` that:
+Safety: a link is only ever placed inside a ``<p>`` that:
   * lives in the article body (after ``<main>``),
   * contains no existing ``<a``, ``<code`` or ``<pre`` (never re-links, never
     touches code),
@@ -188,7 +188,7 @@ def _localised_url(en_stem: str, lang: str) -> str:
 def rank_targets(self_tags: set[str], corpus: list[dict], self_stem: str) -> list[dict]:
     """Siblings sharing at least one canonical tag, best first.
 
-    Ordered by shared-tag count, then by recency — the stem carries a
+    Ordered by shared-tag count, then by recency: the stem carries a
     ``YYYY-MM-DD`` prefix, so a descending lexical sort is a descending date
     sort. Recency is the tiebreak that matters: a 2026 regulatory piece
     should link the current treatment of a topic, not a 2023 post that
@@ -310,7 +310,7 @@ def inject_contextual_links(
     if not en_stem:
         return html
     # Locale pages are forked from the English shell before this pass, and a
-    # locale's prose is a translation — the English alias strings do not
+    # locale's prose is a translation: the English alias strings do not
     # appear in it. Linking there needs per-locale alias tables the taxonomy
     # does not carry.
     lang = _detect_page_lang(html)
@@ -322,7 +322,7 @@ def inject_contextual_links(
     targets = rank_targets(self_article["tags"], corpus, en_stem)
     if not targets:
         return html
-    # Only the article body — never the head, nav, or lead aside.
+    # Only the article body: never the head, nav, or lead aside.
     main_m = _MAIN_OPEN_RE.search(html)
     if not main_m:
         return html
@@ -353,7 +353,7 @@ def canonicalise_absolute_self_links(html: str, base: str = BASE_URL) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Cluster floor — guarantee every article is reachable from its siblings
+# Cluster floor: guarantee every article is reachable from its siblings
 # ---------------------------------------------------------------------------
 #
 # Contextual linking is precise but its density is bounded by how much of the
@@ -364,7 +364,7 @@ def canonicalise_absolute_self_links(html: str, base: str = BASE_URL) -> str:
 # internal link. This block is the floor: the highest-overlap siblings not
 # already linked on the page, rendered at the end of the article body.
 #
-# Postbuild-only — it never touches `_posts/` source, so it applies equally to
+# Postbuild-only: it never touches `_posts/` source, so it applies equally to
 # manual and generated leads.
 
 CLUSTER_LINK_TARGET = 5
@@ -409,7 +409,7 @@ def locale_titles(lang: str) -> dict[str, str]:
     (some are absent, some partly translated) while the English taxonomy is
     the curated one. Presentation is localised; relevance is not re-derived.
 
-    Cached per locale — this reads ~105 files per language across 33 of them.
+    Cached per locale: this reads ~105 files per language across 33 of them.
     """
     if lang in _LOCALE_TITLES:
         return _LOCALE_TITLES[lang]
@@ -445,7 +445,7 @@ def cluster_heading(lang: str) -> str:
 def _cluster_picks(
     page: Path, html: str, corpus: list[dict], public: Path, target: int
 ) -> tuple[list[dict], str] | None:
-    """The siblings to link, plus the page language — or None if not eligible."""
+    """The siblings to link, plus the page language, or None if not eligible."""
     stem = _page_stem(page, public)
     if not stem:
         return None

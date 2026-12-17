@@ -149,7 +149,7 @@ faq:
   - q: Konuşmayı kurumumuza göre uyarlar mısınız?
     a: Evet. Her konuşma mimarinize, düzenleyicilerinize ve yol haritanıza göre yeniden kurgulanır. Öncesinde konuşuruz ve konuşmanın ana hattını günden önce görürsünüz.
   - q: Tedarikçiden bağımsız mısınız, yoksa bu bir ürün sunumu mu?
-    a: Bağımsızım. Platform satmıyorum ve bir tedarikçiyi öne çıkarmak için sahneye çıkmıyorum. Bir araçtan söz ediyorsam yerine oturduğu içindir — ve kendiminse bunu söylerim.
+    a: Bağımsızım. Platform satmıyorum ve bir tedarikçiyi öne çıkarmak için sahneye çıkmıyorum. Bir araçtan söz ediyorsam yerine oturduğu içindir, ve kendiminse bunu söylerim.
   - q: Gizlilik sözleşmesi altında ya da hassas konularda konuşabilir misiniz?
     a: Evet. Gizlilik sözleşmesi altında rahatça çalışırım ve gizli konularda bilgilendirme yapabilirim. Salondan çıkmaması gerekeni bana söyleyin.
   - q: Seyahat ediyor musunuz ve ne kadar öncesinden haber gerekiyor?

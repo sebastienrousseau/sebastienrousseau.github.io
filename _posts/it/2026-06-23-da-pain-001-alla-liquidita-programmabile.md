@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Arterie d'acciaio di un moderno centro di clearing all'alba — emblema di ISO 20022 pain.001 e pacs.008 come sistema nervoso autonomo che veicola liquidità programmabile attraverso il treasury globale, i binari SWIFT MX e CBPR+"
+banner_alt: "Arterie d'acciaio di un moderno centro di clearing all'alba: emblema di ISO 20022 pain.001 e pacs.008 come sistema nervoso autonomo che veicola liquidità programmabile attraverso il treasury globale, i binari SWIFT MX e CBPR+"
 banner_height: "1597"
 banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Tutti i diritti riservati."
 date: "June 23, 2026"
-description: "ISO 20022 pain.001 e pacs.008 nel 2026 — come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
+description: "ISO 20022 pain.001 e pacs.008 nel 2026: come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
 format-detection: "telephone=no"
 hreflang: "it"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programma
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "ISO 20022 pain.001 e pacs.008 nel 2026 — come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
+item_description: "ISO 20022 pain.001 e pacs.008 nel 2026: come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
 item_guid: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_pub_date: "Tue, 23 Jun 2026 07:07:07 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "ISO 20022 pain.001 e pacs.008 nel 2026 — come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
+twitter_description: "ISO 20022 pain.001 e pacs.008 nel 2026: come le API di treasury MX-native, gli indirizzi strutturati e la liquidità programmabile ricostruiscono il sistema nervoso autonomo del treasury CIB."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo di Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La scadenza è reale.</strong> SWIFT ritira lo standard MT cross-border il 22 novembre 2026. La coesistenza finisce. Gli indirizzi strutturati diventano obbligatori.</li>
-  <li><strong>MX è un substrato dati, non un formato wire.</strong> pain.001 e pacs.008 trasportano dati di rimessa, scopo, regolamentari e di parte che MT103 non ha mai potuto veicolare — e gli agenti hanno bisogno di ogni campo.</li>
+  <li><strong>MX è un substrato dati, non un formato wire.</strong> pain.001 e pacs.008 trasportano dati di rimessa, scopo, regolamentari e di parte che MT103 non ha mai potuto veicolare: e gli agenti hanno bisogno di ogni campo.</li>
   <li><strong>I modelli di soprapprezzo discipliniranno i ritardatari.</strong> Le banche corrispondenti già tariffano la traduzione MT-to-MX come una tassa transazionale. Entro il Q4 2026 diventa un freno strutturale al margine.</li>
   <li><strong>Le API di treasury devono essere ISO-first.</strong> Avvolgete pain.001 in JSON se necessario, ma lo schema, l'indirizzo strutturato e il codice scopo restano canonici end-to-end.</li>
 </ul>
@@ -117,17 +117,17 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **Sintesi esecutiva.** A cinque mesi dal cut-over SWIFT MT/MX del 22 novembre 2026, ISO 20022 ha smesso di essere un progetto di migrazione ed è diventato il substrato dati per il treasury del Corporate and Investment Banking. Il 44% di banche segnalate in ritardo dall'indagine di readiness di RedCompass Labs non è indietro su uno scambio di formato wire; è indietro su un obbligo di rilievo per il consiglio: consegnare codici di scopo strutturati, indirizzi `<PstlAdr>` strutturati e dati di rimessa conformi a CBPR+ in ogni pagamento cross-border originato o ricevuto. Questo articolo inquadra pain.001 come battito cardiaco di uno stack di liquidità programmabile — cosa significhi in produzione uno schema canonico ISO-first, un ingresso con validazione-on-parse e un piano di controllo che consuma pacs.008 direttamente — e quale sia la sanzione regolamentare per le banche che arriveranno al 22 novembre trattandolo ancora come un problema di traduzione.
+> **Sintesi esecutiva.** A cinque mesi dal cut-over SWIFT MT/MX del 22 novembre 2026, ISO 20022 ha smesso di essere un progetto di migrazione ed è diventato il substrato dati per il treasury del Corporate and Investment Banking. Il 44% di banche segnalate in ritardo dall'indagine di readiness di RedCompass Labs non è indietro su uno scambio di formato wire; è indietro su un obbligo di rilievo per il consiglio: consegnare codici di scopo strutturati, indirizzi `<PstlAdr>` strutturati e dati di rimessa conformi a CBPR+ in ogni pagamento cross-border originato o ricevuto. Questo articolo inquadra pain.001 come battito cardiaco di uno stack di liquidità programmabile: cosa significhi in produzione uno schema canonico ISO-first, un ingresso con validazione-on-parse e un piano di controllo che consuma pacs.008 direttamente: e quale sia la sanzione regolamentare per le banche che arriveranno al 22 novembre trattandolo ancora come un problema di traduzione.
 
 A giugno 2026, ISO 20022 ha smesso di essere una storia di migrazione. È il substrato. Ogni banca corporate e d'investimento seria tratta ora `pain.001`, `pacs.008` e `camt.053` come modello dati primario per il treasury, non come formato wire da tradurre al margine. Eppure, a cinque mesi dal [cut-over SWIFT MT/MX del 22 novembre 2026](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: scadenze ISO 20022 nel 2026 e oltre"), [quasi metà delle banche del mondo resta in ritardo](https://financialit.net/news/banking/nearly-half-banks-are-behind-iso-20022 "Financial IT: quasi metà delle banche in ritardo su ISO 20022") nel rispettare gli obblighi di dati strutturati, indirizzi strutturati e CBPR+ che la rete richiede.
 
-Quel numero — il 44% secondo l'ultima indagine di settore — è il fatto più importante nei pagamenti cross-border quest'anno. Non è una storia tecnologica. È una storia di accountability del consiglio. Le banche che arriveranno al 22 novembre ancora emettendo MT103 o messaggi pain.001 con blocchi indirizzo non strutturati saranno tagliate fuori dai corrispondenti MX-only, soprattariffate dagli altri e incapaci di alimentare qualunque motore di treasury agentico che dipenda da dati di scopo, rimessa e regolamentari leggibili a macchina.
+Quel numero, il 44% secondo l'ultima indagine di settore, è il fatto più importante nei pagamenti cross-border quest'anno. Non è una storia tecnologica. È una storia di accountability del consiglio. Le banche che arriveranno al 22 novembre ancora emettendo MT103 o messaggi pain.001 con blocchi indirizzo non strutturati saranno tagliate fuori dai corrispondenti MX-only, soprattariffate dagli altri e incapaci di alimentare qualunque motore di treasury agentico che dipenda da dati di scopo, rimessa e regolamentari leggibili a macchina.
 
-L'articolo del 2023 su questo sito, [Automatizzare la creazione di file di pagamento conformi a ISO 20022 con pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), inquadrava pain.001 come problema di generazione. Nel 2026 l'inquadramento è diverso. pain.001 è ora il battito cardiaco di uno stack di liquidità programmabile — quello che l'[Autonomous Treasury Index 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) chiama sistema nervoso autonomo del treasury CIB. I messaggi sono il segnale. Lo schema è il cablaggio.
+L'articolo del 2023 su questo sito, [Automatizzare la creazione di file di pagamento conformi a ISO 20022 con pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), inquadrava pain.001 come problema di generazione. Nel 2026 l'inquadramento è diverso. pain.001 è ora il battito cardiaco di uno stack di liquidità programmabile: quello che l'[Autonomous Treasury Index 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) chiama sistema nervoso autonomo del treasury CIB. I messaggi sono il segnale. Lo schema è il cablaggio.
 
 ## 01. La fine della coesistenza
 
-Il periodo di coesistenza MT/MX di SWIFT termina il 22 novembre 2026. Dopo quella data, le categorie FIN MT cross-border — MT103, MT202, MT202COV e i relativi messaggi di reporting MT9xx — vengono ritirate dall'uso cross-border. Il [briefing "final chapter" di Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022 — inizia il capitolo finale") lo descrive correttamente: non si tratta di un'ulteriore proroga. Il gateway di traduzione della rete continuerà a operare, ma ogni banca che invii o riceva un messaggio tradotto paga il privilegio due volte — una in commissioni, una in fedeltà dei dati persa.
+Il periodo di coesistenza MT/MX di SWIFT termina il 22 novembre 2026. Dopo quella data, le categorie FIN MT cross-border (MT103, MT202, MT202COV e i relativi messaggi di reporting MT9xx) vengono ritirate dall'uso cross-border. Il [briefing "final chapter" di Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022, inizia il capitolo finale") lo descrive correttamente: non si tratta di un'ulteriore proroga. Il gateway di traduzione della rete continuerà a operare, ma ogni banca che invii o riceva un messaggio tradotto paga il privilegio due volte: una in commissioni, una in fedeltà dei dati persa.
 
 Il problema strutturale è il dato. MT103 trasporta 35 caratteri di rimessa non strutturata nel campo 70 e un indirizzo testuale libero nel campo 50K. pacs.008 trasporta `<RmtInf>` con riferimento creditore strutturato, `<PstlAdr>` con via, codice postale, città e codice paese come elementi discreti, e `<RgltryRptg>` per gli obblighi specifici della giurisdizione. L'uplift CBPR+ del 2024 ha trasformato quelli che erano campi "may" in campi "must". Le banche che traducono al ribasso verso MT103 perdono i dati di cui hanno bisogno per soddisfare la [Raccomandazione 16 del FATF](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "Raccomandazioni FATF") sulle informazioni del mittente e del beneficiario.
 
@@ -135,7 +135,7 @@ La coesistenza era una cortesia. È finita.
 
 ## 02. ISO come substrato dati per gli agenti
 
-Il lavoro interessante nel treasury del 2026 si colloca sopra lo schema. I motori di liquidità programmabile, gli ottimizzatori di credito intraday e i workflow di treasury agentico dipendono tutti da dati di pagamento leggibili a macchina e validati da schema. In pratica, un treasury agentico ottimizza automaticamente il posizionamento di liquidità intraday riconciliando codici `<Purp>` strutturati e dati di rimessa con i fabbisogni di funding in tempo reale — spostando cassa, attingendo a linee di credito o trattenendo l'esecuzione senza intervento umano. MT103 non può fornirli. pacs.008 sì.
+Il lavoro interessante nel treasury del 2026 si colloca sopra lo schema. I motori di liquidità programmabile, gli ottimizzatori di credito intraday e i workflow di treasury agentico dipendono tutti da dati di pagamento leggibili a macchina e validati da schema. In pratica, un treasury agentico ottimizza automaticamente il posizionamento di liquidità intraday riconciliando codici `<Purp>` strutturati e dati di rimessa con i fabbisogni di funding in tempo reale: spostando cassa, attingendo a linee di credito o trattenendo l'esecuzione senza intervento umano. MT103 non può fornirli. pacs.008 sì.
 
 Il [rapporto BIS CPMI sull'armonizzazione ISO 20022 per i pagamenti cross-border](https://www.bis.org/cpmi/publ/d230.pdf "BIS CPMI: requisiti di dati ISO 20022 armonizzati") ha pubblicato l'insieme canonico dei requisiti di messaggio e dato nel 2023. Il supplemento 2026 ribadisce lo stesso punto con denti più affilati: l'armonizzazione non è più una raccomandazione, è una precondizione per gli obiettivi della [roadmap G20 sui pagamenti cross-border](https://www.bis.org/cpmi/publ/d193.htm "BIS CPMI: roadmap G20 sui pagamenti cross-border") su costo, velocità, trasparenza e accesso. Senza codici `<Purp>` strutturati, indirizzi strutturati e rimessa strutturata, un agente non ha nulla su cui ragionare. Ha prosa.
 
@@ -145,11 +145,11 @@ Togliete MX e gli agenti diventano ciechi.
 
 ## 03. MX nativo o cittadino di seconda classe
 
-Due realtà operative ridisegnano l'economia di questo trimestre. Primo, le principali banche corrispondenti hanno pubblicato schemi di soprapprezzo per controparti MT-only in vigore dal Q4 2026 — tipicamente un uplift per messaggio sul traffico tradotto, più oneri di rigetto per i messaggi che falliscono la validazione dell'indirizzo strutturato CBPR+. Secondo, il canale SWIFT FINplus rigetta pacs.008 malformati senza appello, senza fallback MT per i nuovi flussi cross-border.
+Due realtà operative ridisegnano l'economia di questo trimestre. Primo, le principali banche corrispondenti hanno pubblicato schemi di soprapprezzo per controparti MT-only in vigore dal Q4 2026: tipicamente un uplift per messaggio sul traffico tradotto, più oneri di rigetto per i messaggi che falliscono la validazione dell'indirizzo strutturato CBPR+. Secondo, il canale SWIFT FINplus rigetta pacs.008 malformati senza appello, senza fallback MT per i nuovi flussi cross-border.
 
 Questo trasforma il costo del comportamento da ritardatario da uno sforamento di progetto a un freno ricorrente sul margine. Una transaction bank di fascia media che processa due milioni di pagamenti cross-border al mese, anche con un uplift di pochi centesimi per messaggio, guarda a un costo aggiuntivo annuo a sette cifre, prima del costo customer-experience dei pagamenti falliti e del costo reputazionale di essere un contribuente della tassa di traduzione.
 
-Le regole di validazione CBPR+ stesse non sono negoziabili. `<PstlAdr>` strutturato con `<Ctry>` e almeno uno tra `<StrtNm>`/`<TwnNm>`/`<PstCd>` popolato. LEI in `<OrgId>/<LEI>` quando il mittente o il creditore ultimo è un'entità legale. Codici valuta ISO 4217. Date ISO 8601 con fuso orario. Qualunque altra cosa fallisce al gateway di rete, non alla banca di destinazione — il che significa che la banca mittente paga il costo del rigetto e il cliente vede il pagamento fallito per primo.
+Le regole di validazione CBPR+ stesse non sono negoziabili. `<PstlAdr>` strutturato con `<Ctry>` e almeno uno tra `<StrtNm>`/`<TwnNm>`/`<PstCd>` popolato. LEI in `<OrgId>/<LEI>` quando il mittente o il creditore ultimo è un'entità legale. Codici valuta ISO 4217. Date ISO 8601 con fuso orario. Qualunque altra cosa fallisce al gateway di rete, non alla banca di destinazione: il che significa che la banca mittente paga il costo del rigetto e il cliente vede il pagamento fallito per primo.
 
 Non c'è atterraggio morbido.
 
@@ -211,7 +211,7 @@ Questo è ISO-first in produzione.
 Novembre 2025 ha segnato l'inizio del wind-down della coesistenza FIN MT/MX per le categorie cross-border. Novembre 2026 è la fine. Dopo quella data, FIN MT103, MT202, MT202COV e la serie di reporting MT9xx vengono ritirati dall'uso cross-border. Il gateway di traduzione della rete continuerà a operare, ma ogni messaggio tradotto si paga in commissioni e in fedeltà dei dati persa. I campi CBPR+ di indirizzo strutturato e di rimessa strutturata smettono di essere opzionali.
 
 **pain.001 è la stessa cosa di pacs.008?**
-No. pain.001 è il messaggio di iniziazione del bonifico cliente — da ERP corporate a banca. pacs.008 è il bonifico interbancario — da banca a banca, su SWIFT o su un binario equivalente. I due condividono la grammatica ISO 20022 e gran parte degli elementi strutturali (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) ma sono messaggi diversi su gambe diverse. Una piattaforma di treasury del 2026 valida il pain.001 corporate all'ingresso ed emette pacs.008 sull'hop interbancario senza re-mapping.
+No. pain.001 è il messaggio di iniziazione del bonifico cliente: da ERP corporate a banca. pacs.008 è il bonifico interbancario: da banca a banca, su SWIFT o su un binario equivalente. I due condividono la grammatica ISO 20022 e gran parte degli elementi strutturali (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) ma sono messaggi diversi su gambe diverse. Una piattaforma di treasury del 2026 valida il pain.001 corporate all'ingresso ed emette pacs.008 sull'hop interbancario senza re-mapping.
 
 **Perché il blocco `<PstlAdr>` strutturato è così rilevante?**
 Perché la Raccomandazione 16 del FATF e la fase 3 di CBPR+ richiedono entrambe dati di indirizzo strutturati sui campi mittente e beneficiario cross-border. Una riga di indirizzo testuale libera non può essere validata, screenata o riconciliata su scala. Elementi strutturati `StrtNm` / `PstCd` / `TwnNm` / `Ctry` sì. Da novembre 2026, le banche che emettono indirizzi non strutturati vengono rigettate al parse dai corrispondenti MX-only e soprattariffate da quelli tolleranti alla traduzione.
@@ -226,25 +226,25 @@ Cinque mesi sono sufficienti per consegnare un profilo di messaggio più stretto
 
 La scadenza di novembre 2026 è la parte facile. La parte difficile è quello che la scadenza impone. Le banche che arriveranno in tempo trattando ancora pain.001 come un problema di traduzione passeranno il prossimo decennio a ricostruire il loro modello dati di treasury dal filo verso l'interno. Le banche che arriveranno con uno schema canonico ISO-first, indirizzi strutturati by default e un piano di controllo della liquidità programmabile che consuma pacs.008 direttamente faranno girare un treasury agentico sotto l'accountability del consiglio prevista dall'Articolo 5 di DORA, la disciplina del rischio operativo di [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: finalizzazione delle riforme post-crisi") e la governance dei modelli [SR 11-7](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management").
 
-L'inquadramento come sistema nervoso autonomo non è decorativo. Il treasury non può ragionare su liquidità che non vede. Gli agenti non possono agire su dati che non sanno parsare. ISO 20022 è il cablaggio del treasury CIB nel 2026 — il messaggio strutturato è il potenziale d'azione, lo schema è l'audit trail che il regolatore esigerà la mattina dopo il prossimo incidente.
+L'inquadramento come sistema nervoso autonomo non è decorativo. Il treasury non può ragionare su liquidità che non vede. Gli agenti non possono agire su dati che non sanno parsare. ISO 20022 è il cablaggio del treasury CIB nel 2026: il messaggio strutturato è il potenziale d'azione, lo schema è l'audit trail che il regolatore esigerà la mattina dopo il prossimo incidente.
 
 Cinque mesi. Costruite lo schema, non il workaround.
 
 ## Riferimenti
 
-Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Disponibile all'indirizzo: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230 — Harmonised ISO 20022 data requirements")
+Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Disponibile all'indirizzo: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230: Harmonised ISO 20022 data requirements")
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. Disponibile all'indirizzo: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Finalising post-crisis reforms")
 
-Parlamento europeo e Consiglio (2022). *Regolamento (UE) 2022/2554 sulla resilienza operativa digitale per il settore finanziario (DORA)*. Disponibile all'indirizzo: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regolamento (UE) 2022/2554 — DORA")
+Parlamento europeo e Consiglio (2022). *Regolamento (UE) 2022/2554 sulla resilienza operativa digitale per il settore finanziario (DORA)*. Disponibile all'indirizzo: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regolamento (UE) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. Disponibile all'indirizzo: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. Disponibile all'indirizzo: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. Disponibile all'indirizzo: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. Disponibile all'indirizzo: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Universal financial industry message scheme")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. Disponibile all'indirizzo: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Universal financial industry message scheme")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Disponibile all'indirizzo: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — ISO 20022 deadlines in 2026 onwards")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Disponibile all'indirizzo: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: ISO 20022 deadlines in 2026 onwards")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. Disponibile all'indirizzo: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "SWIFT CBPR+ usage guidelines")
 

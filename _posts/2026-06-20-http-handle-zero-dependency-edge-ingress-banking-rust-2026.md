@@ -4,7 +4,7 @@ topic_clusters: "rust-open-source, cybersecurity-secure-engineering"
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract circuit-board cityscape at night — visualising the banking edge where kernel-level zero-copy transfers, mTLS handshakes, and JWT validation converge in a single statically linked binary"
+banner_alt: "Abstract circuit-board cityscape at night: visualising the banking edge where kernel-level zero-copy transfers, mTLS handshakes, and JWT validation converge in a single statically linked binary"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability — closing the security and resilience gaps that Nginx and Envoy leave open."
+description: "http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability: closing the security and resilience gaps that Nginx and Envoy leave open."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -40,7 +40,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "http-handle: Zero-Dependency Rust Ingress for Banking at 180k req/s"
 short_name: "sebastienrousseau"
-subtitle: "How a single statically linked Rust binary delivers 180,000 requests per second with mTLS, JWT, and ALPN at the banking edge — and what it means for DORA and Basel III compliance."
+subtitle: "How a single statically linked Rust binary delivers 180,000 requests per second with mTLS, JWT, and ALPN at the banking edge, and what it means for DORA and Basel III compliance."
 tags: "http-handle, Rust, banking, edge-ingress, mTLS, JWT, ALPN, HTTP3, DORA, Basel-III, zero-copy, sendfile, ARM64, zero-trust, OTLP, observability, open source, infrastructure"
 theme-color: "0, 83, 191"
 title: "http-handle: High-Performance, Zero-Dependency Edge Ingress for Banking in 2026"
@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability — closing the security and resilience gaps that Nginx and Envoy leave open."
+item_description: "http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability: closing the security and resilience gaps that Nginx and Envoy leave open."
 item_guid: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 07:07:07 +0000"
@@ -107,7 +107,7 @@ excerpt: "The banking edge has a dependency problem. Every Nginx or Envoy instan
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability — closing the security and resilience gaps that Nginx and Envoy leave open.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> http-handle is a statically linked Rust binary that delivers 180,000 requests per second at the banking edge with zero runtime dependencies, integrated mTLS and JWT validation, ALPN-negotiated HTTP/2 and HTTP/3, and OTLP observability: closing the security and resilience gaps that Nginx and Envoy leave open.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>The heavy proxy problem.</strong> Nginx and Envoy carry dependency trees that expand the CVE surface and complicate DORA ICT-risk remediation cycles.</li>
@@ -119,24 +119,24 @@ excerpt: "The banking edge has a dependency problem. Every Nginx or Envoy instan
 </aside>
 <!-- lead-end -->
 
-The banking edge has a dependency problem. Every Nginx or Envoy instance that routes traffic between a client and a core banking service carries a dependency tree: OpenSSL builds, Lua modules, gRPC libraries, and container layers — each a potential CVE, each requiring a dedicated patching cycle, each adding latency variance that complicates SLA measurement. Under the [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), that complexity is now a regulatory liability as much as an operational one.
+The banking edge has a dependency problem. Every Nginx or Envoy instance that routes traffic between a client and a core banking service carries a dependency tree: OpenSSL builds, Lua modules, gRPC libraries, and container layers, each a potential CVE, each requiring a dedicated patching cycle, each adding latency variance that complicates SLA measurement. Under the [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), that complexity is now a regulatory liability as much as an operational one.
 
-[http-handle](https://github.com/sebastienrousseau/http-handle) takes a different approach. It is a single, statically linked Rust binary with zero runtime dependencies beyond `libc`. It delivers 180,000 requests per second on ARM64 nodes, enforces mutual TLS and JWT authentication at the network socket layer, and negotiates HTTP/2 and HTTP/3 automatically — all within a deployment footprint under 20 MB of RAM.
+[http-handle](https://github.com/sebastienrousseau/http-handle) takes a different approach. It is a single, statically linked Rust binary with zero runtime dependencies beyond `libc`. It delivers 180,000 requests per second on ARM64 nodes, enforces mutual TLS and JWT authentication at the network socket layer, and negotiates HTTP/2 and HTTP/3 automatically: all within a deployment footprint under 20 MB of RAM.
 
 ## Quick answer
 
-**What is http-handle in one sentence?** http-handle is an open-source, statically linked Rust binary that replaces heavy proxy containers at the banking edge, delivering 180,000 req/s on ARM64 via Linux `sendfile(2)` zero-copy kernel transfers, enforcing mTLS, JWT, and RBAC at the socket layer before any backend resource is touched, and emitting native [OpenTelemetry](https://opentelemetry.io/) metrics — with zero runtime library dependencies beyond `libc`.
+**What is http-handle in one sentence?** http-handle is an open-source, statically linked Rust binary that replaces heavy proxy containers at the banking edge, delivering 180,000 req/s on ARM64 via Linux `sendfile(2)` zero-copy kernel transfers, enforcing mTLS, JWT, and RBAC at the socket layer before any backend resource is touched, and emitting native [OpenTelemetry](https://opentelemetry.io/) metrics, with zero runtime library dependencies beyond `libc`.
 
 ## Executive summary
 
 Banks have run Nginx and Envoy at their edge for a decade. Both are capable; neither was designed for the regulatory environment of 2026. Dependency-laden container images generate CVE queues that compliance teams cannot clear fast enough, and every library version bump carries regression risk. DORA Articles 5 and 6 demand that ICT risk is managed by design, not patched after discovery. Basel III operational risk frameworks penalise architectures where failure points multiply with system complexity.
 
-http-handle eliminates the dependency problem at the source. The binary is compiled once, statically, with no external library requirements at runtime. The attack surface shrinks to the Rust standard library plus `libc`. Security enforcement — mTLS certificate verification, JWT claim validation, and role-based access control — executes at the network socket before any backend allocation, collapsing the Zero Trust perimeter to its smallest possible expression. Performance follows from architecture: pre-serialised memory-mapped cache blocks combined with `sendfile(2)` kernel transfers remove data from the CPU-to-memory copy path entirely, sustaining 180,000 req/s on ARM64 hardware. The result is an ingress layer that satisfies DORA resilience requirements, supports Basel III operational risk reduction arguments, and gives senior IT leaders under SM&CR a verifiable, single-component accountability chain for edge infrastructure.
+http-handle eliminates the dependency problem at the source. The binary is compiled once, statically, with no external library requirements at runtime. The attack surface shrinks to the Rust standard library plus `libc`. Security enforcement (mTLS certificate verification, JWT claim validation, and role-based access control) executes at the network socket before any backend allocation, collapsing the Zero Trust perimeter to its smallest possible expression. Performance follows from architecture: pre-serialised memory-mapped cache blocks combined with `sendfile(2)` kernel transfers remove data from the CPU-to-memory copy path entirely, sustaining 180,000 req/s on ARM64 hardware. The result is an ingress layer that satisfies DORA resilience requirements, supports Basel III operational risk reduction arguments, and gives senior IT leaders under SM&CR a verifiable, single-component accountability chain for edge infrastructure.
 
 ## Key takeaways
 
 - **Smaller binaries, smaller CVE queues.** A statically linked single binary has one package to patch, one release to validate, and one artefact to audit. Nginx with a standard module set ships with more than 30 shared library dependencies; each carries its own vulnerability lifecycle.
-- **Zero-copy is not an optimisation — it is a design constraint.** At 180,000 req/s, any user-space data copy introduces measurable latency variance. `sendfile(2)` transfers file descriptor contents to the network socket entirely in kernel space. Combined with mmap-pinned response cache blocks, the CPU never touches the data path for cached responses.
+- **Zero-copy is not an optimisation: it is a design constraint.** At 180,000 req/s, any user-space data copy introduces measurable latency variance. `sendfile(2)` transfers file descriptor contents to the network socket entirely in kernel space. Combined with mmap-pinned response cache blocks, the CPU never touches the data path for cached responses.
 - **The security perimeter belongs at the socket.** Validating JWTs and mTLS certificates in application middleware means the backend has already allocated threads and memory before the request is rejected. Socket-layer validation ensures that unauthenticated requests consume no backend resources whatsoever.
 - **OTLP removes the observability gap.** Native OpenTelemetry integration means that every request, every authentication decision, and every protocol negotiation produces structured telemetry without a sidecar agent. Existing bank dashboards ingest OTLP traces directly.
 
@@ -148,9 +148,9 @@ Nginx and Envoy built the modern internet's edge. They are configurable, battle-
 
 The practical consequence is a gap between what banks need and what heavy proxy containers deliver.
 
-**Dependency surface.** A standard Envoy deployment pulls in OpenSSL, Abseil, Protobuf, gRPC, Lua, and dozens of secondary libraries. Each carries an independent CVE lifecycle. When the National Vulnerability Database publishes a critical OpenSSL advisory, every Envoy instance in the estate becomes a compliance clock: assess, patch, test, redeploy, and re-certify — across every environment where the binary runs. Under DORA Article 6, banks must demonstrate that ICT risk management processes are proportionate, documented, and verifiable. A multi-library dependency tree makes that demonstration expensive to maintain.
+**Dependency surface.** A standard Envoy deployment pulls in OpenSSL, Abseil, Protobuf, gRPC, Lua, and dozens of secondary libraries. Each carries an independent CVE lifecycle. When the National Vulnerability Database publishes a critical OpenSSL advisory, every Envoy instance in the estate becomes a compliance clock: assess, patch, test, redeploy, and re-certify, across every environment where the binary runs. Under DORA Article 6, banks must demonstrate that ICT risk management processes are proportionate, documented, and verifiable. A multi-library dependency tree makes that demonstration expensive to maintain.
 
-**Memory overhead.** A minimally configured Nginx worker process consumes 40–80 MB of resident memory under moderate load. At scale — hundreds of ingress nodes across trading systems, payment APIs, and customer-facing portals — that overhead compounds into a measurable infrastructure cost with no corresponding performance benefit over a well-engineered single-binary alternative.
+**Memory overhead.** A minimally configured Nginx worker process consumes 40–80 MB of resident memory under moderate load. At scale (hundreds of ingress nodes across trading systems, payment APIs, and customer-facing portals) that overhead compounds into a measurable infrastructure cost with no corresponding performance benefit over a well-engineered single-binary alternative.
 
 **Patching velocity.** Container-image supply chains introduce multi-day lag between a CVE publication and a validated patch reaching production. The base image must be rebuilt, the application layer re-layered, the full test matrix re-run, and the deployment pipeline re-executed. For critical banking systems operating under DORA incident reporting windows, this cycle is a structural risk.
 
@@ -178,39 +178,39 @@ Banks operating http-handle at the edge must instrument five quantifiable signal
 
 | Signal | Benchmark | Regulatory reference | Technical implementation |
 | ---- | ---- | ---- | ---- |
-| **Throughput** | ≥ 180,000 req/s on ARM64 nodes at P99 ≤ 1 ms proxy overhead | Basel III operational risk — system complexity reduction | `sendfile(2)` + mmap pre-serialised cache blocks; no user-space data copy for cache hits |
-| **Attack surface** | Zero runtime library dependencies; one binary artefact per release | [DORA Article 6](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) — ICT risk management by design | Static compilation with `cargo build --release --target aarch64-unknown-linux-musl` |
-| **Authentication latency** | mTLS handshake + JWT validation completing before first byte of backend response | [DORA Article 5](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) — ICT security protection | Socket-layer interception; JWT claim evaluation in kernel-adjacent Rust before backend routing |
+| **Throughput** | ≥ 180,000 req/s on ARM64 nodes at P99 ≤ 1 ms proxy overhead | Basel III operational risk: system complexity reduction | `sendfile(2)` + mmap pre-serialised cache blocks; no user-space data copy for cache hits |
+| **Attack surface** | Zero runtime library dependencies; one binary artefact per release | [DORA Article 6](https://eur-lex.europa.eu/eli/reg/2022/2554/oj): ICT risk management by design | Static compilation with `cargo build --release --target aarch64-unknown-linux-musl` |
+| **Authentication latency** | mTLS handshake + JWT validation completing before first byte of backend response | [DORA Article 5](https://eur-lex.europa.eu/eli/reg/2022/2554/oj): ICT security protection | Socket-layer interception; JWT claim evaluation in kernel-adjacent Rust before backend routing |
 | **Certificate availability** | Hot-reload of mTLS certificates with zero dropped connections during rotation | SM&CR senior management accountability for edge availability | inotify-driven certificate watcher; atomic file-descriptor swap during reload |
-| **Observability coverage** | 100 % of requests producing OTLP spans with authentication outcome, protocol version, and cache status | DORA Article 17 — incident detection and reporting | Native OTLP exporter; no sidecar required; gRPC or HTTP/Protobuf transport configurable |
+| **Observability coverage** | 100 % of requests producing OTLP spans with authentication outcome, protocol version, and cache status | DORA Article 17: incident detection and reporting | Native OTLP exporter; no sidecar required; gRPC or HTTP/Protobuf transport configurable |
 
 ## 04. The Zero-Copy Engine: mmap and sendfile(2)
 
-Network performance in high-frequency banking — real-time payments, market-data APIs, authentication token services — is bounded by one constraint more than any other: the cost of moving bytes from storage to the network socket.
+Network performance in high-frequency banking (real-time payments, market-data APIs, authentication token services) is bounded by one constraint more than any other: the cost of moving bytes from storage to the network socket.
 
 Conventional HTTP servers read file contents into a user-space buffer, then write that buffer to the socket. That sequence requires two memory copies and two context switches between user space and kernel space for every response. At 180,000 requests per second, the accumulated overhead is substantial.
 
 http-handle eliminates both copies.
 
-**Memory-mapped cache blocks.** When the service starts, it serialises static response content into memory-mapped regions using `mmap(2)`. These regions are pinned in the kernel's page cache. When a request arrives for a cached resource, the response is already mapped into kernel memory — no disk read, no buffer allocation.
+**Memory-mapped cache blocks.** When the service starts, it serialises static response content into memory-mapped regions using `mmap(2)`. These regions are pinned in the kernel's page cache. When a request arrives for a cached resource, the response is already mapped into kernel memory: no disk read, no buffer allocation.
 
-**`sendfile(2)` kernel transfer.** The Linux `sendfile(2)` system call transfers data directly from a file descriptor — or a memory-mapped region — to a network socket file descriptor, entirely within the kernel. No byte enters user space. The CPU's role reduces to issuing the system call and handling the completion event. On ARM64 nodes with this architecture, http-handle sustains 180,000 req/s at sub-millisecond proxy overhead under sustained load.
+**`sendfile(2)` kernel transfer.** The Linux `sendfile(2)` system call transfers data directly from a file descriptor, or a memory-mapped region, to a network socket file descriptor, entirely within the kernel. No byte enters user space. The CPU's role reduces to issuing the system call and handling the completion event. On ARM64 nodes with this architecture, http-handle sustains 180,000 req/s at sub-millisecond proxy overhead under sustained load.
 
 For banks running month-end batch reconciliation, intraday liquidity reporting, or real-time fraud-scoring API traffic, the engineering consequence is direct: fewer ARM64 nodes per traffic tier, lower infrastructure cost, and smaller DORA resilience risk from capacity shortfalls.
 
 ## 05. The mTLS and JWT Access Policy Plane
 
-In banking, authentication at the edge is not a feature — it is a regulatory requirement. DORA mandates that ICT security controls are proportionate, documented, and verifiable. SM&CR places personal accountability for infrastructure security decisions on named senior managers. The question is not whether to authenticate at the edge, but at what layer.
+In banking, authentication at the edge is not a feature: it is a regulatory requirement. DORA mandates that ICT security controls are proportionate, documented, and verifiable. SM&CR places personal accountability for infrastructure security decisions on named senior managers. The question is not whether to authenticate at the edge, but at what layer.
 
 http-handle enforces a three-stage Zero Trust policy before any backend resource is allocated.
 
 **Stage 1: mTLS client certificate verification.** During the TLS handshake, http-handle requests and validates the client certificate against a configurable trust store. Connections without a valid certificate terminate at the handshake. No application thread is spawned, no memory pool is allocated. The backend never sees the request.
 
-**Stage 2: JWT claim validation.** For connections that pass mTLS, http-handle extracts and validates the JSON Web Token from the `Authorization` header at the socket layer. Signature verification, expiry checks, and issuer validation occur before the request reaches the routing layer. Algorithm confusion attacks — where a server accepts a symmetric algorithm when an asymmetric key is expected — are blocked by explicit algorithm allow-listing in configuration.
+**Stage 2: JWT claim validation.** For connections that pass mTLS, http-handle extracts and validates the JSON Web Token from the `Authorization` header at the socket layer. Signature verification, expiry checks, and issuer validation occur before the request reaches the routing layer. Algorithm confusion attacks, where a server accepts a symmetric algorithm when an asymmetric key is expected, are blocked by explicit algorithm allow-listing in configuration.
 
 **Stage 3: RBAC claim evaluation.** Validated JWT claims map to an in-memory role table. Requests carrying insufficient permissions receive a 403 response at the access policy plane. The backend service is never invoked for unauthorised traffic.
 
-This sequencing matters operationally. Under the traditional model — where authentication runs in application middleware — an attacker can exhaust backend thread pools with unauthenticated requests before a single rejection is issued. Socket-layer authentication collapses that attack vector entirely.
+This sequencing matters operationally. Under the traditional model, where authentication runs in application middleware, an attacker can exhaust backend thread pools with unauthenticated requests before a single rejection is issued. Socket-layer authentication collapses that attack vector entirely.
 
 ## 06. ALPN Routing and the HTTP/3 Fallback Chain
 
@@ -222,7 +222,7 @@ http-handle uses [Application-Layer Protocol Negotiation (ALPN)](https://www.rfc
 
 **HTTP/3 (QUIC)** activates when the network supports UDP and the client advertises `h3` in its ALPN extension. QUIC's independent stream multiplexing and connection migration make it materially better for mobile banking clients on congested cellular networks where TCP connections drop and reconnect frequently.
 
-**Graceful fallback.** If ALPN negotiation fails — because an intermediate proxy strips the extension or a legacy client omits it — http-handle falls back to HTTP/1.1 while maintaining all security headers, mTLS enforcement, and JWT validation. No security property degrades during protocol fallback.
+**Graceful fallback.** If ALPN negotiation fails, because an intermediate proxy strips the extension or a legacy client omits it, http-handle falls back to HTTP/1.1 while maintaining all security headers, mTLS enforcement, and JWT validation. No security property degrades during protocol fallback.
 
 ## 07. The Zero-Copy Request Lifecycle
 
@@ -232,14 +232,14 @@ The following diagram shows the complete request path from client connection to 
 graph TD
     A[Client connection attempt] --> B{mTLS certificate verification}
     B -- Valid certificate --> C{JWT signature and claim validation}
-    B -- Missing or invalid certificate --> X[Connection terminated — no backend allocation]
+    B -- Missing or invalid certificate --> X[Connection terminated: no backend allocation]
     C -- Valid token, claims pass --> D{RBAC permission evaluation}
-    C -- Invalid or expired token --> Y[403 Forbidden — socket-layer rejection]
+    C -- Invalid or expired token --> Y[403 Forbidden: socket-layer rejection]
     D -- Permitted --> E{Pre-serialised mmap cache lookup}
-    D -- Denied --> Z[403 Forbidden — insufficient privileges]
+    D -- Denied --> Z[403 Forbidden: insufficient privileges]
     E -- Cache hit --> F[sendfile zero-copy kernel transfer]
     E -- Cache miss --> G[Origin service fetch and response relay]
-    F --> H[OTLP span emitted — cache hit, protocol, latency]
+    F --> H[OTLP span emitted: cache hit, protocol, latency]
     G --> H
     H --> I[Response delivered to client]
 ```
@@ -248,19 +248,19 @@ The critical path for cache-hit responses traverses three security gates and one
 
 ## 08. Regulatory Alignment: DORA, Basel III, and SM&CR
 
-### DORA Articles 5 and 6 — ICT risk management and protection
+### DORA Articles 5 and 6: ICT risk management and protection
 
 [DORA Article 5](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) requires financial entities to maintain ICT risk management frameworks. Article 6 requires them to implement protection and prevention measures proportionate to the risk profile of their ICT systems.
 
-A statically linked single binary satisfies both requirements more efficiently than a multi-library container stack. The attack surface is quantifiable — one artefact, one dependency (`libc`), one CVE surface — and the protection measures are structural rather than procedural: mTLS and JWT enforcement cannot be bypassed by misconfiguration because they execute at the socket layer before any configurable application logic runs.
+A statically linked single binary satisfies both requirements more efficiently than a multi-library container stack. The attack surface is quantifiable (one artefact, one dependency (`libc`), one CVE surface) and the protection measures are structural rather than procedural: mTLS and JWT enforcement cannot be bypassed by misconfiguration because they execute at the socket layer before any configurable application logic runs.
 
-### Basel III — Operational risk capital requirements
+### Basel III: Operational risk capital requirements
 
-[Basel III's operational risk framework](https://www.bis.org/bcbs/basel3.htm) ties regulatory capital requirements to demonstrable risk reduction. Banks that can document a measurable decrease in system complexity and ICT failure-point count have a quantifiable argument for reduced operational risk capital allocation. Replacing a multi-container proxy estate with single-binary ingress nodes is precisely the kind of complexity reduction that supports this argument — provided the engineering team can produce the attestation documentation.
+[Basel III's operational risk framework](https://www.bis.org/bcbs/basel3.htm) ties regulatory capital requirements to demonstrable risk reduction. Banks that can document a measurable decrease in system complexity and ICT failure-point count have a quantifiable argument for reduced operational risk capital allocation. Replacing a multi-container proxy estate with single-binary ingress nodes is precisely the kind of complexity reduction that supports this argument: provided the engineering team can produce the attestation documentation.
 
-http-handle's auditable release artefacts — reproducible builds, SBOM-compatible dependency manifests, and OTLP-based operational logs — support the documentation chain that Basel III capital discussions require.
+http-handle's auditable release artefacts (reproducible builds, SBOM-compatible dependency manifests, and OTLP-based operational logs) support the documentation chain that Basel III capital discussions require.
 
-### SM&CR — Senior manager accountability
+### SM&CR: Senior manager accountability
 
 The [Senior Managers and Certification Regime (SM&CR)](https://www.fca.org.uk/firms/senior-managers-certification-regime) places personal liability on named senior managers for the ICT security posture of systems under their accountability. A single-binary ingress that hot-reloads certificates without service interruption, produces structured audit logs via OTLP, and has one version-pinned artefact per deployment gives the named senior manager a verifiable, documentable security chain. A multi-library container stack does not.
 
@@ -268,7 +268,7 @@ The [Senior Managers and Certification Regime (SM&CR)](https://www.fca.org.uk/fi
 
 ### Board of directors and chief executives
 
-Regulatory capital optimisation under Basel III operational risk frameworks depends on demonstrable complexity reduction. Replacing Nginx or Envoy with a single statically linked binary reduces the ICT failure-point count in a way that is auditable and presentable to prudential regulators. Reduced CVE surface also supports cyber-insurance premium renegotiation — insurers price on demonstrable attack-surface metrics, and a single-dependency ingress binary is a concrete data point.
+Regulatory capital optimisation under Basel III operational risk frameworks depends on demonstrable complexity reduction. Replacing Nginx or Envoy with a single statically linked binary reduces the ICT failure-point count in a way that is auditable and presentable to prudential regulators. Reduced CVE surface also supports cyber-insurance premium renegotiation: insurers price on demonstrable attack-surface metrics, and a single-dependency ingress binary is a concrete data point.
 
 ### Chief information security officers and chief risk officers
 
@@ -276,28 +276,28 @@ DORA compliance requires ICT protection measures to be proportionate and verifia
 
 ### Engineering and IT management
 
-180,000 req/s on a standard ARM64 node changes the infrastructure-sizing conversation for payment APIs and authentication services. Native OTLP integration removes the need for Prometheus exporters, sidecar agents, or custom log shippers. The Kubernetes deployment model is a standard pod — under 20 MB of RAM, no privileged container permissions, no host-network access. Certificate hot-reload operates without Kubernetes rolling-restart overhead.
+180,000 req/s on a standard ARM64 node changes the infrastructure-sizing conversation for payment APIs and authentication services. Native OTLP integration removes the need for Prometheus exporters, sidecar agents, or custom log shippers. The Kubernetes deployment model is a standard pod: under 20 MB of RAM, no privileged container permissions, no host-network access. Certificate hot-reload operates without Kubernetes rolling-restart overhead.
 
 ## FAQ
 
 **How does http-handle handle certificate rotation under load?**
-The binary monitors certificate file paths using an inotify watcher. When new certificate and key files are detected, it performs an atomic swap of the active TLS context — existing connections complete using the previous certificate while new connections immediately use the rotated one. No connection is dropped. No service window is required.
+The binary monitors certificate file paths using an inotify watcher. When new certificate and key files are detected, it performs an atomic swap of the active TLS context: existing connections complete using the previous certificate while new connections immediately use the rotated one. No connection is dropped. No service window is required.
 
 **Can http-handle run inside a Kubernetes cluster as an ingress controller?**
 Yes. The binary runs as a standalone pod with a standard ingress service annotation. Resource requirements are under 20 MB of RAM at full throughput, with no privileged container permissions and no host-network access requirement. It can also run as a sidecar in service meshes where mTLS enforcement at the sidecar layer is preferred over centralized gateway authentication.
 
 **What is the measurable latency contribution of the proxy itself?**
-For cache-hit responses, the proxy overhead — from socket accept to `sendfile(2)` completion — is sub-millisecond on ARM64 hardware. For cache-miss responses that require upstream fetch, the overhead is the same sub-millisecond figure plus the origin response time. The proxy itself does not add queuing latency because authentication occurs synchronously at the socket layer with no thread-pool allocation before credential validation completes.
+For cache-hit responses, the proxy overhead, from socket accept to `sendfile(2)` completion, is sub-millisecond on ARM64 hardware. For cache-miss responses that require upstream fetch, the overhead is the same sub-millisecond figure plus the origin response time. The proxy itself does not add queuing latency because authentication occurs synchronously at the socket layer with no thread-pool allocation before credential validation completes.
 
 **How does http-handle fit into a Zero Trust architecture alongside an existing API gateway?**
-http-handle operates at OSI Layer 4/7 boundary: it enforces transport-layer mTLS and validates application-layer JWTs before routing to upstream services. It can sit in front of a full API gateway — absorbing unauthenticated traffic before it reaches the gateway's more expensive processing layer — or replace the gateway entirely for services whose access policy is expressible entirely in JWT claims.
+http-handle operates at OSI Layer 4/7 boundary: it enforces transport-layer mTLS and validates application-layer JWTs before routing to upstream services. It can sit in front of a full API gateway, absorbing unauthenticated traffic before it reaches the gateway's more expensive processing layer, or replace the gateway entirely for services whose access policy is expressible entirely in JWT claims.
 
 **Is the binary output reproducible for supply-chain audit purposes?**
 Yes. The build is reproducible with a pinned Rust toolchain version and locked `Cargo.lock`. SBOM generation via `cargo cyclonedx` produces a CycloneDX-compliant bill of materials for each release. Both artefacts are publishable to the bank's internal software composition analysis toolchain and satisfy DORA supply-chain risk documentation requirements.
 
 ## Conclusion
 
-The banking edge does not need more features — it needs fewer components, each doing less and doing it verifiably. http-handle reduces the ingress layer to its irreducible minimum: a single Rust binary that enforces authentication at the socket, transfers data without copying it, and reports everything it does in structured telemetry. For banks navigating DORA compliance timelines, Basel III capital optimisation reviews, and SM&CR accountability requirements, that simplicity is not an engineering preference — it is a regulatory argument.
+The banking edge does not need more features: it needs fewer components, each doing less and doing it verifiably. http-handle reduces the ingress layer to its irreducible minimum: a single Rust binary that enforces authentication at the socket, transfers data without copying it, and reports everything it does in structured telemetry. For banks navigating DORA compliance timelines, Basel III capital optimisation reviews, and SM&CR accountability requirements, that simplicity is not an engineering preference: it is a regulatory argument.
 
 The [http-handle source code](https://github.com/sebastienrousseau/http-handle) is available under the MIT and Apache 2.0 dual licence.
 
@@ -321,9 +321,9 @@ OpenTelemetry Authors (2024). *OpenTelemetry Protocol Specification (OTLP)*. Ava
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026" class="related-media" aria-label="Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh" tabindex="-1"><img alt="Close-up of a developer terminal scrolling Rust compiler output — the visible discipline of a memory-safe, audit-able cryptographic substrate beneath an enterprise banking authentication estate" src="https://cloudcdn.pro/stocks/images/rustlogs.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026">Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh</a></h3><p><time datetime="2026-06-22">2026-06-22</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026" class="related-media" aria-label="Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh" tabindex="-1"><img alt="Close-up of a developer terminal scrolling Rust compiler output, the visible discipline of a memory-safe, audit-able cryptographic substrate beneath an enterprise banking authentication estate" src="https://cloudcdn.pro/stocks/images/rustlogs.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026">Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh</a></h3><p><time datetime="2026-06-22">2026-06-22</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html" class="related-media" aria-label="CRYSTALS-Kyber: The Safeguarding Algorithm in a Quantum Age" tabindex="-1"><img alt="A modern, sleek quantum computer" src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html">CRYSTALS-Kyber: The Safeguarding Algorithm in a Quantum Age</a></h3><p><time datetime="2023-11-19">2023-11-19</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026" class="related-media" aria-label="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026" tabindex="-1"><img alt="Architectural geometry under structured light — symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026">Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026</a></h3><p><time datetime="2026-06-20">2026-06-20</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026" class="related-media" aria-label="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026" tabindex="-1"><img alt="Architectural geometry under structured light: symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026">Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026</a></h3><p><time datetime="2026-06-20">2026-06-20</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

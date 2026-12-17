@@ -6,7 +6,7 @@
 
 ssg writes a full copy of ``sitemap.xml`` and ``news-sitemap.xml`` into every
 output directory it renders. On this site that is ~3,670 sitemap copies and
-~3,704 news-sitemap copies — 17 MB of the deploy artifact — and each nested
+~3,704 news-sitemap copies, 17 MB of the deploy artifact, and each nested
 copy prefixes its URLs with the containing directory, producing malformed
 double-slash entries like::
 

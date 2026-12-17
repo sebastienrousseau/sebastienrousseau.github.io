@@ -18,10 +18,10 @@ keywords: "blockchain, crittografia, hash, Merkle, consenso, Bizantino, P2P, lib
 >
 > **Punti chiave**
 >
-> - **Hash crittografici** — funzioni come SHA-256 producono impronte uniche e irreversibili che ancorano l'integrità della catena.
-> - **Alberi di Merkle** — strutture dati efficienti che permettono verifica compatta di grandi insiemi di transazioni.
-> - **Firme digitali** — coppie chiave pubblica/privata che autorizzano transazioni e garantiscono il non ripudio.
-> - **Consenso bizantino** — protocolli che tollerano nodi malevoli e producono accordo finale senza coordinamento centrale.
+> - **Hash crittografici**: funzioni come SHA-256 producono impronte uniche e irreversibili che ancorano l'integrità della catena.
+> - **Alberi di Merkle**: strutture dati efficienti che permettono verifica compatta di grandi insiemi di transazioni.
+> - **Firme digitali**: coppie chiave pubblica/privata che autorizzano transazioni e garantiscono il non ripudio.
+> - **Consenso bizantino**: protocolli che tollerano nodi malevoli e producono accordo finale senza coordinamento centrale.
 
 ---
 

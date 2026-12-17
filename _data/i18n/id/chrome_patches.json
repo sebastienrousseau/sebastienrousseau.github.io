@@ -1,21 +1,21 @@
 {
-  "_comment": "Indonesian chrome_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
+  "_comment": "Indonesian chrome_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Berlangganan buletin\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — catatan riset tentang pembayaran, AI, dan kriptografi pasca-kuantum. Tanpa spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: catatan riset tentang pembayaran, AI, dan kriptografi pasca-kuantum. Tanpa spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"anda@bank.id\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Berlangganan buletin — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Berlangganan buletin · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

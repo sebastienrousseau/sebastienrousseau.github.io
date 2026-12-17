@@ -1,7 +1,7 @@
 ---
 title: 'Hằng số toán học và mật mã cho bảo mật Rust'
 subtitle: 'Một thư viện Rust cho các hằng số có độ chính xác cao'
-description: 'cmn — thư viện Rust cung cấp các hằng số toán học và mật mã với độ chính xác cao cho các ứng dụng tài chính và bảo mật.'
+description: 'cmn: thư viện Rust cung cấp các hằng số toán học và mật mã với độ chính xác cao cho các ứng dụng tài chính và bảo mật.'
 date: 'November 5, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,7 +12,7 @@ keywords: 'Rust, hằng số toán học, mật mã, cmn, độ chính xác cao,
 
 ![Hằng số toán học](https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** `cmn` là thư viện Rust tập trung các hằng số toán học và mật mã thường dùng — pi, e, các hằng số mật mã NIST, các giá trị tài chính — với độ chính xác và cách trình bày nhất quán.
+> **TL;DR.** `cmn` là thư viện Rust tập trung các hằng số toán học và mật mã thường dùng (pi, e, các hằng số mật mã NIST, các giá trị tài chính) với độ chính xác và cách trình bày nhất quán.
 >
 > **Điểm chính**
 >

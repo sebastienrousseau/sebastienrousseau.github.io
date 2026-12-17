@@ -149,7 +149,7 @@ faq:
   - q: Czy dopasujesz wystąpienie do naszej instytucji?
     a: Tak. Każdy wykład jest przemontowywany pod Waszą architekturę, Wasz nadzór i Wasz plan. Rozmawiamy wcześniej, a oś wystąpienia widzicie przed samym dniem.
   - q: Czy jesteś neutralny wobec dostawców, czy to prezentacja produktu?
-    a: Neutralny. Nie sprzedaję platformy i nie wychodzę na scenę, by promować dostawcę. Kiedy wymieniam narzędzie, to dlatego, że pasuje — i mówię, kiedy jest moje.
+    a: Neutralny. Nie sprzedaję platformy i nie wychodzę na scenę, by promować dostawcę. Kiedy wymieniam narzędzie, to dlatego, że pasuje, i mówię, kiedy jest moje.
   - q: Czy możesz wystąpić na podstawie umowy o poufności lub o tematach wrażliwych?
     a: Tak. Bez trudu pracuję na podstawie umowy o poufności i mogę omawiać sprawy poufne. Powiedzcie, co nie powinno opuścić sali.
   - q: Czy podróżujesz i ile potrzebujesz czasu?

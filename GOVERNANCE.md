@@ -22,7 +22,7 @@ Decisions are made in the open:
   push. Branch protection enforces this.
 - Design decisions with long-term consequences are recorded as numbered
   Architecture Decision Records under [`docs/adr/`](docs/adr/).
-  An ADR states the context, the decision, and the consequences — including the
+  An ADR states the context, the decision, and the consequences, including the
   ones that turned out badly.
 - Disagreement is resolved in the pull request or issue thread. If consensus is
   not reached, the maintainer decides and records why.
@@ -45,17 +45,17 @@ All four maintainer-side roles are currently held by one person. See
 There is no secret process. A contributor who lands several substantive changes,
 reviews others' work usefully, and shows good judgement about when *not* to
 change something will be invited to become a maintainer with commit rights. If
-you want this, say so in an issue — the project would benefit from a second
+you want this, say so in an issue: the project would benefit from a second
 maintainer and the maintainer is not precious about it.
 
 ## How decisions get made
 
-1. **Routine changes** — a fix, a translation, a dependency bump. Open a pull
+1. **Routine changes**: a fix, a translation, a dependency bump. Open a pull
    request. It merges when the gates pass and the maintainer approves.
-2. **Behaviour changes** — anything a reader or a downstream consumer would
+2. **Behaviour changes**: anything a reader or a downstream consumer would
    notice. Same as above, plus the test that would have caught the bug, in the
    same pull request.
-3. **Structural decisions** — anything that would be expensive to reverse: a new
+3. **Structural decisions**: anything that would be expensive to reverse: a new
    locale, a URL scheme, a build-pipeline stage, a security control. These get
    an ADR before or alongside the change.
 
@@ -81,9 +81,9 @@ What reduces the damage if that person disappears:
   commit history record *why* things are the way they are, not just what they
   are. A successor does not have to reverse-engineer intent.
 - **The gates encode the standards.** Someone taking over does not need to know
-  the maintainer's preferences: the CI gate set — linting, a `mypy --strict`
+  the maintainer's preferences: the CI gate set (linting, a `mypy --strict`
   tier, a complexity ceiling, 100% coverage on the core library packages, and
-  the build-time validation gates — will reject a change that violates them.
+  the build-time validation gates) will reject a change that violates them.
 
 What is *not* mitigated: only the maintainer can currently merge to `main`,
 publish a release, or receive a private vulnerability report. Recruiting a

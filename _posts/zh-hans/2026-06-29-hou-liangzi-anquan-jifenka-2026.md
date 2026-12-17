@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "抽象数字化董事会议桌溶解为量子格阵——直观呈现核心银行基础设施迁移至 FIPS 203 与 204 所需的战略治理"
+banner_alt: "抽象数字化董事会议桌溶解为量子格阵：直观呈现核心银行基础设施迁移至 FIPS 203 与 204 所需的战略治理"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -129,7 +129,7 @@ ICP 指标的基线通过一次完整的 **CBOM 发现阶段**确立。这是一
 
 对手正在积极针对大额支付与长寿命的企业数据库下手。这类 "Harvest-Now-Decrypt-Later"（HNDL）攻击的核心动作是截获并存档今天的已加密流量。
 
-即便密码学相关量子计算机（CRQC）今天尚不存在，今天被截获的数据未来仍将被解开。缓释路径要求将长寿命数据（例如身份记录、30 年期债券合同与法律档案）的迁移列为高优先级，并以此直接拉低 HER 指标。把支付通道升级为混合 PQC—传统加密体制（在 ML-KEM 旁并行 X25519），即可对存档型威胁形成即时防护。
+即便密码学相关量子计算机（CRQC）今天尚不存在，今天被截获的数据未来仍将被解开。缓释路径要求将长寿命数据（例如身份记录、30 年期债券合同与法律档案）的迁移列为高优先级，并以此直接拉低 HER 指标。把支付通道升级为混合 PQC：传统加密体制（在 ML-KEM 旁并行 X25519），即可对存档型威胁形成即时防护。
 
 ## 04. 以良构接口承载密码敏捷性的工程化落地
 
@@ -161,11 +161,11 @@ graph TD
 
 ## 结语
 
-一级银行的密码资产版图，已不再只是 CISO 的事务，而是信责性基础设施。NIST FIPS 203 与 204 划定了算法；DORA 第 5 条划定了问责边界；SM&CR 则将其落到一名具名的高级管理人员身上。前文的记分卡——清单完备率、HNDL 暴露、迁移进度、密码敏捷——为董事会给出了治理这一版图所需的四个数字，无需亲自读密码代码。
+一级银行的密码资产版图，已不再只是 CISO 的事务，而是信责性基础设施。NIST FIPS 203 与 204 划定了算法；DORA 第 5 条划定了问责边界；SM&CR 则将其落到一名具名的高级管理人员身上。前文的记分卡（清单完备率、HNDL 暴露、迁移进度、密码敏捷）为董事会给出了治理这一版图所需的四个数字，无需亲自读密码代码。
 
 四者之中最关键的是 HNDL 暴露。每一条今天躺在大额支付存档里、用遗留密码体制加密的记录，在第一台密码学相关量子计算机出厂的那一天起，都会变成可被读取的明文。倒计时静默且非对称：防御者只能动用手上的数据，对手则能动用多年前就已外带走的数据。一份在 2024 年以 RSA-2048 加密、期限 30 年的企业债合同，将在 CRQC 上线的那一天失去保密保证。
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) 及同类库把这件事从多年的平台重写降格为一次配置变更。董事会的职责不是写代码。董事会的职责是要求密码敏捷就绪指数——即位于抽象密码接口之后的核心应用占比——在十二个月内穿越 85% 线，并按季度阅读记分卡。
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) 及同类库把这件事从多年的平台重写降格为一次配置变更。董事会的职责不是写代码。董事会的职责是要求密码敏捷就绪指数（即位于抽象密码接口之后的核心应用占比）在十二个月内穿越 85% 线，并按季度阅读记分卡。
 
 <aside class="author-card" aria-label="关于作者"><img alt="Sebastien Rousseau 肖像" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">资深银行业技术专家，长期撰文论述应用 AI、ISO 20022 迁移、面向金融服务的后量子密码学，以及大额支付的结构性转型。</span><span class="author-credentials">在汇丰商业与投资银行、PayPal、巴克莱、Shazam 等机构积累 20 年以上经验。<a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">最后审阅 <time datetime="2026-06-29">2026-06-29</time>。</p>

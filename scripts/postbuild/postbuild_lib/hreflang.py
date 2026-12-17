@@ -5,7 +5,7 @@
 
 Split from article_furniture (Phase 4.1, step 2) atop the _i18n base. Imports
 the i18n foundation from postbuild_lib._i18n and three shared HTML constants
-from article_furniture (one-directional — article_furniture does not import
+from article_furniture (one-directional: article_furniture does not import
 this module).
 """
 
@@ -57,7 +57,7 @@ def build_fr_title_index(pages: list[Path]) -> dict[str, str]:
 #
 # Public because three passes strip hreflang before re-emitting it and each
 # had grown its own copy. Two of those copies used ``[^/]*/>``, which can
-# never match a real tag — every ``https://`` href contains a slash — so the
+# never match a real tag, every ``https://`` href contains a slash, so the
 # strip silently did nothing and the cluster was appended again on every
 # run. One copy was fixed in place; postbuild_transforms kept the broken
 # form, which is how topic and locale-home pages reached 435 hreflang links
@@ -181,7 +181,7 @@ def inject_lang_switcher(
     and the article body.
 
     Surfaces the 28-locale advantage to readers as content, not chrome.
-    Different from the site-wide ``.ap-lang-item`` dropdown — that's nav
+    Different from the site-wide ``.ap-lang-item`` dropdown: that's nav
     furniture; this is editorial. Both can coexist on the same page.
 
     Idempotent. Skips:

@@ -1,6 +1,6 @@
 /*
- * On-site search styles — sebastienrousseau.com (ADR-0010, DX plan Phase 2).
- * Lazy-loaded external stylesheet (style-src 'self') — no inline styles.
+ * On-site search styles · sebastienrousseau.com (ADR-0010, DX plan Phase 2).
+ * Lazy-loaded external stylesheet (style-src 'self'): no inline styles.
  * Surfaces + ink use the site's existing AAA-contrast tokens so the overlay
  * inherits the theme (light/dark) and clears the pa11y WCAG-AAA gate.
  * Motion is gated behind prefers-reduced-motion: no-preference.
@@ -207,8 +207,8 @@ html.ss-open {
   background: var(--bg-alt, #f1f1f3);
 }
 /* Options are non-interactive elements (APG listbox pattern); activation is via
-   JS click/Enter, so they carry a pointer cursor but no focus ring of their own
-   — the visible cursor lives on the input via aria-activedescendant. */
+   JS click/Enter, so they carry a pointer cursor but no focus ring of their own:
+   the visible cursor lives on the input via aria-activedescendant. */
 .ss-opt-link {
   display: block;
   padding: 12px 14px;

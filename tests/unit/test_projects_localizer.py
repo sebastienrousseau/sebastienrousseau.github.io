@@ -3,8 +3,8 @@
 
 """Fallback paths in the /projects/ localizer.
 
-The happy path — a complete catalogue swapped into a forked English shell
-— is exercised end-to-end by the build. What that leaves untested is what
+The happy path: a complete catalogue swapped into a forked English shell:
+is exercised end-to-end by the build. What that leaves untested is what
 the module does when the catalogue and the page have drifted apart, which
 is precisely the case the design is meant to survive: the English
 reference is read from the built page, so a copy change on /projects/
@@ -38,7 +38,7 @@ PUBLIC = ROOT / "public"
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not (PUBLIC / "projects" / "index.html").is_file(),
-    reason="public/projects/ not built — run ./build.sh first",
+    reason="public/projects/ not built: run ./build.sh first",
 )
 
 PAGE = (
@@ -187,7 +187,7 @@ def test_a_drifted_catalogue_is_announced_during_the_build(
     ``localize_projects_page`` reports problems to its caller; it is
     ``render_static_translation`` that prints them. With all 34
     catalogues correct that branch never runs, so nothing would notice
-    if the reporting were dropped — and the first symptom of a copy
+    if the reporting were dropped, and the first symptom of a copy
     change would be 34 silently half-English pages.
     """
     from build_translations import _pages

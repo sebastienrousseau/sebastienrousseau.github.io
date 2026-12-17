@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for scripts/postbuild.py — the SRI + CSP + feed-repair pass.
+"""Tests for scripts/postbuild.py: the SRI + CSP + feed-repair pass.
 
 Each test exercises one of the postbuild transforms in isolation. We use
 the in-process functions; we don't drive build.sh end-to-end because
@@ -52,7 +52,7 @@ def test_build_llms_ctx_txt_is_compact_and_machine_readable():
     from postbuild_lib.output import build_llms_ctx_txt
 
     text = build_llms_ctx_txt()
-    assert text.startswith("# Sebastien Rousseau — agent context")
+    assert text.startswith("# Sebastien Rousseau · agent context")
     for section in ("## Content", "## Feeds", "## JSON API", "## Author", "## Bot policy"):
         assert section in text
     # Compact form: < 80 lines.
@@ -81,7 +81,7 @@ def test_write_llms_ctx_txt_writes_when_changed(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# write_humans + write_security_txt — copy-through emitters that survive
+# write_humans + write_security_txt: copy-through emitters that survive
 # Static Site Generator's empty-placeholder auxiliary files.
 # ---------------------------------------------------------------------------
 
@@ -157,7 +157,7 @@ def test_write_security_txt_idempotent_and_missing(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# Frontmatter parser — `_parse_frontmatter`
+# Frontmatter parser: `_parse_frontmatter`
 # ---------------------------------------------------------------------------
 
 
@@ -186,7 +186,7 @@ def test_parse_frontmatter_captures_hyphenated_and_bare_keys(tmp_path):
     carrying its own regex.
 
     The old local pattern accepted only ``[a-z_-]`` keys with double-quoted
-    values, so it silently dropped real front-matter — ``measurementID`` is on
+    values, so it silently dropped real front-matter: ``measurementID`` is on
     every post and was never seen. Verified safe before switching:
     differential-tested over all 240 posts with zero value mismatches on shared
     keys (the shared parser is a strict superset), and both call sites read
@@ -264,7 +264,7 @@ def test_build_llms_full_txt_full_pipeline_with_posts(tmp_path, monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# write_llms_full_txt — no-op + writes paths
+# write_llms_full_txt: no-op + writes paths
 # ---------------------------------------------------------------------------
 
 

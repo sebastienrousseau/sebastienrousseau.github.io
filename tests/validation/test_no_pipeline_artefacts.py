@@ -8,15 +8,15 @@ Articles are drafted and translated through tooling, and four of its
 artefacts have leaked into ``_posts`` and been published:
 
 * ``BEGIN_TRANSLATION`` separating a truncated first copy of a document from
-  a complete second one — 8 posts, which rendered the second copy's YAML
+  a complete second one: 8 posts, which rendered the second copy's YAML
   comments as H1s and served the body twice.
-* A trailing ``END_TRANSLATION`` — 15 posts, rendered as literal text.
+* A trailing ``END_TRANSLATION``: 15 posts, rendered as literal text.
 * ``</content>`` and ``</invoke>`` tool-call tags, on their own line or
-  appended to the last reference — 8 posts.
+  appended to the last reference: 8 posts.
 * Anything after ``<!-- enrich-end -->``, the marker that terminates the
-  article furniture — 144 posts, carrying stray ``---``, ``` ``` ``` fences
+  article furniture: 144 posts, carrying stray ``---``, ``` ``` ``` fences
   and one English translator's note.
-* An ordered-list marker in native digits (``১. ``, ``१. ``) — 5 bn and mr
+* An ordered-list marker in native digits (``১. ``, ``१. ``): 5 bn and mr
   posts. CommonMark opens a list only on ASCII digits, so each list
   rendered as one paragraph starting with the marker.
 
@@ -77,7 +77,7 @@ def main() -> int:
             print(f"FAIL {line}", file=sys.stderr)
         print(
             f"\npipeline-artefacts: {len(failures)} offence(s) in {scanned} posts. "
-            f"Delete the artefact — none of these is ever content.",
+            f"Delete the artefact: none of these is ever content.",
             file=sys.stderr,
         )
         return 1

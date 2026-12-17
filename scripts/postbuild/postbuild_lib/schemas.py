@@ -1,13 +1,13 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Additional Schema.org JSON-LD passes — TechArticle / ScholarlyArticle
+"""Additional Schema.org JSON-LD passes: TechArticle / ScholarlyArticle
 + SoftwareSourceCode.
 
 The site already emits BlogPosting for every dated article and an ItemList
 for /articles/, /papers/, /projects/. This module layers two more types:
 
-* :func:`inject_tech_article` — adds a richer Article subtype block on
+* :func:`inject_tech_article`, adds a richer Article subtype block on
   every dated post. The type is chosen at runtime:
 
   - **ScholarlyArticle** when the article cites at least
@@ -23,11 +23,11 @@ for /articles/, /papers/, /projects/. This module layers two more types:
   block remains untouched so the postbuild gates (``article_furniture``,
   ``seo``, ``build_translations``) keep matching their substrings.
 
-* :func:`inject_software_source_code` — for /projects/index.html only,
+* :func:`inject_software_source_code`, for /projects/index.html only,
   replaces the plain ListItem entries (already injected by
   postbuild.inject_itemlist) with ``SoftwareSourceCode``-typed items
   carrying ``programmingLanguage``, ``codeRepository``, and
-  ``applicationCategory``. Parses the rendered card markup —
+  ``applicationCategory``. Parses the rendered card markup:
   no separate source-of-truth maintenance.
 
 Both functions are pure ``(html) -> html``. Insertion happens before
@@ -47,11 +47,13 @@ from _build_clock import build_now
 from postbuild_lib.blogposting import drop_css_dimensions
 
 PUBLIC = Path("public")
+# A page title's brand suffix, which a headline leaves out.
+_BRAND_SUFFIX_RE = re.compile(r"\s+[\u00b7\u2014|]\s+Sebastien Rousseau$")
 SITE = "https://sebastienrousseau.com"
 
 
 # ---------------------------------------------------------------------------
-# TechArticle — adds a richer Article subtype on technical posts.
+# TechArticle: adds a richer Article subtype on technical posts.
 # ---------------------------------------------------------------------------
 
 # Map keyword tokens (lowercased) → programming language label.
@@ -130,7 +132,7 @@ def _detect_dependencies(keywords_lower: str) -> list[str]:
 def _is_dated_article(page: Path) -> bool:
     """Dated post pages live at ``public/YYYY-MM-DD-slug/index.html`` for
     English; localized copies live at ``public/<lang>/YYYY-MM-DD-slug/``.
-    We accept both — the URL we report comes from <link rel="canonical">.
+    We accept both: the URL we report comes from <link rel="canonical">.
     """
     parts = page.relative_to(PUBLIC).parts
     if not parts or parts[-1] != "index.html":
@@ -147,13 +149,13 @@ def _page_lang(html: str) -> str:
 # A page with at least this many distinct primary-source citations
 # (NIST / ISO / BIS / IETF / …) earns the ScholarlyArticle subtype.
 # Below the threshold we still emit TechArticle. Six is the heuristic
-# used by the BIS Working Paper style sheet — fewer than six and the
+# used by the BIS Working Paper style sheet: fewer than six and the
 # piece reads as commentary; six or more and it reads as research.
 SCHOLARLY_CITATION_THRESHOLD = 6
 
 # Google News Top Stories carousel admits articles published within
 # the last 48 hours. Above this cutoff a NewsArticle block has no
-# practical effect — the article is still discoverable via TechArticle
+# practical effect: the article is still discoverable via TechArticle
 # / ScholarlyArticle / BlogPosting, but the carousel slot has passed.
 NEWS_FRESHNESS_HOURS = 48
 
@@ -244,7 +246,7 @@ def _tech_article_graph(
       The citation array is duplicated into the new block so AI engines
       and academic-graph crawlers walking just the ScholarlyArticle node
       still see the full provenance chain.
-    * ``TechArticle`` otherwise — with ``programmingLanguage`` and
+    * ``TechArticle`` otherwise, with ``programmingLanguage`` and
       ``dependencies`` populated when the keyword set names them.
     """
     title_m = _title_re.search(html)
@@ -252,7 +254,7 @@ def _tech_article_graph(
     if not title_m or not canon_m:
         return None
 
-    # Late import to avoid a circular at module load — article_furniture
+    # Late import to avoid a circular at module load: article_furniture
     # already imports from postbuild_lib.seo, so going the other way
     # via top-level import would close the loop.
     from postbuild_lib.blogposting import inherited_fields
@@ -262,7 +264,7 @@ def _tech_article_graph(
     is_scholarly = len(citations) >= SCHOLARLY_CITATION_THRESHOLD
     keywords, languages, dependencies = _detect_kw_signals(html)
 
-    headline = _html.unescape(title_m.group(1)).split(" — ")[0].strip()
+    headline = _BRAND_SUFFIX_RE.sub("", _html.unescape(title_m.group(1))).strip()
     url = _html.unescape(canon_m.group(1))
     graph: dict[str, object] = {
         "@context": "https://schema.org",
@@ -287,7 +289,7 @@ def _tech_article_graph(
 
 def inject_tech_article(page: Path, html: str) -> str:
     """Add a TechArticle (or ScholarlyArticle, when citation-heavy)
-    JSON-LD block to every dated post page. Idempotent — skipped if a
+    JSON-LD block to every dated post page. Idempotent: skipped if a
     TechArticle or ScholarlyArticle block already exists on the page,
     or if the page isn't a dated post."""
     if not _is_dated_article(page):
@@ -303,7 +305,7 @@ def inject_tech_article(page: Path, html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# NewsArticle — Google News Top Stories carousel signal for fresh posts.
+# NewsArticle: Google News Top Stories carousel signal for fresh posts.
 # ---------------------------------------------------------------------------
 
 
@@ -331,7 +333,7 @@ def _news_article_graph(
     if not _is_fresh_for_news(date_pub, now):
         return None
 
-    headline = _html.unescape(title_m.group(1)).split(" — ")[0].strip()
+    headline = _BRAND_SUFFIX_RE.sub("", _html.unescape(title_m.group(1))).strip()
     url = _html.unescape(canon_m.group(1))
     graph: dict[str, object] = {
         "@context": "https://schema.org",
@@ -399,7 +401,7 @@ def inject_news_article(
 
 
 # ---------------------------------------------------------------------------
-# SoftwareSourceCode — projects listing only.
+# SoftwareSourceCode: projects listing only.
 # ---------------------------------------------------------------------------
 
 _card_re = re.compile(
@@ -432,7 +434,7 @@ def _strip(s: str) -> str:
 
 def _category_label(section_title: str) -> str:
     """Coarse mapping from a /projects/ section heading to a Schema.org
-    applicationCategory value. Keep these short — they're consumed by
+    applicationCategory value. Keep these short: they're consumed by
     AI agents, not displayed to humans."""
     t = section_title.lower()
     if "payment" in t:
@@ -451,7 +453,7 @@ def _category_label(section_title: str) -> str:
 def _languages_from_eyebrow(eyebrow_text: str) -> list[str]:
     """The eyebrow has the shape ``Featured · Python · ISO 20022``. Split
     on '·' and pick tokens that match the language vocabulary. ``go`` is
-    too generic — only an exact match counts; other keys accept substring
+    too generic: only an exact match counts; other keys accept substring
     so eyebrow ``JS`` matches the canonical ``JavaScript`` label."""
     languages: list[str] = []
     for tok in (t.strip() for t in eyebrow_text.split("·")):
@@ -504,7 +506,7 @@ def _build_software_source_code(
     if "github.com/sebastienrousseau/" in href:
         record["codeRepository"] = href
     elif href.startswith("https://") and "github" not in href:
-        # Project sites (pain001.com, kyberlib.com, …) — link the
+        # Project sites (pain001.com, kyberlib.com, …): link the
         # canonical sebastienrousseau GitHub org as the repo holder.
         slug = name.lower().replace(" ", "-")
         record["codeRepository"] = f"https://github.com/sebastienrousseau/{slug}"
@@ -561,7 +563,7 @@ def build_projects_source_code(html: str) -> str | None:
                 "@type": "ListItem",
                 "position": rec["position"],
                 # `name` is required on ListItem itself by the Schema.org
-                # validator — we mirror the inner item's name on the
+                # validator: we mirror the inner item's name on the
                 # ListItem so both the wrapper and `item` carry it.
                 "name": rec["name"],
                 "item": {k: v for k, v in rec.items() if k != "position"},
@@ -576,7 +578,7 @@ def inject_software_source_code(page: Path, html: str) -> str:
     """Emit a SoftwareSourceCode-typed ItemList on /projects/index.html.
 
     Does NOT replace the existing plain ItemList that inject_itemlist
-    already emits — the two are complementary (one is generic page-card
+    already emits: the two are complementary (one is generic page-card
     enumeration, the other is the rich software graph). Search engines
     pick the more specific type.
     """
@@ -591,7 +593,7 @@ def inject_software_source_code(page: Path, html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Article identity — one page, one entity
+# Article identity: one page, one entity
 # ---------------------------------------------------------------------------
 #
 # A dated post carried two Article-family nodes that disagreed about which
@@ -653,7 +655,7 @@ def _align_main_entity(node: dict, canonical: str) -> bool:
 
 def _align_dates(node: dict) -> bool:
     """Give a date-only ``dateModified`` the same shape as ``datePublished``
-    so the two are comparable — it shipped as "2026-08-04" beside a full
+    so the two are comparable: it shipped as "2026-08-04" beside a full
     ISO-8601 ``datePublished``."""
     modified = node.get("dateModified")
     if not isinstance(modified, str) or not _DATE_ONLY_RE.match(modified):
@@ -725,7 +727,7 @@ def align_article_identity(html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# FAQPage — mark up the answers that are already written
+# FAQPage: mark up the answers that are already written
 # ---------------------------------------------------------------------------
 #
 # Articles carry a real "Frequently Asked Questions" section with genuine
@@ -738,11 +740,11 @@ def align_article_identity(html: str) -> str:
 #
 # Three renderings of the same section exist in the tree and all are handled:
 #
-#   1. <p><strong>Q?</strong><br />A</p>          — what dated articles ship
-#   2. <p><strong>Q?</strong></p><p>A</p>         — the shape _convert_faq_to_qa
+#   1. <p><strong>Q?</strong><br />A</p>: what dated articles ship
+#   2. <p><strong>Q?</strong></p><p>A</p>: the shape _convert_faq_to_qa
 #                                                   expects (it never matched 1)
 #   3. <details class="qa-item"><summary class="qa-q">Q</summary>
-#        <div class="qa-a">A</div></details>      — /projects/, /papers/
+#        <div class="qa-a">A</div></details>: /projects/, /papers/
 #
 # Only the FAQ section is read: matching starts at the FAQ <h2> and stops at
 # the next <h2> or the end of the article, so a bolded lead-in elsewhere in
@@ -833,7 +835,7 @@ def _extract_qa_pairs(section: str) -> list[tuple[str, str]]:
 def inject_faq_schema(page: Path, html: str) -> str:
     """Emit ``FAQPage`` JSON-LD for a page whose FAQ section has real Q&A.
 
-    Idempotent — a page that already carries a FAQPage node is left alone.
+    Idempotent: a page that already carries a FAQPage node is left alone.
     No-op when there is no FAQ section or no pair clears the minimum answer
     length, so listing and identity-only pages pass through untouched."""
     if "FAQPage" in html:
@@ -868,7 +870,7 @@ def inject_faq_schema(page: Path, html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Dataset — the index and scorecard articles carry the scoring framework that
+# Dataset: the index and scorecard articles carry the scoring framework that
 # earns the name, and it lived in HTML tables only. Dataset is the type Google
 # Dataset Search indexes and the one an answer engine can attribute, so
 # publishing it is what makes the index citable rather than merely readable.
@@ -928,7 +930,7 @@ def _dataset_graph(entry: dict) -> dict:
 def inject_dataset(page: Path, html: str) -> str:
     """Add a Dataset block to an article that declares an index table.
 
-    Idempotent — skipped when the page already carries one, or when the slug
+    Idempotent: skipped when the page already carries one, or when the slug
     is not in the manifest.
     """
     if '"@type":"Dataset"' in html or '"@type": "Dataset"' in html:

@@ -1,7 +1,7 @@
 ---
 title: "KI-Prompt-Engineering 2024: Techniken, die funktionieren"
 subtitle: "Die Mensch-Maschine-Interaktion durch Fortschritte bei benutzerdefinierten Instruktionen neu gestalten"
-description: "Entdecken Sie die Fortschritte 2024 im KI-Prompt-Engineering — innovative Trends und Techniken, die Technologie und Finanzwesen revolutionieren."
+description: "Entdecken Sie die Fortschritte 2024 im KI-Prompt-Engineering: innovative Trends und Techniken, die Technologie und Finanzwesen revolutionieren."
 date: "January 23, 2024"
 language: "de"
 locale: "de_DE"

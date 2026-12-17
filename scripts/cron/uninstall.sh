@@ -4,7 +4,7 @@
 # Usage:
 #   bash scripts/cron/uninstall.sh
 #
-# Doesn't touch logs at ~/Library/Logs/sebastienrousseau-publish/ —
+# Doesn't touch logs at ~/Library/Logs/sebastienrousseau-publish/:
 # delete them by hand if you don't want the history.
 
 set -euo pipefail

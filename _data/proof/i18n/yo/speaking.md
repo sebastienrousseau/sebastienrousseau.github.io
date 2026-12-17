@@ -149,7 +149,7 @@ faq:
   - q: Ṣé wàá ṣe ọ̀rọ̀ ìsọ náà ní ìbámu pẹ̀lú ilé-iṣẹ́ wa?
     a: Bẹ́ẹ̀ ni. A ń tún gbogbo ọ̀rọ̀ àkọ́kọ́ kọ́ fún ètò yín, àwọn olùṣàkóso yín, àti àwòrán ọ̀nà yín. A ń sọ̀rọ̀ ṣáájú, ẹ sì ń rí okùn ọ̀rọ̀ náà kí ọjọ́ náà tó dé.
   - q: Ṣé o kò ṣe ojúsàájú sí olùpèsè, àbí títa ọjà ni èyí?
-    a: Kò sí ojúsàájú. Èmi kò ta pápá kankan, èmi kò sì gun orí ìtàgé láti gbé olùpèsè kan lárugẹ. Bí mo bá dárúkọ ohun-èlò kan, nítorí ó bá ibẹ̀ mu ni — bí ó bá sì jẹ́ tèmi, mo ń sọ.
+    a: Kò sí ojúsàájú. Èmi kò ta pápá kankan, èmi kò sì gun orí ìtàgé láti gbé olùpèsè kan lárugẹ. Bí mo bá dárúkọ ohun-èlò kan, nítorí ó bá ibẹ̀ mu ni, bí ó bá sì jẹ́ tèmi, mo ń sọ.
   - q: Ṣé o lè sọ̀rọ̀ lábẹ́ àdéhùn ìkọ̀kọ̀ tàbí lórí àwọn kókó tí ó ní ìfarabalẹ̀?
     a: Bẹ́ẹ̀ ni. Mo ń ṣiṣẹ́ ní ìrọ̀rùn lábẹ́ àdéhùn ìkọ̀kọ̀, mo sì lè ṣàlàyé lórí àwọn ọ̀ràn ìkọ̀kọ̀. Sọ fún mi ohun tí kò gbọ́dọ̀ jáde kúrò nínú yàrá.
   - q: Ṣé o ń rìnrìn-àjò, ìgbà wo sì ni o nílò ìkìlọ̀ ṣáájú?

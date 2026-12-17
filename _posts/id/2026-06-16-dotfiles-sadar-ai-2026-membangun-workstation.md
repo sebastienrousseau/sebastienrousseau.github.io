@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Workstation pengembang dalam pencahayaan redup — melambangkan dotfiles yang sadar AI, reproduktif, dan aman untuk server MCP, penandatanganan SLSA, rahasia age/SOPS, dan paritas multi-shell"
+banner_alt: "Workstation pengembang dalam pencahayaan redup: melambangkan dotfiles yang sadar AI, reproduktif, dan aman untuk server MCP, penandatanganan SLSA, rahasia age/SOPS, dan paritas multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Hak Cipta 2025 - 2026 - Sebastien Rousseau. Seluruh hak cipta dilindungi."
 date: "June 16, 2026"
-description: "Dotfiles sadar AI adalah pola workstation yang aman dan reproduktif untuk era MCP — konfigurasi deklaratif via Chezmoi, rahasia SOPS/age, provenans SLSA Level 3, paritas multi-shell, dan batas sandbox terdefinisi untuk agen AI lokal."
+description: "Dotfiles sadar AI adalah pola workstation yang aman dan reproduktif untuk era MCP: konfigurasi deklaratif via Chezmoi, rahasia SOPS/age, provenans SLSA Level 3, paritas multi-shell, dan batas sandbox terdefinisi untuk agen AI lokal."
 format-detection: "telephone=no"
 hreflang: "id"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles Sadar AI untuk Workstation Pengembang Aman"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles sadar AI pada 2026 memperlakukan workstation pengembang sebagai infrastruktur rantai pasokan — konfigurasi deklaratif yang dikelola chezmoi dengan kesadaran MCP, rilis bertanda SLSA, rahasia age/SOPS, startup sub-detik, dan paritas macOS/Linux/WSL."
+excerpt: "Dotfiles sadar AI pada 2026 memperlakukan workstation pengembang sebagai infrastruktur rantai pasokan: konfigurasi deklaratif yang dikelola chezmoi dengan kesadaran MCP, rilis bertanda SLSA, rahasia age/SOPS, startup sub-detik, dan paritas macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>Ringkasan.</strong> Workstation pengembang bukan lagi sekadar titik akhir; ia adalah peserta aktif dalam rantai pasokan perangkat lunak dan antarmuka langsung bagi bidang kendali AI lokal. Asisten AI berbasis terminal dan server <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> mengeksekusi perintah shell lokal, memeriksa repositori, dan membaca file konfigurasi sensitif secara langsung. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastien Rousseau</a> adalah kerangka kerja open-source deklaratif yang membangun workstation aman dan reproduktif di macOS, Linux, dan Windows Subsystem for Linux (WSL) — mengintegrasikan <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, dan provenans build SLSA Level 3 untuk isolasi rahasia yang memory-safe serta jalur eksekusi terbatas bagi model AI lokal.</p>
+<p class="post-lead-tldr"><strong>Ringkasan.</strong> Workstation pengembang bukan lagi sekadar titik akhir; ia adalah peserta aktif dalam rantai pasokan perangkat lunak dan antarmuka langsung bagi bidang kendali AI lokal. Asisten AI berbasis terminal dan server <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> mengeksekusi perintah shell lokal, memeriksa repositori, dan membaca file konfigurasi sensitif secara langsung. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastien Rousseau</a> adalah kerangka kerja open-source deklaratif yang membangun workstation aman dan reproduktif di macOS, Linux, dan Windows Subsystem for Linux (WSL): mengintegrasikan <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, dan provenans build SLSA Level 3 untuk isolasi rahasia yang memory-safe serta jalur eksekusi terbatas bagi model AI lokal.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Workstation adalah infrastruktur rantai pasokan.</strong> Konfigurasi lingkungan pengembang harus diperlakukan dengan ketelitian deklaratif yang sama seperti deployment server produksi, menghilangkan pergeseran konfigurasi manual.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Menjembatani celah antara konfigurasi workstation deklaratif dan rantai pasokan perangkat lunak yang aman di era model AI lokal dan alat pengembang agentik.
 
-Titik rujukan open-source untuk artikel ini adalah [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — konfigurasi workstation deklaratif"). Repositori ini diposisikan sebagai: dotfiles deklaratif untuk macOS, Linux, dan WSL, menawarkan paritas multi-shell, startup sub-detik, rilis bertanda SLSA, dan konfigurasi sadar AI/MCP.
+Titik rujukan open-source untuk artikel ini adalah [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: konfigurasi workstation deklaratif"). Repositori ini diposisikan sebagai: dotfiles deklaratif untuk macOS, Linux, dan WSL, menawarkan paritas multi-shell, startup sub-detik, rilis bertanda SLSA, dan konfigurasi sadar AI/MCP.
 
 ## Mengapa Proyek Open-Source Ini Penting pada 2026
 
@@ -135,13 +135,13 @@ Lanskap keamanan lingkungan pengembangan telah bergeser secara radikal dengan mu
 
 Jika lingkungan lokal pengembang tidak memiliki batas yang ketat, alat AI otonom ini dapat secara tidak sengaja membaca data pribadi sensitif, membocorkan kredensial cloud ke API LLM publik, atau mengeksekusi paket berbahaya selama build otomatis.
 
-Berdasarkan Digital Operational Resilience Act (DORA) dan NIST Cybersecurity Framework (CSF) 2.0, institusi keuangan secara hukum diwajibkan memverifikasi provenans dan integritas keamanan setiap perangkat yang mengakses rantai pasokan perangkat lunak. "Laptop snowflake" — konfigurasi yang dikonfigurasi manual, tidak teraudit, dan bergeser — tidak lagi sesuai dengan standar perbankan global.
+Berdasarkan Digital Operational Resilience Act (DORA) dan NIST Cybersecurity Framework (CSF) 2.0, institusi keuangan secara hukum diwajibkan memverifikasi provenans dan integritas keamanan setiap perangkat yang mengakses rantai pasokan perangkat lunak. "Laptop snowflake" (konfigurasi yang dikonfigurasi manual, tidak teraudit, dan bergeser) tidak lagi sesuai dengan standar perbankan global.
 
 [Dotfiles Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) menyelesaikan masalah ini. Ini adalah kerangka kerja manajemen workstation deklaratif open-source yang membangun workstation pengembang yang aman dan reproduktif. Dengan menegakkan baseline konfigurasi standar yang dapat diaudit, proyek ini memberikan Return on Resilience (RoR) tinggi, mengurangi waktu onboarding pengembang dari mingguan menjadi jam dan melindungi rantai pasokan keuangan sensitif dari kerentanan endpoint.
 
 ## Lensa Arsitektur Workstation Sadar AI 2026
 
-Kerangka kerja dotfiles beroperasi sebagai pengelola lingkungan deklaratif yang aman — semua shell lokal, alat, dan rahasia dikelola, diaudit, dan diisolasi secara sistematis:
+Kerangka kerja dotfiles beroperasi sebagai pengelola lingkungan deklaratif yang aman: semua shell lokal, alat, dan rahasia dikelola, diaudit, dan diisolasi secara sistematis:
 
 | Lapisan | Keputusan Desain | Mengapa Penting | Risiko Jika Salah Kelola |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Untuk menjaga keamanan mutlak di seluruh estat pengembangan, Chief Information S
 
 ## Mengapa Konfigurasi Deklaratif adalah Inti Keamanan Workstation
 
-Pendekatan tradisional untuk setup workstation pengembang sangat manual, menghasilkan "laptop snowflake" — lingkungan di mana konfigurasi bergeser seiring waktu saat pengembang menginstal alat khusus, menyesuaikan variabel, dan memodifikasi skrip lokal. Pergeseran ini menciptakan beberapa kerentanan kritis:
+Pendekatan tradisional untuk setup workstation pengembang sangat manual, menghasilkan "laptop snowflake": lingkungan di mana konfigurasi bergeser seiring waktu saat pengembang menginstal alat khusus, menyesuaikan variabel, dan memodifikasi skrip lokal. Pergeseran ini menciptakan beberapa kerentanan kritis:
 
 1. **Konfigurasi bayangan tidak terlacak.** Laptop yang bergeser sering menjalankan paket perangkat lunak yang usang dan rentan atau skrip lokal yang melewati alat keamanan korporat.
 2. **Kebocoran rahasia.** Pengembang sering melakukan hardcode kunci API, token GitHub, atau kredensial AWS langsung ke skrip teks biasa atau profil shell, membuatnya sangat rentan terhadap pencurian.
@@ -250,7 +250,7 @@ MCP adalah standar terbuka yang memungkinkan model AI mengeksekusi alat lokal de
 
 **Shell mana yang didukung kerangka kerja?**
 
-Bash, Zsh, Fish, Nushell, dan PowerShell — dengan paritas di macOS, Linux, dan WSL sehingga perilaku perintah tetap identik tidak peduli terminal mana yang dibuka pengembang.
+Bash, Zsh, Fish, Nushell, dan PowerShell: dengan paritas di macOS, Linux, dan WSL sehingga perilaku perintah tetap identik tidak peduli terminal mana yang dibuka pengembang.
 
 ## Referensi
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 年銀行レジリエンス指数のビジュアルキーとして用いられる抽象建築写真 — AI リスク、クラウド集中、量子安全セキュリティ、決済の継続性、重要なサードパーティ依存性を 1 つのオペレーショナル・レジリエンスのスコアボードへと統合"
+banner_alt: "2026 年銀行レジリエンス指数のビジュアルキーとして用いられる抽象建築写真：AI リスク、クラウド集中、量子安全セキュリティ、決済の継続性、重要なサードパーティ依存性を 1 つのオペレーショナル・レジリエンスのスコアボードへと統合"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "2026 年銀行レジリエンス指数:AI・クラウド・量子"
 short_name: "sebastienrousseau"
 subtitle: "オペレーショナル・レジリエンスはいまや AI システム、クラウド基盤、暗号依存性、決済レール、サードパーティ・プロバイダーにまたがり、銀行には統合指数が必要です。"
 tags: "銀行レジリエンス, DORA, AI リスク, クラウド集中, 量子リスク, 決済レジリエンス"
-excerpt: "2026 年の銀行レジリエンス指数 — AI リスク、クラウド集中、量子安全移行、決済の継続性、重要なサードパーティ依存性を、取締役会と監督当局がともに読める 1 つのオペレーショナル・レジリエンスのスコアボードへと統合します。"
+excerpt: "2026 年の銀行レジリエンス指数：AI リスク、クラウド集中、量子安全移行、決済の継続性、重要なサードパーティ依存性を、取締役会と監督当局がともに読める 1 つのオペレーショナル・レジリエンスのスコアボードへと統合します。"
 theme-color: "0, 83, 191"
 title: "2026 年銀行レジリエンス指数:AI、クラウド、量子、決済、サードパーティ集中リスク"
 url: "https://sebastienrousseau.com/ja/2026-06-08-ginkou-resilience-shisuu-2026"
@@ -90,7 +90,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>要点。</strong>2026 年の銀行レジリエンス指数 — AI リスク、クラウド集中、量子安全移行、決済の継続性、重要なサードパーティ依存性を、5 つの独立したコンプライアンスのサイロとしてではなく、まとめて測定します。</p>
+<p class="post-lead-tldr"><strong>要点。</strong>2026 年の銀行レジリエンス指数：AI リスク、クラウド集中、量子安全移行、決済の継続性、重要なサードパーティ依存性を、5 つの独立したコンプライアンスのサイロとしてではなく、まとめて測定します。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>レジリエンスはもはやドメインごとではありません。</strong>AI、クラウド、暗号、決済、サードパーティは相互依存する 1 つの障害面を形成しており、本指数は構成要素ではなくシステム全体を測定します。</li>

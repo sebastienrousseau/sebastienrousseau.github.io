@@ -12,7 +12,7 @@ keywords: "AI, ऑडियो, Whisper, अनुवाद, भाषण-पह
 
 [**Audio Analyser ⧉**][00], apoyándose में Microsoft Azure AI Platform, redefine वह panorama के análisis का वे डेटा का audio. Esta उपकरण प्रदान करता है एक conversión speech-to-text avanzada, एक análisis का texto exhaustivo, insights accionables और traducciones fluidas, proporcionando eficientemente analíticas detalladas से शुरू होकर वे डेटा का audio. Es एक activo अत्यावश्यक के लिए sectores जैसे वह estudio का बाज़ार, वे centros का contacto, वह servicio को cliente, वह sanidad, वह बैंकिंग और वे वित्त, transformando वह manera में जो interpretamos और utilizamos वह जानकारी का audio.
 
-En वह बाज़ार actual impulsado द्वारा वह experiencia, वह capacidad का analizar rápidamente वे डेटा का audio के cliente —llamadas, chats, mensajes का voz— se है vuelto अत्यावश्यक के लिए proporcionar एक soporte excepcional. Con expectativas crecientes, वह analítica का voz nativa जैसे **Audio Analyser** marca वह diferencia के लिए वे उद्यम जो desean retener को उसके ग्राहक और cultivar relaciones duraderas.
+En वह बाज़ार actual impulsado द्वारा वह experiencia, वह capacidad का analizar rápidamente वे डेटा का audio के cliente (llamadas, chats, mensajes का voz) se है vuelto अत्यावश्यक के लिए proporcionar एक soporte excepcional. Con expectativas crecientes, वह analítica का voz nativa जैसे **Audio Analyser** marca वह diferencia के लिए वे उद्यम जो desean retener को उसके ग्राहक और cultivar relaciones duraderas.
 
 Impulsado द्वारा Microsoft Azure AI, **Audio Analyser** va अधिक allá का वह transcripción básica के लिए उजागर करना insights accionables का cada interacción का servicio. Sus capacidades punteras में lenguaje natural tratan instantáneamente अधिक का 100 lenguas, analizan वह texto में busca का sentimientos e intenciones और generan indicadores impactantes sobre वे puntos का contacto críticos जो वे ग्राहक mencionan अधिक.
 
@@ -47,7 +47,7 @@ A medida जो वह mundo se vuelve अधिक dependiente का वह b�
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** AI-संचालित ऑडियो-विश्लेषण, बोलने वालों की पहचान, भाषाई पहचान और अनुवाद का परिचय। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** AI-संचालित ऑडियो-विश्लेषण, बोलने वालों की पहचान, भाषाई पहचान और अनुवाद का परिचय। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -123,7 +123,7 @@ En suma, **Audio Analyser** reinventa lo संभव के लिए वह ut
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Fundamento técnico — निर्मित sobre lo sólido
+## Fundamento técnico: निर्मित sobre lo sólido
 
 ### El papel का वह IA Azure में एक análisis preciso
 

@@ -82,7 +82,7 @@ if [ -f "$KEY_FILE" ] && [ -f "$PUB_FILE" ]; then
       rm -f "$KEY_FILE" "$PUB_FILE" "$PUB_PUBLISHED"
       ok "removed old keypair"
     else
-      die "aborted — re-run with the correct passphrase"
+      die "aborted: re-run with the correct passphrase"
     fi
   fi
 fi
@@ -108,7 +108,7 @@ ok "sigstore-bundles/cosign.pub up to date"
 
 say "Activating config"
 if [ ! -f "$CONFIG" ]; then
-  [ -f "$CONFIG_TEMPLATE" ] || die "missing $CONFIG_TEMPLATE — re-pull main"
+  [ -f "$CONFIG_TEMPLATE" ] || die "missing $CONFIG_TEMPLATE: re-pull main"
   cp "$CONFIG_TEMPLATE" "$CONFIG"
   ok "copied config.example.json → config.json"
 else
@@ -120,11 +120,11 @@ fi
 export COSIGN_KEY_PATH="$KEY_FILE"
 say "Running ./build.sh (signing every dated article)"
 if ./build.sh >/tmp/sigstore-build.log 2>&1; then
-  ok "build succeeded — log at /tmp/sigstore-build.log"
+  ok "build succeeded: log at /tmp/sigstore-build.log"
 else
   warn "build returned non-zero. Tail:"
   tail -20 /tmp/sigstore-build.log >&2
-  die "build failed — see /tmp/sigstore-build.log"
+  die "build failed: see /tmp/sigstore-build.log"
 fi
 
 # --- step 7: verify outputs ------------------------------------------
@@ -132,7 +132,7 @@ fi
 say "Verifying signature output"
 n=$(find sigstore-bundles -name '*.bundle' -type f 2>/dev/null | wc -l | tr -d ' ')
 if [ "$n" -lt 1 ]; then
-  die "no .bundle files in sigstore-bundles — signing did not run. Check $CONFIG and the sigstore line of /tmp/sigstore-build.log"
+  die "no .bundle files in sigstore-bundles: signing did not run. Check $CONFIG and the sigstore line of /tmp/sigstore-build.log"
 fi
 ok "$n signed bundle(s) in sigstore-bundles/"
 

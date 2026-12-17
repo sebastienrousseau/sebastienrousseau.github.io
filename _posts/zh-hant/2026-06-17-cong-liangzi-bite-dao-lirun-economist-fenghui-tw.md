@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "倫敦 Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會現場——象徵量子科技從物理研究跨入企業級工作流"
+banner_alt: "倫敦 Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會現場：象徵量子科技從物理研究跨入企業級工作流"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察——13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
+description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察：13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
 format-detection: "telephone=no"
 hreflang: "zh-hant"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察——13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
+item_description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察：13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察——13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
+twitter_description: "Economist Impact 第五屆 Commercialising Quantum Global 2026 高峰會的董事會層級洞察：13 億美元資金浪潮、無悔型混合運算堆疊、後量子密碼學遷移的迫切性、量子感測商業化,以及 HSBC 的直言:等待即是非受迫性失誤。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 的識別標誌"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Intallura 博士主張,金融機構常見的「觀望」做法,實為建立於�
 
 - **近期投資回報是真實的。**在實證測試中,HSBC 已超越目前正式環境中的模型表現、將量子工作串接至業務其他環節、運用量子深化與部分大型客戶的關係,並為 **HSBC Innovation Banking** 引入可觀的新業務。
 - **量子是陡峭的採用曲線。**在高度受監理的組織內建立能力、訂定策略、爭取資金與執行實驗循環,並非短期任務。流程須系統化地測試,並針對該技術調整適配。
-- **量子是一個生態系。**沒有任何單一玩家能獨自抵達。HSBC 執行過的每一篇研究、每一項 POC 與試點,皆與量子供應商密切協作——某些情境下,協作更延伸至學界、監理機關與政府。
+- **量子是一個生態系。**沒有任何單一玩家能獨自抵達。HSBC 執行過的每一篇研究、每一項 POC 與試點,皆與量子供應商密切協作：某些情境下,協作更延伸至學界、監理機關與政府。
 
 **收尾的董事會指令:***「容錯到來的那一天你會需要的能力,正是你現在要建立的能力。」*
 
@@ -228,7 +228,7 @@ graph TD
 ## 07. 常見問答
 
 **什麼是「先收割、後解密」(SNDL)?為何今日就重要?**
-SNDL 是指今日攔截並儲存加密資料,意圖在具備密碼學意義的量子電腦問世時加以解密的做法。長壽命的敏感資料集——智慧財產、客戶紀錄、政府通訊——已成為攻擊目標。遷移至 NIST ML-KEM 是董事會無法再延遲的受託決策。
+SNDL 是指今日攔截並儲存加密資料,意圖在具備密碼學意義的量子電腦問世時加以解密的做法。長壽命的敏感資料集（智慧財產、客戶紀錄、政府通訊）已成為攻擊目標。遷移至 NIST ML-KEM 是董事會無法再延遲的受託決策。
 
 **為何量子感測是首波商用,而非運算?**
 量子感測器以亞原子精度量測物理常數,無需量子運算所要求的容錯硬體。量子時鐘、重力儀與慣性感測器,已試點部署於 GPS 獨立導航、超穩定電網與深空通訊。

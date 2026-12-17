@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 28, 2026"
-description: "DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti ọba lori dátà ń pa pọ̀ di akopọ ìbámu kan ṣoṣo fún àwọn báńkì ní 2026 — ìbéèrè ìlànà ni."
+description: "DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti ọba lori dátà ń pa pọ̀ di akopọ ìbámu kan ṣoṣo fún àwọn báńkì ní 2026: ìbéèrè ìlànà ni."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, ọba lori dátà báńkì, ìfaradà ICT, ewu ìṣàkójọ cloud, ìbámu AI iṣẹ́ ìnáwó, ìpín ewu giga AI"
 language: "yo"
-excerpt: "DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti ọba lori dátà ń pa pọ̀ di akopọ ìbámu kan ṣoṣo fún àwọn báńkì ní 2026. Ìbéèrè ìlànà ni ìbáwí àpẹẹrẹ — ṣíṣe ìbámu, ìṣàkóso AI, ẹ̀rí ìfaradà ICT, àti àṣàyàn dátà ọba gẹ́gẹ́ bí ìkọ́lé kan, kìí ṣe ètò márùn-ún tó wà ní ìbámu."
+excerpt: "DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti ọba lori dátà ń pa pọ̀ di akopọ ìbámu kan ṣoṣo fún àwọn báńkì ní 2026. Ìbéèrè ìlànà ni ìbáwí àpẹẹrẹ: ṣíṣe ìbámu, ìṣàkóso AI, ẹ̀rí ìfaradà ICT, àti àṣàyàn dátà ọba gẹ́gẹ́ bí ìkọ́lé kan, kìí ṣe ètò márùn-ún tó wà ní ìbámu."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Akopọ ìbámu báńkì 2026 — ìfaradà DORA, sísọfúnni EU AI Act, ìṣàkóso dátà ọba, àkọsílẹ̀ AI, ìṣàkójọ cloud, àti ẹ̀rí olùpèsè ẹlẹgbẹ́ẹ kẹta."
+item_description: "Akopọ ìbámu báńkì 2026: ìfaradà DORA, sísọfúnni EU AI Act, ìṣàkóso dátà ọba, àkọsílẹ̀ AI, ìṣàkójọ cloud, àti ẹ̀rí olùpèsè ẹlẹgbẹ́ẹ kẹta."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Akopọ ìbámu báńkì 2026 — ìfaradà DORA, sísọfúnni EU AI Act, ìṣàkóso dátà ọba, àkọsílẹ̀ AI, ìṣàkójọ cloud, àti ẹ̀rí olùpèsè ẹlẹgbẹ́ẹ kẹta."
+twitter_description: "Akopọ ìbámu báńkì 2026: ìfaradà DORA, sísọfúnni EU AI Act, ìṣàkóso dátà ọba, àkọsílẹ̀ AI, ìṣàkójọ cloud, àti ẹ̀rí olùpèsè ẹlẹgbẹ́ẹ kẹta."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti àwọn òfin ọba lori dátà ń pa pọ̀ ní 2026 di akopọ ìbámu kan ṣoṣo fún àwọn báńkì. Ìbéèrè ìlànà ti yí padà láti "èwo nínú àwọn ìlànà ni a yóò gbé kalẹ̀" sí "èwo nínú àwọn ìkọ́lé ni yóò ṣètò gbogbo márùn-ún" — ṣíṣe ẹ̀rí ìfaradà ICT, ìpín ewu AI, àkọsílẹ̀ ipilẹ̀ òfin, ààlà ìṣàkójọ ẹlẹgbẹ́ẹ kẹta, àti àṣàyàn dátà ọba nípasẹ̀ àwòkọ́ṣe iṣẹ́ kan tí àwọn alábojútó lè ṣàyẹ̀wò. Ètò márùn-ún tó wà ní ìbámu ń kọ́ ewu iṣẹ́ ọdún mẹ́wàá tí ń bọ̀; ìpele ìṣètò kan pẹ̀lú ẹ̀rí tó ṣe wíwọ̀n ni yóò borí.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, ewu ìṣàkójọ cloud, àti àwọn òfin ọba lori dátà ń pa pọ̀ ní 2026 di akopọ ìbámu kan ṣoṣo fún àwọn báńkì. Ìbéèrè ìlànà ti yí padà láti "èwo nínú àwọn ìlànà ni a yóò gbé kalẹ̀" sí "èwo nínú àwọn ìkọ́lé ni yóò ṣètò gbogbo márùn-ún": ṣíṣe ẹ̀rí ìfaradà ICT, ìpín ewu AI, àkọsílẹ̀ ipilẹ̀ òfin, ààlà ìṣàkójọ ẹlẹgbẹ́ẹ kẹta, àti àṣàyàn dátà ọba nípasẹ̀ àwòkọ́ṣe iṣẹ́ kan tí àwọn alábojútó lè ṣàyẹ̀wò. Ètò márùn-ún tó wà ní ìbámu ń kọ́ ewu iṣẹ́ ọdún mẹ́wàá tí ń bọ̀; ìpele ìṣètò kan pẹ̀lú ẹ̀rí tó ṣe wíwọ̀n ni yóò borí.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìjọba márùn-ún jẹ́ ìṣòro ìkọ́lé kan.</strong> DORA (ìfaradà ICT) + AI Act (ewu àwòkọ́ṣe) + GDPR (dátà) + ìṣàkójọ cloud + ọba lori dátà jẹ́ àwọn igun ọ̀tọ̀ọ̀tọ̀ nínú ìbéèrè ìbojútó kan náà: ǹjẹ́ o lè fi ẹ̀rí ìṣàkóso hàn láti ìbẹ̀rẹ̀ dé òpin?</li>
-  <li><strong>Ẹ̀rí ni èso, kìí ṣe ìlànà.</strong> Àwọn alábojútó fẹ́ ohun èlò tó ṣe àyẹ̀wò — ìpín ewu, àkọsílẹ̀ ìṣẹ̀lẹ̀, ìwé àwòkọ́ṣe, àwòrán olùṣiṣẹ́ abẹ́ — tí a ṣe gẹ́gẹ́ bí ọmọ ẹgbẹ́ iṣẹ́, kìí ṣe èyí tí a kó jọ ní ẹ̀rù kí àyẹ̀wò tó dé.</li>
+  <li><strong>Ẹ̀rí ni èso, kìí ṣe ìlànà.</strong> Àwọn alábojútó fẹ́ ohun èlò tó ṣe àyẹ̀wò (ìpín ewu, àkọsílẹ̀ ìṣẹ̀lẹ̀, ìwé àwòkọ́ṣe, àwòrán olùṣiṣẹ́ abẹ́) tí a ṣe gẹ́gẹ́ bí ọmọ ẹgbẹ́ iṣẹ́, kìí ṣe èyí tí a kó jọ ní ẹ̀rù kí àyẹ̀wò tó dé.</li>
   <li><strong>Ọba lori dátà ti di ààlà àpẹẹrẹ.</strong> Àwọn ìpinnu nípa ibi tí dátà ń gbé, ètò ìjáde, àti ọ̀nà ẹ̀ka-òfin ti wọ ìkọ́lé pẹpẹ 2026, kìí ṣe ìṣàlàyé òfin lásán.</li>
-  <li><strong>Ìṣàkóso AI ń ṣiṣẹ́ ní àkókò gangan.</strong> Ìpín ewu giga AI Act, ìbojútó lẹ́yìn ọjà, àti ìròyìn ìṣẹ̀lẹ̀ nílò ẹ̀rí tó yára bíi iṣẹ́ — ìròyìn ìpamọ́ kò lè bá rí.</li>
+  <li><strong>Ìṣàkóso AI ń ṣiṣẹ́ ní àkókò gangan.</strong> Ìpín ewu giga AI Act, ìbojútó lẹ́yìn ọjà, àti ìròyìn ìṣẹ̀lẹ̀ nílò ẹ̀rí tó yára bíi iṣẹ́: ìròyìn ìpamọ́ kò lè bá rí.</li>
   <li><strong>Pípín jẹ́ ọ̀tá.</strong> Ẹgbẹ́ ìbámu márùn-ún, irinṣẹ́ márùn-ún, ibi ìpamọ́ ẹ̀rí márùn-ún = ìkùnà àyẹ̀wò ní ọjọ́ iwájú. Ìpele ìṣètò kan pẹ̀lú ètò ọrọ̀-ajé tó ṣe wíwọ̀n ni yóò borí.</li>
 </ul>
 </aside>

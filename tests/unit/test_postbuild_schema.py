@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for the postbuild structured-data passes — word count,
+"""Tests for the postbuild structured-data passes: word count,
 about/mentions graph, HowTo JSON-LD, and FAQ-to-QAPage conversion.
 
 Split out of test_postbuild.py; tests are verbatim copies.
@@ -49,7 +49,7 @@ def test_compute_word_count_strips_aside_blocks():
 
 
 # ---------------------------------------------------------------------------
-# _convert_faq_to_qa — FAQ → <details qa-item> rewrite
+# _convert_faq_to_qa: FAQ → <details qa-item> rewrite
 # ---------------------------------------------------------------------------
 
 

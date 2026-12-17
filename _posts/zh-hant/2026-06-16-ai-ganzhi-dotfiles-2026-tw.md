@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "低光環境下的開發者工作站——象徵具 AI 意識、可重現、安全的 dotfiles,涵蓋 MCP 伺服器、SLSA 簽章、age/SOPS 密鑰與多 shell 一致性"
+banner_alt: "低光環境下的開發者工作站：象徵具 AI 意識、可重現、安全的 dotfiles,涵蓋 MCP 伺服器、SLSA 簽章、age/SOPS 密鑰與多 shell 一致性"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI 意識 dotfiles 是 MCP 時代的安全、可重現工作站模式——以 Chezmoi 進行宣告式組態、SOPS/age 密鑰、SLSA Level 3 來源證明、多 shell 一致性,並為本機 AI 代理設下沙箱邊界。"
+description: "AI 意識 dotfiles 是 MCP 時代的安全、可重現工作站模式：以 Chezmoi 進行宣告式組態、SOPS/age 密鑰、SLSA Level 3 來源證明、多 shell 一致性,並為本機 AI 代理設下沙箱邊界。"
 format-detection: "telephone=no"
 hreflang: "zh-hant"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "2026 AI 意識 dotfiles:安全的開發者工作站"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "2026 年的 AI 意識 dotfiles 將開發者工作站視為供應鏈基礎建設——以 chezmoi 管理的宣告式組態,結合 MCP 意識、SLSA 簽章發行、age/SOPS 密鑰、亞秒啟動,以及 macOS/Linux/WSL 一致性。"
+excerpt: "2026 年的 AI 意識 dotfiles 將開發者工作站視為供應鏈基礎建設：以 chezmoi 管理的宣告式組態,結合 MCP 意識、SLSA 簽章發行、age/SOPS 密鑰、亞秒啟動,以及 macOS/Linux/WSL 一致性。"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>重點速覽。</strong>開發者工作站不再只是端點;它已是軟體供應鏈中的活躍參與者,也是本機 AI 控制平面的直接介面。終端機型 AI 助手與 <a href="https://modelcontextprotocol.io">Model Context Protocol(MCP)</a> 伺服器會直接執行本機 shell 指令、檢視倉庫,並讀取敏感組態檔。<a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau 的 Dotfiles</a> 是一套宣告式、開源框架,可在 macOS、Linux 與 Windows Subsystem for Linux(WSL)上建立安全、可重現的工作站——整合 <a href="https://www.chezmoi.io/">Chezmoi</a>、<a href="https://github.com/getsops/sops">SOPS、age</a> 與 SLSA Level 3 建置來源證明,實現記憶體安全的密鑰隔離,並為呼叫 MCP 工具的本機 AI 模型設下有界執行路徑。</p>
+<p class="post-lead-tldr"><strong>重點速覽。</strong>開發者工作站不再只是端點;它已是軟體供應鏈中的活躍參與者,也是本機 AI 控制平面的直接介面。終端機型 AI 助手與 <a href="https://modelcontextprotocol.io">Model Context Protocol(MCP)</a> 伺服器會直接執行本機 shell 指令、檢視倉庫,並讀取敏感組態檔。<a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau 的 Dotfiles</a> 是一套宣告式、開源框架,可在 macOS、Linux 與 Windows Subsystem for Linux(WSL)上建立安全、可重現的工作站：整合 <a href="https://www.chezmoi.io/">Chezmoi</a>、<a href="https://github.com/getsops/sops">SOPS、age</a> 與 SLSA Level 3 建置來源證明,實現記憶體安全的密鑰隔離,並為呼叫 MCP 工具的本機 AI 模型設下有界執行路徑。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>工作站即供應鏈基礎建設。</strong>開發者環境組態須以與正式環境部署相同的宣告式紀律處理,杜絕人工組態漂移。</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 在本機 AI 模型與代理式開發者工具的時代,銜接宣告式工作站組態與安全軟體供應鏈之間的落差。
 
-本文的開源參照點為 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles——宣告式工作站組態")。該倉庫定位為:面向 macOS、Linux 與 WSL 的宣告式 dotfiles,提供多 shell 一致性、亞秒啟動、SLSA 簽章發行,以及具備 AI/MCP 意識的組態。
+本文的開源參照點為 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles：宣告式工作站組態")。該倉庫定位為:面向 macOS、Linux 與 WSL 的宣告式 dotfiles,提供多 shell 一致性、亞秒啟動、SLSA 簽章發行,以及具備 AI/MCP 意識的組態。
 
 ## 為何此開源專案在 2026 年具備戰略意義
 
@@ -135,13 +135,13 @@ site_software: "Static Site Generator, Rust"
 
 若開發者本機環境缺乏嚴格邊界,這些自主 AI 工具可能無意間讀取敏感個人資料、將雲端憑證外洩至公開 LLM API,或在自動化建置中執行惡意套件。
 
-依據《數位營運韌性法》(DORA)與 NIST 網路安全框架(CSF)2.0,金融機構在法律上必須驗證每一台存取軟體供應鏈裝置的來源與安全完整性。「雪花型筆電」——人工設定、未經稽核、組態不斷漂移——已不再符合全球銀行業標準。
+依據《數位營運韌性法》(DORA)與 NIST 網路安全框架(CSF)2.0,金融機構在法律上必須驗證每一台存取軟體供應鏈裝置的來源與安全完整性。「雪花型筆電」（人工設定、未經稽核、組態不斷漂移）已不再符合全球銀行業標準。
 
 [Sebastien Rousseau 的 Dotfiles](https://github.com/sebastienrousseau/dotfiles) 解決了這個問題。它是一套開源、宣告式的工作站管理框架,可建立安全、可重現的開發者工作站。透過強制執行一致且可稽核的組態基準,本專案提供高韌性回報(Return on Resilience,RoR),將開發者入職時間從數週縮短至數小時,並保護敏感的金融供應鏈免於端點漏洞侵害。
 
 ## 2026 年 AI 意識工作站的架構視角
 
-dotfiles 框架以一個安全、宣告式的環境管理器運作——所有本機 shell、工具與密鑰皆受系統化管理、稽核與隔離:
+dotfiles 框架以一個安全、宣告式的環境管理器運作：所有本機 shell、工具與密鑰皆受系統化管理、稽核與隔離:
 
 | 層次 | 設計決策 | 為何重要 | 處理不當的風險 |
 |---|---|---|---|
@@ -165,7 +165,7 @@ dotfiles 框架以一個安全、宣告式的環境管理器運作——所有�
 
 ## 為何宣告式組態是工作站安全的核心
 
-傳統開發者工作站建置高度仰賴人工,導致「雪花型筆電」——組態隨開發者安裝自訂工具、調整變數與修改本機腳本而逐漸漂移的環境。此種漂移製造數項關鍵漏洞:
+傳統開發者工作站建置高度仰賴人工,導致「雪花型筆電」：組態隨開發者安裝自訂工具、調整變數與修改本機腳本而逐漸漂移的環境。此種漂移製造數項關鍵漏洞:
 
 1. **未追蹤的影子組態。**漂移中的筆電常執行過時、有漏洞的軟體套件或繞過企業安全工具的本機腳本。
 2. **密鑰外洩。**開發者經常將 API 金鑰、GitHub token 或 AWS 憑證直接寫死於明文腳本或 shell 設定檔,使其極易遭竊。
@@ -250,7 +250,7 @@ MCP 是一項開放標準,允許 AI 模型安全地執行本機工具並存取�
 
 **此框架支援哪些 shell?**
 
-Bash、Zsh、Fish、Nushell 與 PowerShell——並於 macOS、Linux 與 WSL 之間保持一致,確保開發者無論開啟哪一種終端,指令行為皆相同。
+Bash、Zsh、Fish、Nushell 與 PowerShell：並於 macOS、Linux 與 WSL 之間保持一致,確保開發者無論開啟哪一種終端,指令行為皆相同。
 
 ## 參考資料
 

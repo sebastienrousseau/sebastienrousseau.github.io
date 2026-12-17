@@ -40,7 +40,7 @@ Cả hai đều có sẵn các phiên bản pre-trained và instruction-tuned.
 
 ### Cạnh tranh trong phạm vi tham số
 
-Gemma 7B cạnh tranh với Llama 2 13B và Mistral 7B trên hầu hết các điểm chuẩn — đạt được hiệu suất tương đương với một nửa số tham số trong một số trường hợp.
+Gemma 7B cạnh tranh với Llama 2 13B và Mistral 7B trên hầu hết các điểm chuẩn: đạt được hiệu suất tương đương với một nửa số tham số trong một số trường hợp.
 
 ## Trường hợp sử dụng
 
@@ -82,7 +82,7 @@ print(tokenizer.decode(outputs[0]))
 
 - **Dữ liệu khách hàng không cần rời cơ sở.**
 - **Tuỳ biến cho thuật ngữ và quy trình cụ thể.**
-- **Không phụ thuộc vào nhà cung cấp** — tránh khoá nhà cung cấp.
+- **Không phụ thuộc vào nhà cung cấp**: tránh khoá nhà cung cấp.
 
 ## Triển vọng
 

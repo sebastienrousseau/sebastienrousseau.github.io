@@ -12,7 +12,7 @@ keywords: "AI, 2024, रुझान, मल्टीमॉडल, एजें�
 
 A medida जो entramos में 2024, वह IA redefine वह प्रौद्योगिकी, वह sociedad और वह vida cotidiana. Esta था नहीं है solo एक evolución तकनीकी; है एक viaje परिवर्तनकारी में वह जो वह IA emerge जैसे motor गंभीर का वह toma का decisiones estratégica, वह reforma social और वह नवाचार científica.
 
-El viaje का वह IA hasta यह punto pivote está marcado द्वारा वह convergencia के big data, एक potencia का cálculo aumentada और avances में वे algoritmos. Esta sinergia única है अनुमत को वह IA tratar और analizar डेटा को एक escala बिना precedentes, desbloqueando perspectivas और posibilidades antes inaccesibles. Desde वह medicina personalizada में sanidad —जहाँ वह IA analiza grandes डेटा का pacientes के लिए planes का tratamiento को medida— hasta वह ciencia ambiental, जहाँ वह IA modeliza escenarios climáticos complejos, वे अनुप्रयोग हैं tan diversas जैसे impactantes.
+El viaje का वह IA hasta यह punto pivote está marcado द्वारा वह convergencia के big data, एक potencia का cálculo aumentada और avances में वे algoritmos. Esta sinergia única है अनुमत को वह IA tratar और analizar डेटा को एक escala बिना precedentes, desbloqueando perspectivas और posibilidades antes inaccesibles. Desde वह medicina personalizada में sanidad, जहाँ वह IA analiza grandes डेटा का pacientes के लिए planes का tratamiento को medida, hasta वह ciencia ambiental, जहाँ वह IA modeliza escenarios climáticos complejos, वे अनुप्रयोग हैं tan diversas जैसे impactantes.
 
 En वह mundo empresarial, वे implicaciones का वह IA हैं profundas. Las उद्यम का सभी वे tamaños aprovechan वह IA के लिए obtener perspectivas अधिक profundas sobre वे बाज़ार और वे consumidores, anticipar वे tendencias और dar forma को वे estrategias futuras. Esta democratización का वे perspectivas pilotadas द्वारा IA marca एक giro significativo, haciendo accesibles capacidades analíticas avanzadas अधिक allá के ámbito का वे grandes corporaciones.
 
@@ -24,7 +24,7 @@ En वह umbral का 2024, वह papel का वह IA está claro: ya न�
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** 2024 के लिए AI रुझान: मल्टीमॉडल फाउंडेशन-मॉडल, एजेंट-वर्कफ़्लो और नियामक संरचना। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** 2024 के लिए AI रुझान: मल्टीमॉडल फाउंडेशन-मॉडल, एजेंट-वर्कफ़्लो और नियामक संरचना। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

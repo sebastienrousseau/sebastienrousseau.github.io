@@ -262,12 +262,12 @@ Popularea `DepGraph` și conectarea flag-ului `--incremental`. Recompilările in
 
 ## Referințe
 
-- [Cloudflare, *lol-html: rescriitor HTML în flux cu latență redusă a rezultatelor*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — rescriitor HTML în flux") ⧉. [Rescriitorul HTML în flux, zero-copy, propus pentru a înlocui manipularea fragilă de șiruri în faza 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Recomandarea WCAG 2.2") ⧉. [Criteriile de succes de Nivel AA impuse de poarta de accesibilitate la compilare.]
-- [Uniunea Europeană, *Regulamentul (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Actul privind reziliența operațională digitală") ⧉. [Articolele de management al riscului TIC și de reziliență cu care se aliniază postura de securitate.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — specificația v1.0") ⧉. [Cadrul de proveniență de compilare țintit pentru atestarea verificabilă de Nivel 3 la 1.0.]
-- [Armin Ronacher, *motorul de șabloane MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — motor Jinja2 minimal pentru Rust") ⧉. [Motorul cu dependențe reduse care a înlocuit Tera și a subțiat arborele tranzitiv.]
-- [CycloneDX, *specificația Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — specificația SBOM v1.5") ⧉. [Formatul SBOM emis la fiecare compilare pentru auditul lanțului de aprovizionare.]
-- [Uniunea Europeană, *Directiva (UE) 2019/882 (Actul European privind Accesibilitatea)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Actul European privind Accesibilitatea") ⧉. [Obligația de accesibilitate pe care poarta WCAG la compilare este concepută să o satisfacă.]
+- [Cloudflare, *lol-html: rescriitor HTML în flux cu latență redusă a rezultatelor*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: rescriitor HTML în flux") ⧉. [Rescriitorul HTML în flux, zero-copy, propus pentru a înlocui manipularea fragilă de șiruri în faza 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: Recomandarea WCAG 2.2") ⧉. [Criteriile de succes de Nivel AA impuse de poarta de accesibilitate la compilare.]
+- [Uniunea Europeană, *Regulamentul (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Actul privind reziliența operațională digitală") ⧉. [Articolele de management al riscului TIC și de reziliență cu care se aliniază postura de securitate.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: specificația v1.0") ⧉. [Cadrul de proveniență de compilare țintit pentru atestarea verificabilă de Nivel 3 la 1.0.]
+- [Armin Ronacher, *motorul de șabloane MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja: motor Jinja2 minimal pentru Rust") ⧉. [Motorul cu dependențe reduse care a înlocuit Tera și a subțiat arborele tranzitiv.]
+- [CycloneDX, *specificația Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: specificația SBOM v1.5") ⧉. [Formatul SBOM emis la fiecare compilare pentru auditul lanțului de aprovizionare.]
+- [Uniunea Europeană, *Directiva (UE) 2019/882 (Actul European privind Accesibilitatea)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: Actul European privind Accesibilitatea") ⧉. [Obligația de accesibilitate pe care poarta WCAG la compilare este concepută să o satisfacă.]
 
 *Ultima revizuire: iulie 2026. Analiza originală se bazează pe inspecția codului `static-site-generator` la v0.0.41; sursele sunt citate, nu reproduse. Numerele de versiune și starea funcționalităților se schimbă rapid, verificați în raport cu depozitul înainte de republicare. Licențiat sub CC-BY-4.0.*

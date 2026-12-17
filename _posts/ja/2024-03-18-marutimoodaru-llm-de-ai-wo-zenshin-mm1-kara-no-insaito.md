@@ -1,7 +1,7 @@
 ---
 title: "マルチモーダル LLM で AI を前進:MM1 からの洞察"
 subtitle: "Apple の MM1 論文がマルチモーダル AI 設計を再構築"
-description: "Apple のマルチモーダル大規模言語モデルに関する MM1 論文 —— アーキテクチャ、事前学習戦略、創発的能力 —— の分析。"
+description: "Apple のマルチモーダル大規模言語モデルに関する MM1 論文（アーキテクチャ、事前学習戦略、創発的能力）の分析。"
 date: "March 18, 2024"
 language: "ja-JP"
 locale: "ja_JP"

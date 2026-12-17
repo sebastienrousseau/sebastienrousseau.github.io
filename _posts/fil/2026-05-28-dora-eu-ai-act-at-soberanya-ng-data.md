@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, soberanya ng data para sa mga bangko, katatagan ng operasyon, panganib ng konsentrasyon sa cloud, compliance ng AI sa serbisyong pinansyal, mataas na panganib na AI"
 language: "fil"
-excerpt: "Nagtatagpo ang DORA, EU AI Act, GDPR, panganib ng konsentrasyon sa cloud, at soberanya ng data sa iisang compliance stack para sa mga bangko sa 2026. Ang estratehikong tanong ay disiplina sa disenyo — pagpapatakbo ng compliance, AI governance, ebidensya ng katatagan ng ICT, at mga desisyon sa sovereign data bilang iisang arkitektura, hindi limang magkakahiwalay na programa."
+excerpt: "Nagtatagpo ang DORA, EU AI Act, GDPR, panganib ng konsentrasyon sa cloud, at soberanya ng data sa iisang compliance stack para sa mga bangko sa 2026. Ang estratehikong tanong ay disiplina sa disenyo: pagpapatakbo ng compliance, AI governance, ebidensya ng katatagan ng ICT, at mga desisyon sa sovereign data bilang iisang arkitektura, hindi limang magkakahiwalay na programa."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "fil_PH"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ang compliance stack ng bangko sa 2026 — katatagan ng DORA, transparency ng EU AI Act, sovereign na kontrol ng data, AI logs, konsentrasyon sa cloud, at patunay ng third-party provider."
+item_description: "Ang compliance stack ng bangko sa 2026: katatagan ng DORA, transparency ng EU AI Act, sovereign na kontrol ng data, AI logs, konsentrasyon sa cloud, at patunay ng third-party provider."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ang compliance stack ng bangko sa 2026 — katatagan ng DORA, transparency ng EU AI Act, sovereign na kontrol ng data, AI logs, konsentrasyon sa cloud, at patunay ng third-party provider."
+twitter_description: "Ang compliance stack ng bangko sa 2026: katatagan ng DORA, transparency ng EU AI Act, sovereign na kontrol ng data, AI logs, konsentrasyon sa cloud, at patunay ng third-party provider."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang DORA, EU AI Act, GDPR, panganib ng konsentrasyon sa cloud, at mga patakaran sa soberanya ng data ay nagtatagpo sa 2026 patungo sa iisang compliance stack para sa mga bangko. Lumipat ang estratehikong tanong mula sa "anong balangkas ang ipapatupad" tungo sa "anong arkitektura ang mag-oorchestrate sa lahat ng lima" — pagpapatakbo ng ebidensya ng katatagan ng ICT, klasipikasyon na mataas na panganib ng AI, mga rekord ng batayang legal, mga limitasyon sa konsentrasyon ng third-party, at mga desisyon sa sovereign data sa loob ng iisang operating model na maaaring ma-audit ng mga superbisor. Limang magkakahiwalay na programa ang nagtatayo ng panganib sa operasyon para sa susunod na dekada; nananalo ang iisang orchestration layer na may nasusukat na ebidensya.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang DORA, EU AI Act, GDPR, panganib ng konsentrasyon sa cloud, at mga patakaran sa soberanya ng data ay nagtatagpo sa 2026 patungo sa iisang compliance stack para sa mga bangko. Lumipat ang estratehikong tanong mula sa "anong balangkas ang ipapatupad" tungo sa "anong arkitektura ang mag-oorchestrate sa lahat ng lima": pagpapatakbo ng ebidensya ng katatagan ng ICT, klasipikasyon na mataas na panganib ng AI, mga rekord ng batayang legal, mga limitasyon sa konsentrasyon ng third-party, at mga desisyon sa sovereign data sa loob ng iisang operating model na maaaring ma-audit ng mga superbisor. Limang magkakahiwalay na programa ang nagtatayo ng panganib sa operasyon para sa susunod na dekada; nananalo ang iisang orchestration layer na may nasusukat na ebidensya.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing tinik</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ang limang rehimen ay iisang problema ng arkitektura.</strong> Ang DORA (katatagan ng ICT) + AI Act (panganib ng modelo) + GDPR (data) + konsentrasyon sa cloud + soberanya ay iba't ibang anggulo ng iisang tanong ng superbisor: kaya ba ninyong magpakita ng ebidensya ng kontrol mula simula hanggang katapusan?</li>
-  <li><strong>Ang ebidensya ang ihahatid, hindi patakaran.</strong> Hinihingi ng mga regulator ang mga artefact na maaaring ma-audit — mga klasipikasyon ng panganib, mga log ng insidente, dokumentasyon ng modelo, mga mapa ng sub-processor — na ginagawa bilang resulta ng operasyon, hindi inipon sa pangamba bago ang inspeksyon.</li>
+  <li><strong>Ang ebidensya ang ihahatid, hindi patakaran.</strong> Hinihingi ng mga regulator ang mga artefact na maaaring ma-audit (mga klasipikasyon ng panganib, mga log ng insidente, dokumentasyon ng modelo, mga mapa ng sub-processor) na ginagawa bilang resulta ng operasyon, hindi inipon sa pangamba bago ang inspeksyon.</li>
   <li><strong>Ang soberanya ay limitasyon na ngayon ng disenyo.</strong> Ang mga desisyon sa data-residency, exit-strategy, at jurisdictional-routing ay napupunta sa arkitektura ng platform ng 2026, hindi sa mga legal na talababa.</li>
-  <li><strong>Real-time ang AI governance.</strong> Ang klasipikasyon na mataas na panganib ng AI Act, post-market monitoring, at pag-uulat ng insidente ay nangangailangan ng ebidensya sa bilis ng workflow — hindi kayang abutin ng mga batch report.</li>
+  <li><strong>Real-time ang AI governance.</strong> Ang klasipikasyon na mataas na panganib ng AI Act, post-market monitoring, at pag-uulat ng insidente ay nangangailangan ng ebidensya sa bilis ng workflow: hindi kayang abutin ng mga batch report.</li>
   <li><strong>Ang pagkakahati-hati ang kalaban.</strong> Limang compliance team, limang gamit, limang imbakan ng ebidensya = pagkabigo ng audit sa hinaharap. Nananalo ang iisang orchestration layer na may nasusukat na ekonomiya.</li>
 </ul>
 </aside>

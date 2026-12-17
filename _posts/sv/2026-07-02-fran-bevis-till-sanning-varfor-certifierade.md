@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakt gitter av distribuerad liggare som kristalliseras till en certifierad revisionsryggrad — visualiserar övergången från retrospektiva, entitetsbaserade revisioner till kontinuerlig, kryptografiskt verifierbar blockkedjeassurans för grossistbankverksamhet"
+banner_alt: "Abstrakt gitter av distribuerad liggare som kristalliseras till en certifierad revisionsryggrad: visualiserar övergången från retrospektiva, entitetsbaserade revisioner till kontinuerlig, kryptografiskt verifierbar blockkedjeassurans för grossistbankverksamhet"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Från bevis till sanning: certifierade blockkedjor och bankförtroende"
 short_name: "sebastienrousseau"
-subtitle: "Varför certifierbar liggarassurans — inte enbart oföränderlighet — kommer att definiera institutionellt förtroende 2026: poängsättning av styrning, konsensusintegritet, kryptografi, smarta kontrakt och observerbarhet mot DORA, ISO/IEC TC 307 och CPMI-IOSCO PFMI."
+subtitle: "Varför certifierbar liggarassurans, inte enbart oföränderlighet, kommer att definiera institutionellt förtroende 2026: poängsättning av styrning, konsensusintegritet, kryptografi, smarta kontrakt och observerbarhet mot DORA, ISO/IEC TC 307 och CPMI-IOSCO PFMI."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Från bevis till sanning: varför certifierade blockkedjor kommer att definiera bankförtroendets nästa era"
@@ -156,7 +156,7 @@ För att göra det möjligt för högsta ledningen att utvärdera och certifiera
 | **Framsteg för ISO/IEC TC 307** | Övergång från ISO/TR tekniska rapporter till formella certifieringssystem | Etablerar det första standardiserade ramverket för att certifiera motorer för distribuerade liggare | **ISO/IEC JTC 1 / SC 44** (Teknik för distribuerade liggare) |
 | **Prototypfas för Projekt Agorá** | Fler än 40 deltagande affärsbanker; test av en enhetlig liggare för tokeniserade insättningar | Flyttar gränsöverskridande clearing från meddelanden (SWIFT) till atomär tokeniserad avveckling | **Bank for International Settlements (BIS) Innovation Hub** |
 | **Tredjepartsrevision enligt DORA artikel 30** | 100 % av nodleverantörer och infrastrukturvärdar reviderade enligt säkerhetskriterier | Eliminerar "skuggvalideringsnoder"; kräver full transparens i leveranskedjan | **Europeiska tillsynsmyndigheterna (ESA)** |
-| **ISO/IEC 42001 (AI-styrning)** | AI-modell- och träningsloggar gjorda kryptografiskt oföränderliga on-chain | Använder blockkedjan som det oföränderliga bevisregistret ("revisionsryggrad") för maskininlärning | **ISO/IEC 42001:2023** (Informationsteknik — Artificiell intelligens) |
+| **ISO/IEC 42001 (AI-styrning)** | AI-modell- och träningsloggar gjorda kryptografiskt oföränderliga on-chain | Använder blockkedjan som det oföränderliga bevisregistret ("revisionsryggrad") för maskininlärning | **ISO/IEC 42001:2023** (Informationsteknik, Artificiell intelligens) |
 | **Kapitaltäckning enligt Basel III** | Minskning av kapitalbuffertar för operativ risk baserat på dokumenterad komplexitetsminskning | Standardiserade ramverk för operativ risk krediterar direkt den verifierade liggarmotståndskraften | **Baselkommittén för banktillsyn (BCBS)** |
 
 ## 05. AI:s "revisionsryggrad": probabilistisk intelligens på deterministisk infrastruktur
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Den kritiska vägen för denna transaktionssekvens kräver att varje validerings
 
 För att framgångsrikt navigera övergången från organisatoriskt till infrastrukturellt förtroende bör bankernas chefer och höga ledning omedelbart genomföra fyra centrala direktiv:
 
-1. **Gör liggarrevisioner obligatoriska i företagsriskhantering (ERM)**: tillämpa en policy som innebär att ingen plattform för distribuerad liggare — privat, publik eller konsortiebaserad — får rullas ut för kritiska eller viktiga funktioner (CIF) utan att ha reviderats mot den femlagrade **arkitekturen för Indexet över certifierade blockkedjor** (minst CMM Nivå 3).  
+1. **Gör liggarrevisioner obligatoriska i företagsriskhantering (ERM)**: tillämpa en policy som innebär att ingen plattform för distribuerad liggare (privat, publik eller konsortiebaserad) får rullas ut för kritiska eller viktiga funktioner (CIF) utan att ha reviderats mot den femlagrade **arkitekturen för Indexet över certifierade blockkedjor** (minst CMM Nivå 3).  
 2. **Integrera blockkedjor som ISO 42001-bevisryggrad för AI**: instruera Chief Risk Officer och den ledande AI-arkitekten att integrera alla maskininlärningsmodeller med hög påverkan med en certifierad blockkedja och skapa ett manipuleringssäkert revisionsregister över modellversioner, vikter, indata och beslut.  
 3. **Revidera valideringsnodernas leveranskedja (DORA artikel 30)**: kräv att inköpsavdelningen reviderar alla tredjepartsenheter som är värdar för valideringsnoder eller hanterar molnhosting för DLT-nätverk, med samma cybersäkerhets- och operativa motståndskraftsstandarder som tillämpas på bankens interna molnnoder.  
 4. **Anpassa liggararkitekturer till CPMI-IOSCO och BCBS 239**: instruera plattformsingenjörsteamet att anpassa liggarens utdatatelemetri direkt till datarapporteringskraven i **BCBS 239** och säkerställa att konsensus- och avvecklingsfinalitetsparametrarna strikt uppfyller **CPMI-IOSCO Princip 8 och 9**.
@@ -230,8 +230,8 @@ I de flesta jurisdiktioner uppfyller rent tillståndslösa publika blockkedjor i
 
 * Baselkommittén för banktillsyn (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Tillgänglig på: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures och Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Tillgänglig på: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Europeiska bankmyndigheten (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Tillgänglig på: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Europeiska bankmyndigheten (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Tillgänglig på: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Europaparlamentet och Europeiska unionens råd, 2022. *Förordning (EU) 2022/2554 om digital operativ motståndskraft för finanssektorn (DORA)*. Bryssel: Europeiska unionens officiella tidning. Tillgänglig på: [https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Genève: Internationella standardiseringsorganisationen. Tillgänglig på: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Tekniska kommittén ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Genève: Internationella standardiseringsorganisationen. Tillgänglig på: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Genève: Internationella standardiseringsorganisationen. Tillgänglig på: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Tekniska kommittén ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Genève: Internationella standardiseringsorganisationen. Tillgänglig på: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Tillgänglig på: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

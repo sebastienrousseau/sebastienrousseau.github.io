@@ -1,6 +1,6 @@
 ---
 title: "Kwantumdrempels verschuiven opnieuw"
-subtitle: "Het algoritme van Shor zou al met 10.000 qubits kunnen draaien — en wat dat betekent"
+subtitle: "Het algoritme van Shor zou al met 10.000 qubits kunnen draaien: en wat dat betekent"
 description: "Een nieuw paper suggereert dat het algoritme van Shor al met slechts 10.000 qubits zou kunnen draaien. De drempel voor cryptografisch relevante kwantumcomputing daalt snel."
 date: "April 11, 2026"
 language: "nl-NL"

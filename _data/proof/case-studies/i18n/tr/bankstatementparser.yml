@@ -1,5 +1,5 @@
-title: "BankStatementParser — hazine için birleşik işlem zekâsı"
-banner_alt: "Gece çalışan modern finans ofisi — CAMT, MT940, OFX ve CSV banka ekstre formatları arasında birleşik işlem zekâsını simgeliyor"
+title: "BankStatementParser: hazine için birleşik işlem zekâsı"
+banner_alt: "Gece çalışan modern finans ofisi: CAMT, MT940, OFX ve CSV banka ekstre formatları arasında birleşik işlem zekâsını simgeliyor"
 sector: "Açık kaynak · Kurumsal hazine · Risk verisi toplama"
 role: "Yazar ve sürdürücü"
 status: "Üretimde, etkin biçimde bakımı sürüyor"
@@ -13,7 +13,7 @@ outcome_highlights:
 pull_quote: >
   "Şema doğrulamalı CAMT / MT940 / PAIN ayrıştırıcıları, taranmış PDF'ler
   için OCR yedeği, deterministik alan eşlemesi ve SR 11-7 seviyesinde
-  denetim kanıtı — her dönüşüm adımı kayıt altında ve yeniden
+  denetim kanıtı: her dönüşüm adımı kayıt altında ve yeniden
   üretilebilir."
 
 problem: >
@@ -37,7 +37,7 @@ rigour:
   - metric: "Normalizasyon hedefi"
     value: "Tek birleşik işlem kaydı şeması"
   - metric: "Denetim izi"
-    value: "Alan bazında köken — her satıra kaynak format ve ayrıştırıcı sürümü işleniyor"
+    value: "Alan bazında köken: her satıra kaynak format ve ayrıştırıcı sürümü işleniyor"
   - metric: "Lisans"
     value: "Apache-2.0 / MIT"
 

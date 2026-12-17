@@ -1,7 +1,7 @@
 <h1 align="center">Web lab demos</h1>
 
 <p align="center">
-  Interactive, client-side demos for sebastienrousseau.com — Rust → WebAssembly
+  Interactive, client-side demos for sebastienrousseau.com: Rust → WebAssembly
   and vanilla JavaScript, each sandboxed under a strict CSP.
 </p>
 

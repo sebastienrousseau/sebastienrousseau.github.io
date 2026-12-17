@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hoton gine-gine na zane wanda yake matsayin maɓallin gani na Fihirisa na Juriyar Banki ta 2026 — haɗa haɗarin AI, haɗarin tarawa na cloud, tsaro mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku cikin allon kima guda na juriya na ayyukan"
+banner_alt: "Hoton gine-gine na zane wanda yake matsayin maɓallin gani na Fihirisa na Juriyar Banki ta 2026: haɗa haɗarin AI, haɗarin tarawa na cloud, tsaro mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku cikin allon kima guda na juriya na ayyukan"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Fihirisa na Juriyar Banki 2026"
 short_name: "sebastienrousseau"
 subtitle: "Juriya na ayyukan yanzu ya ƙunshi tsarin AI, dandamali na cloud, dogaron cryptography, hanyoyin biya, da masu samar da ɓangare na uku; bankuna suna buƙatar fihirisa mai haɗawa."
 tags: "juriya na banki, DORA, haɗarin AI, tarawa na cloud, haɗarin quantum, juriya na biya"
-excerpt: "Fihirisa na juriyar banki ta 2026 — haɗa haɗarin AI, haɗarin tarawa na cloud, ƙaura mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku cikin allon kima guda na juriya na ayyukan da kwamiti da mai kula za su iya karantawa."
+excerpt: "Fihirisa na juriyar banki ta 2026: haɗa haɗarin AI, haɗarin tarawa na cloud, ƙaura mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku cikin allon kima guda na juriya na ayyukan da kwamiti da mai kula za su iya karantawa."
 theme-color: "0, 83, 191"
 title: "Fihirisa na Juriyar Banki a 2026: AI, Cloud, Quantum, Biya, da Haɗarin Tarawa na Ɓangare na Uku"
 url: "https://sebastienrousseau.com/ha/2026-06-08-fihirisa-na-juriyar-banki-2026"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Fihirisa na juriyar banki ta 2026 — haɗarin AI, haɗarin tarawa na cloud, ƙaura mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku da aka auna tare, ba a matsayin silos na bin doka biyar daban ba.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Fihirisa na juriyar banki ta 2026: haɗarin AI, haɗarin tarawa na cloud, ƙaura mai juriya da PQC, ci gaba na biya, da dogaro mai mahimmanci ga ɓangare na uku da aka auna tare, ba a matsayin silos na bin doka biyar daban ba.</p>
 <p class="post-lead-heading"><strong>Mahimman batutuwa</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Juriya ba ta zama ta kowane fanni ba kuma.</strong> AI, cloud, cryptography, biya, da ɓangare na uku suna haifar da fuska guda na gazawa mai dogaro a juna — fihirisa tana auna tsarin, ba sassansa ba.</li>
+  <li><strong>Juriya ba ta zama ta kowane fanni ba kuma.</strong> AI, cloud, cryptography, biya, da ɓangare na uku suna haifar da fuska guda na gazawa mai dogaro a juna: fihirisa tana auna tsarin, ba sassansa ba.</li>
   <li><strong>Kwamiti yana buƙatar allon kima guda.</strong> RTO, RPO, shaida-na-farfaɗo, sabuntar gwajin shirin fita, da awo na tarawa duka an haɗa su cikin rahoto guda da kwamitin binciken zai iya karantawa a zama ɗaya.</li>
-  <li><strong>DORA ita ce ginshiƙin doka mai ɗauri.</strong> Rajistar ICT, shirin fita, TLPT, da iyakokin tarawa na ɓangare na uku sun ayyana ma'anar "shirye" a cikin EU — kuma masu kula yanzu suna neman shaida, ba labari ba.</li>
+  <li><strong>DORA ita ce ginshiƙin doka mai ɗauri.</strong> Rajistar ICT, shirin fita, TLPT, da iyakokin tarawa na ɓangare na uku sun ayyana ma'anar "shirye" a cikin EU: kuma masu kula yanzu suna neman shaida, ba labari ba.</li>
   <li><strong>Ƙaura mai juriya da PQC ita ce awo ta juriya na ayyukan, ba awo ta tsaro ba.</strong> Bayanai masu tsayi da aka fallasa yau sun gaza gwajin juriya na gobe.</li>
   <li><strong>Tarawa na ɓangare na uku yanzu ya zama na tsarin gaba ɗaya.</strong> Dogaron hyperscaler guda, PSP guda, ko mai samar da LLM guda yana yin taswira zuwa wuraren gazawa guda akan allon kima na juriya.</li>
 </ul>

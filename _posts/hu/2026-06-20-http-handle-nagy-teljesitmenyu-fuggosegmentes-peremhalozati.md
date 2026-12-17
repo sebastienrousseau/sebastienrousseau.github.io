@@ -126,14 +126,14 @@ Az alábbi diagram a teljes kérési útvonalat mutatja az ügyfélkapcsolattól
 graph TD
     A[Client connection attempt] --> B{mTLS certificate verification}
     B -- Valid certificate --> C{JWT signature and claim validation}
-    B -- Missing or invalid certificate --> X[Connection terminated — no backend allocation]
+    B -- Missing or invalid certificate --> X[Connection terminated: no backend allocation]
     C -- Valid token, claims pass --> D{RBAC permission evaluation}
-    C -- Invalid or expired token --> Y[403 Forbidden — socket-layer rejection]
+    C -- Invalid or expired token --> Y[403 Forbidden: socket-layer rejection]
     D -- Permitted --> E{Pre-serialised mmap cache lookup}
-    D -- Denied --> Z[403 Forbidden — insufficient privileges]
+    D -- Denied --> Z[403 Forbidden: insufficient privileges]
     E -- Cache hit --> F[sendfile zero-copy kernel transfer]
     E -- Cache miss --> G[Origin service fetch and response relay]
-    F --> H[OTLP span emitted — cache hit, protocol, latency]
+    F --> H[OTLP span emitted: cache hit, protocol, latency]
     G --> H
     H --> I[Response delivered to client]
 ```

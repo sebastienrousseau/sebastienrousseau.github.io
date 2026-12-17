@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Office worker with voice assistant and laptop — symbolising the structured, machine-readable interbank payment messages that pacs.008 automation makes programmable"
+banner_alt: "Office worker with voice assistant and laptop: symbolising the structured, machine-readable interbank payment messages that pacs.008 automation makes programmable"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 is an open-source Python library that automates ISO 20022 pacs.008 FI-to-FI customer credit transfer generation and validation — structured addresses, BAH head.001 wrapping, BIC/LEI/IBAN checksums, OpenTelemetry UETR tracing — built for the November 2026 SWIFT cutover."
+description: "Pacs008 is an open-source Python library that automates ISO 20022 pacs.008 FI-to-FI customer credit transfer generation and validation: structured addresses, BAH head.001 wrapping, BIC/LEI/IBAN checksums, OpenTelemetry UETR tracing: built for the November 2026 SWIFT cutover."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "pacs.008 Automation for the ISO 20022 Era"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 is an open-source Python toolkit that makes ISO 20022 FI-to-FI customer credit transfer messages programmable — structured addresses, validation, routing, compliance hooks, and the SWIFT November 2026 deadline baked in as defaults."
+excerpt: "pacs008 is an open-source Python toolkit that makes ISO 20022 FI-to-FI customer credit transfer messages programmable: structured addresses, validation, routing, compliance hooks, and the SWIFT November 2026 deadline baked in as defaults."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -116,7 +116,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Pacs008 is an open-source Python library that automates ISO 20022 pacs.008 FI-to-FI customer credit transfer generation and validation — structured addresses, BAH head.001 wrapping, BIC/LEI/IBAN checksums, OpenTelemetry UETR tracing — built for the November 2026 SWIFT cutover.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Pacs008 is an open-source Python library that automates ISO 20022 pacs.008 FI-to-FI customer credit transfer generation and validation: structured addresses, BAH head.001 wrapping, BIC/LEI/IBAN checksums, OpenTelemetry UETR tracing: built for the November 2026 SWIFT cutover.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Why This Open-Source Project Matters in 2026.</strong> The global interbank payment clearing infrastructure is undergoing its most profound modernisation in nearly half a century.</li>
@@ -130,7 +130,7 @@ site_software: "Static Site Generator, Rust"
 
 Bridging the gap between legacy financial data and structured interbank messaging through an auditable, schema-validated Python pipeline.
 
-The open-source reference point for this article is [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — open-source Python library"). The repository is positioned as a Python library for automating [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 FI-to-FI customer credit transfer XML messages.
+The open-source reference point for this article is [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: open-source Python library"). The repository is positioned as a Python library for automating [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 FI-to-FI customer credit transfer XML messages.
 
 ## Why This Open-Source Project Matters in 2026
 
@@ -156,7 +156,7 @@ explicitly rather than leaving them implicit in the code.
 estates is to generate a message and then check it, because that is how the
 review process is shaped: a file is produced, someone inspects it, exceptions go
 to a queue. That ordering guarantees defects are found at the point of least
-leverage — after the work of assembling the message is already done, and often
+leverage: after the work of assembling the message is already done, and often
 after it has left the building. Validating first means a non-compliant address
 or a malformed IBAN is a build failure rather than a network rejection.
 
@@ -216,7 +216,7 @@ By leveraging an open-source Python library, institutions achieve significant ad
 
 ## Designing a Bounded Interbank Pipeline
 
-A major vulnerability in interbank clearing is "uncontrolled batch generation" — generating files without a clear, bounded verification loop. Pacs008 is designed to operate as the core validation engine inside a strictly controlled, multi-stage transaction pipeline.
+A major vulnerability in interbank clearing is "uncontrolled batch generation": generating files without a clear, bounded verification loop. Pacs008 is designed to operate as the core validation engine inside a strictly controlled, multi-stage transaction pipeline.
 
 The operational flow below shows how raw transactional data passes through the pacs008 pipeline to generate a cryptographically secure, schema-compliant pacs.008 file wrapped in a BAH envelope:
 
@@ -309,9 +309,9 @@ Pacs008 ships with built-in validators for Bank Identifier Codes (BICs) and Lega
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026" class="related-media" aria-label="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control" tabindex="-1"><img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index — measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a></h3><p><time datetime="2026-06-07">2026-06-07</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026" class="related-media" aria-label="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement" tabindex="-1"><img alt="Visual register for the wholesale-payments shift in 2026 — messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026">The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement</a></h3><p><time datetime="2026-06-06">2026-06-06</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026" class="related-media" aria-label="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments" tabindex="-1"><img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems — the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026">The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments</a></h3><p><time datetime="2026-06-02">2026-06-02</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026" class="related-media" aria-label="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control" tabindex="-1"><img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index, measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a></h3><p><time datetime="2026-06-07">2026-06-07</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026" class="related-media" aria-label="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement" tabindex="-1"><img alt="Visual register for the wholesale-payments shift in 2026, messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026">The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement</a></h3><p><time datetime="2026-06-06">2026-06-06</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026" class="related-media" aria-label="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments" tabindex="-1"><img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems, the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026">The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments</a></h3><p><time datetime="2026-06-02">2026-06-02</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

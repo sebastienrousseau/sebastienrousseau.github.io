@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese slugs — DRAFT pending native review. EN → JA slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only (Hepburn romaji), hyphenated.",
+  "_comment": "Japanese slugs：DRAFT pending native review. EN → JA slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only (Hepburn romaji), hyphenated.",
   "static": {
     "about": "nitsuite",
     "papers": "ronbun",

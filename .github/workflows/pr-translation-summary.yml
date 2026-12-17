@@ -95,9 +95,9 @@ jobs:
           # Build the translation summary table. Reads:
           #   - scripts/lib/_lang_registry.py for the active language list
           #   - public/<lang>/ for per-language rendered page counts
-          #   - tests/validation/test_lang_no_leakage.py — re-runs and parses
-          #   - tests/validation/test_hreflang_reciprocity.py — re-runs and parses
-          #   - tests/validation/test_i18n_parity.py — re-runs and parses
+          #   - tests/validation/test_lang_no_leakage.py: re-runs and parses
+          #   - tests/validation/test_hreflang_reciprocity.py: re-runs and parses
+          #   - tests/validation/test_i18n_parity.py: re-runs and parses
           #
           # Outputs a markdown table to $GITHUB_OUTPUT under the key 'body'
           # so the next step can pipe it into a PR comment.
@@ -113,7 +113,7 @@ jobs:
           def run_gate(name):
               # Each validation script exits 0 on pass, non-zero on fail; we
               # only need pass/fail per language. We rely on the gate scripts
-              # printing the language code on any failure line — simplest
+              # printing the language code on any failure line: simplest
               # cross-script contract.
               r = subprocess.run(
                   ["python3", f"tests/validation/{name}"],
@@ -132,7 +132,7 @@ jobs:
 
           def tick(ok): return "✓" if ok else "✗"
 
-          rows = [f"| **en** | {en_count} | — | — | — |"]
+          rows = [f"| **en** | {en_count} | - | - | - |"]
           for code in [c for c in active if c != "en"]:
               n = len(list(Path(f"public/{code}").glob("*-*/index.html")))
               rows.append(
@@ -145,7 +145,7 @@ jobs:
           body = (
               "<!-- pr-translation-summary-bot -->\n\n"
               "## Translation summary\n\n"
-              f"Active languages: {len(active)} — "
+              f"Active languages: {len(active)}, "
               f"EN reference: {en_count} dated articles.\n\n"
               "| lang | pages | parity | leakage | hreflang |\n"
               "|------|------:|:------:|:-------:|:--------:|\n"
@@ -167,7 +167,7 @@ jobs:
       - name: Post or update PR comment
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         env:
-          # Passed via env, not template interpolation — the body contains
+          # Passed via env, not template interpolation: the body contains
           # backticks, which would terminate a JS template literal.
           SUMMARY_BODY: ${{ steps.summary.outputs.body }}
         with:

@@ -1,5 +1,5 @@
-title: "CloudCDN — AI ネイティブ・エッジのためのオープンソース設計図"
-banner_alt: "AI ネイティブ・エッジ・インフラストラクチャ — CloudCDN がリファレンス実装として提供するゼロトラスト MCP ゲートウェイ、原子的な Durable Objects レート制限、WebAuthn パスキー境界を象徴"
+title: "CloudCDN：AI ネイティブ・エッジのためのオープンソース設計図"
+banner_alt: "AI ネイティブ・エッジ・インフラストラクチャ：CloudCDN がリファレンス実装として提供するゼロトラスト MCP ゲートウェイ、原子的な Durable Objects レート制限、WebAuthn パスキー境界を象徴"
 sector: "オープンソース・エッジ・AI インフラストラクチャ"
 role: "作者およびメンテナー"
 status: "本番稼働中、継続メンテナンス"
@@ -39,7 +39,7 @@ rigour:
   - metric: "サプライチェーン・プロベナンス"
     value: "SLSA Level 3 ビルド・プロベナンスと Sigstore 署名"
   - metric: "提供 MCP ツール数"
-    value: "42 ツール — すべての呼び出しを構造化された証跡として監査ログ記録"
+    value: "42 ツール：すべての呼び出しを構造化された証跡として監査ログ記録"
   - metric: "レート制限"
     value: "原子的な Durable Objects (競合状態なし、二重カウントなし)"
   - metric: "認証"
@@ -48,5 +48,5 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "2026-06-11 公開記事『CloudCDN — An Open-Source Blueprint for the AI-Native Edge』にて取り上げられました"
+  - "2026-06-11 公開記事『CloudCDN：An Open-Source Blueprint for the AI-Native Edge』にて取り上げられました"
   - "DORA 第 5 条、BCBS 239、バーゼル III オペレーショナル・リスクにマッピング"

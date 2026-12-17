@@ -56,10 +56,10 @@ launchctl enable "gui/$(id -u)/$LABEL"
 echo
 echo "Installed. Status:"
 launchctl print "gui/$(id -u)/$LABEL" 2>/dev/null | /usr/bin/grep -E "state|next run|last exit|program " | /usr/bin/head -10 || \
-  echo "  (not yet visible — try \`launchctl list | grep $LABEL\` in a minute)"
+  echo "  (not yet visible: try \`launchctl list | grep $LABEL\` in a minute)"
 
 echo
-echo "Schedule: 03:00 + 04:00 local time daily (covers BST/GMT — see plist comment)"
+echo "Schedule: 03:00 + 04:00 local time daily (covers BST/GMT, see plist comment)"
 echo "Logs:     ~/Library/Logs/sebastienrousseau-publish/<YYYY-MM-DD>.log"
 echo
 echo "Test fire (runs the wrapper now):"

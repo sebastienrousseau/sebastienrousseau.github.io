@@ -16,14 +16,14 @@ keywords: "pubblicità, IA, marketing, personalizzazione, creatività, campagne,
 >
 > **Punti chiave**
 >
-> - **Creatività su scala** — generazione di varianti visive e testuali in volumi prima impossibili.
-> - **Personalizzazione** — messaggio adattato per micro-segmento o singolo utente.
-> - **Misurazione real-time** — attribuzione e ottimizzazione di campagna in continuo.
-> - **Etica del consenso** — la regolamentazione e l'opinione pubblica esigono trasparenza e controllo.
+> - **Creatività su scala**: generazione di varianti visive e testuali in volumi prima impossibili.
+> - **Personalizzazione**: messaggio adattato per micro-segmento o singolo utente.
+> - **Misurazione real-time**: attribuzione e ottimizzazione di campagna in continuo.
+> - **Etica del consenso**: la regolamentazione e l'opinione pubblica esigono trasparenza e controllo.
 
 ---
 
-La intelligenza artificiale (IA) transforma radicalmente il panorama publicitario, ofreciendo una eficiencia senza precedentes alle campañas. La introducción per Amazon di [**Rufus ⧉**][00], un chatbot asistente di compras personal, e la integración per Meta della IA in i suoi piattaforme —asistentes conversacionales e strumenti creativas— ilustran la vanguardia di questa revolución. Questi progressi non solo mejoran la experiencia del consumidor, sino che anche abren nuove vías per una segmentación e un compromiso precisos, subrayando il papel pivote della IA in il futuro della publicidad.
+La intelligenza artificiale (IA) transforma radicalmente il panorama publicitario, ofreciendo una eficiencia senza precedentes alle campañas. La introducción per Amazon di [**Rufus ⧉**][00], un chatbot asistente di compras personal, e la integración per Meta della IA in i suoi piattaforme, asistentes conversacionales e strumenti creativas, ilustran la vanguardia di questa revolución. Questi progressi non solo mejoran la experiencia del consumidor, sino che anche abren nuove vías per una segmentación e un compromiso precisos, subrayando il papel pivote della IA in il futuro della publicidad.
 
 ## Il amanecer della IA in la publicidad
 
@@ -35,7 +35,7 @@ In la era digitale, la IA è stato impuesto come un game-changer per la industri
 
 ### La vantaggio IA
 
-La infusión di IA in la publicidad señala una nuova era di eficacia e eficiencia. Según le encuestas recientes del settore, più del 65 % dei anunciantes hanno reportado almeno un 20 % più di ROI in le campañas optimizadas per IA respecto a años anteriores. I algoritmos di IA sobresalen identificando prospettive in grandi conjuntos di dati che requerirían team di analistas per descubrirlas manualmente. Una piattaforma di analítica di marketing señaló che i suoi strumenti IA potevano tratar più di 100 millones di puntos di dati per ottimizzare le campañas, una escala di análisis che la capacità humana mai potrebbe alcanzar. Questa capacità se extiende anche alla generación creativa, dove i algoritmos IA di Meta possono probar più di 10.000 variaciones di anuncios e identificare le creaciones di alto prestazioni in cuestión di horas. Il alcance e la velocità di tali applicazioni —A/B testing di cientos di anuncios, análisis delle estrategias dei competidores, personalización del contenuto per audiencias diversas— sobrepasan la capacità humana. Esto non solo ahorra tiempo e recursos valiosos, sino che anche mejora la precisión e la pertinencia delle campañas a un livello senza precedentes.
+La infusión di IA in la publicidad señala una nuova era di eficacia e eficiencia. Según le encuestas recientes del settore, più del 65 % dei anunciantes hanno reportado almeno un 20 % più di ROI in le campañas optimizadas per IA respecto a años anteriores. I algoritmos di IA sobresalen identificando prospettive in grandi conjuntos di dati che requerirían team di analistas per descubrirlas manualmente. Una piattaforma di analítica di marketing señaló che i suoi strumenti IA potevano tratar più di 100 millones di puntos di dati per ottimizzare le campañas, una escala di análisis che la capacità humana mai potrebbe alcanzar. Questa capacità se extiende anche alla generación creativa, dove i algoritmos IA di Meta possono probar più di 10.000 variaciones di anuncios e identificare le creaciones di alto prestazioni in cuestión di horas. Il alcance e la velocità di tali applicazioni (A/B testing di cientos di anuncios, análisis delle estrategias dei competidores, personalización del contenuto per audiencias diversas) sobrepasan la capacità humana. Esto non solo ahorra tiempo e recursos valiosos, sino che anche mejora la precisión e la pertinencia delle campañas a un livello senza precedentes.
 
 ### Más allá delle capacità humanas
 
@@ -75,7 +75,7 @@ Meta ha integrado activamente la IA generativa in i suoi strumenti publicitarias
 
 ### Reforzar le conexiones e le expresiones
 
-La suite di strumenti e piattaforme IA di Meta —asistentes conversacionales e strumenti creativas IA— aspira a profundizar il compromiso del utente e fornire maneras nuove affinché aziende e creadores interactúen con il suo audiencia. Esto se alinea con la misión di Meta di reforzar le conexiones sociales attraverso la tecnologia.
+La suite di strumenti e piattaforme IA di Meta, asistentes conversacionales e strumenti creativas IA, aspira a profundizar il compromiso del utente e fornire maneras nuove affinché aziende e creadores interactúen con il suo audiencia. Esto se alinea con la misión di Meta di reforzar le conexiones sociales attraverso la tecnologia.
 
 ### Una piattaforma per la creatividad e il compromiso
 

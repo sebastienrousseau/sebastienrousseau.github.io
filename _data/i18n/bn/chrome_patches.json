@@ -1,21 +1,21 @@
 {
-  "_comment": "বাংলা (bn) inline chrome patches — DRAFT pending native review.",
+  "_comment": "বাংলা (bn) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"নিউজলেটার সাবস্ক্রিপশন\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — পেমেন্ট, এআই এবং পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি বিষয়ক গবেষণা নোট। কোনও স্প্যাম নয়।"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: পেমেন্ট, এআই এবং পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি বিষয়ক গবেষণা নোট। কোনও স্প্যাম নয়।"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"apni@bank.bd\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"নিউজলেটার সাবস্ক্রিপশন — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"নিউজলেটার সাবস্ক্রিপশন · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

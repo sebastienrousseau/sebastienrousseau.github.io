@@ -1,6 +1,6 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-info.json",
-  "name": "sebastienrousseau.com — editorial corpus",
+  "name": "sebastienrousseau.com: editorial corpus",
   "description": "Read-only MCP server exposing every published article on sebastienrousseau.com (banking technology, applied AI, ISO 20022, post-quantum cryptography, cloud-native finance, payments). License: CC-BY-4.0.",
   "version": "1.0.0",
   "author": {

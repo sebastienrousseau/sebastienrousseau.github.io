@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Darating ang Wallet sa Disyembre. Isang Taon Bago Ito Tanggapin ng Bangko.
 
-**Sa loob ng isang dekada, ang bangko ang may-ari ng login.** Ang institusyon ang naglabas ng credential, nagpatakbo ng pagpapatunay, humawak ng audit trail at nagpasya kung ano ang ibig sabihin ng "napatunayan". Winawakasan ng European Digital Identity Regulation ang kaayusang iyon nang hindi man lang ito tuwirang binabanggit. Iniaatas nito sa bawat Member State na maglaan ng wallet para sa mga mamamayan bago mag-Disyembre 2026, at iniaatas nito sa mga bangko — pinangalanan ayon sa sektor, hindi sa hinuha — na tanggapin ang wallet na iyon para sa strong user authentication bago mag-Disyembre 2027. Sa pagitan ng dalawang petsang iyon ay may isang taon kung saan umiiral na ang credential, dala na ito ng mga kostumer, ngunit hindi pa kumakagat ang obligasyon. Itinuturing ng karamihan sa mga institusyon ang taong iyon bilang luwag. Iyon ang panahon ng pagbuo.
+**Sa loob ng isang dekada, ang bangko ang may-ari ng login.** Ang institusyon ang naglabas ng credential, nagpatakbo ng pagpapatunay, humawak ng audit trail at nagpasya kung ano ang ibig sabihin ng "napatunayan". Winawakasan ng European Digital Identity Regulation ang kaayusang iyon nang hindi man lang ito tuwirang binabanggit. Iniaatas nito sa bawat Member State na maglaan ng wallet para sa mga mamamayan bago mag-Disyembre 2026, at iniaatas nito sa mga bangko (pinangalanan ayon sa sektor, hindi sa hinuha) na tanggapin ang wallet na iyon para sa strong user authentication bago mag-Disyembre 2027. Sa pagitan ng dalawang petsang iyon ay may isang taon kung saan umiiral na ang credential, dala na ito ng mga kostumer, ngunit hindi pa kumakagat ang obligasyon. Itinuturing ng karamihan sa mga institusyon ang taong iyon bilang luwag. Iyon ang panahon ng pagbuo.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Muling isinulat ng Regulation (EU) 2024/1183 ang eIDAS. Dalawang petsa ang mahalaga: bago mag-<strong>24 Disyembre 2026</strong> kailangang maglaan ang bawat Member State ng hindi bababa sa isang European Digital Identity Wallet, at bago mag-<strong>24 Disyembre 2027</strong> kailangang tanggapin ito ng malalaki at katamtamang relying party sa mga nakalistang sektor — kabilang ang pagbabangko at mga serbisyong pampinansya — para sa strong user authentication kapag hiniling ng gumagamit. Nagbabago ang papel ng bangko mula issuer ng credential tungo sa rehistradong relying party, at ang pagpaparehistro ay legal na kundisyon, hindi teknikal. Karaniwan lang ang inhenyeriya. Hindi karaniwan ang mga kahihinatnan sa pamamahala, pananagutan at pagpapatunay ng pagkakakilanlan.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Muling isinulat ng Regulation (EU) 2024/1183 ang eIDAS. Dalawang petsa ang mahalaga: bago mag-<strong>24 Disyembre 2026</strong> kailangang maglaan ang bawat Member State ng hindi bababa sa isang European Digital Identity Wallet, at bago mag-<strong>24 Disyembre 2027</strong> kailangang tanggapin ito ng malalaki at katamtamang relying party sa mga nakalistang sektor, kabilang ang pagbabangko at mga serbisyong pampinansya, para sa strong user authentication kapag hiniling ng gumagamit. Nagbabago ang papel ng bangko mula issuer ng credential tungo sa rehistradong relying party, at ang pagpaparehistro ay legal na kundisyon, hindi teknikal. Karaniwan lang ang inhenyeriya. Hindi karaniwan ang mga kahihinatnan sa pamamahala, pananagutan at pagpapatunay ng pagkakakilanlan.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Nasa kondisyon ng gumagamit ang pagtanggap.</strong> Nag-uumpisa ang obligasyon sa kusang kahilingan ng gumagamit. Hindi napipili ng bangko kung sinong kostumer ang maaaring magpakita ng wallet, kundi kung handa ba ito kapag ginawa nila iyon.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Nakatakda nang batas ito, hindi tulad ng karamihan sa mga file ng 2026.** May bisa na ang Regulation (EU) 2024/1183. Nakaupo ang mga petsa sa teksto sa halip na nakabinbin sa negosasyon, kaya isa ito sa iilang programang mapaplanuhan nang may katiyakan.
 > - **Nagiging relying party ang bangko.** Isa itong tinukoy na legal na papel na may kalakip na obligasyon sa pagpaparehistro. Ito ang unang rehimen ng pagkakakilanlan kung saan kailangang ideklara ng bangko, sa isang pampublikong rehistro, kung ano ang balak nitong hingin sa mga kostumer.
-> - **Ang pagtanggap ay hindi estratehiya sa pagpapatunay.** Ang obligasyon ay tanggapin ang pagpapakita ng wallet kapag inialok ito ng gumagamit. Kung ano ang gagawin ng bangko sa katiyakang nakuha — at kung paano ito ipagkakasundo sa sarili nitong modelo ng panganib — ay naiwan sa bangko.
+> - **Ang pagtanggap ay hindi estratehiya sa pagpapatunay.** Ang obligasyon ay tanggapin ang pagpapakita ng wallet kapag inialok ito ng gumagamit. Kung ano ang gagawin ng bangko sa katiyakang nakuha, at kung paano ito ipagkakasundo sa sarili nitong modelo ng panganib, ay naiwan sa bangko.
 > - **Ang mahirap na bahagi ay ang mangyayari pagkatapos mapatunayan ang credential.** Ang isang balidong presentasyon ay nagsasabing ang may hawak ay siya ngang sinasabi ng estado. Hindi nito sinasabing siya ang taong nagbukas ng account noong 2014.
 
 ## Dalawang Petsa, Isang Agwat
@@ -117,17 +117,17 @@ Inamyendahan ng Regulation (EU) 2024/1183 ang orihinal na eIDAS Regulation, ang 
 
 Ang una ay nasa mga Member State. Bago mag-**24 Disyembre 2026**, kailangang gawing available ng bawat isa ang hindi bababa sa isang European Digital Identity Wallet sa mga mamamayan at residente nito. Obligasyon iyon sa panustos: ang estado, o isang partidong itinalaga nito, ang naglalaan ng wallet, at hindi sinisingil ang mga natural na tao.
 
-Ang ikalawa ay nasa mga relying party. Bago mag-**24 Disyembre 2027**, sa ilalim ng Article 5f, kailangang tanggapin ng malalaki at katamtamang relying party na legal o kontraktwal na kinakailangang gumamit ng strong user authentication para sa pagkilala — at tumatakbo sa isa sa mga nakalistang sektor, kabilang ang pagbabangko at mga serbisyong pampinansya — ang wallet kapag kusang hiniling ng gumagamit na gamitin ito.
+Ang ikalawa ay nasa mga relying party. Bago mag-**24 Disyembre 2027**, sa ilalim ng Article 5f, kailangang tanggapin ng malalaki at katamtamang relying party na legal o kontraktwal na kinakailangang gumamit ng strong user authentication para sa pagkilala (at tumatakbo sa isa sa mga nakalistang sektor, kabilang ang pagbabangko at mga serbisyong pampinansya) ang wallet kapag kusang hiniling ng gumagamit na gamitin ito.
 
 Labindalawang buwan ang pagitan ng dalawa, at mahalaga ang pagkakasunod. Dumarating muna ang credential. Dumarating ang obligasyong tanggapin ito makalipas ang isang taon.
 
-Karamihan sa mga plano ng programa na nakita ko ay nakaangkla sa petsang 2027, na makatwirang pagbasa ng isang deadline sa pagsunod at mahinang pagbasa ng tunay na panganib. Mula Disyembre 2026, maaari nang may hawak na credential ng digital na pagkakakilanlan mula sa estado ang mga kostumer ng bangko na hindi pa nito kayang basahin. Gagamitin ito ng mga katunggaling kaya na — para sa onboarding na sinusukat sa segundo sa halip na araw, at para sa muling pagpapatunay na lumalaktaw na sa pag-upload ng dokumento. Ang deadline ay 2027. Ang panganib sa kompetisyon ay nagsisimula sa 2026.
+Karamihan sa mga plano ng programa na nakita ko ay nakaangkla sa petsang 2027, na makatwirang pagbasa ng isang deadline sa pagsunod at mahinang pagbasa ng tunay na panganib. Mula Disyembre 2026, maaari nang may hawak na credential ng digital na pagkakakilanlan mula sa estado ang mga kostumer ng bangko na hindi pa nito kayang basahin. Gagamitin ito ng mga katunggaling kaya na: para sa onboarding na sinusukat sa segundo sa halip na araw, at para sa muling pagpapatunay na lumalaktaw na sa pag-upload ng dokumento. Ang deadline ay 2027. Ang panganib sa kompetisyon ay nagsisimula sa 2026.
 
 ## Ang Relying Party ay Legal na Papel, Hindi Padron ng Integrasyon
 
 Ito ang probisyong madalas laktawan sa mga teknikal na pagbasa, at ito ang may pinakamahabang paghahanda.
 
-Sa ilalim ng Article 5b, ang partidong nagbabalak umasa sa European Digital Identity Wallets ay kailangang magparehistro sa Member State kung saan ito itinatag. Ang pagpaparehistro ay hindi pag-sign up sa developer portal. Kinikilala nito ang institusyon, itinatala ang Member State ng pagkakatatag at numero ng rehistrasyon, at — mahalaga — sinasaklaw ang layuning paggamit, kabilang ang mga katangiang hihingin ng relying party.
+Sa ilalim ng Article 5b, ang partidong nagbabalak umasa sa European Digital Identity Wallets ay kailangang magparehistro sa Member State kung saan ito itinatag. Ang pagpaparehistro ay hindi pag-sign up sa developer portal. Kinikilala nito ang institusyon, itinatala ang Member State ng pagkakatatag at numero ng rehistrasyon, at, mahalaga, sinasaklaw ang layuning paggamit, kabilang ang mga katangiang hihingin ng relying party.
 
 May tatlong kahihinatnan, at wala ni isa sa mga ito ang problemang pang-inhenyeriya.
 
@@ -135,7 +135,7 @@ May tatlong kahihinatnan, at wala ni isa sa mga ito ang problemang pang-inhenyer
 
 **Nagkakaroon ng dependensiya sa rehistrasyon ang pagbabago sa produkto.** Ang bagong daloy na nangangailangan ng katangiang wala sa nakarehistrong saklaw ay hindi item sa sprint. Anuman ang lumabas na takbo ng administratibong proseso sa bawat Member State, hindi ito kaparehong araw.
 
-**Nagpaparehistro sa mahigit isang lugar ang mga bangkong nasa maraming hurisdiksyon.** Ang institusyong itinatag sa ilang Member State ay makikitungo sa ilang rehistro. Idinisenyo ang wallet na maging cross-border — gumagana ang wallet na Aleman sa relying party na Pranses — ngunit nakakabit ang obligasyon sa pagpaparehistro sa pagkakatatag, at ang istruktura ng grupo ang magtatakda kung ilang usapan iyon.
+**Nagpaparehistro sa mahigit isang lugar ang mga bangkong nasa maraming hurisdiksyon.** Ang institusyong itinatag sa ilang Member State ay makikitungo sa ilang rehistro. Idinisenyo ang wallet na maging cross-border, gumagana ang wallet na Aleman sa relying party na Pranses, ngunit nakakabit ang obligasyon sa pagpaparehistro sa pagkakatatag, at ang istruktura ng grupo ang magtatakda kung ilang usapan iyon.
 
 ### Talahanayan 1: Kung nasaan ang bangko bago at pagkatapos
 
@@ -166,7 +166,7 @@ Ang presentasyon ng wallet ay nagbibigay ng kriptograpikong katiyakan na ang isa
 
 Hindi nito sinasabi sa iyo na ang taong ito ang kostumer na nagbukas ng account.
 
-Para sa onboarding, hindi gaanong mahalaga ang pagkakaibang iyon — malapit nang perpekto ang wallet, at ang pagpapatunay ng pagkakakilanlang kasalukuyang nangangailangan ng pag-scan ng dokumento, liveness check at manwal na pagsusuri ay bumabagsak tungo sa iisang presentasyon. Para sa umiiral nang aklat ng kostumer, napakalaki ng halaga nito. Ang pag-ugnay ng digital na pagkakakilanlang inilabas ng estado sa isang account na binuksan noong 2014 laban sa pasaporteng expired na, sa ilalim ng pangalang maaaring nabago na, ay problema sa pag-uugnay ng talaan. Ito rin ang parehong gawain sa entity resolution na paulit-ulit na natutuklasan ng open finance at mga programa sa datos ng kostumer, at hindi ito gumagaan dahil lang mahusay ang kriptograpiya ng papasok na credential.
+Para sa onboarding, hindi gaanong mahalaga ang pagkakaibang iyon: malapit nang perpekto ang wallet, at ang pagpapatunay ng pagkakakilanlang kasalukuyang nangangailangan ng pag-scan ng dokumento, liveness check at manwal na pagsusuri ay bumabagsak tungo sa iisang presentasyon. Para sa umiiral nang aklat ng kostumer, napakalaki ng halaga nito. Ang pag-ugnay ng digital na pagkakakilanlang inilabas ng estado sa isang account na binuksan noong 2014 laban sa pasaporteng expired na, sa ilalim ng pangalang maaaring nabago na, ay problema sa pag-uugnay ng talaan. Ito rin ang parehong gawain sa entity resolution na paulit-ulit na natutuklasan ng open finance at mga programa sa datos ng kostumer, at hindi ito gumagaan dahil lang mahusay ang kriptograpiya ng papasok na credential.
 
 Ang mga institusyong nagtuturing sa integrasyon ng wallet bilang proyekto sa channel ay makakabuo ng gumaganang daloy ng presentasyon at pagkatapos ay matutuklasang ang kawili-wiling pagkabigo ay ang match rate laban sa sarili nilang customer master. Mahaba ang paghahanda ng gawaing iyon at wala itong dependensiya sa anumang implementing act. Maaari itong simulan ngayon.
 
@@ -176,7 +176,7 @@ Ang mga institusyong nagtuturing sa integrasyon ng wallet bilang proyekto sa cha
 |---|---|---|
 | Pagpaparehistro bilang relying party sa bawat Member State ng pagkakatatag | Kailangang gumagana ang rehistro | Pagpapasya sa saklaw ng katangiang ideklara |
 | Beripikasyon ng presentasyon, trust list at paghawak ng pagbawi | Oo, para sa end-to-end na pagsubok | Pagpili ng protokol at disenyo ng serbisyo |
-| Pag-ugnay ng napatunayang pagkakakilanlan sa umiiral nang talaan ng kostumer | Hindi | Oo — ito ang pinakamahaba |
+| Pag-ugnay ng napatunayang pagkakakilanlan sa umiiral nang talaan ng kostumer | Hindi | Oo: ito ang pinakamahaba |
 | Pagsasanib ng pagtanggap ng wallet sa mga obligasyon sa SCA | Hindi | Oo |
 | Pananagutan, insidente at pagresolba ng alitan para sa credential na hindi mo inilabas | Hindi | Oo |
 | Pagsusuri sa pagbabawas ng katangian sa umiiral nang mga daloy | Hindi | Oo |

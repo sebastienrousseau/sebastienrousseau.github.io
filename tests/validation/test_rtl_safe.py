@@ -16,7 +16,7 @@ RTL languages even when ``<html dir="rtl">`` is set.
 This gate scans every CSS source (inline ``<style>`` in
 ``_layouts/*.html`` + standalone ``.css`` files) and flags any
 physical property. Existing usage can be grandfathered by adding
-``/* rtl-safe-ignore */`` on the same line — that lets us land the
+``/* rtl-safe-ignore */`` on the same line: that lets us land the
 gate without forcing a layout-wide refactor in one PR.
 
 Run from repo root: ``python3 scripts/test_rtl_safe.py``.
@@ -25,7 +25,7 @@ Exits non-zero if any new (un-annotated) physical property is found.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -58,7 +58,7 @@ _PHYSICAL_PROPS: dict[str, str] = {
     "border-bottom-right-radius": "border-end-end-radius",
 }
 
-# `text-align: left` / `text-align: right` — flag separately because
+# `text-align: left` / `text-align: right`, flag separately because
 # the syntax varies (start/end vs left/right).
 _TEXT_ALIGN_RE = re.compile(r"\btext-align:\s*(left|right)\b", re.IGNORECASE)
 
@@ -68,7 +68,7 @@ _PROP_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Opt-out marker on a line — e.g. for fixed positioning where physical
+# Opt-out marker on a line: e.g. for fixed positioning where physical
 # coords are correct in both directions, or for properties we
 # intentionally can't migrate yet.
 _IGNORE_TAG = "rtl-safe-ignore"
@@ -76,7 +76,7 @@ _IGNORE_TAG = "rtl-safe-ignore"
 
 def _strip_html_comments(text: str) -> str:
     """Remove <!-- … --> blocks so they can't shelter physical props
-    from the scan — comments are not enforced by the browser."""
+    from the scan: comments are not enforced by the browser."""
     return re.sub(r"<!--[\s\S]*?-->", "", text)
 
 
@@ -95,11 +95,11 @@ def scan_file(path: Path) -> list[str]:
             prop = m.group("prop").lower()
             suggest = _PHYSICAL_PROPS.get(prop, "logical equivalent")
             problems.append(
-                f"{rel}:{lineno}: physical property {prop!r} — "
+                f"{rel}:{lineno}: physical property {prop!r}: "
                 f"prefer {suggest!r} (or annotate with /* rtl-safe-ignore */)"
             )
         problems.extend(
-            f"{rel}:{lineno}: text-align: {m.group(1)} — "
+            f"{rel}:{lineno}: text-align: {m.group(1)}: "
             f"prefer 'text-align: start' or 'end' (or annotate /* rtl-safe-ignore */)"
             for m in _TEXT_ALIGN_RE.finditer(line)
         )

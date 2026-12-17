@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Isang editorial aerial composition ni Miguel Sousa na nagpapahiwatig ng magkakaugnay na sistema — ang visual register na napili para sa board-level dashboard view ng 2026 Banking Infrastructure Index"
+banner_alt: "Isang editorial aerial composition ni Miguel Sousa na nagpapahiwatig ng magkakaugnay na sistema: ang visual register na napili para sa board-level dashboard view ng 2026 Banking Infrastructure Index"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Naabot na ng banking infrastructure sa 2026 ang puntong kailangan na nito ng index, hindi isa pang listahan ng trend. Isang balangkas na inspirado ng Stanford AI Index para sa pagsukat ng katatagan ng bangko sa agentic AI, quantum-safe security, cloud-native na katatagan, at wholesale payments — sinusukat bilang isang operating model."
+excerpt: "Naabot na ng banking infrastructure sa 2026 ang puntong kailangan na nito ng index, hindi isa pang listahan ng trend. Isang balangkas na inspirado ng Stanford AI Index para sa pagsukat ng katatagan ng bangko sa agentic AI, quantum-safe security, cloud-native na katatagan, at wholesale payments: sinusukat bilang isang operating model."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-  <p class="post-lead-tldr"><strong>Tungkol saan ang artikulong ito:</strong> Isang balangkas na hango sa estilo ng Stanford AI Index para sa pagsukat ng katatagan ng bangko sa apat na infrastructure domain ng 2026 na magkasabay nang gumagalaw — agentic AI, post-quantum cryptography, cloud-native na katatagan, at wholesale payments — kasama ang limang board-level metrics na nagbabago sa balangkas tungo sa operating capability.</p>
+  <p class="post-lead-tldr"><strong>Tungkol saan ang artikulong ito:</strong> Isang balangkas na hango sa estilo ng Stanford AI Index para sa pagsukat ng katatagan ng bangko sa apat na infrastructure domain ng 2026 na magkasabay nang gumagalaw (agentic AI, post-quantum cryptography, cloud-native na katatagan, at wholesale payments) kasama ang limang board-level metrics na nagbabago sa balangkas tungo sa operating capability.</p>
   <p class="post-lead-takeaways"><strong>Sino ang dapat magbasa nito:</strong> Mga Bank CTO, Heads of Engineering, Chief Risk and Resilience Officers, Heads of Payments, Heads of Cryptographic Engineering, mga direktor ng board na may technology oversight, at ang mga regulator (PRA, ECB, FCA, OCC) na nangangasiwa sa kanila.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Naabot na ng banking infrastructure sa 2026 ang puntong kailangan na nito ng ind
 >
 ---
 
-![Isang board-level dashboard ng 2026 Banking Infrastructure Index na nagpapakita ng apat na domain ng katatagan — agentic AI, post-quantum cryptography, cloud-native na katatagan, at wholesale payments — sinusukat nang magkatabi laban sa isang operating model](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Isang board-level dashboard ng 2026 Banking Infrastructure Index na nagpapakita ng apat na domain ng katatagan (agentic AI, post-quantum cryptography, cloud-native na katatagan, at wholesale payments) sinusukat nang magkatabi laban sa isang operating model](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Bakit ang 2026 ang Taon na Mahalaga ang Index na Ito
 

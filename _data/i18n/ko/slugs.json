@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean slugs — DRAFT pending native review. EN → KO slug map. Latin-transliterated using revised romanisation. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Korean slugs: DRAFT pending native review. EN → KO slug map. Latin-transliterated using revised romanisation. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "sogae",
     "papers": "nonmun",

@@ -16,10 +16,10 @@ keywords: "quantistico, reticoli, LWE, Yilei Chen, Kyber, PQC, vulnerabilità"
 >
 > **Punti chiave**
 >
-> - **Problema LWE** — Learning With Errors, base di Kyber e Dilithium.
-> - **Nuovo algoritmo** — proposta che, se confermata, indebolirebbe alcuni parametri PQC.
-> - **Risposta del settore** — peer review urgente e necessità di crittografia ibrida.
-> - **Implicazioni** — riconsiderare i parametri NIST e i tempi di migrazione.
+> - **Problema LWE**: Learning With Errors, base di Kyber e Dilithium.
+> - **Nuovo algoritmo**: proposta che, se confermata, indebolirebbe alcuni parametri PQC.
+> - **Risposta del settore**: peer review urgente e necessità di crittografia ibrida.
+> - **Implicazioni**: riconsiderare i parametri NIST e i tempi di migrazione.
 
 ---
 

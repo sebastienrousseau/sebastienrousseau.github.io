@@ -72,7 +72,7 @@ De Flexibilität van Le Chat eignet sich voor een breite Palette van toepassinge
 
 Le Chat lässt sich in verschillenden sectorn einzetten, darunter:
 
-- **klantenservice:** Le Chat kan in klantenservice-platformen integriert worden, um mehrsprachige Untpasützung tot bieden en ondernemingen de Kommunikation met klanten in deren bevorzugter Sprache tot mogelijk maken. Es kan een breite Palette aan klantenanfragen bearbeiten — van einfachen vraagn bis tot komplexeren probleemen — en snele, präzise antwoorden leveren.
+- **klantenservice:** Le Chat kan in klantenservice-platformen integriert worden, um mehrsprachige Untpasützung tot bieden en ondernemingen de Kommunikation met klanten in deren bevorzugter Sprache tot mogelijk maken. Es kan een breite Palette aan klantenanfragen bearbeiten, van einfachen vraagn bis tot komplexeren probleemen, en snele, präzise antwoorden leveren.
 
 - **Gesundheitswesen:** Le Chat kan als virtueller Gesundheitsassistent eingezet worden, um Patienten bij de Terminvereinbarung, de Beantwortung medizinischer vraagn en de Einnahme van Medikamenten tot untpasützen. Mit zijn fortschrittlichen NLP-Fähigkeiten kan Le Chat komplexe medizinische Terminologie begrijpen en Patienten präzise Informationen reedstellen.
 

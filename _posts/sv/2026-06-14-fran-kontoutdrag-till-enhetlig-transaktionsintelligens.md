@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Modern finansavdelning på kvällen — symboliserar den enhetliga transaktionsintelligensen som BankStatementParser bygger från CAMT, PAIN.001, MT940, OFX, CSV och skannade PDF-filer"
+banner_alt: "Modern finansavdelning på kvällen: symboliserar den enhetliga transaktionsintelligensen som BankStatementParser bygger från CAMT, PAIN.001, MT940, OFX, CSV och skannade PDF-filer"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser och transaktionsintelligens 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser är ett Python-verktyg i öppen källkod som omvandlar CAMT, PAIN.001, MT940, OFX/QFX, CSV och skannade PDF-filer till en enhetlig transaktionsmodell som finansavdelningen kan granska — deterministisk parsning, LLM-fallback, OCR, saldoverifiering och interaktiv granskning."
+excerpt: "BankStatementParser är ett Python-verktyg i öppen källkod som omvandlar CAMT, PAIN.001, MT940, OFX/QFX, CSV och skannade PDF-filer till en enhetlig transaktionsmodell som finansavdelningen kan granska: deterministisk parsning, LLM-fallback, OCR, saldoverifiering och interaktiv granskning."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -89,13 +89,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Sammanfattning av artikeln">
 
-**Sammanfattning.** Kontoutdrag är operativ evidens — men de levereras i CAMT, pain.001, MT940, OFX/QFX, CSV, digital PDF och skannad PDF, var och en med sina egenheter. BankStatementParser är Python-verktyget i öppen källkod som samlar dem i en enda granskningsbar transaktionsmodell: deterministiska ISO 20022-parsare, LLM-fallback för stökiga PDF-filer, OCR för skanningar, saldoverifiering, kategorisering och en interaktiv granskning som finansavdelningen faktiskt kan använda.
+**Sammanfattning.** Kontoutdrag är operativ evidens: men de levereras i CAMT, pain.001, MT940, OFX/QFX, CSV, digital PDF och skannad PDF, var och en med sina egenheter. BankStatementParser är Python-verktyget i öppen källkod som samlar dem i en enda granskningsbar transaktionsmodell: deterministiska ISO 20022-parsare, LLM-fallback för stökiga PDF-filer, OCR för skanningar, saldoverifiering, kategorisering och en interaktiv granskning som finansavdelningen faktiskt kan använda.
 
 **Viktiga slutsatser:**
 
 - **Den enhetliga transaktionsmodellen är produkten.** Parsningen är medlet; avstämning, prognos och granskning är målet.
 - **Deterministiskt först, AI sedan.** Strukturerade format parsas deterministiskt; endast stökiga PDF-filer når LLM/OCR-fallbacken.
-- **Saldoverifiering är förtroendegrinden.** Ingående + summa(rörelser) = utgående — annars avvisas filen, den importeras inte i tysthet.
+- **Saldoverifiering är förtroendegrinden.** Ingående + summa(rörelser) = utgående: annars avvisas filen, den importeras inte i tysthet.
 - **Kategorisering är ett arbetsflöde, inte en modell.** Regler, förslag och mänsklig granskning slår ogenomskinlig klassificering från ände till ände.
 - **Öppen källkod är granskningsspåret.** Finansavdelningen och riskfunktionen kan inspektera varje parsningsregel, varje fallback, varje prompt.
 
