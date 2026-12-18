@@ -53,8 +53,7 @@ def test_layout_carries_current_skeletonic_core(path: Path) -> None:
     html = path.read_text(encoding="utf-8")
     assert "/* skeletonic:core-start; rtl-safe-ignore */" in html
     assert ds.sync_skeletonic(html) == html
-    core = ds.CORE_PATH.read_text(encoding="utf-8").strip().removeprefix('@charset "UTF-8";')
-    assert core in html
+    assert ds.core_css() in html
 
 
 @pytest.mark.parametrize("path", LAYOUT_FILES, ids=lambda p: p.name)
