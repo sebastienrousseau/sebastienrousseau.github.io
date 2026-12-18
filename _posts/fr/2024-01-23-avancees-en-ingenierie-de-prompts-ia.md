@@ -1,6 +1,6 @@
 ---
 title: "AI Prompt Engineering 2024 : techniques qui marchent"
-seo_title: "Ingénierie des invites en 2024 : les techniques qui marchent"
+seo_title: "Prompt engineering en 2024 : les techniques qui marchent"
 subtitle: "Refaçonner l'interaction humain-machine via les avancées des instructions personnalisées"
 description: "Explorez les avancées 2024 du Prompt Engineering : tendances et techniques innovantes qui révolutionnent la tech et la finance."
 date: "January 23, 2024"
