@@ -1,5 +1,6 @@
 ---
 title: "Constantes mathématiques et cryptographiques pour la sécurité Rust"
+seo_title: "Constantes mathématiques et cryptographiques pour Rust"
 subtitle: "Constantes mathématiques et cryptographiques éprouvées pour une sécurité Rust à sûreté mémoire"
 description: "Protégez l'intégrité du code avec des constantes mathématiques et cryptographiques rigoureusement vérifiées, renforçant sûreté mémoire et concurrence."
 date: "November 05, 2023"

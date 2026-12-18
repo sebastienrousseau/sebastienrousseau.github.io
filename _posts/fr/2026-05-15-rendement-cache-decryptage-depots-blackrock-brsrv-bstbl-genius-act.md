@@ -1,7 +1,8 @@
 ---
 title: "Le rendement caché : décryptage des dépôts BRSRV et BSTBL de BlackRock"
+seo_title: "Le rendement caché : BRSRV et BSTBL de BlackRock décryptés"
 subtitle: "Sous le GENIUS Act, les stablecoins ne peuvent plus distribuer de rendement. BlackRock contourne la contrainte avec deux fonds monétaires tokenisés."
-description: "Sous le GENIUS Act, les stablecoins ne peuvent pas verser de rendement. Les dépôts BRSRV et BSTBL de BlackRock illustrent le contournement : un fonds monétaire tokenisé en parallèle d'un stablecoin réglementé, pour acheminer le rendement via un rail conforme adjacent."
+description: "Le GENIUS Act interdit aux stablecoins de verser un rendement. Avec BRSRV et BSTBL, BlackRock le contourne par des fonds monétaires tokenisés."
 date: "May 15, 2026"
 language: "fr"
 locale: "fr_FR"

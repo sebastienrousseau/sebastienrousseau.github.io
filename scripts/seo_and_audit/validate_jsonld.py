@@ -13,6 +13,7 @@ Pass 1: Schema.org JSON-LD inside *.html
   - broken URLs (empty href="" / src="" leaking back in)
   - duplicate @id collisions across the graph
   - unresolved {{template}} placeholders that escaped the SSG pass
+  - more than one article entity on a page (``jsonld_articles``)
 
 Pass 2: XML feeds (*.xml)
   - XML well-formedness via xml.etree (catches bare `&` regressions, the
@@ -51,6 +52,8 @@ import xml.etree.ElementTree as ET
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from jsonld_articles import article_entity_errors
 
 JSONLD_RE = re.compile(
     r'<script[^>]*type=["\']?application/ld\+json["\']?[^>]*>([\s\S]*?)</script>',
@@ -277,6 +280,7 @@ def validate_page(path: Path) -> tuple[list[str], list[str]]:
     ids_seen: set[str] = set()
     for i, raw in enumerate(blocks):
         _validate_jsonld_block(raw.strip(), i, ids_seen, errors, warnings)
+    errors.extend(article_entity_errors(blocks))
     return errors, warnings
 
 

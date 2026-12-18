@@ -1,7 +1,8 @@
 ---
 title: "Rationaliser le développement de bibliothèques Rust par la génération de code"
+seo_title: "LibMake : générer le code des bibliothèques Rust"
 subtitle: "LibMake : un générateur de code Rust qui impose les bonnes pratiques dès le premier jour"
-description: "Boostez le développement de bibliothèques Rust avec LibMake : un outil de génération de code qui impose les bonnes pratiques et produit le code initial, économisant temps et effort."
+description: "LibMake génère d'une seule commande la structure complète d'une bibliothèque Rust, conforme aux bonnes pratiques, pour gagner du temps dès le départ."
 date: "October 26, 2023"
 language: "fr"
 locale: "fr_FR"

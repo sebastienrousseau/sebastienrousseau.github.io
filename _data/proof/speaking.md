@@ -11,7 +11,7 @@
 
 title: "Speaking & advisory"
 meta_title: "Sebastien Rousseau: keynotes, panels & expert comment on payments, post-quantum & applied AI"
-meta_description: "Senior payments and financial services leader, 20+ years in banking and technology. Keynotes, panels and expert comment on payments, post-quantum and applied AI."
+meta_description: "Payments and financial services leader, 20+ years in banking and technology. Keynotes, panels and expert comment on payments, post-quantum and applied AI."
 
 # --- Hero -------------------------------------------------------------------
 hero:

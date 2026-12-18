@@ -1,5 +1,6 @@
 ---
 title: "Reconnaissance vocale en temps réel rapide sur macOS : OpenAI Whisper"
+seo_title: "Reconnaissance vocale en temps réel sur macOS avec Whisper"
 subtitle: "Libérer la puissance de la transcription IA et GPU sur votre Mac"
 description: "Comment OpenAI Whisper et Metal Performance Shaders transforment la reconnaissance vocale en temps réel sur macOS, avec vitesse et précision inégalées."
 date: "March 12, 2024"

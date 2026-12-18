@@ -1,7 +1,8 @@
 ---
 title: "L'échéance pacs.008 « adresse structurée » de novembre 2026 : vue à six mois"
+seo_title: "Échéance pacs.008 de l'adresse structurée : point à six mois"
 subtitle: "À mi-novembre 2026, SWIFT CBPR+ rejettera les adresses postales non structurées dans les messages pacs.008 et messages de paiement transfrontaliers associés."
-description: "À mi-novembre 2026, SWIFT CBPR+ rejettera les adresses postales non structurées dans les messages pacs.008 et messages associés. Avec environ 65 % des messages encore non conformes et 44 % des banques en retard, la fenêtre de remédiation se referme plus vite que la plupart des programmes de préparation ne sont conçus pour le gérer."
+description: "Dès novembre 2026, CBPR+ rejettera les adresses non structurées dans pacs.008. Avec 65 % des messages et 44 % des banques en retard, le temps presse."
 date: "May 12, 2026"
 language: "fr"
 locale: "fr_FR"

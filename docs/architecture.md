@@ -89,7 +89,8 @@ postbuild pass over `public/`. The steps below are in execution order;
    Then **`scripts/generators/build_about_profile.py`** renders the About page's leadership timeline and credentials from `_data/profile.yml` into the build copy, at the `<!-- profile:about -->` marker. Requires `--dir`, like `post_enrich.py`.
 4. **`scripts/generators/build_tags.py`**: builds the tag taxonomy and per-post tag badges/meta.
 5. **`scripts/postbuild/backfill_permalink.py`**: backfills a `permalink:` into any build-copy post that lacks one (older locale archive posts), derived from the post's locale dir + slug. ssg ≥ 0.0.45 derives the RSS channel `<link>` from `permalink` and aborts without it; source stays untouched (ADR-0002).
-6. **`scripts/postbuild/backfill_news_date.py`**: backfills `news_publication_date:` into any build-copy post that lacks one, derived from the post's own `date:`. ssg's news-sitemap generator falls back to the *current time* when the field is blank, stamping a build timestamp onto an article as its publication date (#433); only 141 of 3,640 dated posts declared it. Deterministic by construction, a function of the post's date, never of the clock, so the byte-identical rebuild gate still holds. An unparseable date leaves the post as found; source stays untouched (ADR-0003).
+6. **`scripts/postbuild/backfill_seo_title.py`**: copies `title:` to `seo_title:` in any build-copy post that has no `seo_title`. The layouts' `<title>` reads `{{seo_title}}`, so a hand-written short title wins and every other post keeps its headline; source stays untouched.
+7. **`scripts/postbuild/backfill_news_date.py`**: backfills `news_publication_date:` into any build-copy post that lacks one, derived from the post's own `date:`. ssg's news-sitemap generator falls back to the *current time* when the field is blank, stamping a build timestamp onto an article as its publication date (#433); only 141 of 3,640 dated posts declared it. Deterministic by construction (a function of the post's date, never of the clock), so the byte-identical rebuild gate still holds. An unparseable date leaves the post as found; source stays untouched (ADR-0003).
 
 The site chrome (header menu, announcement bar, footer columns and social row) is generated, not hand-edited: `scripts/generators/sync_site_chrome.py` writes it into every layout from the table in `scripts/lib/_site_nav.py`, and `tests/unit/test_site_nav.py` fails when a layout drifts. Run it with `--check` to see drift; after a stylesheet change, `design_system.apply` re-embeds `assets/css/design-system.css` in each layout.
 
@@ -164,7 +165,7 @@ flowchart LR
  PB --> AF[article_furniture<br/>tag badges,<br/>meta bar, author<br/>card, prev/next]
  PB --> GH[github_stats<br/>repo star/fork<br/>pills injection]
  PB --> OUT[output<br/>llms.txt,<br/>sitemap splice,<br/>XML feed fix]
- PB --> SC[schemas<br/>TechArticle,<br/>SoftwareSourceCode]
+ PB --> SC[schemas<br/>SoftwareSourceCode,<br/>FAQPage, Dataset]
  PB --> SEO[seo<br/>og:image, HowTo,<br/>about/mentions,<br/>image w/h]
  ```
 
@@ -173,7 +174,7 @@ flowchart LR
 | `article_furniture.py` | 470 | 100% | Tag badges, article meta bar, anchor links + ToC, citations graph, sources list, prev/next nav, hreflang, sigstore attestation, mermaid blocks. |
 | `github_stats.py` | 130 | 100% | Inject star/fork/license/last-commit pills onto project cards. |
 | `output.py` | 392 | 100% | `llms.txt`, `llms-full.txt`, sitemap splice, RSS/Atom/news-sitemap URL repair, JSON Feed write, robots.txt. |
-| `schemas.py` | 168 | 100% | TechArticle JSON-LD on technical posts; SoftwareSourceCode JSON-LD on /projects/. |
+| `schemas.py` | 168 | 100% | SoftwareSourceCode JSON-LD on /projects/; FAQPage, Dataset and article identity. |
 | `seo.py` | 209 | 100% | `og:image` repair, HowTo schema, `about`/`mentions` Wikidata cross-links, image w/h stamping, `og:url`/`og:locale`/`og:site_name` completion, word count injection. |
 
 The main script uses these modules to enhance the pages.
