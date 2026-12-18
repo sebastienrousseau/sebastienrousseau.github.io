@@ -10,6 +10,7 @@ import html as _html
 import re
 from typing import Any
 
+from . import _chrome as ch
 from . import _state as st
 from ._chrome import (
     _CANONICAL_RE,
@@ -20,7 +21,6 @@ from ._chrome import (
     _TITLE_RE,
     _TW_DESC_RE,
     _TW_TITLE_RE,
-    DESC_META_RE,
     _localize_inlanguage_globally,
     _patch_jsonld_scripts,
     _set_html_lang,
@@ -285,7 +285,7 @@ def render_home() -> str | None:  # noqa: C901, orchestrates the FR home fork en
 
     shell = _set_html_lang(shell)
     shell = _TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
-    shell = DESC_META_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
+    shell = ch.DESC_META_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
@@ -425,7 +425,9 @@ def _retitle_static_shell(shell: str, slug: str, cfg: dict[str, str], url_fr: st
     subtitle = cfg.get("subtitle", description)
     shell = _set_html_lang(shell)
     shell = _TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
-    shell = DESC_META_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.DESC_META_RE.sub(
+        rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1
+    )
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
@@ -748,7 +750,7 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901,
     shell = _set_html_lang(shell)
     shell = _TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
     if lede:
-        shell = DESC_META_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
+        shell = ch.DESC_META_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
         shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
