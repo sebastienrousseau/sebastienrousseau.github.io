@@ -1,5 +1,6 @@
 ---
 title: "Automatiser la création de fichiers de paiement conformes ISO 20022 avec Pain001"
+seo_title: "Pain001 : automatiser les fichiers de paiement ISO 20022"
 subtitle: "Pain001 : la bibliothèque Python open source qui simplifie la conformité ISO 20022"
 description: "Automatisez la création de fichiers de paiement pain.001 conformes ISO 20022 à partir de CSV ou SQLite avec Pain001, la bibliothèque Python open source."
 date: "September 29, 2023"

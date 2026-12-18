@@ -1,7 +1,8 @@
 ---
 title: "Àkàndé : assistant vocal propulsé par GPT pour dirigeants"
+seo_title: "Àkàndé : un assistant vocal fondé sur GPT pour les dirigeants"
 subtitle: "Permettre des interactions fluides avec une technologie IA de pointe"
-description: "Comment Àkàndé tire parti de la compréhension du langage naturel d'OpenAI GPT, des résumés PDF et d'un cache efficace pour redéfinir l'assistance personnelle et exécutive."
+description: "Àkàndé s'appuie sur la compréhension du langage de GPT, des synthèses PDF et un cache local pour repenser l'assistance personnelle et celle des dirigeants."
 date: "February 12, 2024"
 language: "fr"
 locale: "fr_FR"

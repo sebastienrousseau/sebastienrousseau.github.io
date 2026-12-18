@@ -1,7 +1,8 @@
 ---
 title: "Un algorithme quantique met au défi la cryptographie sur réseaux"
+seo_title: "Un algorithme quantique défie la cryptographie sur réseaux"
 subtitle: "Le prochain algorithme quantique en temps polynomial contre la cryptographie sur réseaux"
-description: "Un nouvel algorithme quantique en temps polynomial de Yilei Chen cible la cryptographie sur réseaux. Implications pour les standards post-quantiques, dont CRYSTALS-Kyber."
+description: "Un algorithme quantique en temps polynomial de Yilei Chen vise la cryptographie sur réseaux. Ses conséquences pour les normes post-quantiques, dont Kyber."
 date: "April 15, 2024"
 language: "fr"
 locale: "fr_FR"

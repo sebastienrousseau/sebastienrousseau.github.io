@@ -1,5 +1,6 @@
 ---
 title: "Tendances IA 2024 : aperçus et prédictions pour le futur"
+seo_title: "Tendances de l'IA en 2024 : perspectives et prédictions"
 subtitle: "Une année pivot pour la tech, la société et l'évolution éthique"
 description: "Tendances IA pour 2024 : IA générative en finance, modèles multimodaux, LLM on-device et les basculements qui remodèleront la banque et l'ingénierie produit."
 date: "January 01, 2024"

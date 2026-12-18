@@ -1,7 +1,8 @@
 ---
 title: "IA générative en 2023 : comment ça marche, où ça atterrit"
+seo_title: "IA générative en 2023 : fonctionnement et premiers usages"
 subtitle: "Intelligence artificielle appliquée à la banque et aux services financiers"
-description: "Explorez l'IA générative en 2023 : comment elle fonctionne, où elle s'implante d'abord dans les services financiers, et les questions éthiques et architecturales à se poser."
+description: "L'IA générative en 2023 : son fonctionnement, ses premiers usages dans les services financiers, et les questions éthiques et d'architecture qu'elle pose."
 date: "November 12, 2023"
 language: "fr"
 locale: "fr_FR"

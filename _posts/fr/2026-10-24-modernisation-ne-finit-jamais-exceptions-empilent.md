@@ -41,6 +41,7 @@ tags: "IA, gouvernance de l'IA, banque, stratégie technologique, résilience op
 topic_clusters: "applied-ai-banking, ai-governance-regulation"
 theme-color: "0, 67, 165"
 title: "La modernisation ne finit jamais, les exceptions s'empilent"
+seo_title: "La modernisation ne finit jamais, les exceptions s'empilent"
 url: "https://sebastienrousseau.com/fr/2026-10-24-modernisation-ne-finit-jamais-exceptions-empilent"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 atom_link: "https://sebastienrousseau.com/2026-10-24-modernisation-never-finishes-exceptions-pile-up/rss.xml"

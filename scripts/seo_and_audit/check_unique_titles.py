@@ -2,18 +2,25 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Fail when more than one indexable page in a locale shares a <title> or description.
+"""Fail when an indexable page's <title> or description is shared or out of length.
 
 Walks ``public/**/index.html`` (skipping ``/labs/``, redirect stubs with
 ``http-equiv="refresh"``, non-self-canonical pages, and ``noindex`` pages),
 collects ``<title>`` and ``<meta name="description">`` grouped by locale, and
 exits 1 if any title or description is shared by more than one URL.
+
+It also fails (plan F36, WP-SEO1) a ``<title>`` longer than
+``TITLE_MAX`` characters, site name included, and a description shorter
+than ``DESC_MIN`` or longer than ``DESC_MAX``: past those lengths search
+results truncate or rewrite them. Lengths count characters of the
+unescaped text, so ``&amp;`` is one character.
 """
 
 from __future__ import annotations
 
 import argparse
 import collections
+import html as _html
 import re
 import sys
 from pathlib import Path
@@ -38,6 +45,9 @@ _CANON_RE = re.compile(
     re.IGNORECASE,
 )
 _BASE_URL = "https://sebastienrousseau.com"
+TITLE_MAX = 70
+DESC_MIN = 70
+DESC_MAX = 160
 _NON_EN_LOCALES: frozenset[str] = frozenset(
     lang.code for lang in _lang_registry.LANGUAGES if lang.code != "en"
 )
@@ -100,20 +110,37 @@ def _duplicates(label: str, seen: dict[tuple[str, str], list[str]]) -> list[str]
     ]
 
 
+def length_errors(locale: str, rel_url: str, title: str, desc: str) -> list[str]:
+    """Error lines for a title or description outside the length limits."""
+    t_len = len(_html.unescape(title))
+    d_len = len(_html.unescape(desc))
+    where = f"[{locale}] {rel_url}"
+    errors = []
+    if t_len > TITLE_MAX:
+        errors.append(f"<title> too long ({t_len} > {TITLE_MAX}) {where}")
+    if d_len > DESC_MAX:
+        errors.append(f"description too long ({d_len} > {DESC_MAX}) {where}")
+    elif d_len < DESC_MIN:
+        errors.append(f"description too short ({d_len} < {DESC_MIN}) {where}")
+    return errors
+
+
 def scan_tree(base_dir: Path) -> list[str]:
-    """Scan ``base_dir`` and return human-readable duplicate-metadata error lines."""
+    """Scan ``base_dir`` and return human-readable metadata error lines."""
     titles: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
     descs: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    lengths: list[str] = []
     for page in sorted(base_dir.rglob("index.html")):
         record = _page_record(base_dir, page)
         if record is None:
             continue
         locale, rel_url, title, desc = record
+        lengths += length_errors(*record)
         if title:
             titles[(locale, title)].append(rel_url)
         if desc:
             descs[(locale, desc)].append(rel_url)
-    return _duplicates("<title>", titles) + _duplicates("description", descs)
+    return lengths + _duplicates("<title>", titles) + _duplicates("description", descs)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -125,7 +152,10 @@ def main(argv: list[str] | None = None) -> int:
         for err in errors:
             print(f"FAIL: {err}", file=sys.stderr)
         return 1
-    print(f"OK: unique <title> and meta descriptions across {args.base_dir}")
+    print(
+        f"OK: unique <title> (<= {TITLE_MAX} chars) and meta descriptions "
+        f"({DESC_MIN} to {DESC_MAX} chars) across {args.base_dir}"
+    )
     return 0
 
 

@@ -184,6 +184,7 @@ from postbuild_lib.article_furniture import (
     inject_eyebrow,
     slugify,
 )
+from postbuild_lib.article_translations import link_translations
 from postbuild_lib.asset_dedupe import (
     find_duplicate_assets,
     remove_duplicate_files,
@@ -279,9 +280,7 @@ from postbuild_lib.schemas import (
     align_article_identity,
     inject_dataset,
     inject_faq_schema,
-    inject_news_article,
     inject_software_source_code,
-    inject_tech_article,
 )
 from postbuild_lib.sections import sectionise_breadcrumbs
 from postbuild_lib.seo import (
@@ -359,7 +358,6 @@ class _PostbuildCounters:
         "medium_xposts_set",
         "mermaid_patched",
         "nav_patched",
-        "newsarticle_patched",
         "oembed_links_set",
         "og_patched",
         "pretty_links_patched",
@@ -376,8 +374,8 @@ class _PostbuildCounters:
         "sri_patched",
         "syndicate_panels_set",
         "tables_carded",
-        "techarticle_patched",
         "theme_inlined",
+        "translations_linked",
         "wc_patched",
     )
 
@@ -514,31 +512,19 @@ def _apply_schema_subtype_passes(
     page: Path,
     ctr: _PostbuildCounters,
 ) -> str:
-    """Article-subtype JSON-LD passes: TechArticle / ScholarlyArticle
-    (auto-dispatched by inject_tech_article), NewsArticle for posts
-    inside the 48-hour Google News carousel window, and
-    SoftwareSourceCode on the projects index. Each is idempotent;
-    the per-pass counter is bumped on the first run that mutates HTML."""
-    prev = html
-    out = inject_tech_article(page, html)
-    if out != prev:
-        ctr.techarticle_patched += 1
-    prev = out
-    out = inject_news_article(page, out)
-    if out != prev:
-        ctr.newsarticle_patched += 1
-    prev = out
-    out = inject_dataset(page, out)
-    if out != prev:
+    """Dataset and SoftwareSourceCode JSON-LD passes. Each is idempotent;
+    the per-pass counter is bumped on the first run that mutates HTML.
+
+    No Article subtype is added: a dated post's one article entity is the
+    layout's BlogPosting (plan F54), linked to its translations in
+    ``_apply_final_schema_passes``."""
+    out = inject_dataset(page, html)
+    if out != html:
         ctr.dataset_patched += 1
     prev = out
     out = inject_software_source_code(page, out)
     if out != prev:
         ctr.softwaresourcecode_patched += 1
-    # Last, so every Article node that exists on the page, ssg's BlogPosting
-    # and whichever subtype was just injected, agrees with <link rel=
-    # canonical> and with itself. Runs before inject_jsonld_hashes so the CSP
-    # hash covers the aligned bytes.
     return out
 
 
@@ -708,7 +694,7 @@ def _sweep_duplicate_assets(ctx: _PostbuildContext, had_failures: bool) -> None:
 def _apply_final_schema_passes(html: str, page: Path, ctr: _PostbuildCounters) -> str:
     """JSON-LD passes that must see the FINAL DOM.
 
-    Both of these depend on markup earlier passes produce, so they run last:
+    These depend on markup earlier passes produce, so they run last:
     after article furniture, navigation, hreflang and canonical normalisation,
     and immediately before the CSP hash pass so the hashes cover their bytes.
 
@@ -719,6 +705,9 @@ def _apply_final_schema_passes(html: str, page: Path, ctr: _PostbuildCounters) -
     * ``align_article_identity`` binds every Article node to the canonical
       URL, so it has to run after ``normalize_canonical`` has settled what
       that URL is, and after every pass that may have added an Article node.
+    * ``link_translations`` gives the BlogPosting its ``#article`` @id and
+      its translation links, read from the hreflang alternates written
+      earlier in the page loop.
     """
     prev = html
     out = inject_faq_schema(page, html)
@@ -728,6 +717,10 @@ def _apply_final_schema_passes(html: str, page: Path, ctr: _PostbuildCounters) -
     out = align_article_identity(out)
     if out != prev:
         ctr.article_identity_aligned += 1
+    prev = out
+    out = link_translations(out)
+    if out != prev:
+        ctr.translations_linked += 1
     return out
 
 
@@ -959,17 +952,16 @@ def main() -> None:
         f"{c.asset_fp_patched} got asset URLs fingerprinted, "
         f"{c.sri_patched} got real SRI, "
         f"{c.itemlist_patched} got ItemList JSON-LD, "
-        f"{c.techarticle_patched} got TechArticle, "
         f"{c.dataset_patched} got Dataset, "
         f"{c.listing_title_localised} got a localised listing title, "
         f"{c.article_identity_aligned} had Article identity aligned to canonical, "
         f"{c.faq_schema_patched} got FAQPage, "
+        f"{c.translations_linked} BlogPosting(s) linked to translations, "
         f"{c.analytics_injected} got the analytics beacon, "
         f"{c.asset_dupes_rewritten} had duplicate asset URLs collapsed, "
         f"{c.contextual_links_added} got contextual internal links, "
         f"{c.cluster_blocks_added} got a cluster block, "
         f"{c.self_links_canonicalised} had absolute self-links canonicalised, "
-        f"{c.newsarticle_patched} got NewsArticle, "
         f"{c.softwaresourcecode_patched} got SoftwareSourceCode, "
         f"{c.social_patched} got og:image fixed, "
         f"{c.og_patched} got og:url/locale/site_name, "

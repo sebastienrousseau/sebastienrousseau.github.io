@@ -1,7 +1,8 @@
 ---
 title: "La distribution de clés quantique révolutionne la sécurité bancaire"
+seo_title: "La distribution quantique de clés et la sécurité bancaire"
 subtitle: "Distribution de clés quantique (QKD) pour une sécurité de niveau financier"
-description: "Alors que les ordinateurs quantiques menacent les méthodes de chiffrement classiques, la distribution de clés quantique (QKD) émerge comme un game-changer, offrant une sécurité sans pareil."
+description: "Face aux ordinateurs quantiques qui menacent le chiffrement classique, la distribution quantique de clés (QKD) offre aux banques une sécurité d'un autre ordre."
 date: "December 11, 2023"
 language: "fr"
 locale: "fr_FR"

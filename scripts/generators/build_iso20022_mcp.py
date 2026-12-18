@@ -38,10 +38,6 @@ SHELL_SRC = PUBLIC / "articles" / "index.html"
 OUT = PUBLIC / "iso20022-mcp" / "index.html"
 URL = "https://sebastienrousseau.com/iso20022-mcp"
 GH = "https://github.com/sebastienrousseau/iso20022-mcp"
-KEYWORDS = (
-    "ISO 20022 MCP, Model Context Protocol, AI agent payments, pain.001, "
-    "pacs.008, camt.053, reconciliation, AP2, x402, agentic payments, fintech"
-)
 
 
 CDN = "https://cloudcdn.pro/stocks/images"
@@ -272,9 +268,9 @@ def _aud(html: str, section_id: str) -> str:
 C: dict = {
     "meta_title": "ISO 20022 MCP Suite: payment messages for AI agents",
     "meta_description": (
-        "The open ISO 20022 layer for AI agents. Nine vendor-neutral MCP "
-        "servers to generate and validate payment messages and reconcile "
-        "statements. Apache-2.0, on PyPI and the MCP registry."
+        "The open ISO 20022 layer for AI agents: nine MCP servers that "
+        "generate and validate payment messages and reconcile statements. "
+        "Apache-2.0, on PyPI."
     ),
     "hero": {
         "eyebrow": "OPEN SOURCE · APACHE-2.0 · ON PYPI + THE MCP REGISTRY",
@@ -2097,11 +2093,6 @@ def _fix_metas(html: str) -> str:
 
     # These aren't in every shell build: upsert so the page always has them.
     for pattern, tag, what in (
-        (
-            r'<meta name="keywords"[^>]*>',
-            f'<meta name="keywords" content="{_esc(KEYWORDS)}">',
-            "meta keywords",
-        ),
         (
             r'<meta name="apple-mobile-web-app-title"[^>]*>',
             '<meta name="apple-mobile-web-app-title" content="ISO 20022 MCP">',

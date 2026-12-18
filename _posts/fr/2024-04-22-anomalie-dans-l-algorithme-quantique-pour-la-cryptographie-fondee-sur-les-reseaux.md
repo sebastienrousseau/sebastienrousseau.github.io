@@ -1,7 +1,8 @@
 ---
 title: "Cryptographie sur réseaux : un bug dans l'attaque LWE de Chen"
+seo_title: "Cryptographie sur réseaux : l'erreur dans l'attaque de Chen"
 subtitle: "La revue par les pairs révèle une faille dans le travail révolutionnaire de Chen"
-description: "Un bug dans l'algorithme quantique LWE de Yilei Chen offre un sursis temporaire à la cryptographie sur réseaux. Ce que cela signifie pour CRYSTALS-Kyber, Dilithium et la feuille de route PQC."
+description: "Une erreur dans l'algorithme quantique de Yilei Chen contre LWE offre un sursis à la cryptographie sur réseaux. Ce que cela signifie pour Kyber et Dilithium."
 date: "April 22, 2024"
 language: "fr"
 locale: "fr_FR"

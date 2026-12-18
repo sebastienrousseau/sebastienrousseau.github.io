@@ -1,5 +1,6 @@
 ---
 title: "Alien Studio : mon voyage de la tech à l'art photographique"
+seo_title: "Alien Studio : de la technologie à la photographie d'art"
 subtitle: "Les débuts d'une odyssée technologique"
 description: "Rejoignez-moi sur mon parcours personnel : de Rust, l'IA et le calcul quantique vers la redéfinition de l'art et de la photographie via Alien Studio."
 date: "January 15, 2024"

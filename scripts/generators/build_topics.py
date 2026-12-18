@@ -77,11 +77,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "post-quantum-cryptography": {
         "title": "Post-Quantum Cryptography",
         "banner": "https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash.webp",
-        "lede": (
-            "Lattice-based cryptography, NIST PQC standards, quantum-safe payments, "
-            "and the harvest-now-decrypt-later threat. Research notes, open-source "
-            "libraries, and migration playbooks for financial-services security teams."
-        ),
+        "lede": "Lattice-based cryptography, NIST PQC standards, quantum-safe payments and the harvest-now-decrypt-later threat, with research notes and migration playbooks.",
         "slugs": [
             "2026-11-28-alphaproof-code-signal-machine-code-verification",
             "2026-11-23-composite-ml-dsa-rfc-10073",
@@ -106,11 +102,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "iso-20022-payments": {
         "title": "ISO 20022 & Payments",
         "banner": "https://cloudcdn.pro/stocks/images/digital-constellation.webp",
-        "lede": (
-            "Cross-border message migration, structured-address compliance, "
-            "SEPA Instant, SWIFT gpi, and the wholesale-payments rails carrying "
-            "it all. Tools, playbooks, and the regulatory clock."
-        ),
+        "lede": "Cross-border message migration, structured addresses, SEPA Instant, SWIFT gpi and the wholesale rails carrying them. Tools, playbooks and the regulatory clock.",
         "slugs": [
             "2026-07-08-global-corporate-standard-iso-20022-swift-2026",
             "2026-07-07-corporate-banking-api-standard-agentic-mcp-2026",
@@ -129,12 +121,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "cloud-native-banking": {
         "title": "Cloud Native Banking",
         "banner": "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp",
-        "lede": (
-            "Kubernetes-based platform engineering for regulated institutions: "
-            "DORA-tested operational resilience, VM and container convergence, "
-            "sovereign cloud, exit strategy, and the architecture that lets banks "
-            "ship critical services under supervision."
-        ),
+        "lede": "Kubernetes platform engineering for regulated banks: DORA-tested resilience, VM and container convergence, sovereign cloud and credible exit strategies.",
         "slugs": [
             "2026-09-20-cloudflare-wants-to-issue-its-own-certificates-free-ca-concentration",
             "2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026",
@@ -145,11 +132,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "applied-ai-banking": {
         "title": "Applied AI in Banking",
         "banner": "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp",
-        "lede": (
-            "Generative AI, multimodal LLMs, voice, and speech models, and how they "
-            "reshape banking operations, customer service, and product engineering "
-            "at Tier-1 institutions."
-        ),
+        "lede": "Generative AI, multimodal LLMs, voice and speech models, and how they reshape banking operations, customer service and product engineering at Tier-1 banks.",
         "slugs": [
             "2026-11-22-firms-buy-ai-govern-through-vendor",
             "2026-11-21-third-party-ai-governance-uk-firms",
@@ -216,11 +199,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "agentic-ai-banking": {
         "title": "Agentic AI in Banking",
         "banner": "https://cloudcdn.pro/stocks/images/digital-nodes.webp",
-        "lede": (
-            "Agent control planes, deterministic semantic routing, OPA policy "
-            "gates, immutable WORM audit logs, and the SR 11-7 / SS1/23 model-risk "
-            "lens that turns autonomous workflows into supervisory-ready evidence."
-        ),
+        "lede": "Agent control planes, deterministic routing, OPA policy gates, WORM audit logs and the SR 11-7 / SS1/23 lens that makes autonomous workflows supervisable.",
         "slugs": [
             "2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution",
             "2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security",
@@ -237,12 +216,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "treasury-automation": {
         "title": "Treasury Automation",
         "banner": "https://cloudcdn.pro/stocks/images/corporate-finance.webp",
-        "lede": (
-            "Programmable liquidity, autonomous treasury, ISO 20022 payment "
-            "engines, and the open-source toolkits that turn CAMT / pacs.008 / "
-            "MT940 / pain.001 into auditable, board-grade transaction "
-            "intelligence for corporate treasury teams."
-        ),
+        "lede": "Programmable liquidity, autonomous treasury, ISO 20022 payment engines and open toolkits that make CAMT, pacs.008, MT940 and pain.001 flows auditable.",
         "slugs": [
             "2026-11-30-treasury-corridor-by-corridor",
             "2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026",
@@ -255,12 +229,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "operational-resilience-dora": {
         "title": "Operational Resilience & DORA",
         "banner": "https://cloudcdn.pro/stocks/images/jez-timms-4xLteCXh6X0.webp",
-        "lede": (
-            "DORA Article 5 board accountability, BCBS 239 risk-data aggregation, "
-            "third-party concentration risk, exit testing, and the engineering "
-            "controls that turn operational resilience from a compliance project "
-            "into a supervisor-ready scoreboard."
-        ),
+        "lede": "DORA Article 5 board accountability, BCBS 239 risk data, third-party concentration, exit testing and the engineering controls that make resilience provable.",
         "slugs": [
             "2026-12-01-ai-linux-privilege-escalation-pipeline-cost",
             "2026-11-29-uk-regulators-ai-cyber-exposure-management",
@@ -276,12 +245,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "stablecoins-tokenisation": {
         "title": "Stablecoins & Tokenisation",
         "banner": "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp",
-        "lede": (
-            "Tokenised deposits, money-market funds, wholesale CBDC pilots, "
-            "BlackRock's BRSRV/BSTBL, the GENIUS Act, and the engineering choices "
-            "behind making programmable money work inside regulated balance "
-            "sheets."
-        ),
+        "lede": "Tokenised deposits, money-market funds, wholesale CBDC pilots, BlackRock's BRSRV and BSTBL, the GENIUS Act and programmable money on regulated balance sheets.",
         "slugs": [
             "2026-05-30-uk-wholesale-digital-markets-tokenised-gilts-settlement-2026",
             "2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026",
@@ -295,11 +259,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "generative-ai-llms": {
         "title": "Generative AI & LLMs",
         "banner": "https://cloudcdn.pro/stocks/images/tim-mossholder-z8y36JocqkU.webp",
-        "lede": (
-            "Foundation models, multimodal LLMs (Gemini, Gemma, Mistral, MM1), "
-            "prompt engineering, and the open-source releases that shape what "
-            "banks can build inside their own data perimeter."
-        ),
+        "lede": "Foundation and multimodal models (Gemini, Gemma, Mistral, MM1), prompt engineering and the open releases that shape what banks can build on their own data.",
         "slugs": [
             "2026-12-02-spot-checking-cloud-ai-inference",
             "2026-12-01-ai-linux-privilege-escalation-pipeline-cost",
@@ -321,11 +281,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "voice-speech-ai": {
         "title": "Voice & Speech AI",
         "banner": "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office.webp",
-        "lede": (
-            "Voice cloning, real-time speech recognition (Whisper), executive "
-            "voice assistants, and the audio-intelligence stack reshaping the "
-            "private-banking client experience."
-        ),
+        "lede": "Voice cloning, real-time speech recognition with Whisper, executive voice assistants and the audio stack reshaping the private-banking client experience.",
         "slugs": [
             "2024-04-01-openvoice-leading-innovation-in-voice-cloning-technology",
             "2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper",
@@ -359,11 +315,7 @@ TOPICS: dict[str, dict[str, object]] = {
     "wholesale-payments-rails": {
         "title": "Wholesale Payments Rails",
         "banner": "https://cloudcdn.pro/stocks/images/johann-juraver-qyFaXDPecSQ.webp",
-        "lede": (
-            "Multi-rail strategy across cards, A2A, RTP, FedNow, open banking, "
-            "and stablecoin corridors. Wholesale economics, settlement finality, "
-            "and the BIS Project Agorá cross-border atomicity model."
-        ),
+        "lede": "Multi-rail strategy across cards, A2A, RTP, FedNow, open banking and stablecoin corridors: wholesale economics, settlement finality and BIS Project Agorá.",
         "slugs": [
             "2026-11-30-treasury-corridor-by-corridor",
             "2026-07-24-global-payments-outlook-operating-model-risk-revenue",

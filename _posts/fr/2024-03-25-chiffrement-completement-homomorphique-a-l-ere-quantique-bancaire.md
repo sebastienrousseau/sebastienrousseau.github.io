@@ -1,7 +1,8 @@
 ---
 title: "Le chiffrement entièrement homomorphe (FHE) à l'ère bancaire quantique"
+seo_title: "Le chiffrement entièrement homomorphe dans la banque"
 subtitle: "Renforcer la sécurité des données, améliorer la confidentialité de l'IA et bâtir la confiance client à l'ère du calcul quantique avec le FHE"
-description: "Comment le chiffrement entièrement homomorphe révolutionne la sécurité des données dans la banque et la finance, en garantissant la confidentialité face aux menaces du calcul quantique."
+description: "Comment le chiffrement entièrement homomorphe protège les données bancaires, y compris pendant leur traitement, face aux menaces du calcul quantique."
 date: "March 25, 2024"
 language: "fr"
 locale: "fr_FR"

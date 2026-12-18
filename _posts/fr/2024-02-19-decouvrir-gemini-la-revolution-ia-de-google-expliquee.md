@@ -1,7 +1,8 @@
 ---
 title: "Décrypter Gemini 1.5 : la révolution IA de Google expliquée"
+seo_title: "Gemini 1.5 : la percée de Google en IA expliquée"
 subtitle: "Plongée dans la dernière percée IA de Google"
-description: "Gemini 1.5 de Google fait passer la fenêtre de contexte au-delà du million de tokens. Ce que cela débloque pour la finance augmentée par récupération et les compromis à connaître."
+description: "Gemini 1.5 dépasse le million de jetons de contexte. Ce que cela permet en finance avec la génération augmentée par la recherche, et les compromis à connaître."
 date: "February 19, 2024"
 language: "fr"
 locale: "fr_FR"
