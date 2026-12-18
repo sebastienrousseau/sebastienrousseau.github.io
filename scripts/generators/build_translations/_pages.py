@@ -13,14 +13,6 @@ from typing import Any
 from . import _chrome as ch
 from . import _state as st
 from ._chrome import (
-    _CANONICAL_RE,
-    _OG_DESC_RE,
-    _OG_LOCALE_RE,
-    _OG_TITLE_RE,
-    _OG_URL_RE,
-    _TITLE_RE,
-    _TW_DESC_RE,
-    _TW_TITLE_RE,
     _localize_inlanguage_globally,
     _patch_jsonld_scripts,
     _set_html_lang,
@@ -284,15 +276,15 @@ def render_home() -> str | None:  # noqa: C901, orchestrates the FR home fork en
     url_fr = f"{st.BASE}/{st.LANG_CODE}/"
 
     shell = _set_html_lang(shell)
-    shell = _TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
+    shell = ch.TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
     shell = ch.DESC_META_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    shell = _OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
-    shell = _TW_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
-    shell = _TW_DESC_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
-    shell = _CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_DESC_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
+    shell = ch.TW_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.TW_DESC_RE.sub(rf"\g<1>{_html.escape(desc, quote=True)}\g<2>", shell, count=1)
+    shell = ch.CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
 
     # Rewrite article URLs (EN → FR) + ensure all internal links keep visitor in /fr/.
     shell = rewrite_en_urls(shell)
@@ -424,17 +416,17 @@ def _retitle_static_shell(shell: str, slug: str, cfg: dict[str, str], url_fr: st
     description = cfg["description"]
     subtitle = cfg.get("subtitle", description)
     shell = _set_html_lang(shell)
-    shell = _TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
+    shell = ch.TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
     shell = ch.DESC_META_RE.sub(
         rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1
     )
-    shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    shell = _OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
-    shell = _TW_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
-    shell = _TW_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    shell = _CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
+    shell = ch.TW_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.TW_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
     # Hero subtitle (<p class="sub">…</p>) is per-page: replace it.
     shell = re.sub(
         r'<p class="sub">[^<]*</p>',
@@ -748,17 +740,17 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901,
     url_fr = f"{st.BASE}/{st.LANG_CODE}/{topics_slug_lang}/{topic_slug}/"
 
     shell = _set_html_lang(shell)
-    shell = _TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
+    shell = ch.TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
     if lede:
         shell = ch.DESC_META_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
-        shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    shell = _OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
-    shell = _CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    shell = _TW_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
+        shell = ch.OG_DESC_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
+    shell = ch.CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.TW_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
     if lede:
-        shell = _TW_DESC_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
+        shell = ch.TW_DESC_RE.sub(rf"\g<1>{_html.escape(lede, quote=True)}\g<2>", shell, count=1)
 
     # Rewrite article cards (EN slugs → FR slugs).
     shell = rewrite_en_urls(shell)

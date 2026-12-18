@@ -16,16 +16,6 @@ import _lang_registry
 from . import _chrome as ch
 from . import _state as st
 from ._chrome import (
-    _CANONICAL_RE,
-    _HERO_RE,
-    _MAIN_BODY_RE,
-    _OG_DESC_RE,
-    _OG_LOCALE_RE,
-    _OG_TITLE_RE,
-    _OG_URL_RE,
-    _TITLE_RE,
-    _TW_DESC_RE,
-    _TW_TITLE_RE,
     _date_today,
     _localize_inlanguage_globally,
     _patch_blogposting_jsonld,
@@ -401,20 +391,20 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     # html lang
     shell = _set_html_lang(shell)
     # head meta
-    shell = _TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
+    shell = ch.TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
     shell = ch.DESC_META_RE.sub(
         rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1
     )
-    shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    shell = _OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
-    shell = _TW_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
-    shell = _TW_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    shell = _CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
+    shell = ch.OG_LOCALE_RE.sub(rf"\g<1>{st.LANG_LOCALE}\g<2>", shell, count=1)
+    shell = ch.TW_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
+    shell = ch.TW_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
 
     # hero H1 + subtitle
-    shell = _HERO_RE.sub(
+    shell = ch.HERO_RE.sub(
         rf"\g<1>{_html.escape(title)}\g<2>{_html.escape(subtitle)}\g<3>",
         shell,
         count=1,
@@ -441,7 +431,7 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     def replace_main(m: re.Match[str]) -> str:
         return m.group(1) + fr_body + m.group(3)
 
-    shell = _MAIN_BODY_RE.sub(replace_main, shell, count=1)
+    shell = ch.MAIN_BODY_RE.sub(replace_main, shell, count=1)
 
     # EN title/description substitutions FIRST: before chrome runs
     # localize_en_dates() which would otherwise break verbatim matches.
