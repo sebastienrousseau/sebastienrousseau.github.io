@@ -1,6 +1,6 @@
 ---
 title: "La clé USB de Lucy, revisitée : ce que Besson voyait de la migration du savoir vers les machines"
-seo_title: "Lucy de Besson revisité : le savoir migre vers les machines"
+seo_title: "Le Lucy de Besson revisité : le savoir migre vers les machines"
 subtitle: "Douze ans après sa sortie, Lucy de Luc Besson se lit moins comme de la pseudo-science que comme une expérience de pensée sur la migration du savoir humain vers des supports non biologiques."
 description: "Douze ans après, Lucy de Luc Besson se lit comme une expérience de pensée sur le savoir humain transféré vers les machines, à l'ère des LLM et des qubits."
 date: "May 11, 2026"
