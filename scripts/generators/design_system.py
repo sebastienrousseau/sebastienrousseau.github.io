@@ -43,21 +43,37 @@ DS_START = "/* ds:start */\n"
 DS_END = "\n/* ds:end */\n"
 
 _DS_BLOCK_RE = re.compile(re.escape(LAYER_CLOSE) + r".*?" + re.escape(DS_END), re.DOTALL)
-_CORE_OLD_RE = re.compile(r'^      @charset "UTF-8";/\* rtl-safe-ignore[^\n]*$', re.MULTILINE)
-_CORE_MARKED_RE = re.compile(
-    r"^      /\* skeletonic:core-start; rtl-safe-ignore \*/[^\n]*?/\* skeletonic:core-end \*/$",
-    re.MULTILINE,
+CORE_LAYER_ORDER = (
+    "@layer skeletonic.reset,skeletonic.tokens,skeletonic.layout,skeletonic.elements,"
+    "skeletonic.components,skeletonic.utilities;"
 )
+_CORE_OLD_RE = re.compile(r'^      @charset "UTF-8";/\* rtl-safe-ignore[^\n]*$', re.MULTILINE)
+# Older shells may hold a core block that spans lines: match lazily up to
+# the end marker.
+_CORE_MARKED_RE = re.compile(
+    r"^      /\* skeletonic:core-start; rtl-safe-ignore \*/.*?/\* skeletonic:core-end \*/$",
+    re.MULTILINE | re.DOTALL,
+)
+
+
+def core_css() -> str:
+    """The vendored Skeletonic core as inlined: one line, no ``@charset``.
+
+    The vendored file is ``css/core/skeletonic.min.css`` from a Skeletonic
+    release, which already declares the layer order and wraps its rules in
+    ``@layer skeletonic``. csso keeps line breaks inside custom-property
+    values; joining them keeps the block on the line its rtl-safe-ignore
+    annotation covers."""
+    core = CORE_PATH.read_text(encoding="utf-8").strip().removeprefix('@charset "UTF-8";')
+    if not core.startswith(f"{CORE_LAYER_ORDER}@layer skeletonic{{"):
+        raise RuntimeError(f"{CORE_PATH.name} is not a released Skeletonic Core build")
+    return " ".join(line.strip() for line in core.splitlines())
 
 
 def sync_skeletonic(html: str) -> str:
     """Keep each shell's bundled Skeletonic core in sync with the vendored file."""
-    core = CORE_PATH.read_text(encoding="utf-8").strip().removeprefix('@charset "UTF-8";')
-    layers = "skeletonic.reset,skeletonic.tokens,skeletonic.layout,skeletonic.elements,"
-    layers += "skeletonic.components,skeletonic.utilities"
     block = (
-        f"      /* skeletonic:core-start; rtl-safe-ignore */@layer {layers};"
-        f"@layer skeletonic{{{core}}}/* skeletonic:core-end */"
+        f"      /* skeletonic:core-start; rtl-safe-ignore */{core_css()}/* skeletonic:core-end */"
     )
     if _CORE_MARKED_RE.search(html):
         return _CORE_MARKED_RE.sub(lambda _: block, html, count=1)
