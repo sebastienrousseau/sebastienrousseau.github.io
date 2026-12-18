@@ -279,7 +279,6 @@ def test_stamp_asset_fingerprints_rewrites_bare_main_js(monkeypatch):
     monkeypatch.setattr(_pa, "_FP_ASSET_MAP", {"/main.js": "/main.abc.js"})
     monkeypatch.setattr(_pa, "_FP_PATTERN", _pa._build_fp_pattern())
     # Re-import pattern with the new map.
-    import re
 
     monkeypatch.setattr(
         _pa,
@@ -325,7 +324,6 @@ def test_fix_sri_skips_tag_with_no_matchable_close(monkeypatch):
     input), the pass must bail rather than corrupt the chunk."""
     monkeypatch.setattr(_pa, "asset_hashes", {"foo.css": "abcd"})
     # Patch the close-tag regex to one that won't match.
-    import re
 
     monkeypatch.setattr(
         _pa,
@@ -531,7 +529,6 @@ def test_apply_seo_passes_against_a_real_listing_page(monkeypatch):
     # but the inject_* passes are idempotent on the post-build copy too).
     src = page.read_text(encoding="utf-8")
     # Force a stale SRI on a known asset so fix_sri ticks its counter.
-    import re
 
     src2 = re.sub(
         r'integrity="sha256-[^"]+"',
@@ -812,7 +809,6 @@ def test_apply_article_passes_against_stripped_real_article():
         pytest.skip("no dated article built")
     src = page.read_text(encoding="utf-8")
     # Strip postbuild markers that gate idempotency in the article passes.
-    import re
 
     src2 = re.sub(r'<div class="article-tags">[\s\S]*?</div>', "", src)
     src2 = re.sub(r' id="[^"]+"', "", src2, count=10)
@@ -848,7 +844,6 @@ def test_apply_nav_passes_bumps_counter_with_real_nav_index():
     ctx = pb._PostbuildContext([page])
     src = page.read_text(encoding="utf-8")
     # Remove any pre-existing nav-active class so inject_nav_active fires.
-    import re
 
     src2 = re.sub(r' class="nav-active"', "", src)
     out = pb._apply_nav_passes(src2, page, ctx)
