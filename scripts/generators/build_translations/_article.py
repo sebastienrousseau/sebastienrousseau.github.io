@@ -13,6 +13,7 @@ import re
 import _author_card
 import _lang_registry
 
+from . import _chrome as ch
 from . import _state as st
 from ._chrome import (
     _CANONICAL_RE,
@@ -25,7 +26,6 @@ from ._chrome import (
     _TITLE_RE,
     _TW_DESC_RE,
     _TW_TITLE_RE,
-    DESC_META_RE,
     _date_today,
     _localize_inlanguage_globally,
     _patch_blogposting_jsonld,
@@ -402,7 +402,9 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     shell = _set_html_lang(shell)
     # head meta
     shell = _TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
-    shell = DESC_META_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
+    shell = ch.DESC_META_RE.sub(
+        rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1
+    )
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
