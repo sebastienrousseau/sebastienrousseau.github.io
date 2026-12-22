@@ -618,8 +618,8 @@ python3 tests/validation/test_markdown_twins.py
 python3 tests/validation/test_editorial_audit_sitemap.py
 python3 tests/validation/test_indexed_locales_reviewed.py
 python3 tests/validation/test_hub_template.py
-python3 -m pytest tests/validation/test_reader_view_and_seo.py -q
-python3 -m pytest tests/validation/test_gsc_bing_ahrefs_zero_issues.py -q
+python3 tests/validation/test_reader_view_and_seo.py
+python3 tests/validation/test_gsc_bing_ahrefs_zero_issues.py
 python3 tests/validation/test_verified_numbers.py
 python3 tests/validation/test_build_manifest.py
 python3 scripts/seo_and_audit/pageweight.py --max-article-gzip-kb 45 --max-jsonld-blocks 1

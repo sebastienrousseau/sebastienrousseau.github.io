@@ -207,3 +207,30 @@ def test_main_keeps_the_snapshot_display_when_the_profile_is_unreachable(
     stats = {s["key"]: s for s in json.loads(out.read_text())["stats"]}
     assert stats["packages_published"]["display"] == "199"
     assert json.loads(snapshot)["stats"] != []
+
+
+def test_main_syncs_sibling_metrics_sources_json(tmp_path, monkeypatch) -> None:
+    import json
+
+    sources = tmp_path / "metrics-sources.json"
+    sources.write_text(
+        json.dumps(
+            {
+                "$generated_at": "2026-01-01T00:00:00+00:00",
+                "metrics": [
+                    {"key": "github_stars", "value": 1, "display": "1"},
+                    {"key": "downloads_total", "value": 1000, "display": "1K"},
+                    {"key": "untracked_key", "value": 0, "display": "0"},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    _run_main(tmp_path, monkeypatch, dict(_NUMBERS))
+    metrics_doc = json.loads((tmp_path / "metrics.json").read_text(encoding="utf-8"))
+    sources_doc = json.loads(sources.read_text(encoding="utf-8"))
+    assert sources_doc["$generated_at"] == metrics_doc["$generated_at"]
+    by_key = {m["key"]: m for m in sources_doc["metrics"]}
+    assert by_key["github_stars"]["value"] == 760
+    assert by_key["downloads_total"]["display"] == "54.7M"
+    assert by_key["untracked_key"]["value"] == 0

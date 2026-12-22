@@ -358,6 +358,7 @@ jobs:
             .pa11y-cache-manifest.json
             _data/pa11y-cache.json
             _data/proof/metrics.json
+            _data/proof/metrics-sources.json
           retention-days: 1
           include-hidden-files: true
 

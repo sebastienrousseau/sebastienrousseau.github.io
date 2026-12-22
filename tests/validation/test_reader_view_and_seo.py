@@ -23,6 +23,7 @@ Enforces the linear-reading and SEO contract across ``public/``:
 from __future__ import annotations
 
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -68,9 +69,29 @@ def _extract_report_article(html: str) -> str | None:
     return None
 
 
+class _PlainTextExtractor(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self._skip = 0
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag.lower() in {"script", "style"}:
+            self._skip += 1
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag.lower() in {"script", "style"} and self._skip > 0:
+            self._skip -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self._skip == 0:
+            self.parts.append(data)
+
+
 def _word_count(fragment: str) -> int:
-    plain = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>", " ", fragment)
-    return len(re.findall(r"[\w'-]+", plain))
+    parser = _PlainTextExtractor()
+    parser.feed(fragment)
+    return len(re.findall(r"[\w'-]+", " ".join(parser.parts)))
 
 
 def test_h1_precedes_lead_images_across_all_built_pages() -> None:
@@ -149,3 +170,15 @@ def test_authority_surfaces_without_report_article_still_clear_300_words() -> No
         if wc < 300:
             thin.append(f"{page.relative_to(PUBLIC)} ({wc} words)")
     assert not thin, f"authority surfaces below 300 words: {thin}"
+
+
+def main() -> int:
+    test_h1_precedes_lead_images_across_all_built_pages()
+    test_report_articles_have_no_interruptions_and_meet_word_threshold()
+    test_authority_surfaces_without_report_article_still_clear_300_words()
+    print("ok: Reader View linear flow, word density, and non-interruption gates passed")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

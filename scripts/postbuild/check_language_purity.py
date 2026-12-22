@@ -62,10 +62,6 @@ _ET_AL_RE = re.compile(r"\bet\s+al\b", re.IGNORECASE)
 _CONNECTORS = frozenset({"of", "in", "on", "for", "and", "the", "to", "at", "by", "as", "vs"})
 _ALPHA_RE = re.compile(r"[^\W\d_]", re.UNICODE)
 _CLAUSE_SPLIT_RE = re.compile(r"(?:[.!?;|]|\u00b7)\s+")
-_BULK_STRIP_RE = re.compile(
-    r"<(?:style|script|svg)\b[^>]*>[\s\S]*?</(?:style|script|svg)\s*>",
-    re.IGNORECASE,
-)
 _URL_ONLY_RE = re.compile(
     r"^(?:https?://\S+|/\S+|[^@\s]+@[^@\s]+\.[^@\s]+|(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)+(?:/\S*)?)$",
     re.IGNORECASE,
@@ -249,7 +245,7 @@ class _PurityScanner(HTMLParser):
 
 def _scan_html(source: str) -> _PurityScanner:
     scanner = _PurityScanner()
-    scanner.feed(_BULK_STRIP_RE.sub(" ", source))
+    scanner.feed(source)
     scanner.close()
     return scanner
 

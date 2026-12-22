@@ -28,7 +28,10 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
 
-import pytest
+try:
+    import pytest
+except ModuleNotFoundError:  # pragma: no cover - standalone build.sh execution without dev deps
+    pytest = None  # type: ignore[assignment]
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
@@ -37,10 +40,11 @@ SITE = "https://sebastienrousseau.com"
 sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 import _locale_indexing as _li
 
-pytestmark = pytest.mark.skipif(
-    not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built; run ./build.sh first",
-)
+if pytest is not None:
+    pytestmark = pytest.mark.skipif(
+        not (PUBLIC / "index.html").is_file(),
+        reason="public/ not built; run ./build.sh first",
+    )
 
 _SM_NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
@@ -139,8 +143,7 @@ def _locale_of(rel: str) -> str:
     )
 
 
-@pytest.fixture(scope="module")
-def corpus() -> dict[str, ParsedPage]:
+def _build_corpus() -> dict[str, ParsedPage]:
     pages: dict[str, ParsedPage] = {}
     for f in sorted(PUBLIC.rglob("*.html")):
         rel = f.relative_to(PUBLIC).as_posix()
@@ -149,6 +152,13 @@ def corpus() -> dict[str, ParsedPage]:
         _PageParser(parsed).feed(f.read_text(encoding="utf-8", errors="replace"))
         pages[url] = parsed
     return pages
+
+
+if pytest is not None:
+
+    @pytest.fixture(scope="module")
+    def corpus() -> dict[str, ParsedPage]:
+        return _build_corpus()
 
 
 def test_sitemaps_have_zero_empty_children_and_exact_indexable_parity(
@@ -305,3 +315,18 @@ def test_feeds_use_canonical_trailing_slash_urls(corpus: dict[str, ParsedPage]) 
             if not cand.is_file():
                 bad.append(f"{rel}: {url}")
     assert not bad, f"non-canonical or broken feed URLs: {bad[:10]}"
+
+
+def main() -> int:
+    loaded = _build_corpus()
+    test_sitemaps_have_zero_empty_children_and_exact_indexable_parity(loaded)
+    test_hreflang_clusters_have_zero_noindex_dead_or_unpaired_links(loaded)
+    test_internal_links_and_orphan_pages_clean(loaded)
+    test_head_metadata_social_tags_and_unique_h1_per_locale(loaded)
+    test_feeds_use_canonical_trailing_slash_urls(loaded)
+    print("ok: GSC, Bing, and Ahrefs zero-issue validation gate passed")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
