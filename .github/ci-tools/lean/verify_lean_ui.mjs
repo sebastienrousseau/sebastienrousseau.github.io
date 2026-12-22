@@ -128,7 +128,17 @@ const touchW = [];
 const flagW = [];
 const latticeW = [];
 
+const CHROME_CANDIDATES = [
+  process.env.CHROME_PATH,
+  process.env.PUPPETEER_EXECUTABLE_PATH,
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  '/usr/bin/google-chrome-stable',
+  '/usr/bin/google-chrome',
+  '/usr/bin/chromium',
+].filter(Boolean);
+
 const browser = await puppeteer.launch({
+  executablePath: CHROME_CANDIDATES.find((p) => existsSync(p)),
   headless: true,
   args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-gpu'],
 });

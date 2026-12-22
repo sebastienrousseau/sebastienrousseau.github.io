@@ -5279,6 +5279,9 @@ main.content:not(:has(> .iso20022-mcp-page)):not(:has(.case-study-wrap)) {
 .cs-hero :is(.eyebrow, .cs-kicker) {
   color: var(--story-sub-ink);
 }
+.speaking-page .spk-media .spk-eyebrow {
+  color: var(--spk-media-chip-hover, var(--cl-white));
+}
 .eyebrow a {
   color: var(--ink-soft);
   text-decoration: none;
@@ -5291,6 +5294,9 @@ main.content:not(:has(> .iso20022-mcp-page)):not(:has(.case-study-wrap)) {
 .proof-rail .kpi-cell-value,
 .profile-home-main .kpi-cell-value {
   color: var(--ink);
+}
+.speaking-page .spk-media .spk-mono {
+  color: var(--cl-white);
 }
 body:has(.store) .ap-hero h1 :is(span, em, strong),
 .store :is(.area-card-headline, .store-head h2) :is(span, em) {
@@ -5475,7 +5481,10 @@ main nav.page-nav a:hover {
     height: 52px;
   }
 }
-@media (width < 24em) {
+@media (width < 30em) {
+  .profile-home-story .feat-finale {
+    padding-block: var(--phi-xl);
+  }
   .profile-home-story .feat-finale .feat-sub {
     margin-block-end: var(--phi-md);
   }

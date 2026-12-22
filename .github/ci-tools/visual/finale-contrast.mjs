@@ -5,7 +5,7 @@ const base = process.argv[2] || 'http://127.0.0.1:8200';
 const browser = await puppeteer.launch({
   executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome-stable',
   headless: true,
-  args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  args: ['--no-sandbox', '--disable-setuid-sandbox', '--force-prefers-reduced-motion'],
 });
 const failures = [];
 try {
@@ -20,7 +20,7 @@ try {
           const section = document.querySelector('.feat-finale');
           const img = section.querySelector('.feat-bg');
           img.loading = 'eager';
-          section.scrollIntoView({ block: 'center' });
+          section.scrollIntoView({ block: 'center', behavior: 'instant' });
           await img.decode();
           await document.fonts.ready;
         });
