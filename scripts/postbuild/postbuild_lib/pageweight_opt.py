@@ -53,6 +53,32 @@ SAFE_PREFIXES = (
     "nav",
     "focus",
 )
+_READABILITY_ARTICLE_TYPES = frozenset(
+    {
+        "Article",
+        "NewsArticle",
+        "BlogPosting",
+        "TechArticle",
+        "ScholarlyArticle",
+        "Report",
+    }
+)
+
+
+def _node_graph_priority(node: dict[str, object]) -> int:
+    """Sort primary Article nodes first and multi-type array nodes last.
+
+    Mozilla Readability 0.6.0 walks ``@graph`` with
+    ``(it["@type"] || "").match(...)``, which throws ``TypeError`` if it
+    encounters a list-valued ``@type`` (such as ``["Organization", "Brand"]``)
+    before finding the page's ``BlogPosting`` / ``Article`` node.
+    """
+    node_type = node.get("@type")
+    if isinstance(node_type, str) and node_type in _READABILITY_ARTICLE_TYPES:
+        return 0
+    if isinstance(node_type, list):
+        return 2
+    return 1
 
 
 def _nodes_from_item(item: dict[str, object]) -> list[dict[str, object]]:
@@ -97,6 +123,7 @@ def merge_jsonld_into_graph(html: str) -> tuple[str, int]:
             if canonical not in seen_keys:
                 seen_keys.add(canonical)
                 all_nodes.append(node)
+    all_nodes.sort(key=_node_graph_priority)
     payload = json.dumps(
         {"@context": "https://schema.org", "@graph": all_nodes},
         ensure_ascii=False,

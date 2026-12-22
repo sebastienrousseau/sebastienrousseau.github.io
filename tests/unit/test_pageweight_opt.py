@@ -33,7 +33,23 @@ def test_merge_jsonld_into_single_graph() -> None:
     payload = json.loads(merged[start:end])
     assert payload["@context"] == "https://schema.org"
     types = [n["@type"] for n in payload["@graph"]]
-    assert types == ["WebSite", "BlogPosting", "BreadcrumbList"]
+    assert types == ["BlogPosting", "WebSite", "BreadcrumbList"]
+
+
+def test_merge_jsonld_places_article_before_list_typed_nodes() -> None:
+    html = (
+        "<html><head>"
+        '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","Brand"],"name":"S"}]}</script>'
+        '<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Full H1"}</script>'
+        "</head><body>Hi</body></html>"
+    )
+    merged, count = pwo.merge_jsonld_into_graph(html)
+    assert count == 2
+    start = merged.index('application/ld+json">') + len('application/ld+json">')
+    end = merged.index("</script>", start)
+    graph = json.loads(merged[start:end])["@graph"]
+    assert graph[0]["@type"] == "BlogPosting"
+    assert graph[1]["@type"] == ["Organization", "Brand"]
 
 
 def test_merge_jsonld_noop_for_zero_or_one_or_malformed() -> None:

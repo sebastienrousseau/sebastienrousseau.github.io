@@ -1625,6 +1625,16 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
 }
 
 .profile-home-story .feat-card-visual:has(#paper) .feat-card-overlay { z-index: 2; }
+.profile-home-story .feat-card-visual > .feat-card-overlay {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--cl-black) 35%, transparent) 0%, color-mix(in srgb, var(--cl-black) 84%, transparent) 48%, color-mix(in srgb, var(--cl-black) 94%, transparent) 100%);
+}
+.cs-hero::after {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--cl-black) 48%, transparent) 0%, color-mix(in srgb, var(--cl-black) 82%, transparent) 42%, color-mix(in srgb, var(--cl-black) 92%, transparent) 100%);
+}
+:is(.cs-hero-media, .feat-card-visual) img,
+img.feat-bg {
+  color: transparent;
+}
 /* White overlay text needs a dark base: it shows while the image or video
    loads or if it fails, and contrast checkers score the text against it. */
 .profile-home-story .feat-card-visual:has(> .feat-card-overlay) { background-color: rgb(0, 0, 0); }
@@ -1787,7 +1797,8 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
 }
 .profile-home-main .feat-hero .feat-credentials a {
   color: var(--link-color);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   font-weight: 500;
 }
 .profile-home-main .feat-hero .feat-credentials a:hover {
@@ -2128,19 +2139,21 @@ main .tag-landing-list { gap: var(--phi-md); margin-block-end: var(--phi-xl); }
 main .tag-landing-card .card-body { padding: var(--phi-md); }
 main .tag-landing-card .card-eyebrow { margin-block-end: var(--space-4); }
 @media (min-width: 48em) {
-  main article.tag-landing-card.tag-landing-card--featured,
-  main section.tag-landing-list > article.tag-landing-card.tag-landing-card--ft:last-child:nth-child(odd) {
+  main article.tag-landing-card.tag-landing-card--featured {
     grid-template-columns: minmax(0, 1.61803398875fr) minmax(0, 1fr);
     border-radius: var(--radius-phi-lg);
   }
-  main article.tag-landing-card--featured .card-body,
-  main section.tag-landing-list > article.tag-landing-card:last-child:nth-child(odd) .card-body {
+  main article.tag-landing-card--featured .card-body {
     padding: var(--space-10);
   }
 }
 @media (min-width: 64em) {
+  main section.tag-landing-list > article.tag-landing-card.tag-landing-card--ft:last-child:nth-child(3n+1) {
+    grid-template-columns: minmax(0, 1.61803398875fr) minmax(0, 1fr);
+    border-radius: var(--radius-phi-lg);
+  }
   main article.tag-landing-card--featured .card-body,
-  main section.tag-landing-list > article.tag-landing-card:last-child:nth-child(odd) .card-body {
+  main section.tag-landing-list > article.tag-landing-card:last-child:nth-child(3n+1) .card-body {
     padding: var(--phi-lg);
   }
   main .newsroom-featured {
@@ -2928,7 +2941,18 @@ main article.tag-landing-card.tag-landing-card--ft {
   box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
+main article.tag-landing-card.tag-landing-card--ft > * {
+  min-width: 0;
+}
+@media (width >= 48em) and (width < 64em) {
+  main article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured),
+  main section.tag-landing-list > article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured):last-child:nth-child(odd) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 main article.tag-landing-card--ft .card-media {
+  width: 100%;
+  min-height: 0;
   aspect-ratio: 1.61803398875 / 1;
   background: var(--hero-bg);
 }
@@ -2938,7 +2962,8 @@ main article.tag-landing-card--ft .card-body {
   justify-content: flex-start;
   gap: var(--phi-xs);
 }
-main article.tag-landing-card--ft .card-body .eyebrow.card-eyebrow {
+main article.tag-landing-card--ft .card-body .eyebrow.card-eyebrow,
+main article.tag-landing-card--ft .card-body .card-date {
   color: var(--ink-soft);
   margin: 0;
 }
@@ -3478,6 +3503,7 @@ main details.tag-posts > ul > li > a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  min-width: 44px;
 }
 main nav.related-tags {
   margin-block: var(--phi-xl);

@@ -1603,7 +1603,8 @@ document.addEventListener("click", function (event) {
         if (!french && language.indexOf('en') !== 0) controls.lang = 'en';
         track.id = track.id || id;
         track.setAttribute('tabindex', '0');
-        track.setAttribute('role', 'region');
+        var enclosingRegion = track.parentElement && track.parentElement.closest('section[aria-labelledby], [role="region"][aria-labelledby]');
+        track.setAttribute('role', enclosingRegion ? 'group' : 'region');
         var previous = button(controls, track, 0), next = button(controls, track, 1);
         track.insertAdjacentElement('afterend', controls);
         track.classList.add('profile-carousel-ready');
