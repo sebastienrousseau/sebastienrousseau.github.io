@@ -4,16 +4,34 @@
 #
 # Fail unless every place that names the release version names the same
 # one: the newest CHANGELOG heading, pyproject.toml, CITATION.cff, and the
-# release notes under docs/releases/.
+# release notes under docs/releases/. With --max-untagged-hours N, also fail
+# when the newest CHANGELOG heading has been committed for more than N hours
+# without a matching git tag v<version>.
 #
 # Usage:
-#   scripts/security/verify-release-versions.sh            # newest CHANGELOG version
-#   scripts/security/verify-release-versions.sh v1.2.1     # a named version
+#   scripts/security/verify-release-versions.sh
+#   scripts/security/verify-release-versions.sh v1.2.1
+#   scripts/security/verify-release-versions.sh --max-untagged-hours 24
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 
+max_untagged_hours=""
+target_arg=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --max-untagged-hours)
+      max_untagged_hours="${2:-24}"
+      shift 2
+      ;;
+    *)
+      target_arg="$1"
+      shift
+      ;;
+  esac
+done
+
 newest=$(sed -nE 's/^## \[([0-9]+\.[0-9]+\.[0-9]+)\].*/\1/p' CHANGELOG.md | head -n1)
-tag="${1:-${newest}}"
+tag="${target_arg:-${newest}}"
 ver="${tag#v}"
 [ -n "${ver}" ] || { echo "verify-release-versions: CHANGELOG.md has no '## [x.y.z]' heading" >&2; exit 2; }
 fail=0
@@ -32,6 +50,20 @@ if [ ! -f "${notes}" ]; then
   bad "${notes} does not exist"
 elif ! grep -q '^## Highlights ⭐️$' "${notes}"; then
   bad "${notes} has no '## Highlights ⭐️' section"
+fi
+
+if [ -n "${max_untagged_hours}" ]; then
+  if ! git rev-parse --verify --quiet "refs/tags/v${ver}" >/dev/null; then
+    commit_epoch=$(git log -1 -S "## [${ver}]" --format=%ct -- CHANGELOG.md 2>/dev/null || true)
+    now_epoch="${VERIFY_NOW_EPOCH:-$(date -u +%s)}"
+    if [ -n "${commit_epoch}" ]; then
+      age_sec=$(( now_epoch - commit_epoch ))
+      limit_sec=$(( max_untagged_hours * 3600 ))
+      if [ "${age_sec}" -gt "${limit_sec}" ]; then
+        bad "v${ver} has been in CHANGELOG.md for $(( age_sec / 3600 ))h (> ${max_untagged_hours}h) without git tag v${ver}"
+      fi
+    fi
+  fi
 fi
 
 [ "${fail}" -eq 0 ] && echo "verify-release-versions: all version references agree on ${ver}"

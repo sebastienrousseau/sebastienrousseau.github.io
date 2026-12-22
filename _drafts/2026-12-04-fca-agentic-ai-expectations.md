@@ -7,6 +7,7 @@ banner_alt: "Pedestrians on the Millennium Bridge in London walking towards the 
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/jonathan-chng-7_WyzplsaSE.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

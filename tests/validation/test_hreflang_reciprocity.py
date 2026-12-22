@@ -41,7 +41,9 @@ PUBLIC = ROOT / "public"
 SITE = "https://sebastienrousseau.com"
 
 _HREFLANG_RE = re.compile(
-    r'<link\s+rel="?alternate"?\s+hreflang="?([a-zA-Z0-9-]+)"?\s+href="?([^"\s>]+)',
+    r'<link\b(?=[^>]*\brel=["\']?alternate["\']?[\s/>])'
+    r'(?=[^>]*\bhreflang=["\']?([a-zA-Z0-9-]+))'
+    r'(?=[^>]*\bhref=["\']?([^"\'\s>]+))[^>]*>',
     re.IGNORECASE,
 )
 

@@ -184,3 +184,19 @@ def test_stages_are_marked_with_the_data_stage_attribute() -> None:
     is invisible to that machinery while looking correct in the markup."""
     out = csr._render_story_stage(1, "L", "text")
     assert "data-stage" in out
+
+
+def test_hero_heading_precedes_hero_media_in_dom_order() -> None:
+    study = {
+        "slug": "wholesale-cutover",
+        "title": "Wholesale Rail Cutover",
+        "deck": "Zero-downtime migration.",
+        "category": "payments",
+        "category_slug": "payments",
+        "banner": "https://cloudcdn.pro/stocks/images/example.webp",
+    }
+    lbl = {**LBL, "Home": "Home", "All categories": "All categories"}
+    hero = csr._render_hero_stage(study, lbl, "en", "case-studies")
+    assert hero.index("<h1>") < hero.index("<img")
+    hub = csr._render_index_body([study], lbl, "en", "case-studies")
+    assert hub.index("<h1>") < hub.index("<img")

@@ -101,12 +101,14 @@ function req(path, method = 'GET') {
 // isMCPRoute
 // ---------------------------------------------------------------------------
 
-test('isMCPRoute matches /mcp/v1/* and rejects others', () => {
+test('isMCPRoute matches /mcp, /mcp/, and /mcp/v1/* and rejects others', () => {
+  assert.equal(isMCPRoute('/mcp'), true);
+  assert.equal(isMCPRoute('/mcp/'), true);
   assert.equal(isMCPRoute('/mcp/v1/list_resources'), true);
   assert.equal(isMCPRoute('/mcp/v1/read_resource'), true);
   assert.equal(isMCPRoute('/mcp/v1/search'), true);
   assert.equal(isMCPRoute('/mcp/v2/list_resources'), false);
-  assert.equal(isMCPRoute('/mcp/'), false);
+  assert.equal(isMCPRoute('/mcp-other'), false);
   assert.equal(isMCPRoute('/.well-known/mcp/server.json'), false);
   assert.equal(isMCPRoute('/articles/'), false);
   assert.equal(isMCPRoute('/'), false);
@@ -484,4 +486,377 @@ test('server_info returns protocolVersion, serverInfo, capabilities, and tools',
   assert.equal(body.protocolVersion, '2025-06-18');
   assert.equal(body.serverInfo.name, 'sebastienrousseau-mcp');
   assert.equal(body.tools.length, 3);
+});
+
+// ---------------------------------------------------------------------------
+// Streamable HTTP MCP JSON-RPC 2.0 endpoint (/mcp and /mcp/)
+// ---------------------------------------------------------------------------
+
+function rpcReq(body, path = '/mcp', headers = {}) {
+  return new Request(`${BASE}${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...headers },
+    body: JSON.stringify(body),
+  });
+}
+
+function rawRpcReq(rawBody, path = '/mcp', headers = {}) {
+  return new Request(`${BASE}${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...headers },
+    body: rawBody,
+  });
+}
+
+test('OPTIONS /mcp returns 204 with Streamable HTTP CORS headers', async () => {
+  const r = await tryMCP(req('/mcp', 'OPTIONS'));
+  assert.equal(r.status, 204);
+  assert.equal(r.headers.get('Access-Control-Allow-Origin'), '*');
+  assert.match(r.headers.get('Access-Control-Allow-Methods'), /POST/);
+  assert.match(r.headers.get('Access-Control-Allow-Headers'), /MCP-Protocol-Version/);
+  assert.match(r.headers.get('Access-Control-Allow-Headers'), /Mcp-Session-Id/);
+});
+
+test('GET and HEAD /mcp return discovery metadata; PUT /mcp returns 405', async () => {
+  const getRes = await tryMCP(req('/mcp/'));
+  assert.equal(getRes.status, 200);
+  const info = await getRes.json();
+  assert.equal(info.protocolVersion, '2025-06-18');
+  assert.equal(info.endpoint, 'https://sebastienrousseau.com/mcp');
+  assert.equal(info.transport, 'streamable-http');
+
+  const headRes = await tryMCP(req('/mcp', 'HEAD'));
+  assert.equal(headRes.status, 200);
+  assert.equal(await headRes.text(), '');
+
+  const putRes = await tryMCP(req('/mcp', 'PUT'));
+  assert.equal(putRes.status, 405);
+  assert.equal(putRes.headers.get('Allow'), 'GET, HEAD, POST, OPTIONS');
+  assert.equal(putRes.headers.get('Cache-Control'), 'no-store');
+});
+
+test('POST /mcp rejects invalid JSON with -32700 Parse error', async () => {
+  const r = await tryMCP(rawRpcReq('{not-json'));
+  assert.equal(r.status, 400);
+  assert.equal(r.headers.get('Cache-Control'), 'no-store');
+  const body = await r.json();
+  assert.deepEqual(body, {
+    jsonrpc: '2.0',
+    id: null,
+    error: { code: -32700, message: 'Parse error' },
+  });
+});
+
+test('POST /mcp rejects malformed JSON-RPC envelopes with -32600 Invalid Request', async () => {
+  for (const bad of [
+    null,
+    42,
+    'str',
+    [],
+    { jsonrpc: '1.0', id: 1, method: 'ping' },
+    { jsonrpc: '2.0', id: 1, method: '' },
+    { jsonrpc: '2.0', id: 1, method: 99 },
+    { jsonrpc: '2.0', id: { nested: true }, method: 'ping' },
+  ]) {
+    const r = await tryMCP(rpcReq(bad));
+    const body = await r.json();
+    assert.equal(body.jsonrpc, '2.0');
+    assert.equal(body.error.code, -32600);
+  }
+});
+
+test('POST /mcp rejects non-object params with -32602 Invalid params', async () => {
+  const r = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 7, method: 'ping', params: ['bad'] }));
+  assert.equal(r.status, 200);
+  const body = await r.json();
+  assert.equal(body.id, 7);
+  assert.equal(body.error.code, -32602);
+
+  const badId = await tryMCP(rpcReq({ jsonrpc: '2.0', id: {}, method: 'ping', params: 'bad' }));
+  const badIdBody = await badId.json();
+  assert.equal(badIdBody.id, null);
+  assert.equal(badIdBody.error.code, -32602);
+});
+
+test('POST /mcp returns 202 Accepted for notifications (single and notification-only batch)', async () => {
+  const single = await tryMCP(rpcReq({ jsonrpc: '2.0', method: 'notifications/initialized' }));
+  assert.equal(single.status, 202);
+  assert.equal(await single.text(), '');
+  assert.equal(single.headers.get('Cache-Control'), 'no-store');
+
+  const batchOnlyNotifs = await tryMCP(rpcReq([
+    { jsonrpc: '2.0', method: 'notifications/initialized' },
+    { jsonrpc: '2.0', method: 'notifications/cancelled', params: { requestId: 1 } },
+  ]));
+  assert.equal(batchOnlyNotifs.status, 202);
+  assert.equal(await batchOnlyNotifs.text(), '');
+});
+
+test('POST /mcp handles mixed JSON-RPC batch array', async () => {
+  const r = await tryMCP(rpcReq([
+    { jsonrpc: '2.0', method: 'notifications/initialized' },
+    { jsonrpc: '2.0', id: 'a', method: 'ping' },
+    'not-an-object',
+  ]));
+  assert.equal(r.status, 200);
+  const body = await r.json();
+  assert.equal(Array.isArray(body), true);
+  assert.equal(body.length, 2);
+  assert.deepEqual(body[0], { jsonrpc: '2.0', id: 'a', result: {} });
+  assert.equal(body[1].error.code, -32600);
+});
+
+test('POST /mcp initialize negotiates supported protocol versions and falls back to latest', async () => {
+  for (const requested of ['2025-06-18', '2025-03-26', '2024-11-05']) {
+    const r = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'initialize',
+      params: { protocolVersion: requested, capabilities: {}, clientInfo: { name: 'c', version: '1' } },
+    }));
+    assert.equal(r.status, 200);
+    assert.equal(r.headers.get('Cache-Control'), 'no-store');
+    const body = await r.json();
+    assert.equal(body.result.protocolVersion, requested);
+    assert.equal(body.result.serverInfo.name, 'sebastienrousseau-mcp');
+    assert.equal(typeof body.result.instructions, 'string');
+  }
+
+  const fallback = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 2,
+    method: 'initialize',
+    params: { protocolVersion: '1999-01-01' },
+  }));
+  assert.equal((await fallback.json()).result.protocolVersion, '2025-06-18');
+
+  const noParams = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 3, method: 'initialize' }));
+  assert.equal((await noParams.json()).result.protocolVersion, '2025-06-18');
+});
+
+test('POST /mcp ping returns empty object result', async () => {
+  const r = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 42, method: 'ping' }, '/mcp/'));
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { jsonrpc: '2.0', id: 42, result: {} });
+
+  const nullId = await tryMCP(rpcReq({ jsonrpc: '2.0', id: null, method: 'ping' }));
+  assert.deepEqual(await nullId.json(), { jsonrpc: '2.0', id: null, result: {} });
+});
+
+test('POST /mcp resources/list paginates and omits nextCursor on final page', async () => {
+  const page1 = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 10,
+    method: 'resources/list',
+    params: { cursor: '0', limit: 2 },
+  }));
+  const b1 = await page1.json();
+  assert.equal(b1.result.resources.length, 2);
+  assert.equal(b1.result.nextCursor, '2');
+
+  const page2 = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 11,
+    method: 'resources/list',
+    params: { cursor: '2', limit: 2 },
+  }));
+  const b2 = await page2.json();
+  assert.equal(b2.result.resources.length, 1);
+  assert.equal('nextCursor' in b2.result, false);
+
+  const defaultList = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 12, method: 'resources/list' }));
+  assert.equal((await defaultList.json()).result.resources.length, 3);
+});
+
+test('POST /mcp resources/read returns markdown contents and handles invalid/missing/upstream errors', async () => {
+  const ok = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 20,
+    method: 'resources/read',
+    params: { uri: 'mcp+article://sebastienrousseau.com/2026-06-12-kyberlib' },
+  }));
+  const okBody = await ok.json();
+  assert.equal(okBody.result.contents.length, 1);
+  assert.equal(okBody.result.contents[0].mimeType, 'text/markdown');
+  assert.match(okBody.result.contents[0].text, /KyberLib/);
+
+  const missingUri = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 21,
+    method: 'resources/read',
+    params: {},
+  }));
+  assert.equal((await missingUri.json()).error.code, -32602);
+
+  const blankUri = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 25,
+    method: 'resources/read',
+    params: { uri: '   ' },
+  }));
+  assert.equal((await blankUri.json()).error.code, -32602);
+
+  const manifestFailRead = await (async () => {
+    const prev = globalThis.fetch;
+    globalThis.fetch = async () => new Response('', { status: 503 });
+    try {
+      return await tryMCP(rpcReq({ jsonrpc: '2.0', id: 26, method: 'resources/read', params: { uri: 'x' } }));
+    } finally {
+      globalThis.fetch = prev;
+    }
+  })();
+  assert.equal((await manifestFailRead.json()).error.code, -32603);
+
+  const notFound = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 22,
+    method: 'resources/read',
+    params: { uri: 'does-not-exist' },
+  }));
+  assert.equal((await notFound.json()).error.code, -32002);
+
+  const realF = globalThis.fetch;
+  globalThis.fetch = async (input) => {
+    const url = typeof input === 'string' ? input : input.url;
+    if (url.endsWith('/api/mcp-resources.json')) return new Response(JSON.stringify(MANIFEST), { status: 200 });
+    if (url.endsWith('/feed.jsonl')) return new Response(JSON.stringify({ url: `${BASE}/other/` }) + '\n', { status: 200 });
+    return new Response('', { status: 502 });
+  };
+  try {
+    const feedMissing = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 23,
+      method: 'resources/read',
+      params: { uri: '2026-06-12-kyberlib' },
+    }));
+    assert.equal((await feedMissing.json()).error.code, -32002);
+  } finally {
+    globalThis.fetch = realF;
+  }
+
+  globalThis.fetch = async (input) => {
+    const url = typeof input === 'string' ? input : input.url;
+    if (url.endsWith('/api/mcp-resources.json')) return new Response(JSON.stringify(MANIFEST), { status: 200 });
+    return new Response('', { status: 502 });
+  };
+  try {
+    const feedDown = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 24,
+      method: 'resources/read',
+      params: { uri: '2026-06-12-kyberlib' },
+    }));
+    assert.equal((await feedDown.json()).error.code, -32603);
+  } finally {
+    globalThis.fetch = realF;
+  }
+});
+
+test('POST /mcp tools/list returns JSON Schema tool definitions', async () => {
+  const r = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 30, method: 'tools/list' }));
+  const body = await r.json();
+  assert.equal(body.result.tools.length, 3);
+  const names = body.result.tools.map(t => t.name).sort();
+  assert.deepEqual(names, ['list_resources', 'read_resource', 'search']);
+  for (const tool of body.result.tools) {
+    assert.equal(tool.inputSchema.type, 'object');
+  }
+  const readTool = body.result.tools.find(t => t.name === 'read_resource');
+  assert.deepEqual(readTool.inputSchema.required, ['uri']);
+});
+
+test('POST /mcp tools/call dispatches search, list_resources, read_resource and validates params', async () => {
+  const searchRes = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 40,
+    method: 'tools/call',
+    params: { name: 'search', arguments: { q: 'kyberlib' } },
+  }));
+  const searchBody = await searchRes.json();
+  assert.equal(searchBody.result.isError, false);
+  assert.equal(JSON.parse(searchBody.result.content[0].text).total, 1);
+
+  const listRes = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 41,
+    method: 'tools/call',
+    params: { name: 'list_resources' },
+  }));
+  const listBody = await listRes.json();
+  assert.equal(listBody.result.isError, false);
+  assert.equal(JSON.parse(listBody.result.content[0].text).resources.length, 3);
+
+  const readRes = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 42,
+    method: 'tools/call',
+    params: { name: 'read_resource', arguments: { uri: '2026-06-11-cloudcdn' } },
+  }));
+  const readBody = await readRes.json();
+  assert.equal(readBody.result.isError, false);
+  assert.match(JSON.parse(readBody.result.content[0].text).contents[0].text, /CloudCDN/);
+
+  const readMissingSlug = await tryMCP(rpcReq({
+    jsonrpc: '2.0',
+    id: 43,
+    method: 'tools/call',
+    params: { name: 'read_resource', arguments: { uri: 'unknown-slug' } },
+  }));
+  const missingSlugBody = await readMissingSlug.json();
+  assert.equal(missingSlugBody.result.isError, true);
+
+  for (const badParams of [
+    {},
+    { name: 'unknown_tool' },
+    { name: 'search', arguments: 'not-an-object' },
+    { name: 'search', arguments: [] },
+    { name: 'read_resource', arguments: {} },
+    { name: 'read_resource', arguments: { uri: '   ' } },
+  ]) {
+    const bad = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 44,
+      method: 'tools/call',
+      params: badParams,
+    }));
+    assert.equal((await bad.json()).error.code, -32602);
+  }
+});
+
+test('POST /mcp returns -32601 for unknown method and -32603 when manifest or feed fails', async () => {
+  const unknown = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 50, method: 'prompts/list' }));
+  assert.equal((await unknown.json()).error.code, -32601);
+
+  const realF = globalThis.fetch;
+  globalThis.fetch = async () => new Response('', { status: 503 });
+  try {
+    const listFail = await tryMCP(rpcReq({ jsonrpc: '2.0', id: 51, method: 'resources/list' }));
+    assert.equal((await listFail.json()).error.code, -32603);
+    const toolFail = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 52,
+      method: 'tools/call',
+      params: { name: 'search', arguments: { q: 'x' } },
+    }));
+    assert.equal((await toolFail.json()).error.code, -32603);
+  } finally {
+    globalThis.fetch = realF;
+  }
+
+  globalThis.fetch = async (input) => {
+    const url = typeof input === 'string' ? input : input.url;
+    if (url.endsWith('/api/mcp-resources.json')) return new Response(JSON.stringify(MANIFEST), { status: 200 });
+    return new Response('', { status: 502 });
+  };
+  try {
+    const toolFeedFail = await tryMCP(rpcReq({
+      jsonrpc: '2.0',
+      id: 53,
+      method: 'tools/call',
+      params: { name: 'read_resource', arguments: { uri: '2026-06-11-cloudcdn' } },
+    }));
+    assert.equal((await toolFeedFail.json()).error.code, -32603);
+  } finally {
+    globalThis.fetch = realF;
+  }
 });

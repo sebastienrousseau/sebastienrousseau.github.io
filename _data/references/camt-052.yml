@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "camt-052"
+code: "camt.052"
+identifier: "camt.052.001.08"
+business_area: "Cash Management (camt)"
+plain_name: "Intraday Account Activity Report"
+summary: >-
+  Account-servicing banks deliver camt.052 snapshots throughout the business day
+  to give corporate and bank treasurers near-real-time visibility into intraday
+  balances, provisional postings, and liquidity movements, replacing MT942.
+flow_role: >-
+  Scheduled at intraday intervals (for example every 15 minutes) or requested
+  on demand via camt.060. Entries in camt.052 may carry BOOK or PDNG status and
+  are superseded at business-day close by the authoritative camt.053 ledger
+  statement.
+fields:
+  - xpath: "BkToCstmrAcctRpt/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Unique identifier for the intraday report delivery."
+  - xpath: "BkToCstmrAcctRpt/Rpt/Id"
+    type: "Max35Text"
+    required: true
+    meaning: "Account-scoped intraday report identifier."
+  - xpath: "BkToCstmrAcctRpt/Rpt/Acct/Id/IBAN"
+    type: "IBAN2007Identifier"
+    required: true
+    meaning: "IBAN (or Othr account ID) of the monitored cash or nostro account."
+  - xpath: "BkToCstmrAcctRpt/Rpt/Bal"
+    type: "CashBalance8"
+    required: false
+    meaning: "Intraday balance snapshot such as ITBD (interim booked) or ITAV (interim available liquidity)."
+  - xpath: "BkToCstmrAcctRpt/Rpt/Ntry/CdtDbtInd"
+    type: "CreditDebitCode"
+    required: false
+    meaning: "Direction of cash movement: CRDT for inflow or DBIT for outflow."
+  - xpath: "BkToCstmrAcctRpt/Rpt/Ntry/Sts/Cd"
+    type: "ExternalEntryStatus1Code"
+    required: false
+    meaning: "Distinguishes settled BOOK entries from provisional PDNG or INFO intraday items."
+constraints:
+  - "Treasury ingestion pipelines must deduplicate intraday camt.052 entries against end-of-day camt.053 statements using AcctSvcrRef and UETR."
+  - "Pagination across large intraday windows uses MsgPgntn (PgNb and LastPgInd) inside GrpHdr."
+  - "Every Ntry must specify CdtDbtInd explicitly; amounts in ISO 20022 XML are unsigned non-negative decimals."
+related_tools:
+  - label: "BankStatementParser Open-Source Library"
+    url: "/projects-payments/"
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.052.001.08">
+    <BkToCstmrAcctRpt>
+      <GrpHdr>
+        <MsgId>CAMT052-20261215-1200</MsgId>
+        <CreDtTm>2026-12-15T12:00:00Z</CreDtTm>
+      </GrpHdr>
+      <Rpt>
+        <Id>INTRADAY-20261215-04</Id>
+        <CreDtTm>2026-12-15T12:00:00Z</CreDtTm>
+        <Acct><Id><IBAN>GB29NWBK60161331926819</IBAN></Id><Ccy>EUR</Ccy></Acct>
+        <Bal>
+          <Tp><CdOrPrtry><Cd>ITAV</Cd></CdOrPrtry></Tp>
+          <Amt Ccy="EUR">842500.00</Amt>
+          <CdtDbtInd>CRDT</CdtDbtInd>
+          <Dt><DtTm>2026-12-15T12:00:00Z</DtTm></Dt>
+        </Bal>
+      </Rpt>
+    </BkToCstmrAcctRpt>
+  </Document>

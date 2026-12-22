@@ -77,9 +77,11 @@ def _entry(md: Path) -> Entry | None:
     fm, _body = parse_frontmatter(md.read_text(encoding="utf-8"))
     if not fm.get("title"):
         return None
+    raw_url = (fm.get("url") or f"{BASE}/{md.stem}/").strip()
+    canon_url = raw_url.removesuffix("/index.html").rstrip("/") + "/"
     return Entry(
         stem=md.stem,
-        url=(fm.get("url") or f"{BASE}/{md.stem}").strip(),
+        url=canon_url,
         title=fm["title"],
         description=fm.get("description", ""),
         banner=fm.get("banner", ""),

@@ -103,6 +103,14 @@ def test_pagination_prev_and_next_carry_rel_hints() -> None:
     assert 'rel="next"' in out
 
 
+def test_archive_nav_links_every_year_and_skips_when_empty() -> None:
+    assert bl._render_archive_nav([], "/articles") == ""
+    out = bl._render_archive_nav(["2026", "2025"], "/articles")
+    assert 'href="/articles/2026/"' in out
+    assert 'href="/articles/2025/"' in out
+    assert 'aria-label="Year"' in out
+
+
 # ---------------------------------------------------------------------------
 # Chunking and grouping
 # ---------------------------------------------------------------------------

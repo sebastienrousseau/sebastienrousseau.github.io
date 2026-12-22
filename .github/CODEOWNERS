@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Explicit code ownership (P1.28 / WP-S8.7). Until a second human maintainer
+# joins MAINTAINERS.md, every change has one accountable owner.
+* @sebastienrousseau

@@ -1,0 +1,76 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "camt-054"
+code: "camt.054"
+identifier: "camt.054.001.08"
+business_area: "Cash Management (camt)"
+plain_name: "Real-Time Debit and Credit Notification"
+summary: >-
+  Banks push event-driven camt.054 notifications immediately when an individual
+  credit or debit posts to an account, enabling real-time receivables release,
+  virtual-account attribution, and instant liquidity sweeps without polling
+  statements (replacing MT900 and MT910).
+flow_role: >-
+  Triggered immediately upon ledger posting of an inbound pacs.008/pacs.009 or
+  outbound debit execution, streaming structured party, UETR, and remittance
+  details to corporate webhooks, message queues, or host-to-host channels ahead
+  of end-of-day camt.053 reconciliation.
+fields:
+  - xpath: "BkToCstmrDbtCdtNtfctn/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Unique event notification identifier for idempotency at the receiving treasury consumer."
+  - xpath: "BkToCstmrDbtCdtNtfctn/Ntfctn/Id"
+    type: "Max35Text"
+    required: true
+    meaning: "Notification block identifier scoped to the reported account."
+  - xpath: "BkToCstmrDbtCdtNtfctn/Ntfctn/Acct/Id/IBAN"
+    type: "IBAN2007Identifier"
+    required: true
+    meaning: "Physical or virtual IBAN credited or debited by the ledger event."
+  - xpath: "BkToCstmrDbtCdtNtfctn/Ntfctn/Ntry/Amt"
+    type: "ActiveOrHistoricCurrencyAndAmount"
+    required: true
+    meaning: "Posted entry amount paired with CdtDbtInd (CRDT for incoming funds, DBIT for outgoing)."
+  - xpath: "BkToCstmrDbtCdtNtfctn/Ntfctn/Ntry/AcctSvcrRef"
+    type: "Max35Text"
+    required: true
+    meaning: "Bank ledger posting key used later to match the event to the end-of-day camt.053 entry."
+  - xpath: "BkToCstmrDbtCdtNtfctn/Ntfctn/Ntry/NtryDtls/TxDtls/RmtInf/Strd"
+    type: "StructuredRemittanceInformation16"
+    required: false
+    meaning: "Structured invoice or creditor reference (such as ISO 11649 RF reference) enabling zero-touch ERP cash application."
+constraints:
+  - "Unlike camt.053, camt.054 omits opening and closing account balances and carries at least one Ntry node."
+  - "Event consumers must treat AcctSvcrRef as the join key linking real-time camt.054 alerts to the final camt.053 statement."
+  - "CdtDbtInd must always be checked before updating cash positions because Amt is unsigned."
+related_tools:
+  - label: "BankStatementParser Open-Source Library"
+    url: "/projects-payments/"
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.054.001.08">
+    <BkToCstmrDbtCdtNtfctn>
+      <GrpHdr>
+        <MsgId>CAMT054-20261215-8821</MsgId>
+        <CreDtTm>2026-12-15T09:32:04Z</CreDtTm>
+      </GrpHdr>
+      <Ntfctn>
+        <Id>NTF-991042</Id>
+        <CreDtTm>2026-12-15T09:32:04Z</CreDtTm>
+        <Acct><Id><IBAN>DE89370400440532013000</IBAN></Id><Ccy>EUR</Ccy></Acct>
+        <Ntry>
+          <Amt Ccy="EUR">12500.00</Amt>
+          <CdtDbtInd>CRDT</CdtDbtInd>
+          <Sts><Cd>BOOK</Cd></Sts>
+          <BookgDt><Dt>2026-12-15</Dt></BookgDt>
+          <ValDt><Dt>2026-12-15</Dt></ValDt>
+          <AcctSvcrRef>BKREF-991042</AcctSvcrRef>
+          <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+          <NtryDtls><TxDtls><Refs><EndToEndId>INV-2026-88412</EndToEndId><UETR>97ed4827-7b6f-4491-a06f-b548d5a7512d</UETR></Refs></TxDtls></NtryDtls>
+        </Ntry>
+      </Ntfctn>
+    </BkToCstmrDbtCdtNtfctn>
+  </Document>

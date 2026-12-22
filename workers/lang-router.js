@@ -2,51 +2,22 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Cloudflare Worker: locale cookie / query-param routing + edge security headers.
+ * Cloudflare Worker: explicit locale routing + edge security headers.
  *
- * Two responsibilities, both running on every request that hits the
- * apex domain (the Worker is wired to `sebastienrousseau.com/*` and
- * `www.sebastienrousseau.com/*` in the Cloudflare dashboard, sitting
- * in front of the GitHub Pages origin):
+ * Wired to `sebastienrousseau.com/*` and `www.sebastienrousseau.com/*`:
+ *   1. Explicit locale routing only (`pref-lang` cookie or `?lang=` query
+ *      param; `Accept-Language` is not sniffed).
+ *   2. Strict security headers on every response (hash/self-strict CSP with
+ *      zero `'unsafe-inline'` in `script-src`, HSTS 2y + preload, COOP,
+ *      Permissions-Policy, Referrer-Policy, X-Content-Type-Options).
  *
- *   1. Locale routing: explicit only. Visitors land on the canonical
- *      EN site by default. The Worker redirects to `/<lang>/<path>` only
- *      when the visitor has actively opted in: either a `pref-lang=<lang>`
- *      cookie (set by clicking the in-page locale switcher) or a
- *      `?lang=<lang>` deep-link parameter. Accept-Language is no longer
- *      sniffed: too many bilingual readers were getting bounced off the
- *      canonical site they actually wanted.
+ * Free-tier policy: active languages hydrate from `ASSETS` (`lang-registry.json`)
+ * with an in-code fallback; telemetry uses Workers Analytics Engine (`AE`),
+ * never KV (docs/adr/0001-kv-free-tier-policy.md).
  *
- *   2. Strict security headers on every response: most importantly
- *      Content-Security-Policy. The header CSP mirrors the per-page
- *      <meta http-equiv="Content-Security-Policy"> that postbuild
- *      injects, minus the per-page sha256 script/style hashes (which
- *      can only live in the meta tag). Browsers enforce the intersection
- *      of header + meta, so the page-specific hashes still narrow
- *      script-src to the exact inline JSON-LD blob on that page, while
- *      `form-action`, `frame-ancestors`, HSTS, X-Content-Type-Options,
- *      Referrer-Policy and Permissions-Policy live in the header where
- *      they're effective.
- *
- * Sub-50ms target: no fetches beyond the origin pass-through, no KV,
- * no compute beyond header parsing and a Headers copy.
- *
- * Storage strategy: Cloudflare Free-tier policy:
- *   - Active-language set ships baked-in (ACTIVE_LANGS_FALLBACK below) and
- *     optionally hydrates from the `ASSETS` binding (worker-assets/lang-
- *     registry.json, emitted by scripts/build_worker_assets.py).
- *   - Locale-redirect telemetry goes to Workers Analytics Engine via the
- *     `AE` binding when present. Never to KV: see banned anti-patterns in
- *     docs/adr/0001-kv-free-tier-policy.md.
- *
- * Deploy: Cloudflare dashboard → Workers & Pages → create application →
- * paste this file → routes:
- *     sebastienrousseau.com/*
- *     www.sebastienrousseau.com/*
- *
- * Once this Worker is live, any `Content-Security-Policy` Transform Rule
- * configured in the Cloudflare dashboard becomes redundant and should
- * be removed so the header CSP has a single source of truth in-repo.
+ * Deployed from CI on pushes to `main` via `.github/workflows/workers.yml`
+ * (`npx wrangler@4.173.1 deploy --config workers/wrangler.toml --var GIT_SHA:<sha>`).
+ * See `docs/adr/0016-worker-deployed-from-ci.md` and `docs/adr/0017-hash-only-csp.md`.
  */
 
 // Active non-EN languages with rendered subtrees in the deployed site. Keep this list in
@@ -115,15 +86,13 @@ export const CSP_DIRECTIVES = [
   "object-src 'none'",
   "frame-ancestors 'none'",
   "upgrade-insecure-requests",
-  // Header script-src must include 'unsafe-inline' and 'inline-speculation-rules'
-  // because the browser intersects header and meta CSPs: the strictest of the
-  // two applies for any given directive. Stripping 'unsafe-inline' here did
-  // close a security-scanner gap, but it also blocked the per-page inline
-  // theme-bootstrap script, the speculation-rules block, and any mermaid
-  // dynamic-import target. https://cdn.jsdelivr.net is the mermaid@10 CDN
-  // (the postbuild injects a `<div class="mermaid">` and main.js lazy-imports
-  // the ESM bundle on first scroll).
-  "script-src 'self' 'unsafe-inline' 'inline-speculation-rules' https://cdn.jsdelivr.net https://www.google.com https://www.gstatic.com https://open.spotify.com https://static.cloudflareinsights.com https://challenges.cloudflare.com https://ajax.cloudflare.com",
+  // Header script-src omits 'unsafe-inline' (ADR-0017). Every executable
+  // script is loaded from 'self' (including /theme-init.<hash>.js in <head>)
+  // or an allowlisted origin such as https://cdn.jsdelivr.net for lazy-loaded
+  // Mermaid ESM. Inline JSON-LD is non-executable data narrowed by per-page
+  // sha256 hashes in <meta>, and 'inline-speculation-rules' permits the
+  // Speculation Rules JSON block.
+  "script-src 'self' 'inline-speculation-rules' https://cdn.jsdelivr.net https://www.google.com https://www.gstatic.com https://open.spotify.com https://static.cloudflareinsights.com https://challenges.cloudflare.com https://ajax.cloudflare.com",
   "frame-src 'self' https://www.google.com https://open.spotify.com https://www.youtube.com https://www.youtube-nocookie.com",
   "connect-src 'self' https://cloudcdn.pro https://www.google.com https://open.spotify.com",
   // https://img.shields.io serves the status badges in the README that the
@@ -383,19 +352,44 @@ export function recordRedirect(request, env, ctx, fromLang, toLang) {
   }
 }
 
+export const WORKER_VERSION_HEADER = 'X-Worker-Version';
+
+function stampWorkerVersion(response, env) {
+  const sha = typeof env?.GIT_SHA === 'string' ? env.GIT_SHA.trim() : '';
+  if (sha) response.headers.set(WORKER_VERSION_HEADER, sha);
+  return response;
+}
+
+function tryWorkerVersion(request, url, env) {
+  if (url.pathname !== '/api/worker-version') return null;
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return new Response(JSON.stringify({ error: 'Method not allowed' }), {
+      status: 405,
+      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', Allow: 'GET, HEAD' },
+    });
+  }
+  const version = (typeof env?.GIT_SHA === 'string' && env.GIT_SHA.trim()) || 'unknown';
+  const body = request.method === 'HEAD' ? null : JSON.stringify({ name: 'lang-router', version });
+  return new Response(body, {
+    status: 200,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+  });
+}
+
 // API endpoints that skip locale routing and carry the API security
 // headers. Each try* returns null when the request is not its route.
 async function tryApiRoutes(request, env, ctx) {
+  const url = new URL(request.url);
+  const verResponse = tryWorkerVersion(request, url, env);
+  if (verResponse) return withApiSecurityHeaders(verResponse);
   // Retired /api/pdf/ route: 301 to the article, or 410 (edge-routes.js).
-  const retired = await tryRetiredPdf(new URL(request.url), env);
+  const retired = await tryRetiredPdf(url, env);
   if (retired) return withApiSecurityHeaders(retired);
   // ActivityPub handler: fields the four Fediverse endpoints before
-  // the locale + CSP path runs. Returns null when the request isn't
-  // an AP route, in which case we fall through to the existing flow.
+  // the locale + CSP path runs.
   const apResponse = await tryActivityPub(request);
   if (apResponse) return withApiSecurityHeaders(apResponse);
-  // MCP handler: fields /mcp/v1/list_resources / read_resource /
-  // search. Locale routing doesn't apply (these are API endpoints).
+  // MCP handler: Streamable HTTP JSON-RPC at /mcp and REST aliases at /mcp/v1/*.
   const mcpResponse = await tryMCP(request);
   if (mcpResponse) return withApiSecurityHeaders(mcpResponse);
   // Profile clock: /api/clock/<hero|clock>-<theme>.svg, uncached so it keeps time.
@@ -488,13 +482,16 @@ export default {
       res = await route(request, env, ctx);
     } catch (err) {
       logEvent(request, { event: 'error', path, lang: null, status: 500, ms: Date.now() - started, error: err.name });
-      return withSecurityHeaders(new Response('Internal error', { status: 500 }), request);
+      return stampWorkerVersion(
+        withSecurityHeaders(new Response('Internal error', { status: 500 }), request),
+        env,
+      );
     }
     const event = eventFor(res.status);
     if (event) {
       const lang = eventLang(res.headers.get('Location'), ACTIVE_LANGS);
       logEvent(request, { event, path, lang, status: res.status, ms: Date.now() - started });
     }
-    return res;
+    return stampWorkerVersion(res, env);
   },
 };

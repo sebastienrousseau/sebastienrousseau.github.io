@@ -51,7 +51,7 @@ Le Chat se distingue dans le champ concurrentiel de l'IA conversationnelle. Le C
 
 Le support multilingue complet de Le Chat démontre l'engagement de Mistral AI envers l'inclusivité, facilitant les interactions dans des langues incluant l'anglais, le français, l'espagnol, l'allemand et l'italien. Cette fonctionnalité tire parti d'algorithmes d'apprentissage automatique avancés et de techniques NLP, soulignant l'importance des aperçus culturels et contextuels dans une communication efficace.
 
-![Le Chat multilingual support by Mistral AI](https://cloudcdn.pro/stocks/diagrams/lechat.svg).class=\"img-fluid w-100 mx-auto p-3\"
+![Prise en charge multilingue de Le Chat par Mistral AI](https://cloudcdn.pro/stocks/diagrams/lechat.svg).class=\"img-fluid w-100 mx-auto p-3\"
 
 ### Adaptabilité linguistique avancée
 

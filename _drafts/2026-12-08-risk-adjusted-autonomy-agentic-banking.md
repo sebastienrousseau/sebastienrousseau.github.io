@@ -7,6 +7,7 @@ banner_alt: "A neoclassical stone building with a columned facade on a city stre
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/francais-a-londres-b07tX5xgZ5U-unsplash.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

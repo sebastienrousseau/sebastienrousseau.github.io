@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-"""Refresh ``_layouts/`` from the profile theme, or refuse when unsafe.
+"""Refresh ``_layouts/`` from the academic theme, or refuse when unsafe.
 
-The site's layouts come from ``themes/profile`` in ssg-themes.github.io
+The site's layouts come from ``themes/academic`` in ssg-themes.github.io
 (ADR-0014). Since that theme was made anonymous, every site value in it
 (brand, portrait, social links, CSP hosts, schema graph, hero copy) is a
 ``{{key}}`` placeholder filled from each page's front matter. This site
@@ -36,6 +36,7 @@ def placeholder_keys(directory: Path) -> set[str]:
     keys: set[str] = set()
     for page in directory.glob("*.html"):
         keys.update(_PLACEHOLDER_RE.findall(page.read_text(encoding="utf-8")))
+    keys.discard("else")
     return keys
 
 
@@ -83,7 +84,7 @@ def main(argv: list[str] | None = None) -> int:
         print(
             "theme-sync refused: the theme needs front-matter keys this site does "
             f"not supply yet ({len(missing)}): {', '.join(missing)}. "
-            "See the branding table in themes/profile/README.md; "
+            "See the key map in themes/academic/INTEGRATION.md; "
             "_layouts/ is unchanged.",
             file=sys.stderr,
         )

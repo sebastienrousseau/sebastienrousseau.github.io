@@ -2,15 +2,17 @@
   "$schema": "https://modelcontextprotocol.io/schemas/server-info.json",
   "name": "sebastienrousseau.com: editorial corpus",
   "description": "Read-only MCP server exposing every published article on sebastienrousseau.com (banking technology, applied AI, ISO 20022, post-quantum cryptography, cloud-native finance, payments). License: CC-BY-4.0.",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "protocolVersion": "2025-06-18",
   "author": {
     "name": "Sebastien Rousseau",
     "url": "https://sebastienrousseau.com/about/"
   },
   "license": "CC-BY-4.0",
   "transport": {
-    "type": "http",
-    "endpoint": "https://sebastienrousseau.com/mcp/v1/",
+    "type": "streamable-http",
+    "endpoint": "https://sebastienrousseau.com/mcp",
+    "legacyRestBase": "https://sebastienrousseau.com/mcp/v1/",
     "capabilities": {
       "resources": {
         "listChanged": false,
@@ -21,6 +23,20 @@
       }
     }
   },
+  "tools": [
+    {
+      "name": "search",
+      "description": "Filter articles by query text and taxonomy tag or pillar."
+    },
+    {
+      "name": "list_resources",
+      "description": "Paginate the research corpus resources with cursor and limit."
+    },
+    {
+      "name": "read_resource",
+      "description": "Fetch canonical Markdown and metadata for an article URI or slug."
+    }
+  ],
   "resources": {
     "list": "https://sebastienrousseau.com/mcp/v1/list_resources",
     "read": "https://sebastienrousseau.com/mcp/v1/read_resource?uri=<canonical-or-mcp-uri>",

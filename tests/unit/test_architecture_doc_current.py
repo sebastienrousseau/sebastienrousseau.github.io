@@ -54,3 +54,17 @@ def test_every_build_script_is_documented() -> None:
         + ", ".join(missing)
         + ". Document each in docs/architecture.md."
     )
+
+
+def test_architecture_doc_has_no_stale_literal_counts() -> None:
+    import sys
+
+    sys.path.insert(0, str(ROOT / "scripts" / "dev"))
+    import render_docs_facts as rdf
+
+    problems = rdf.check_doc_literals(ROOT)
+    assert not problems, "; ".join(problems)
+    facts_path = ROOT / "project-docs" / "facts.json"
+    assert facts_path.is_file(), (
+        "project-docs/facts.json missing; run scripts/dev/render_docs_facts.py"
+    )

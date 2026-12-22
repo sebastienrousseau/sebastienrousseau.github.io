@@ -1,0 +1,67 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "pacs-002"
+code: "pacs.002"
+identifier: "pacs.002.001.10"
+business_area: "Payments Clearing and Settlement (pacs)"
+plain_name: "Interbank Payment Status Report"
+summary: >-
+  Clearing infrastructures, RTGS operators, and receiving banks send pacs.002
+  messages to report immediate interbank clearing acceptance, settlement
+  completion, or rejection of a pacs.008, pacs.009, or pacs.004 instruction.
+flow_role: >-
+  Flows upstream from an RTGS/instant clearing switch or creditor agent back to
+  the instructing agent within milliseconds on instant rails (FedNow, RTP, SEPA
+  Instant) or minutes on wholesale rails, closing the synchronous clearing loop
+  before any post-settlement return (pacs.004) would be required.
+fields:
+  - xpath: "FIToFIPmtStsRpt/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Unique identifier assigned by the clearing switch or responding financial institution."
+  - xpath: "FIToFIPmtStsRpt/TxInfAndSts/OrgnlGrpInf/OrgnlMsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "References the MsgId of the inbound pacs.008 or pacs.009 being acknowledged or rejected."
+  - xpath: "FIToFIPmtStsRpt/TxInfAndSts/OrgnlUETR"
+    type: "UUIDv4Identifier"
+    required: false
+    meaning: "Correlates the interbank status update across all hops sharing the original payment UETR."
+  - xpath: "FIToFIPmtStsRpt/TxInfAndSts/TxSts"
+    type: "ExternalPaymentTransactionStatus1Code"
+    required: true
+    meaning: "Clearing outcome code such as ACSC (settlement completed), ACCC (credited to beneficiary), PDNG, or RJCT."
+  - xpath: "FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd"
+    type: "ExternalStatusReason1Code"
+    required: false
+    meaning: "Standardised reason code explaining rejections (such as AC04 closed account or RR04 regulatory block)."
+constraints:
+  - "pacs.002 is used strictly before or at settlement finality; once funds have settled and must be sent back, banks emit pacs.004 instead."
+  - "When TxSts equals RJCT, at least one StsRsnInf/Rsn code should be populated for automated exception routing."
+  - "Instant payment rails enforce strict millisecond SLAs (typically 5 to 10 seconds end-to-end) for returning final ACSC or RJCT via pacs.002."
+related_tools:
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+  - label: "Open-Source Payments Libraries"
+    url: "/projects-payments/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.10">
+    <FIToFIPmtStsRpt>
+      <GrpHdr>
+        <MsgId>PACS002-20261215-410</MsgId>
+        <CreDtTm>2026-12-15T09:32:03Z</CreDtTm>
+      </GrpHdr>
+      <TxInfAndSts>
+        <OrgnlGrpInf>
+          <OrgnlMsgId>PACS008-20261215-001</OrgnlMsgId>
+          <OrgnlMsgNmId>pacs.008.001.08</OrgnlMsgNmId>
+        </OrgnlGrpInf>
+        <OrgnlEndToEndId>INV-2026-88412</OrgnlEndToEndId>
+        <OrgnlUETR>97ed4827-7b6f-4491-a06f-b548d5a7512d</OrgnlUETR>
+        <TxSts>ACSC</TxSts>
+        <InstgAgt><FinInstnId><BICFI>COUNTERDEFF</BICFI></FinInstnId></InstgAgt>
+        <InstdAgt><FinInstnId><BICFI>EXAMPLEGB2L</BICFI></FinInstnId></InstdAgt>
+      </TxInfAndSts>
+    </FIToFIPmtStsRpt>
+  </Document>

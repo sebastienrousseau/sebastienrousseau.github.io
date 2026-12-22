@@ -59,7 +59,7 @@ En employant la QKD, HSBC a exécuté de manière sécurisée un scénario de tr
 
 ![divider][divider].class=\"m-10 w-100\"
 
-![QKD and Quantum Computing Market Value][02].class=\"w-50 p-3 ms-3 img-thumbnail float-end\"
+![Valeur du marché de la distribution quantique de clés et de l'informatique quantique][02].class=\"w-50 p-3 ms-3 img-thumbnail float-end\"
 
 ## L'avenir de la QKD en cybersécurité financière
 
@@ -77,5 +77,5 @@ En embrassant la QKD, HSBC a fixé un nouveau repère en cybersécurité financi
 
 [00]: https://cloudcdn.pro/stocks/images/hsbc-from-the-docks.webp "HSBC From the West India Quay Promenade"
 [01]: https://cloudcdn.pro/stocks/images/quantum-computer-room.webp "Entangled Photons"
-[02]: https://cloudcdn.pro/stocks/diagrams/qkd-qc-market-value.svg "QKD and Quantum Computing Market Value"
+[02]: https://cloudcdn.pro/stocks/diagrams/qkd-qc-market-value.svg "Valeur du marché de la distribution quantique de clés et de l'informatique quantique"
 [divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"

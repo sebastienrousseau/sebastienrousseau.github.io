@@ -1,0 +1,103 @@
+{
+  "$generated_at": "2026-12-17T03:07:10+00:00",
+  "$comment": "Verifiable upstream registry pages and API query endpoints behind every figure in _data/proof/metrics.json.",
+  "profile_snapshot_url": "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
+  "metrics": [
+    {
+      "key": "years_payments",
+      "label": "Years in payments, banking and digital technology",
+      "value": "20+",
+      "display": "20+",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://www.linkedin.com/in/sebastienrousseau/",
+      "query_urls": [
+        "https://sebastienrousseau.com/about/",
+        "https://www.linkedin.com/in/sebastienrousseau/"
+      ],
+      "method": "Career start date July 2000 recorded in _data/profile.yml (career_start_year: 2000)."
+    },
+    {
+      "key": "articles_signed",
+      "label": "Signed, dated articles published",
+      "value": 139,
+      "display": "139",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://sebastienrousseau.com/articles/",
+      "query_urls": [
+        "https://github.com/sebastienrousseau/sebastienrousseau.github.io/tree/main/_posts",
+        "https://sebastienrousseau.com/sitemaps/en-articles.xml"
+      ],
+      "method": "Count of dated English _posts/YYYY-MM-DD-*.md files, each carrying a Sigstore bundle under /sigstore/<slug>.bundle."
+    },
+    {
+      "key": "downloads_total",
+      "label": "All-time open-source package downloads (crates.io + PyPI + npm)",
+      "value": 56618194,
+      "display": "56.6M",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://github.com/sebastienrousseau/sebastienrousseau/blob/main/profile.json",
+      "query_urls": [
+        "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
+        "https://crates.io/api/v1/crates?user_id=267617&per_page=100",
+        "https://pypi.org/user/sebastienrousseau/",
+        "https://www.npmjs.com/~sebastienrousseau"
+      ],
+      "method": "Aggregated all-time downloads across owned crates.io, PyPI (BigQuery/ClickHouse public dataset), and npm packages published in profile.json."
+    },
+    {
+      "key": "downloads_30d",
+      "label": "Downloads in the last 30 days (crates.io + PyPI + npm)",
+      "value": 2518244,
+      "display": "2.5M",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://github.com/sebastienrousseau/sebastienrousseau/blob/main/profile.json",
+      "query_urls": [
+        "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
+        "https://crates.io/users/sebastienrousseau",
+        "https://pypistats.org/api/",
+        "https://api.npmjs.org/downloads/point/last-month/"
+      ],
+      "method": "Rolling 30-day download sum across crates.io, PyPI recent downloads API, and npm last-month downloads endpoint."
+    },
+    {
+      "key": "github_stars",
+      "label": "GitHub stars across owned repositories",
+      "value": 777,
+      "display": "777",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://github.com/sebastienrousseau?tab=repositories",
+      "query_urls": [
+        "https://api.github.com/users/sebastienrousseau/repos?per_page=100&type=owner",
+        "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json"
+      ],
+      "method": "Sum of stargazers_count across non-forked public repositories owned by sebastienrousseau."
+    },
+    {
+      "key": "packages_published",
+      "label": "Packages published across crates.io, PyPI, and npm",
+      "value": 217,
+      "display": "217",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://crates.io/users/sebastienrousseau",
+      "query_urls": [
+        "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
+        "https://crates.io/users/sebastienrousseau",
+        "https://pypi.org/user/sebastienrousseau/",
+        "https://www.npmjs.com/~sebastienrousseau"
+      ],
+      "method": "Total distinct published packages owned across crates.io, PyPI, and npm registries."
+    },
+    {
+      "key": "github_forks",
+      "label": "GitHub forks across owned repositories",
+      "value": 114,
+      "display": "114",
+      "verified_at": "2026-12-17T03:07:10+00:00",
+      "registry_url": "https://github.com/sebastienrousseau?tab=repositories",
+      "query_urls": [
+        "https://api.github.com/users/sebastienrousseau/repos?per_page=100&type=owner"
+      ],
+      "method": "Sum of forks_count across public repositories owned by sebastienrousseau."
+    }
+  ]
+}

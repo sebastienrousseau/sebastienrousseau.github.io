@@ -381,7 +381,8 @@ function fallbackCopy(text, done) {
     var onScroll = function () {
         btn.classList.toggle("is-visible", window.scrollY > threshold());
     };
-    onScroll();
+    // No initial call: reading scrollY here forced a layout of the whole page
+    // during start-up, and a restored scroll position fires a scroll event.
     window.addEventListener("scroll", onScroll, { passive: true });
     btn.addEventListener("click", function () {
         var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

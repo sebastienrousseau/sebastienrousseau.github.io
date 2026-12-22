@@ -31,12 +31,12 @@ LAYOUTS = ROOT / "_layouts"
 INDEX = _ds.strip((LAYOUTS / "index.html").read_text())
 
 
-_FOOTER_NEWSLETTER = """        <form class="ap-newsletter" action="/contact/" method="get" aria-label="Newsletter signup">
+_FOOTER_NEWSLETTER = """        <form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">
           <label for="ap-newsletter-email" class="ap-newsletter-label">Monthly insights on AI, ISO 20022 payments and quantum security. Unsubscribe anytime.</label>
           <div class="ap-newsletter-row">
             <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
-            <input type="hidden" name="subject" value="newsletter" />
-            <input type="hidden" name="message" value="Please subscribe me to the Banking On Quantum newsletter." />
+            <input type="hidden" name="_subject" value="New newsletter subscriber" />
+            <input type="hidden" name="_resource" value="newsletter" />
             <button type="submit">Subscribe</button>
           </div>
         </form>
@@ -855,11 +855,11 @@ def project_layout() -> str:
 # full-bleed image with the title and subtitle overlaid in white over a scrim.
 # It sits outside the content wrap, so it is full width without a 100vw hack.
 STORY_HERO_MAIN = """    <section class="story-hero">
-      <img class="story-hero-img" src="{{banner}}" alt="{{banner_alt}}" loading="eager" fetchpriority="high" decoding="async" />
       <div class="story-hero-inner">
         <h1>{{name}}</h1>
         <p class="story-hero-sub">{{subtitle}}</p>
       </div>
+      <img class="story-hero-img" src="{{banner}}" alt="{{banner_alt}}" loading="eager" fetchpriority="high" decoding="async" />
     </section>
 
     <main id="main" class="content ap-section">
@@ -1177,7 +1177,7 @@ def playlist_layout() -> str:
       .pl-stage{--pl-red:var(--pl-apple);--pl-radius:18px;
         font-family:var(--type-body);margin:0 0 clamp(48px,7vw,96px)}
 
-      .pl-hero{position:relative;margin-inline:calc(50% - 50vw);width:100vw;
+      .pl-hero{position:relative;margin-inline:calc(50% - 50cqw);width:100cqw;
         padding:clamp(56px,8vw,116px) var(--gutter);
         background:
           radial-gradient(58% 82% at 12% 6%, rgba(255,45,85,.55), transparent 64%),
@@ -1212,7 +1212,7 @@ def playlist_layout() -> str:
         font-size:var(--fs-meta);font-weight:600;transition:color .18s ease,border-color .18s ease}
       .pl-chip:hover,.pl-chip:focus-visible{color:var(--pl-red);border-color:var(--pl-red)}
 
-        section.pl-topper{position:relative;margin-inline:calc(50% - 50vw)!important;width:100vw;
+        section.pl-topper{position:relative;margin-inline:calc(50% - 50cqw)!important;width:100cqw;
         min-block-size:100svh;display:flex;flex-direction:column;
         align-items:center;justify-content:center;
         padding:clamp(88px,11vw,160px) var(--gutter) clamp(72px,9vw,120px)!important;
@@ -1302,7 +1302,7 @@ def playlist_layout() -> str:
         margin:10px auto 16px}
       .pl-topper .sub{color:rgba(255,255,255,.84)!important;max-width:56ch;
         margin-inline:auto;font-size:var(--fs-lead);line-height:var(--lh-lead)}
-      .pl-faq{margin-inline:calc(50% - 50vw);width:100vw;
+      .pl-faq{margin-inline:calc(50% - 50cqw);width:100cqw;
         padding:clamp(56px,8vw,116px) var(--gutter);background:var(--bg)}
       .pl-faq-inner{max-width:var(--col-read);margin-inline:auto}
       .pl-faq h2{font-family:var(--type-body);margin:0 0 8px;
@@ -1313,7 +1313,7 @@ def playlist_layout() -> str:
       .pl-faq-item p{margin:0 0 20px;padding-inline-end:40px;color:var(--ink-soft);
         font-size:var(--fs-body);line-height:1.65}
       .pl-band{--pl-hue:var(--pl-red);--pl-hue2:var(--pl-hue);
-        margin-inline:calc(50% - 50vw);width:100vw;
+        margin-inline:calc(50% - 50cqw);width:100cqw;
         padding:clamp(48px,7vw,104px) var(--gutter);
         background:var(--bg)}
       .pl-band:nth-of-type(even){background:var(--bg-alt,var(--card))}
@@ -1369,7 +1369,7 @@ def playlist_layout() -> str:
       .content a.pl-chip{color:var(--ink-soft)}
       .content a.pl-cover{color:inherit}
 
-      .pl-everywhere{margin-inline:calc(50% - 50vw);width:100vw;
+      .pl-everywhere{margin-inline:calc(50% - 50cqw);width:100cqw;
         padding:clamp(56px,8vw,116px) var(--gutter);text-align:center;
         background:var(--bg-alt,var(--card))}
       .pl-everywhere-inner{max-width:var(--col-read);margin-inline:auto}

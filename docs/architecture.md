@@ -1,6 +1,6 @@
 # Architecture
 
-> Last Updated: June 4, 2026
+> Last Updated: December 21, 2026 (counts derived in `project-docs/facts.json` and `public/build-manifest.json`)
 
 This guide shows the build steps of the Static Site Generator site builder for the Sebastien Rousseau web site.
 
@@ -25,30 +25,30 @@ The main flow shows how source files move from the Git repository to the web edg
 ```mermaid
 %%{init: {'theme':'neutral'} }%%
 flowchart TB
- subgraph Source["Source (Git)"]
- EN[_posts/*.md<br/>61 English]
- T[_posts/<lang>/*.md<br/>1189 translations]
- L[_layouts/*.html<br/>11 layouts]
- D[_data/i18n/<lang>/<br/>28 × 11 JSON files]
- REG[scripts/lib/_lang_registry.py<br/>28-lang truth]
+ subgraph Source["Source (Git, counts in project-docs/facts.json)"]
+ EN[_posts/*.md<br/>dated English corpus]
+ T[_posts/<lang>/*.md<br/>active locale translations]
+ L[_layouts/*.html<br/>theme layouts]
+ D[_data/i18n/<lang>/<br/>locale string & slug maps]
+ REG[scripts/lib/_lang_registry.py<br/>active locale registry]
  end
 
- subgraph Build["Build (12s)"]
+ subgraph Build["Build (build.sh)"]
  SSG[Static Site Generator<br/>Rust binary]
  BT[build_topics.py]
  BR[build_translations.py]
  BF[build_lang_feeds.py]
  BA[build_agent_api.py]
  BL[build_lead_magnets.py]
- PB[postbuild.py<br/>18 passes]
+ PB[postbuild.py<br/>HTML & SEO passes]
  end
 
- subgraph Gates["14 CI gates"]
- G[ruff · radon · pytest 100%<br/>JSON-LD validate<br/>i18n parity ×7<br/>pa11y AAA · Lighthouse<br/>CSP strict-shape<br/>EN-leakage · Workers]
+ subgraph Gates["CI gates"]
+ G[ruff · radon · pytest 100%<br/>JSON-LD validate<br/>i18n parity<br/>pa11y AAA · Lighthouse<br/>CSP strict-shape<br/>EN-leakage · Workers]
  end
 
  subgraph Output["Output"]
- P[public/<br/>1850 pages]
+ P[public/<br/>build-manifest.json]
  DC[GH Pages<br/>artifact deploy]
  CF[Cloudflare CDN<br/>PQC TLS]
  WORK[Worker: lang-router<br/>cookie/?lang routing<br/>+ edge security headers]
@@ -114,6 +114,10 @@ The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the E
 - **`scripts/generators/build_iso20022_mcp.py`**: renders the premium `/iso20022-mcp/` hub (the What-is-MCP explainer, the suite cards, quickstart FAQ, CTA) from an inline content dict, reusing the `/articles/` shell like `build_speaking`. English-only; runs after `build_speaking`.
 - **`scripts/generators/build_trust.py`**: renders the `/trust/` enterprise-governance page (provenance, licensing, single-maintainer governance, recognition) from `_data/proof/recognition.yml` + platform provenance facts, reusing the `/articles/` shell. English-only; same slot as `build_speaking.py`.
 - **`scripts/generators/build_changelog.py`**: generates the `/changelog` page (dated posts grouped by month), the homepage "what's new" strip, and a `/status` page + `status.json` build badge; deterministic (derived from committed post front-matter). No new JS/CSS; CSP-safe.
+- **`scripts/generators/build_trackers.py`**: renders the ISO 20022 market-infrastructure tracker and payments PQC-readiness tracker (`/trackers/` and `/data/trackers/*.{csv,json}`) with `Dataset` JSON-LD and CSP-safe SVG charts.
+- **`scripts/generators/build_message_references.py`**: renders the 11 plain-English ISO 20022 message reference guides (`/iso20022-references/`) from `_data/references/*.yml` behind a verbatim-boilerplate copyright gate.
+- **`scripts/generators/build_qsbs_spec.py`**: publishes the Quantum-Safe Banking Scorecard v1.0 specification (`/spec/qsbs-1.0/` and `/spec/qsbs-1.0.schema.json`) and validates scoring parity against `scoring.js`.
+- **`scripts/generators/build_research_series.py`**: renders the quarterly research series hubs (`/series/`) and `/media-kit/` derived from `_data/profile.yml`.
 13. **`scripts/generators/build_lang_feeds.py`**: RSS, Atom, news-sitemap, and JSON feeds per language.
 14. **`scripts/generators/build_agent_api.py`**: JSON endpoints exposing articles/topics for AI and search clients.
 15. **`scripts/generators/build_lead_magnets.py`**: compiles source files into PDF resources (checklists, etc.).
@@ -130,12 +134,16 @@ The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the E
 19. **`scripts/postbuild/prune_duplicate_sitemaps.py`**: deletes the per-directory `sitemap.xml` / `news-sitemap.xml` copies ssg writes into every output directory (~7,400 files, 17 MB, full of malformed double-slash URLs). They are crawlable: `/fr/news-sitemap.xml` was served in production as one of these stale copies. Keeps the root sitemap, the root news sitemap, and the per-locale news sitemaps `build_lang_feeds.py` writes deliberately. Runs after every sitemap writer; idempotent.
 20. **`scripts/postbuild/fix_lang_switcher.py`**: rewrites the language-switcher hrefs to per-locale targets.
 21. **`scripts/postbuild/finalize_seo.py`** - the last SEO pass: `noindex` and hreflang removal for the locales outside `_data/seo/locale-indexing.json` (`postbuild_lib/locale_indexing.py`), sitemap pruning, unique titles and descriptions among indexable pages (`postbuild_lib/unique_meta.py`), real sitemap `<lastmod>` dates (`postbuild_lib/sitemap_lastmod.py`), and the sitemap index (`postbuild_lib/sitemap_index.py`): `/sitemap.xml` becomes a `<sitemapindex>` listing one child per indexed language and content type (`/sitemaps/en-articles.xml`, `/sitemaps/en-pages.xml`, `/sitemaps/fr-articles.xml`, `/sitemaps/fr-pages.xml`) and the news sitemaps, each with the newest `<lastmod>` of its child. Runs after `fix_lang_switcher.py`, which reads the hreflang links it strips; idempotent.
+- **`scripts/postbuild/og_cards.py`**: generates deterministic 1200x630 PNG social cards under `/_og/` and sets `og:image*` and `twitter:image` metadata on indexable pages.
+- **`scripts/postbuild/markdown_twins.py`**: writes clean `index.md` Markdown twins beside indexable English pages, injects `<link rel="alternate" type="text/markdown">`, and indexes twins in `public/llms.txt`.
+- **`scripts/postbuild/check_language_purity.py`**: fails the build when any indexable non-English page carries unexempted verbatim English leaks or English month names in localised dates.
 22. **`scripts/build_worker_assets.py`** - writes `worker-assets/lang-registry.json` and `worker-assets/redirects.json` (every meta-refresh stub, old path to final path) for the lang-router Worker's `ASSETS` binding. The Worker serves the committed copy, so CI runs `scripts/seo_and_audit/check_redirect_map.py` after the build: the map regenerated from `public/` must match git `HEAD`, every target must render, no source may be a live page, there are no chains or loops, and every kept-locale entry in `_data/redirects/articles.json` is mapped or listed with its reason in `_data/redirects/map-exemptions.json`. The hourly `deploy-drift` workflow runs `scripts/seo_and_audit/check_live_redirects.py`, which samples 20 map entries on the live site and asserts each answers one 301; run it by hand after a Worker deploy.
 23. **`scripts/security/sigstore_sign.py`**: signs dated articles with Sigstore (best-effort; skipped when no signing config is present).
+24. **`scripts/build/write_manifest.py`**: writes `public/build-manifest.json` recording commit SHA, `ssg` version, dependency lock hash, `SOURCE_DATE_EPOCH`, per-locale page counts, and total files/bytes.
 
 After these, `build.sh` runs the validation gate (`tests/validation/`) under `set -euo pipefail`, so any CSP/hreflang/i18n/RTL/sitemap/JSON-LD failure fails the build.
 
-The gate ends with **`scripts/seo_and_audit/check_unique_titles.py`**: within each locale, no two indexable pages (self-canonical, not `noindex`, not a redirect stub, outside `/labs/`) may share a `<title>` or a meta description.
+The gate ends with **`scripts/seo_and_audit/pageweight.py`** (enforcing the 45 KiB gzipped HTML+CSS article budget and single JSON-LD `@graph` block) and **`scripts/seo_and_audit/check_unique_titles.py`**: within each locale, no two indexable pages (self-canonical, not `noindex`, not a redirect stub, outside `/labs/`) may share a `<title>` or a meta description.
 
 ---
 
@@ -147,7 +155,7 @@ This list cataloges the Python files that manage translations, feeds, and test g
 |---|---|
 | **Build stages** | `build_topics.py`, `build_translations.py`, `build_lang_feeds.py`, `build_fr_feeds.py` (legacy), `build_agent_api.py`, `build_lead_magnets.py`, `postbuild.py` |
 | **Postbuild library** | `postbuild_lib/__init__.py`, `article_furniture.py`, `github_stats.py`, `output.py`, `schemas.py`, `seo.py` |
-| **Single source of truth** | `_lang_registry.py` (28-language matrix), `build_topics.py` (topic taxonomy), `gen_projects.py` (projects portfolio source) |
+| **Single source of truth** | `_lang_registry.py` (active locale matrix), `project-docs/facts.json` (derived counts), `build_topics.py` (topic taxonomy), `gen_projects.py` (projects portfolio source) |
 | **In-repo CI gates** | `test_csp_strict.py`, `test_hreflang_reciprocity.py`, `test_i18n_*.py` (5 × parity gates), `test_jsonld_localized.py`, `test_lang_no_leakage.py`, `test_rtl_safe.py`, `test_search_indexes.py`, `test_sitemap_completeness.py` |
 | **One-shot generators** | `gen_articles.py`, `gen_projects.py`, `gen_layouts.py`, `fetch_github_stats.py`, `fix_cdn_urls.py`, `fix_seo_meta.py`, `topic_link.py`, `postbuild.py:scrub_localhost_urls()`, `sigstore_sign.py` |
 | **External validators** | `validate_jsonld.py`, `audit_links.py` |

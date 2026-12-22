@@ -12,6 +12,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.86] - 2026-12-22
+
+### Added
+
+- **Lean 4 formal UI and Golden Ratio verification, Category Bento directory, and Reader View (`#618`)**: `.github/ci-tools/lean/DesignSystemProofs.lean` and `verify_lean_ui.mjs` prove the 4px Fibonacci-Golden lattice (`S_n = 4 * F_{n+2}`), Cassini area defect (`+-16 px^2`), modular `sqrt(phi)` type scale, WCAG 2.2 AAA luminance inequalities, and 1,625 live DOM witnesses (`0` `sorry`), `tag_landing_render.py` and `design-system.css` upgrade `/categories/<pillar>/` and `/tags/` into a 3-column Golden Ratio Bento directory with full-card touch targets, and `reader_view.py` promotes narrative `.post-lead` and `.author-card` blocks inside `<article class="report-article">` to `<section>` elements (`#618`).
+
+- **Edge Worker CI deploy, version provenance, and MCP Streamable HTTP (`POST /mcp`)**: `.github/workflows/workers.yml` deploys `workers/lang-router.js` via `npx wrangler@4.173.1` with `GIT_SHA` and `X-Worker-Version` (`ADR-0016`), and `workers/mcp.js` serves sessionless MCP JSON-RPC 2.0 Streamable HTTP (`initialize`, `ping`, `resources/list`, `resources/read`, `tools/list`, `tools/call`) alongside `.well-known/mcp/server.json` at 100 % line, branch, and function coverage.
+- **ISO 20022 MCP Tool Schema Explorer, Compliance Pack, and AAA terminal identity**: `/iso20022-mcp/tools.json` indexes all 87 tools across the 9 servers with a client-side progressive-enhancement explorer (`mcp-explorer-core.js` at 100 % coverage) on `/iso20022-mcp-reference/`, `/iso20022-mcp/compliance-pack.pdf` and `.json` provide a pure-Python risk-officer pack and PQC key-dates table on `/iso20022-mcp/`, and `mcp-suite.css` holds >= 7.98:1 light and >= 8.99:1 dark contrast.
+- **Open-data trackers, 11 ISO 20022 message references, QSBS v1.0 specification, research series, and media kit**: `build_trackers.py` renders 21-row ISO 20022 market-infrastructure and payments PQC-readiness trackers (`/trackers/` and `/data/trackers/*.{csv,json}`), `build_message_references.py` emits 11 plain-English ISO 20022 message references (`/iso20022-references/`) behind a copyright gate, `build_qsbs_spec.py` publishes `spec/qsbs-1.0.md` and `spec/qsbs-1.0.schema.json` (`/spec/qsbs-1.0/`) targeting FINOS, and `build_research_series.py` renders `/series/` and `/media-kit/`.
+- **Pillar hub template, corrections log, verified numbers, OG social cards, and Markdown twins**: `pillar_hub_sections.py` standardizes the four pillar hubs (`test_hub_template.py`), `_data/corrections.yml` renders at `/editorial/#corrections` with a localised `.ap-trust-footer`, `/trust/` links `/data/metrics-sources.json`, `_data/proof/vitals.json`, and `_data/proof/ai-panel.csv` (`test_verified_numbers.py`), `og_cards.py` generates pure-Python 1200x630 PNG social cards under `/_og/` (`test_og_cards.py`), and `markdown_twins.py` emits `index.md` twins linked in `<head>` and `llms.txt` (`test_markdown_twins.py`).
+- **Build manifest, mobile Lighthouse CI, scorecard gate, alarms, facts, and Plan v5**: `write_manifest.py` emits `public/build-manifest.json` attested by `attest-build-provenance`, `lighthouserc.mobile.json` adds mobile Lighthouse CI budgets, `quality_scorecard.py` gates CI with per-locale internal-link reach, `check_alarms.py`, `render_docs_facts.py`, `check_cadence.py`, `check_language_purity.py`, `content_audit.py`, `medium_canonicals.py`, and `check_plan.py` enforce repository invariants at 100 % unit-test coverage, and `docs/IMPLEMENTATION-PLAN.md` is updated to Plan v5.
+
+### Changed
+
+- **Hash-strict `script-src` without `'unsafe-inline'` (`ADR-0017`)**: `postbuild_transforms.py` serves `theme-init` as a fingerprinted external script, `tests/validation/test_no_inline_js.py` proves zero inline executable JS or event handlers across `public/`, and `workers/lang-router.js` removes `'unsafe-inline'` from `script-src`.
+- **Article page weight under 45 KiB gzipped and single-rebuild reproducibility**: `pageweight_opt.py` merges JSON-LD into one `@graph` block and splits dated-article stylesheets (~38.8 KiB gzipped HTML+CSS, gated by `pageweight.py`), `regen_homepage.py` and `_layouts/index.html` cap homepage `<main>` at <= 7 sections with "Get in touch" as primary CTA, `verify-release-versions.sh` enforces `--max-untagged-hours 24`, and CI's `reproducible` job reuses `build-output` for a single deterministic rebuild.
+
 ## [0.0.85] - 2026-12-18
 
 ### Changed

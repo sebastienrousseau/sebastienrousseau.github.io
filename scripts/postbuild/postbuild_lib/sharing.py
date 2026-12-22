@@ -491,7 +491,9 @@ def inject_reuse_panel(html: str) -> str:
     license_url = LICENSE_URLS.get(license_id)
     labels = _labels(html)
     if license_url:
-        license_a = f'<a rel="license" href="{license_url}">{_esc(license_label)}</a>'
+        license_a = (
+            f'<a rel="license" translate="no" href="{license_url}">{_esc(license_label)}</a>'
+        )
     else:
         license_a = _esc(license_label)
     # Description for the visible share-card preview AND the multi-line

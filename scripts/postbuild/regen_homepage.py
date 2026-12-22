@@ -43,6 +43,10 @@ _GRID_RE = re.compile(
     r'(<div class="newsroom-grid feat-latest-grid(?: [^"]*)?"(?:\s+[^>]*)?>)(.*?)(</div>\s*\n\s*<div class="feat-cta-row">)',
     re.DOTALL,
 )
+_PROOF_RAIL_SECTION_RE = re.compile(
+    r'<section(\s+class="proof-rail"[^>]*)>([\s\S]*?)</section>',
+    re.IGNORECASE,
+)
 _MONTHS = [
     "January",
     "February",
@@ -377,6 +381,11 @@ def main() -> int:
     new_text = _GRID_RE.sub(
         lambda m: m.group(1) + rendered + m.group(3),
         text,
+        count=1,
+    )
+    new_text = _PROOF_RAIL_SECTION_RE.sub(
+        lambda m: f'<div{m.group(1)} role="group">{m.group(2)}</div>',
+        new_text,
         count=1,
     )
     if new_text == text:

@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "pain-001"
+code: "pain.001"
+identifier: "pain.001.001.09"
+business_area: "Payments Initiation (pain)"
+plain_name: "Corporate Credit Transfer Initiation"
+summary: >-
+  Corporate treasury and ERP platforms emit pain.001 XML batches to instruct an
+  account-servicing bank to debit a corporate account and pay one or more
+  beneficiaries. It replaces legacy MT101 and domestic batch payment formats on
+  corporate-to-bank channels.
+flow_role: >-
+  Originates at the corporate debtor or treasury management system and terminates
+  at the debtor's account-servicing bank, which validates the batch, returns a
+  pain.002 status acknowledgement, and clears each instruction onward as a
+  pacs.008 interbank message.
+fields:
+  - xpath: "CstmrCdtTrfInitn/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Idempotency key for the submitted batch file; banks reject duplicate identifiers within their replay window."
+  - xpath: "CstmrCdtTrfInitn/GrpHdr/NbOfTxs"
+    type: "Max15NumericText"
+    required: true
+    meaning: "Exact count of CdtTrfTxInf records contained across all payment information blocks in the file."
+  - xpath: "CstmrCdtTrfInitn/GrpHdr/CtrlSum"
+    type: "DecimalNumber"
+    required: false
+    meaning: "Arithmetic sum of every instructed transaction amount regardless of currency, used for integrity verification."
+  - xpath: "CstmrCdtTrfInitn/PmtInf/ReqdExctnDt/Dt"
+    type: "ISODate"
+    required: true
+    meaning: "Requested value date on which the debtor bank should debit funds and initiate clearing."
+  - xpath: "CstmrCdtTrfInitn/PmtInf/DbtrAcct/Id/IBAN"
+    type: "IBAN2007Identifier"
+    required: true
+    meaning: "Debtor funding account identifier validated with ISO 13616 modulo-97 check digits."
+  - xpath: "CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/PmtId/EndToEndId"
+    type: "Max35Text"
+    required: true
+    meaning: "Corporate reconciliation reference carried unaltered through pacs.008 clearing and onto the beneficiary's camt.053 statement."
+  - xpath: "CstmrCdtTrfInitn/PmtInf/CdtTrfTxInf/Cdtr/PstlAdr"
+    type: "PostalAddress24"
+    required: false
+    meaning: "Structured or hybrid creditor address carrying town name (TwnNm) and ISO 3166-1 alpha-2 country code (Ctry)."
+constraints:
+  - "NbOfTxs must equal the total count of CdtTrfTxInf nodes across all PmtInf blocks."
+  - "When CtrlSum is present, it must match the exact decimal sum of all InstdAmt values."
+  - "InstdAmt currency attribute (Ccy) must be a valid ISO 4217 three-letter code with permitted minor-unit precision."
+  - "Cross-border payments routed onward over Swift CBPR+ require structured or hybrid postal address elements (TwnNm and Ctry) rather than pure unstructured AdrLine blocks."
+related_tools:
+  - label: "pain001 Open-Source Payment File Generator"
+    url: "/projects-payments/"
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+    <CstmrCdtTrfInitn>
+      <GrpHdr>
+        <MsgId>BATCH-20261215-0001</MsgId>
+        <CreDtTm>2026-12-15T09:30:00Z</CreDtTm>
+        <NbOfTxs>1</NbOfTxs>
+        <CtrlSum>12500.00</CtrlSum>
+        <InitgPty><Nm>Meridian Treasury Ltd</Nm></InitgPty>
+      </GrpHdr>
+      <PmtInf>
+        <PmtInfId>PMTINF-20261215-01</PmtInfId>
+        <PmtMtd>TRF</PmtMtd>
+        <ReqdExctnDt><Dt>2026-12-16</Dt></ReqdExctnDt>
+        <Dbtr>
+          <Nm>Meridian Treasury Ltd</Nm>
+          <PstlAdr><TwnNm>London</TwnNm><Ctry>GB</Ctry></PstlAdr>
+        </Dbtr>
+        <DbtrAcct><Id><IBAN>GB29NWBK60161331926819</IBAN></Id></DbtrAcct>
+        <DbtrAgt><FinInstnId><BICFI>EXAMPLEGB2L</BICFI></FinInstnId></DbtrAgt>
+        <CdtTrfTxInf>
+          <PmtId><EndToEndId>INV-2026-88412</EndToEndId></PmtId>
+          <Amt><InstdAmt Ccy="EUR">12500.00</InstdAmt></Amt>
+          <CdtrAgt><FinInstnId><BICFI>COUNTERDEFF</BICFI></FinInstnId></CdtrAgt>
+          <Cdtr>
+            <Nm>Northbridge Supply GmbH</Nm>
+            <PstlAdr><StrtNm>Mainzer Landstrasse</StrtNm><BldgNb>50</BldgNb><PstCd>60325</PstCd><TwnNm>Frankfurt</TwnNm><Ctry>DE</Ctry></PstlAdr>
+          </Cdtr>
+          <CdtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></CdtrAcct>
+        </CdtTrfTxInf>
+      </PmtInf>
+    </CstmrCdtTrfInitn>
+  </Document>

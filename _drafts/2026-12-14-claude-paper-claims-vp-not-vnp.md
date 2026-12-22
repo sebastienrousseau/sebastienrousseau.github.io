@@ -7,6 +7,7 @@ banner_alt: "Close-up of a gold printed circuit board, with copper traces conver
 banner_height: "2584"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/manuel-CANL3bzp6wU-unsplash.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

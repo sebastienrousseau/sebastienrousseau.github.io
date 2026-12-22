@@ -49,13 +49,18 @@ function mangledTarget(path) {
   return FIXED.get(path) || null;
 }
 
+const APEX_HOST = 'sebastienrousseau.com';
+const WWW_HOST = 'www.sebastienrousseau.com';
+
 /** 301 Response for a URL no page should have produced, else null. */
 export function tryCrawlRedirect(url) {
   const path = safeDecodePath(url.pathname);
   const target = mangledTarget(path) || withoutIndex(path);
   const leaked = url.searchParams.has('__build');
-  if (target === path && !leaked) return null;
+  const isWww = url.hostname === WWW_HOST;
+  if (target === path && !leaked && !isWww) return null;
   const redirected = new URL(url);
+  if (isWww) redirected.hostname = APEX_HOST;
   redirected.pathname = target;
   redirected.searchParams.delete('__build');
   return Response.redirect(redirected.toString(), 301);

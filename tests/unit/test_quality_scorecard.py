@@ -773,3 +773,22 @@ def test_measure_security_counts_failing_npm_audits(
     qs.measure_security(cat, [_html(tmp_path, "a/index.html", "<html>")])
     assert cat.metrics[4].value == 3
     assert "npm audit" in cat.metrics[4].detail
+
+
+def test_per_locale_reach_and_out_file(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    links = "".join(f'<a href="/2026-06-0{i}-post/">p{i}</a>' for i in range(1, 6))
+    fr_links = '<a href="/fr/2026-06-01-article/">p1</a>'
+    en_page = _html(tmp_path, "2026-12-01-en/index.html", f"<main>{links}</main>")
+    fr_page = _html(tmp_path, "fr/2026-12-01-fr/index.html", f"<main>{fr_links}</main>")
+    other = _html(tmp_path, "about/index.html", "<main>About</main>")
+    monkeypatch.setattr(qs, "PUBLIC", tmp_path)
+    reach = qs._per_locale_reach([en_page, fr_page, other])
+    assert reach["en"] == {"articles": 1, "median_links": 5.0, "reach_pct": 100.0}
+    assert reach["fr"] == {"articles": 1, "median_links": 1.0, "reach_pct": 0.0}
+
+    monkeypatch.setattr(qs, "collect", lambda: [_cat("code", 1.0, [9.0])])
+    out_json = tmp_path / "data" / "quality-scorecard.json"
+    assert qs.main(["--out", str(out_json), "--fail-under", "8.0"]) == 0
+    saved = json.loads(out_json.read_text(encoding="utf-8"))
+    assert saved["overall"] == 9.0
+    assert "per_locale_internal_link_reach" in saved

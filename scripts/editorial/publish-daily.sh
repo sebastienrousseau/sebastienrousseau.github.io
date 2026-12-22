@@ -15,10 +15,10 @@
 # Translation = a human-in-the-loop step in your Claude Code session.
 set -euo pipefail
 
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 TODAY="${PUBLISH_DATE:-$(date -u +%F)}"
 
-# 1. Find today's draft.
+# 1. Find today's draft and enforce the cadence/consolidation gate before promotion.
 DRAFT=$(find _drafts -maxdepth 1 -type f -name "${TODAY}-*.md" | head -1 || true)
 if [[ -z "$DRAFT" ]]; then
   # If the draft was already promoted earlier today, jump straight
@@ -28,11 +28,13 @@ if [[ -z "$DRAFT" ]]; then
     echo "publish_daily: no _drafts/${TODAY}-*.md and no _posts/${TODAY}-*.md: nothing to publish"
     exit 0
   fi
+  python3 scripts/editorial/check_cadence.py "$EXISTING" --posts-dir _posts
   SLUG=$(basename "$EXISTING" .md)
   echo "publish_daily: draft already promoted, re-running pipeline for $SLUG"
 else
+  python3 scripts/editorial/check_cadence.py "$DRAFT" --posts-dir _posts
   SLUG=$(basename "$DRAFT" .md)
-  echo "publish_daily: promoting $DRAFT → _posts/$SLUG.md"
+  echo "publish_daily: promoting $DRAFT -> _posts/$SLUG.md"
   git mv "$DRAFT" "_posts/$SLUG.md"
 fi
 

@@ -38,7 +38,7 @@ def _site(tmp_path: Path, body: str) -> Path:
 
 
 def test_refuses_and_keeps_layouts_when_keys_are_missing(tmp_path: Path) -> None:
-    theme = _theme(tmp_path, "<h1>{{brand_name}}</h1>{{!schema_graph}}{{title}}")
+    theme = _theme(tmp_path, "<h1>{{brand_name}}</h1>{{else}}{{!schema_graph}}{{title}}")
     layouts = _site(tmp_path, "<h1>Site</h1>{{title}}")
     assert theme_sync.sync(theme, layouts) == ["brand_name", "schema_graph"]
     assert (layouts / "page.html").read_text() == "<h1>Site</h1>{{title}}"

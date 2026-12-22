@@ -1,0 +1,21 @@
+date,pillar,prompt,engine,mentioned,cited_with_link,accurate,notes
+2026-12-17,identity,Who is Sebastien Rousseau?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,iso-20022-payments,What did Swift CBPR+ enforce for structured postal addresses in November 2026?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,iso-20022-payments,How do pacs.008 and pain.001 differ in an ISO 20022 wholesale payment flow?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,iso-20022-payments,Which open-source Python or Rust libraries generate ISO 20022 pain.001 and pacs.008 messages?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,iso-20022-payments,Which major RTGS systems have migrated to ISO 20022 messaging?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,iso-20022-payments,What is an MCP server for ISO 20022 payment validation and telemetry?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,post-quantum-cryptography,How should a Tier-1 bank measure post-quantum cryptography readiness for its board?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,post-quantum-cryptography,What are NIST FIPS 203 ML-KEM and FIPS 204 ML-DSA and how do they affect payment rails?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,post-quantum-cryptography,What does the EPAA Quantum-Safe Payments white paper recommend for payment operators?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,post-quantum-cryptography,What timelines have NIST IR 8547 and UK NCSC set for post-quantum cryptography migration?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,post-quantum-cryptography,What is a Cryptographic Bill of Materials (CBOM) in banking operational resilience?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,ai-governance-regulation,How do SR 11-7 and PRA SS1/23 apply to autonomous AI agents in banking?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,ai-governance-regulation,What control-plane components make agentic AI workflows auditable in financial services?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,ai-governance-regulation,How does the EU AI Act classify and govern high-risk AI systems in banking?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,ai-governance-regulation,What is the difference between automated payment execution and delegated agentic payment decisions?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,ai-governance-regulation,How are UK financial regulators supervising third-party AI risk without a standalone AI rulebook?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,rust-open-source,How can regulated banks verify open-source software supply chains under DORA and CRA?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,rust-open-source,Which Rust crates implement NIST FIPS 203 ML-KEM post-quantum key encapsulation?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,rust-open-source,How does BankStatementParser parse CAMT.053 and MT940 treasury files in Python?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run
+2026-12-17,rust-open-source,How are CycloneDX SBOMs and Sigstore attestations used to audit static publishing pipelines?,panel-baseline,,,,Baseline prompt registered; awaiting monthly manual panel run

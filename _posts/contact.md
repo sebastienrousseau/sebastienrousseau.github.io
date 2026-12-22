@@ -44,7 +44,7 @@ short_name: "sebastienrousseau"
 subtitle: "Consulting, speaking, press or a question about the work. A short note gets a useful reply."
 tags: "contact,help,support"
 theme-color: "0, 67, 165"
-title: "Let's talk."
+title: "Contact Sebastien Rousseau: Advisory & Keynotes"
 url: "https://sebastienrousseau.com/contact"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

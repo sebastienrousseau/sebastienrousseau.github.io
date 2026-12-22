@@ -26,12 +26,15 @@ Input:  ``_data/proof/recognition.yml``
 
 from __future__ import annotations
 
+import csv
+import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
 try:
-    import yaml  # type: ignore[import-untyped]
+    import yaml
 except ImportError:
     print("build_trust: pyyaml not installed", file=sys.stderr)
     raise
@@ -44,6 +47,9 @@ from case_studies_components import _esc
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 RECOGNITION_YML = ROOT / "_data" / "proof" / "recognition.yml"
+METRICS_SOURCES_JSON = ROOT / "_data" / "proof" / "metrics-sources.json"
+VITALS_JSON = ROOT / "_data" / "proof" / "vitals.json"
+AI_PANEL_CSV = ROOT / "_data" / "proof" / "ai-panel.csv"
 SHELL_SRC = PUBLIC / "articles" / "index.html"
 BASE_URL = "https://sebastienrousseau.com"
 URL = f"{BASE_URL}/trust/"
@@ -286,6 +292,99 @@ def _recognition_section(items: list[dict]) -> str:
     )
 
 
+def _verified_numbers_section(sources_data: dict) -> str:
+    metrics = sources_data.get("metrics") or []
+    if not metrics:
+        return ""
+    generated_at = str(sources_data.get("$generated_at", ""))
+    rows = "".join(
+        "<tr>"
+        f'<th scope="row">{_esc(str(m.get("label", "")))}</th>'
+        f'<td><a href="/data/metrics-sources.json"><strong>{_esc(str(m.get("display", m.get("value", ""))))}</strong></a></td>'
+        f'<td><a href="{_esc(str(m.get("registry_url", "")))}" rel="noopener">Upstream registry</a> &middot; '
+        '<a href="/data/metrics-sources.json">Query manifest</a></td>'
+        "</tr>"
+        for m in metrics
+    )
+    return (
+        '<section aria-labelledby="trust-verified-numbers">'
+        '<div class="tr-wrap tr-cols">'
+        '<header class="tr-col-head"><p class="tr-kicker">Verified numbers</p>'
+        '<h2 id="trust-verified-numbers">Every figure linked to its query.</h2>'
+        '<p class="tr-lede">Published metrics resolve to a dated registry query '
+        f'manifest (<a href="/data/metrics-sources.json">/data/metrics-sources.json</a>, '
+        f"verified {_esc(generated_at[:10])}).</p></header>"
+        '<div class="tr-col-body"><div class="tr-table-wrap">'
+        '<table class="tr-table"><thead><tr>'
+        '<th scope="col">Metric</th><th scope="col">Figure</th><th scope="col">Verification</th>'
+        f"</tr></thead><tbody>{rows}</tbody></table></div></div></div></section>"
+    )
+
+
+def _vitals_section(vitals_data: dict) -> str:
+    if not vitals_data:
+        return ""
+    metrics = vitals_data.get("metrics") or {}
+    source = str(vitals_data.get("source", "/api/event + CrUX"))
+    note = str(metrics.get("note", "Awaiting 28-day field sample"))
+
+    def _fmt(val: object, unit: str) -> str:
+        return f"{val}{unit}" if val is not None else "Pending"
+
+    return (
+        '<section class="tr-tint" aria-labelledby="trust-field-vitals">'
+        '<div class="tr-wrap tr-cols">'
+        '<header class="tr-col-head"><p class="tr-kicker">Performance</p>'
+        '<h2 id="trust-field-vitals">Field Core Web Vitals.</h2>'
+        f'<p class="tr-lede">Source: {_esc(source)} &middot; {_esc(note)}.</p></header>'
+        '<div class="tr-col-body"><div class="tr-table-wrap">'
+        '<table class="tr-table"><thead><tr>'
+        '<th scope="col">Metric</th><th scope="col">p75 Field Value</th><th scope="col">Target</th>'
+        "</tr></thead><tbody>"
+        f'<tr><th scope="row">Largest Contentful Paint (LCP)</th><td>{_esc(_fmt(metrics.get("lcp_p75_ms"), " ms"))}</td><td>&lt; 2500 ms</td></tr>'
+        f'<tr><th scope="row">Interaction to Next Paint (INP)</th><td>{_esc(_fmt(metrics.get("inp_p75_ms"), " ms"))}</td><td>&lt; 200 ms</td></tr>'
+        f'<tr><th scope="row">Cumulative Layout Shift (CLS)</th><td>{_esc(_fmt(metrics.get("cls_p75"), ""))}</td><td>&lt; 0.10</td></tr>'
+        "</tbody></table></div></div></div></section>"
+    )
+
+
+def _panel_rate_label(panel_rows: list[dict[str, str]]) -> str:
+    flags = [(r.get("mentioned") or "").strip().lower() for r in panel_rows]
+    measured = [f for f in flags if f in {"yes", "no", "true", "false"}]
+    if not measured:
+        return "Baseline registered (0 runs scored yet)"
+    hits = sum(1 for f in measured if f in {"yes", "true"})
+    return f"{hits} / {len(measured)} measured runs"
+
+
+def _ai_panel_section(panel_rows: list[dict[str, str]]) -> str:
+    if not panel_rows:
+        return ""
+    total = len(panel_rows)
+    latest_date = max((r.get("date", "") for r in panel_rows), default="")
+    rate_str = _panel_rate_label(panel_rows)
+    items = "".join(
+        "<tr>"
+        f"<td>{_esc(r.get('pillar', ''))}</td>"
+        f"<td>{_esc(r.get('prompt', ''))}</td>"
+        f"<td>{_esc(r.get('mentioned') or 'Pending')}</td>"
+        "</tr>"
+        for r in panel_rows
+    )
+    return (
+        '<section aria-labelledby="trust-ai-panel">'
+        '<div class="tr-wrap tr-cols">'
+        '<header class="tr-col-head"><p class="tr-kicker">AI Search Baseline</p>'
+        '<h2 id="trust-ai-panel">AI prompt-panel tracker.</h2>'
+        f'<p class="tr-lede">{total} canonical prompts logged ({_esc(rate_str)}; '
+        f"updated {_esc(latest_date)}).</p></header>"
+        '<div class="tr-col-body"><div class="tr-table-wrap">'
+        '<table class="tr-table"><thead><tr>'
+        '<th scope="col">Pillar</th><th scope="col">Canonical Prompt</th><th scope="col">Mention Status</th>'
+        f"</tr></thead><tbody>{items}</tbody></table></div></div></div></section>"
+    )
+
+
 def _final_section() -> str:
     return (
         '<section class="tr-tint tr-final" aria-labelledby="trust-cta">'
@@ -298,7 +397,12 @@ def _final_section() -> str:
     )
 
 
-def _render_body(items: list[dict]) -> str:
+def _render_body(
+    items: list[dict],
+    sources_data: dict | None = None,
+    vitals_data: dict | None = None,
+    panel_rows: list[dict[str, str]] | None = None,
+) -> str:
     hero = (
         '<section class="tr-hero tr-tint" aria-labelledby="trust-h1">'
         '<div class="tr-wrap">'
@@ -308,13 +412,18 @@ def _render_body(items: list[dict]) -> str:
         "open-source payments and post-quantum libraries: the evidence a "
         "vendor-risk or compliance review needs, in one place.</p>"
         '<div class="tr-cta">'
-        '<a class="pill" href="/case-studies/">See the case studies</a></div>'
+        '<a class="pill" href="/case-studies/">See the case studies</a> '
+        '<a class="pill ghost" href="/status/">Platform &amp; build status</a> '
+        '<a class="pill ghost" href="/media-kit/">Press &amp; media kit</a></div>'
         "</div></section>"
     )
     return (
         '<div class="trust-page">'
         + hero
         + _provenance_section()
+        + _verified_numbers_section(sources_data or {})
+        + _vitals_section(vitals_data or {})
+        + _ai_panel_section(panel_rows or [])
         + _preview_section()
         + _licensing_section()
         + _governance_section()
@@ -322,6 +431,19 @@ def _render_body(items: list[dict]) -> str:
         + _final_section()
         + "</div>"
     )
+
+
+def _load_optional_json(path: Path) -> dict:
+    if not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")) or {}
+
+
+def _load_ai_panel(path: Path) -> list[dict[str, str]]:
+    if not path.is_file():
+        return []
+    with path.open("r", encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
 
 
 def main() -> int:
@@ -333,8 +455,17 @@ def main() -> int:
         data = yaml.safe_load(RECOGNITION_YML.read_text(encoding="utf-8")) or {}
         items = data.get("items", []) or []
 
+    sources_data = _load_optional_json(METRICS_SOURCES_JSON)
+    vitals_data = _load_optional_json(VITALS_JSON)
+    panel_rows = _load_ai_panel(AI_PANEL_CSV)
+
+    if METRICS_SOURCES_JSON.is_file():
+        data_out = PUBLIC / "data" / "metrics-sources.json"
+        data_out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(METRICS_SOURCES_JSON, data_out)
+
     shell = SHELL_SRC.read_text(encoding="utf-8")
-    body = _render_body(items)
+    body = _render_body(items, sources_data, vitals_data, panel_rows)
     out = _swap_into_shell(shell, body, "Trust & governance · Sebastien Rousseau", DESC, URL)
     # EN-only page: the copied /articles hreflang alternates are wrong here
     # and a page with no alternates is valid (test_hreflang_reciprocity),
@@ -349,7 +480,8 @@ def main() -> int:
     target = PUBLIC / "trust" / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(out, encoding="utf-8")
-    print(f"build_trust: wrote {target.relative_to(ROOT)}")
+    shown = target.relative_to(ROOT) if target.is_relative_to(ROOT) else target
+    print(f"build_trust: wrote {shown}")
     return 0
 
 

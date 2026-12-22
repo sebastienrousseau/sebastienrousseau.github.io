@@ -30,11 +30,13 @@ from pathlib import Path as _Path
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
 
 import html
+import os
 import re
 import sys
 from pathlib import Path
 
 from _core import read_frontmatter as _core_read_frontmatter
+from pillar_hub_sections import is_pillar_hub, render_pillar_topic_body
 
 PUBLIC = Path("public")
 POSTS = Path("_posts")
@@ -589,7 +591,20 @@ def _strip_extra_jsonld(shell: str) -> str:
     return shell
 
 
-def _build_topic_body(title: str, lede: str, cards: list[str], slug: str) -> str:
+def _latest_cluster_date(slugs: list[str]) -> str:
+    dates = [s[:10] for s in slugs if re.match(r"^\d{4}-\d{2}-\d{2}$", s[:10])]
+    return max(dates) if dates else "2026-12-17"
+
+
+def _build_topic_body(
+    title: str,
+    lede: str,
+    cards: list[str],
+    slug: str,
+    updated_iso: str = "2026-12-17",
+) -> str:
+    if is_pillar_hub(slug) and os.environ.get("SKIP_PILLAR_SECTIONS") != "1":
+        return render_pillar_topic_body(slug, title, lede, cards, updated_iso)
     return (
         '<section class="newsroom">'
         '<nav aria-label="Breadcrumb" class="topic-breadcrumb">'
@@ -696,7 +711,7 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
             print(f"  - {s}", file=sys.stderr)
         raise SystemExit(1)
 
-    body = _build_topic_body(title, lede, cards, slug)
+    body = _build_topic_body(title, lede, cards, slug, _latest_cluster_date(slugs))
     ldjson = _build_topic_jsonld(slug, title, lede, slugs, post_titles)
 
     out = _strip_extra_jsonld(shell)
@@ -762,8 +777,6 @@ def render_hub(shell: str) -> tuple[str, str]:
     """Topic-hub page: /topics/index.html grouped by pillar."""
     total_topics = sum(len(p["topics"]) for p in PILLARS)  # type: ignore[arg-type]
     total_articles = len({slug for spec in TOPICS.values() for slug in spec["slugs"]})  # type: ignore[union-attr]
-
-    # Pillar groups: each pillar gets a header + a 3-up card grid.
     pillar_sections: list[str] = []
     for pillar in PILLARS:
         pillar_slug = html.escape(str(pillar["slug"]))
@@ -773,16 +786,10 @@ def render_hub(shell: str) -> tuple[str, str]:
         pillar_sections.append(
             f'<section class="topic-pillar" id="pillar-{pillar_slug}" data-reveal>'
             '<header class="topic-pillar-head">'
-            f'<p class="newsroom-kicker">PILLAR</p>'
-            f"<h2>{pillar_name}</h2>"
-            f'<p class="topic-pillar-lede">{pillar_lede}</p>'
-            "</header>"
-            f'<div class="newsroom-grid">{cards}</div>'
-            "</section>"
+            f'<p class="newsroom-kicker">PILLAR</p><h2>{pillar_name}</h2>'
+            f'<p class="topic-pillar-lede">{pillar_lede}</p></header>'
+            f'<div class="newsroom-grid">{cards}</div></section>'
         )
-
-    # Pillar quick-nav (chips). Anchor links into each section: Apple-HIG
-    # selective navigation, no full filter UI for 14 items.
     chips = "".join(
         f'<a class="topic-chip" href="#pillar-{html.escape(str(p["slug"]))}">{html.escape(str(p["name"]))}</a>'
         for p in PILLARS

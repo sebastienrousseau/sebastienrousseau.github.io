@@ -356,6 +356,17 @@ def _render_pagination(page: int, total_pages: int, base_path: str) -> str:
     return f'<nav class="page-nav" aria-label="Pagination">{"".join(parts)}</nav>'
 
 
+def _render_archive_nav(all_years: list[str], base_path: str) -> str:
+    """Render crawlable year archive links so crawlers reach <base_path>/<year>/."""
+    if not all_years:
+        return ""
+    items = "".join(f'<a href="{base_path}/{y}/" class="page-nav-num">{y}</a>' for y in all_years)
+    return (
+        '<nav class="page-nav listing-year-nav" aria-label="Year">'
+        f'<span class="page-nav-pages">{items}</span></nav>'
+    )
+
+
 def _render_listing_body(
     page: int,
     total_pages: int,
@@ -367,6 +378,7 @@ def _render_listing_body(
 ) -> str:
     cards = "".join(_render_card(*p) for p in page_posts)
     pagination = _render_pagination(page, total_pages, base_path)
+    archive_nav = _render_archive_nav(all_years, base_path)
     pillar_options = [(p, PILLAR_LABELS[p]) for p in PILLAR_ORDER]
     filter_form = _render_filter_form(pillar_options, all_years, nav_base=base_path)
     return (
@@ -383,6 +395,7 @@ def _render_listing_body(
         f"</section>"
         f'<p class="listing-empty" role="status">No articles match the current filters.</p>'
         f"{pagination}"
+        f"{archive_nav}"
         f"</div>"
     )
 
@@ -523,6 +536,7 @@ def _translate_listing_body(lang: str, html: str) -> str:
     swap(
         f'aria-label="{u["paginationAria"]}"', f'aria-label="{_esc(ui.get("paginationAria", ""))}"'
     )
+    swap(f'aria-label="{u["yearLabel"]}"', f'aria-label="{_esc(ui.get("yearLabel", ""))}"')
     swap(f"<label>{u['categoryLabel']}", f"<label>{_esc(ui.get('categoryLabel', ''))}")
     swap(f"<label>{u['yearLabel']}", f"<label>{_esc(ui.get('yearLabel', ''))}")
     swap(

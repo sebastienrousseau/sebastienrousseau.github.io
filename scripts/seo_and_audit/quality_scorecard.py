@@ -218,6 +218,48 @@ def _internal_link_counts(ps: list[Path]) -> tuple[list[int], list[int]]:
     return english, locale
 
 
+def _per_locale_reach(ps: list[Path]) -> dict[str, dict[str, float | int]]:
+    """Per-locale internal-link reach (>=4 internal dated-article links in <main>)."""
+    buckets: dict[str, list[int]] = {}
+    for p in ps:
+        if not re.match(r"^\d{4}-\d{2}-\d{2}-", p.parent.name):
+            continue
+        parts = p.relative_to(PUBLIC).parts
+        lang = "en" if len(parts) == 2 else parts[0]
+        h = p.read_text(encoding="utf-8", errors="ignore")
+        mm = re.search(r"<main\b[^>]*>([\s\S]*?)</main>", h)
+        seg = mm.group(1) if mm else ""
+        links = {href for href in re.findall(r'href="([^"]+)"', seg) if _ARTICLE_HREF.match(href)}
+        buckets.setdefault(lang, []).append(len(links))
+    summary: dict[str, dict[str, float | int]] = {}
+    for lang, counts in sorted(buckets.items()):
+        reached = sum(1 for c in counts if c >= 4)
+        summary[lang] = {
+            "articles": len(counts),
+            "median_links": float(statistics.median(counts)),
+            "reach_pct": round(100.0 * reached / len(counts), 1),
+        }
+    return summary
+
+
+def _record_link_reach(
+    cat: Category, ps: list[Path], english: list[int], locale: list[int]
+) -> None:
+    if english:
+        cat.metrics[5].value = statistics.median(english)
+        cat.metrics[5].detail = f"n={len(english)} EN articles, mean {statistics.mean(english):.1f}"
+    if english or locale:
+        total = len(english) + len(locale)
+        reached = sum(1 for c in english + locale if c >= 4)
+        per_lang = _per_locale_reach(ps)
+        by_lang_str = ", ".join(f"{k}:{v['reach_pct']}%" for k, v in per_lang.items())
+        cat.metrics[7].value = round(100 * reached / total, 1)
+        cat.metrics[7].detail = (
+            f"{reached}/{total} dated pages; locale median "
+            f"{statistics.median(locale) if locale else 0:.0f}; per-locale [{by_lang_str}]"
+        )
+
+
 def measure_seo(cat: Category, ps: list[Path]) -> None:
     if not ps:
         return
@@ -233,17 +275,7 @@ def measure_seo(cat: Category, ps: list[Path]) -> None:
         cat.metrics[4].value = int(m.group(1))
 
     english, locale = _internal_link_counts(ps)
-    if english:
-        cat.metrics[5].value = statistics.median(english)
-        cat.metrics[5].detail = f"n={len(english)} EN articles, mean {statistics.mean(english):.1f}"
-    if english or locale:
-        total = len(english) + len(locale)
-        reached = sum(1 for c in english + locale if c >= 4)
-        cat.metrics[7].value = round(100 * reached / total, 1)
-        cat.metrics[7].detail = (
-            f"{reached}/{total} dated pages; locale median "
-            f"{statistics.median(locale) if locale else 0:.0f}"
-        )
+    _record_link_reach(cat, ps, english, locale)
 
     _rc, out = run(
         [
@@ -298,7 +330,9 @@ def measure_ux(cat: Category, ps: list[Path]) -> None:
     fonts = ROOT / "fonts" / "fonts.css"
     if fonts.is_file():
         css = fonts.read_text(encoding="utf-8")
-        cat.metrics[3].value = "font-display:swap" in css.replace(" ", "") and "size-adjust" in css
+        compact = css.replace(" ", "")
+        has_display = "font-display:swap" in compact or "font-display:optional" in compact
+        cat.metrics[3].value = has_display and "size-adjust" in css
 
 
 def _read_json(path: Path) -> dict | None:
@@ -747,44 +781,48 @@ def render(cats: list[Category]) -> str:
     return "\n".join(lines)
 
 
+def _serialize(cats: list[Category]) -> dict[str, object]:
+    return {
+        "overall": overall(cats),
+        "per_locale_internal_link_reach": _per_locale_reach(pages()),
+        "categories": [
+            {
+                "key": c.key,
+                "label": c.label,
+                "weight": c.weight,
+                "score": c.score,
+                "coverage": c.coverage,
+                "metrics": [
+                    {
+                        "key": m.key,
+                        "label": m.label,
+                        "how": m.how,
+                        "value": m.value if m.value is not UNMEASURED else None,
+                        "score": m.score,
+                        "detail": m.detail,
+                    }
+                    for m in c.metrics
+                ],
+            }
+            for c in cats
+        ],
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--json", action="store_true", help="emit raw measurements")
+    ap.add_argument("--out", type=Path, default=None, help="write JSON scorecard to path")
     ap.add_argument("--fail-under", type=float, help="exit 1 below this overall score")
     args = ap.parse_args(argv)
 
     cats = collect()
+    payload_str = json.dumps(_serialize(cats), indent=2, default=str)
+    if args.out is not None:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(payload_str + "\n", encoding="utf-8")
     if args.json:
-        print(
-            json.dumps(
-                {
-                    "overall": overall(cats),
-                    "categories": [
-                        {
-                            "key": c.key,
-                            "label": c.label,
-                            "weight": c.weight,
-                            "score": c.score,
-                            "coverage": c.coverage,
-                            "metrics": [
-                                {
-                                    "key": m.key,
-                                    "label": m.label,
-                                    "how": m.how,
-                                    "value": m.value if m.value is not UNMEASURED else None,
-                                    "score": m.score,
-                                    "detail": m.detail,
-                                }
-                                for m in c.metrics
-                            ],
-                        }
-                        for c in cats
-                    ],
-                },
-                indent=2,
-                default=str,
-            )
-        )
+        print(payload_str)
     else:
         print(render(cats))
 

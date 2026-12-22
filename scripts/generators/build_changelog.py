@@ -269,7 +269,8 @@ def render_changelog_body(
         '<p class="eyebrow">CHANGELOG</p>'
         f"<h1>{_esc(title)}</h1>"
         f'<p class="tag-landing-meta">{_esc(lede)} · '
-        f'<span id="changelog-count">{len(entries)}</span> entries</p>'
+        f'<span id="changelog-count">{len(entries)}</span> entries · '
+        '<a href="/status/">Platform status</a></p>'
         "</header>" + "".join(sections) + "</div>"
     )
 

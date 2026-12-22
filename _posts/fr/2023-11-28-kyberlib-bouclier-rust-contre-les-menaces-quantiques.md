@@ -48,7 +48,7 @@ Ce graphique présente une structure de réseau 3D générée par trois vecteurs
 
 Chaque point du réseau est formé en combinant ces vecteurs de base en proportions entières variées, créant un schéma de grille s'étendant dans les trois dimensions spatiales. La visualisation capture l'essence d'un réseau 3D, concept largement utilisé en physique et en mathématiques pour représenter l'arrangement régulier et répété de points dans l'espace.
 
-![3D Lattice Representation with Basis Vectors][06].class=\"img-fluid mx-auto d-block\"
+![Représentation 3D d'un réseau euclidien avec vecteurs de base][06].class=\"img-fluid mx-auto d-block\"
 
 En cryptographie, les réseaux sont employés comme base de certains algorithmes cryptographiques. La cryptographie sur réseaux exploite les propriétés mathématiques des réseaux pour créer des schémas cryptographiques sûrs résistant aux attaques des ordinateurs quantiques. Les ordinateurs quantiques posent une menace significative à la cryptographie conventionnelle, car ils peuvent casser efficacement des algorithmes reposant sur la factorisation de grands nombres ou la résolution des problèmes de logarithme discret.
 
@@ -92,7 +92,7 @@ De plus, la compatibilité WebAssembly de KyberLib renforce son utilité dans le
 [03]: https://falcon-sign.info/ "FALCON: A post-quantum signature scheme"
 [04]: https://sphincs.org/ "SPHINCS+: A stateless hash-based signature scheme"
 [05]: https://cloudcdn.pro/stocks/diagrams/kyber-vs-classical.svg "Comparison of Security Levels between Classical and Quantum-Resistant Algorithms"
-[06]: https://cloudcdn.pro/stocks/diagrams/3D-lattice-graph.svg "3D Lattice Representation with Basis Vectors"
+[06]: https://cloudcdn.pro/stocks/diagrams/3D-lattice-graph.svg "Représentation 3D d'un réseau euclidien avec vecteurs de base"
 [07]: https://kyberlib.com/ "Privacy and Security in a Quantum World"
 
 [divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"

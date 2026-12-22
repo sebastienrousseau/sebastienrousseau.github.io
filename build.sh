@@ -446,7 +446,7 @@ python3 scripts/generators/build_case_studies.py
 # land in the same pass and enter postbuild's SRI / CSP / sitemap passes.
 python3 scripts/generators/build_speaking.py
 python3 scripts/generators/build_iso20022_mcp.py
-python3 scripts/generators/build_topics.py
+SKIP_PILLAR_SECTIONS=1 python3 scripts/generators/build_topics.py
 # Per-tag landing pages: reads the ssg-emitted /tags/index.html as
 # template skeleton + the canonical taxonomy, and writes
 # /tags/<slug>/index.html per landing-eligible canonical (>=3 posts).
@@ -483,6 +483,7 @@ done
 # locale twice under "Search all languages"); keep English only. Each
 # locale's own shard was just written by build_translations.
 python3 scripts/postbuild/scope_root_search_index.py
+python3 scripts/generators/build_topics.py
 # Per-locale search UI microcopy (search-ui.json) for the client-side search
 # runtime: projected from _data/i18n/<lang>/strings.json (ADR-0010). Runs after
 # build_translations so every public/<lang>/ directory exists.
@@ -505,6 +506,10 @@ python3 scripts/generators/build_trust.py
 # derives from committed dated-post front matter, no wall-clock time.
 python3 scripts/generators/build_datasets.py
 python3 scripts/generators/build_changelog.py
+python3 scripts/generators/build_trackers.py
+python3 scripts/generators/build_message_references.py
+python3 scripts/generators/build_qsbs_spec.py
+python3 scripts/generators/build_research_series.py
 # Mark English left untranslated on locale pages as lang="en" (WCAG 3.1.2).
 # ssg 0.0.69 no longer wraps every Markdown body in <div lang="en">, which
 # also mislabelled translated bodies; this marks only the English parts. Runs
@@ -514,6 +519,7 @@ python3 scripts/generators/build_changelog.py
 python3 scripts/postbuild/localise_banner_alts.py
 python3 scripts/postbuild/mark_untranslated_english.py
 python3 scripts/postbuild/postbuild.py
+python3 scripts/postbuild/localise_banner_alts.py
 python3 scripts/postbuild/sync_lab_chrome.py
 python3 scripts/generators/build_agent_api.py
 # RAG-ready corpus export: JSONL one-object-per-article + per-tag
@@ -541,6 +547,9 @@ python3 scripts/postbuild/fix_lang_switcher.py
 # fix_lang_switcher.py, which reads the hreflang links this strips, and
 # after every sitemap writer. See scripts/postbuild/finalize_seo.py.
 python3 scripts/postbuild/finalize_seo.py
+python3 scripts/postbuild/og_cards.py
+python3 scripts/postbuild/markdown_twins.py
+python3 scripts/postbuild/check_language_purity.py
 # Worker assets: lang registry + the old-URL -> new-URL 301 map derived from
 # the meta-refresh stubs just built. Commit worker-assets/ when it changes;
 # the lang-router Worker deploys it as its ASSETS binding.
@@ -559,6 +568,7 @@ fi
 # Allow the signing pass to fail (e.g. wrong COSIGN_PASSWORD on this
 # machine) without breaking the build: the committed bundles still ship.
 python3 scripts/security/sigstore_sign.py || true
+python3 scripts/build/write_manifest.py
 python3 tests/validation/test_search_indexes.py
 python3 tests/validation/test_search_ui_parity.py
 python3 tests/validation/test_i18n_parity.py
@@ -602,6 +612,17 @@ python3 tests/validation/test_canonical_consistency.py
 python3 tests/validation/test_structured_data.py
 # Author facts on every built page match _data/profile.yml.
 python3 tests/validation/test_profile_built.py
+python3 tests/validation/test_no_inline_js.py
+python3 tests/validation/test_og_cards.py
+python3 tests/validation/test_markdown_twins.py
+python3 tests/validation/test_editorial_audit_sitemap.py
+python3 tests/validation/test_indexed_locales_reviewed.py
+python3 tests/validation/test_hub_template.py
+python3 -m pytest tests/validation/test_reader_view_and_seo.py -q
+python3 -m pytest tests/validation/test_gsc_bing_ahrefs_zero_issues.py -q
+python3 tests/validation/test_verified_numbers.py
+python3 tests/validation/test_build_manifest.py
+python3 scripts/seo_and_audit/pageweight.py --max-article-gzip-kb 45 --max-jsonld-blocks 1
 python3 scripts/seo_and_audit/check_unique_titles.py
 # Cloudflare Worker (edge Accept-Language router + security headers):
 # pure-logic tests, no Cloudflare runtime required. 100% line/branch/
@@ -685,6 +706,13 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-include='assets/js/mcp-simulator/iso20022-simulator-core.js' \
     --test-coverage-include='assets/js/mcp-simulator/iso20022-simulator-data.js' \
     tests/unit/mcp-simulator/simulator-core.test.mjs
+  node --test \
+    --experimental-test-coverage \
+    --test-coverage-lines=100 \
+    --test-coverage-branches=100 \
+    --test-coverage-functions=100 \
+    --test-coverage-include='assets/js/mcp-explorer/mcp-explorer-core.js' \
+    tests/unit/mcp-explorer/explorer-core.test.mjs
 fi
 
 # Deployment is the public/ Pages artifact uploaded by CI

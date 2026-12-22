@@ -44,6 +44,7 @@
   },
   "tags": {
     "title": "Étiquettes · Sebastien Rousseau",
+    "h1": "Parcourir par étiquette",
     "subtitle": "Parcourez le site par thème : IA, paiements, cryptographie post-quantique, open source.",
     "description": "Parcourez les articles par étiquette : IA, ISO 20022, blockchain, cryptographie post-quantique et bien plus.",
     "keywords": "étiquettes, tags, navigation par sujet"
@@ -120,6 +121,7 @@
   },
   "search": {
     "title": "Recherche : sebastienrousseau.com",
+    "h1": "Rechercher",
     "subtitle": "Recherche plein texte instantanée, côté client et adaptée à chaque langue, dans tous les articles, publications et études de cas. Appuyez sur ⌘K ou Ctrl-K partout sur le site.",
     "description": "Cherchez dans tous les articles, publications et études de cas de sebastienrousseau.com. Recherche plein texte instantanée, côté client, sans suivi ni serveur.",
     "keywords": "recherche, recherche sur le site, recherche plein texte, articles, publications, études de cas, banque, paiements, cryptographie post-quantique, ISO 20022"
@@ -179,12 +181,14 @@
   },
   "resources-pacs008-checklist": {
     "title": "Migration des adresses structurées pacs.008 : liste de contrôle PDF",
+    "h1": "Liste de contrôle pacs.008 : adresses structurées",
     "subtitle": "23 points de contrôle sur l'adresse structurée avant l'échéance SWIFT CBPR+ de novembre 2026.",
     "description": "PDF gratuit : 23 points de contrôle pour migrer vers l'adresse structurée avant l'échéance pacs.008 de novembre 2026. Fondé sur l'EPAA, SWIFT et CBPR+.",
     "keywords": "ISO 20022, pacs.008, adresse structurée, CBPR+, SWIFT, liste de contrôle de migration, échéance de novembre 2026, paiements de gros montant"
   },
   "resources-quantum-safe-readiness-checklist": {
     "title": "Préparation quantique des acteurs du paiement : liste de contrôle PDF",
+    "h1": "Liste de contrôle : préparation post-quantique",
     "subtitle": "20 étapes de la prise de conscience à l'action, d'après le livre blanc de l'EPAA de novembre 2026 sur la préparation quantique.",
     "description": "PDF gratuit : 20 étapes pour évaluer la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",
     "keywords": "paiements résistants au quantique, cryptographie post-quantique, inventaire cryptographique, EPAA, HKMA, MAS, liste de contrôle de préparation, paiements"

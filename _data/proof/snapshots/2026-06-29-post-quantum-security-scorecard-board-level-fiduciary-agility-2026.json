@@ -1,0 +1,13 @@
+{
+  "slug": "2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026",
+  "article_url": "https://sebastienrousseau.com/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026/",
+  "dataset_csv": "/data/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026.csv",
+  "dataset_json": "/data/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026.json",
+  "verified_at": "2026-12-17",
+  "source_urls": [
+    "https://csrc.nist.gov/pubs/fips/203/final",
+    "https://csrc.nist.gov/pubs/fips/204/final",
+    "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+    "https://cyclonedx.org/capabilities/cbom/"
+  ]
+}

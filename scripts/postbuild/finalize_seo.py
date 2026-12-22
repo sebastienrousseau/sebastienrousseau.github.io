@@ -40,6 +40,8 @@ sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 sys.path.insert(0, str(ROOT / "scripts" / "postbuild"))
 
 import _lang_registry as _lr
+import _locale_indexing as _li
+from postbuild_lib.hreflang_hygiene import clean_hreflang
 from postbuild_lib.indexability import is_indexable, prune_sitemaps
 from postbuild_lib.locale_indexing import apply_locale_indexing, page_locale
 from postbuild_lib.meta_keywords import strip_tree
@@ -72,7 +74,12 @@ def main(public: Path = PUBLIC) -> int:
     noindexed, hreflang_removed = apply_locale_indexing(public)
     codes = frozenset(lang.code for lang in _lr.active())
     thin = apply_thin_noindex(public, codes)
+    hreflang_removed += clean_hreflang(public)
     pruned = prune_sitemaps(public)
+    for code in _li.noindex_codes():
+        stale_news = public / code / "news-sitemap.xml"
+        if stale_news.is_file():
+            stale_news.unlink()
     dated, undated = refresh_lastmod(public, build_comprehensive_lastmod_index())
     keywords = strip_tree(public)
     children = write_sitemap_index(public, codes)

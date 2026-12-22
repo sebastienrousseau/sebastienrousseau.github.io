@@ -113,12 +113,16 @@ def _child_order(name: str) -> tuple[bool, str]:
 
 
 def news_sitemaps(public: Path) -> list[str]:
-    """Relative paths of the advertised news sitemaps that exist."""
+    """Relative paths of the advertised news sitemaps that exist and carry entries."""
     rels = [
         f"{loc}/news-sitemap.xml" if loc else "news-sitemap.xml"
         for loc in sorted(NEWS_SITEMAP_LOCALES)
     ]
-    return [rel for rel in rels if (public / rel).is_file()]
+    return [
+        rel
+        for rel in rels
+        if (public / rel).is_file() and "<url>" in (public / rel).read_text(encoding="utf-8")
+    ]
 
 
 def index_entry(public: Path, rel: str) -> str:

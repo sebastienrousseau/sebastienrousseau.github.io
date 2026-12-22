@@ -71,6 +71,15 @@ test('a leaked ?__build= is dropped, other parameters kept', () => {
   assert.equal(location('/about/?x=1'), null);
 });
 
+test('www.sebastienrousseau.com redirects to apex in a single 301 hop', () => {
+  const plain = tryCrawlRedirect(new URL('https://www.sebastienrousseau.com/about/'));
+  assert.equal(plain.status, 301);
+  assert.equal(plain.headers.get('location'), `${SITE}/about/`);
+  const withIndex = tryCrawlRedirect(new URL('https://www.sebastienrousseau.com/glossary/index.html?__build=1&k=2'));
+  assert.equal(withIndex.status, 301);
+  assert.equal(withIndex.headers.get('location'), `${SITE}/glossary/?k=2`);
+});
+
 test('ordinary pages, assets and locale URLs are left alone', () => {
   for (const path of ['/', '/fr/', '/about/', '/assets/app.js', '/2026-11-25-shor-rsa-2048-cat-qubits/']) {
     assert.equal(location(path), null, path);

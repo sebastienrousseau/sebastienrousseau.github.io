@@ -82,7 +82,10 @@ def test_newest_date_reads_lastmod_and_news_dates() -> None:
 def test_write_index_splits_flat_sitemap(tmp_path: Path) -> None:
     public = tmp_path / "public"
     _flat(public)
-    (public / "news-sitemap.xml").write_text("<urlset></urlset>", encoding="utf-8")
+    (public / "news-sitemap.xml").write_text(
+        "<urlset><url><loc>https://sebastienrousseau.com/x/</loc></url></urlset>",
+        encoding="utf-8",
+    )
     assert si.write_sitemap_index(public, CODES) == 4
     names = [p.name for p in si.child_paths(public)]
     assert names == ["en-articles.xml", "en-pages.xml", "fr-articles.xml", "fr-pages.xml"]
@@ -145,8 +148,16 @@ def test_write_index_defaults_the_urlset_tag(tmp_path: Path) -> None:
 def test_news_sitemaps_lists_advertised_existing_files(tmp_path: Path) -> None:
     assert si.news_sitemaps(tmp_path) == []
     (tmp_path / "fr").mkdir()
-    (tmp_path / "fr" / "news-sitemap.xml").write_text("<urlset/>", encoding="utf-8")
-    (tmp_path / "news-sitemap.xml").write_text("<urlset/>", encoding="utf-8")
+    (tmp_path / "fr" / "news-sitemap.xml").write_text(
+        "<urlset><url><loc>https://sebastienrousseau.com/fr/x/</loc></url></urlset>",
+        encoding="utf-8",
+    )
+    (tmp_path / "news-sitemap.xml").write_text("<urlset></urlset>", encoding="utf-8")
+    assert si.news_sitemaps(tmp_path) == ["fr/news-sitemap.xml"]
+    (tmp_path / "news-sitemap.xml").write_text(
+        "<urlset><url><loc>https://sebastienrousseau.com/x/</loc></url></urlset>",
+        encoding="utf-8",
+    )
     assert si.news_sitemaps(tmp_path) == ["news-sitemap.xml", "fr/news-sitemap.xml"]
 
 

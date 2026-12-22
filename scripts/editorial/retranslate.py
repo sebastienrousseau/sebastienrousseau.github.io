@@ -49,7 +49,7 @@ MANUAL_LEAD = "<!-- lead-start: manual -->"
 # set from the locale's labels.json, as tests/validation/test_i18n_labels.py
 # requires.
 _FURNITURE_RE = re.compile(
-    r'(<aside class="(?:post-lead|author-card)" aria-label=")(Article summary|About the author)"'
+    r'(<(?:aside|section) class="(?:post-lead|author-card)" aria-label=")(Article summary|About the author)"'
 )
 
 

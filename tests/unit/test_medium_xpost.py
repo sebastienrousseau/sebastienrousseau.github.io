@@ -148,6 +148,11 @@ def test_medium_select_joins_the_filter_bar() -> None:
     assert "listing-publications" not in out
     assert lm.with_medium_filter("<main>no bar</main>") == "<main>no bar</main>"
 
+    with_nav = lm.with_medium_filter(page + bl._render_archive_nav(["2026"], "/articles"))
+    assert 'href="/articles/medium/"' in with_nav
+    malformed = lm.with_medium_filter(page + '<nav class="page-nav listing-year-nav"></nav>')
+    assert 'href="/articles/medium/"' not in malformed
+
 
 def test_medium_hub_lists_every_publication_article() -> None:
     """/articles/medium/ is where "All publications" lands: every article

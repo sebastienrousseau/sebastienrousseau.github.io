@@ -86,6 +86,13 @@ jobs:
       - name: Naming conventions check
         run: python3 scripts/dev/check_naming_conventions.py
 
+      - name: Implementation plan, alarms, facts and cadence checks
+        run: |
+          python3 scripts/dev/check_plan.py
+          python3 scripts/dev/check_alarms.py --verify-docs
+          python3 scripts/dev/render_docs_facts.py --check
+          python3 scripts/editorial/check_cadence.py
+
       - name: URL freeze (ADR-0015)
         # Fails when the PR deletes or renames a published _posts page or
         # changes a slugs.json value. Compares the base branch tree with the
@@ -158,7 +165,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "ce18034d93805b9bb7b6ab52c0d2135aaa91928a"
+      THEME_SHA: "7cee9f84b99f3db0ae6d1ce75dd091aa582202b9"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -174,7 +181,7 @@ jobs:
 
       - name: Sync from the theme and require the guard to hold
         run: |
-          if make theme-sync THEME_DIR=.theme/themes/profile; then
+          if make theme-sync THEME_DIR=.theme/themes/academic; then
             echo "::error::theme-sync no longer refuses. If the site now supplies the theme's keys, restore the strict drift check here."
             exit 1
           fi
@@ -246,7 +253,7 @@ jobs:
         run: pip install --quiet --require-hashes -r requirements-dev.lock
 
       - name: Build site
-        run: ./build.sh
+        run: SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)" ./build.sh
 
       - name: Worker redirect map matches the build
         # build.sh rewrites worker-assets/redirects.json in the working tree,
@@ -294,8 +301,23 @@ jobs:
 
       - name: Generate + validate SBOM (CycloneDX)
         # Emits public/sbom.cdx.json (resolved runtime deps) and ships it in the
-        # build artifact → deploy. ADR-0004 / improvement-plan Phase 2.1.
+        # build artifact -> deploy. ADR-0004 / improvement-plan Phase 2.1.
         run: bash scripts/security/gen-sbom.sh public/sbom.cdx.json
+
+      - name: Quality scorecard gate and build manifest summary
+        run: |
+          python3 scripts/seo_and_audit/quality_scorecard.py \
+            --json \
+            --out public/data/quality-scorecard.json \
+            --fail-under 9.2
+          if [ -n "${GITHUB_STEP_SUMMARY:-}" ] && [ -f public/build-manifest.json ]; then
+            {
+              echo "### Build Manifest"
+              echo '```json'
+              cat public/build-manifest.json
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Restore pa11y hash cache (read only)
         # Restore the cache so partition can decide what's already cached.
@@ -335,6 +357,7 @@ jobs:
             .pa11yci.dark
             .pa11y-cache-manifest.json
             _data/pa11y-cache.json
+            _data/proof/metrics.json
           retention-days: 1
           include-hidden-files: true
 
@@ -509,10 +532,16 @@ jobs:
   # =========================================================================
   reproducible:
     name: Reproducible build (byte-identical rebuild)
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Download first build artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: build-output
 
       - name: Install Rust toolchain (cached)
         uses: dtolnay/rust-toolchain@4be7066ada62dd38de10e7b70166bc74ed198c30 # stable
@@ -553,36 +582,21 @@ jobs:
       - name: Install Python tooling
         run: pip install --quiet --require-hashes -r requirements-dev.lock
 
-      - name: Build twice and diff
-        # Keep the committed metrics snapshot for both builds. Every figure
-        # in _data/proof/metrics.json is fetched live (pypistats, crates.io,
-        # the GitHub API), so the two builds saw different numbers whenever a
-        # counter moved in between: github_stars and github_forks render in
-        # `plain` format, so one star was enough. That rewrote the KPI on /,
-        # /about/, /projects/ and /speaking/ plus all 34 locale forks, and
-        # search-index.json with them. This job exists to catch a build pass
-        # that is not idempotent; without this it measured the network.
+      - name: Rebuild once against Build artifact and diff
+        # Reuse Build's public/ + _data/proof/metrics.json (WP-S2.2) instead of
+        # compiling twice from scratch, halving job runtime while still failing
+        # on any non-deterministic or non-idempotent build pass.
         env:
           SKIP_METRICS_FETCH: '1'
-          # Pages with no `last_reviewed` in frontmatter: the category,
-          # topic, case-study and speaking listings: stamp today's date.
-          # Two builds that straddle midnight UTC therefore disagree, and
-          # this job failed exactly once that way (run 33281416595, built
-          # 23:37:39Z to 00:09:41Z) after passing on the same commit hours
-          # earlier. Pinning the build clock removes the wall clock as a
-          # variable so a real idempotence break is the only thing left
-          # that can fail here. See scripts/lib/_build_clock.py.
-          SOURCE_DATE_EPOCH: '1750000000'
         run: |
-          ./build.sh >/dev/null
+          sde="$(python3 -c "import json; print(json.load(open('public/build-manifest.json'))['source_date_epoch'])")"
+          rm -f public/sbom.cdx.json public/data/quality-scorecard.json
           mv public public.first
-          ./build.sh >/dev/null
-          # Timestamped artefacts legitimately differ between runs: the build
-          # stamps wall-clock times into feeds and status. Everything else
-          # must match byte-for-byte.
+          SOURCE_DATE_EPOCH="${sde}" ./build.sh >/dev/null
           if ! diff -rq \
                 --exclude='*.xml' \
                 --exclude='status.json' \
+                --exclude='build-manifest.json' \
                 --exclude='feed.json' \
                 --exclude='feed.jsonl' \
                 public.first public > /tmp/repro.diff 2>&1; then
@@ -890,15 +904,32 @@ jobs:
         env:
           LHCI_BUILD_CONTEXT__CURRENT_HASH: ${{ github.sha }}
 
-      - name: Attest SBOM build provenance
-        # SLSA build-provenance attestation for the deployed SBOM (main only).
-        # Verifiable with: gh attestation verify public/sbom.cdx.json \
-        #   --repo sebastienrousseau/sebastienrousseau.github.io
-        # ADR-0004 / improvement-plan Phase 2.2.
+      - name: Attest SBOM and build manifest provenance
+        # SLSA build-provenance attestation for the deployed SBOM and build
+        # manifest (main only, WP-S6.4).
         if: github.ref == 'refs/heads/main'
+        id: attest_provenance
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4
         with:
-          subject-path: public/sbom.cdx.json
+          subject-path: |
+            public/sbom.cdx.json
+            public/build-manifest.json
+
+      - name: Stamp attestation reference into status.json
+        if: github.ref == 'refs/heads/main'
+        env:
+          ATTESTATION_ID: ${{ steps.attest_provenance.outputs.attestation-id }}
+          ATTESTATION_URL: ${{ steps.attest_provenance.outputs.attestation-url }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = Path("public/status.json")
+          if p.is_file():
+              d = json.loads(p.read_text(encoding="utf-8"))
+              d["attestation"] = os.environ.get("ATTESTATION_URL") or os.environ.get("ATTESTATION_ID") or "attested"
+              p.write_text(json.dumps(d, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+          PY
 
       - name: Prepare CNAME, .nojekyll and build-id.txt
         # build-id.txt names the deployed commit. The edge Worker reads it
@@ -994,6 +1025,8 @@ jobs:
         run: |
           python3 scripts/seo_and_audit/verify_deploy.py \
             --base "${{ steps.deployment_first.outputs.page_url || steps.deployment_retry.outputs.page_url }}" \
+            --expect-commit "${GITHUB_SHA}" \
+            --attestation \
             --skip-csp
   # Deploys the exact tarball Pages just served (the github-pages artifact,
   # build-id.txt included) as the static assets of sebastienrousseau-site,

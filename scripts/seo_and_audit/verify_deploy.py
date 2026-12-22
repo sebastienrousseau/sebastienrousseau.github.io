@@ -4,29 +4,14 @@
 
 """Assert the deployed site actually serves what the build produced.
 
-Every gate in this repo runs against ``public/`` on a runner. Nothing checked
-the origin afterwards, so a defect introduced between "the build wrote the
-file" and "a browser can fetch it" was invisible, and one was, for months:
+Checks origin availability of advertised paths, home meta description,
+strict CSP without 'unsafe-inline' in script-src, and optional post-deploy
+assertions for edge headers (--edge-headers / --expect-worker-sha),
+build-manifest.json commit parity (--expect-commit), field Core Web Vitals
+from the Chrome UX Report API (--crux), and provenance attestation metadata
+(--attestation).
 
-``actions/upload-pages-artifact`` tars the directory with ``--exclude=.[^/]*``
-unless told otherwise, which silently dropped ``public/.well-known/`` from
-every deploy. ``/.well-known/security.txt`` (the canonical RFC 9116 location),
-``/.well-known/ai.txt`` (advertised by both robots.txt and llms.txt),
-``openpgpkey/`` (WKD key discovery) and ``openapi.json`` all returned 404 in
-production while sitting correctly in the build output.
-
-This checks the classes of defect that only exist at the origin:
-
-  * every path robots.txt and llms.txt advertise resolves (a site must not
-    point crawlers at 404s);
-  * the home page carries a hand-authored ``<meta name="description">``:
-    it shipped without one, so Google composed its own snippet for every
-    branded query, and the og:description was a scrape of the nav that ended
-    mid-sentence on a comma;
-  * neither CSP delivery channel (meta tag or edge header) allows
-    ``unsafe-inline`` for scripts.
-
-Usage:  python3 scripts/seo_and_audit/verify_deploy.py [--base URL]
+Usage: python3 scripts/seo_and_audit/verify_deploy.py [--base URL]
 """
 
 from __future__ import annotations
@@ -34,6 +19,7 @@ from __future__ import annotations
 import argparse
 import http.client
 import json
+import os
 import re
 import sys
 import time
@@ -44,20 +30,13 @@ from urllib.parse import urljoin
 
 DEFAULT_BASE = "https://sebastienrousseau.com"
 TIMEOUT = 30
-
-# A post-deploy probe races the CDN. GitHub Pages answers 200 with the
-# PREVIOUS build for a short window after a deploy, so a single fetch can
-# assert against content that is already superseded, which is exactly how
-# this gate once reported `home page has no <meta name="description">` while
-# the live page carried a perfectly good one.
-#
-# Retrying converts that race into a real signal: a genuine regression still
-# fails, because it fails every attempt, while a propagation lag resolves.
 RETRIES = 5
 RETRY_DELAY = 20
 _UA = "sebastienrousseau.com-deploy-verifier/1.0"
+CRUX_ENDPOINT = "https://chromeuxreport.googleapis.com/v1/records:queryRecord?key="
+CRUX_LCP_MAX_MS = 2500
+CRUX_INP_MAX_MS = 200
 
-# Paths that must resolve regardless of what robots.txt happens to name.
 REQUIRED_PATHS = (
     "/",
     "/robots.txt",
@@ -67,14 +46,25 @@ REQUIRED_PATHS = (
     "/.well-known/ai.txt",
 )
 
-# The index and scorecard articles publish Dataset JSON-LD whose
-# distribution.contentUrl points at these files. A Dataset advertising a URL
-# that 404s is worse than publishing no Dataset at all, it is a broken
-# promise to the exact consumers the markup is for, and it is the same
-# present-in-the-build-missing-in-production failure this script was written
-# for. Derived from the manifest, so adding a dataset extends the check
-# without anyone remembering to.
+EXPECTED_EDGE_HEADERS = {
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "browsing-topics=(), interest-cohort=(), camera=(), microphone=(), geolocation=()",
+    "cross-origin-opener-policy": "same-origin",
+}
+
 DATASETS_MANIFEST = Path(__file__).resolve().parents[2] / "_data" / "datasets.json"
+_SITEMAP_LINE_RE = re.compile(r"^Sitemap:\s*(\S+)", re.MULTILINE | re.IGNORECASE)
+_ADVERTISED_URL_RE = re.compile(r"https://[^\s\)\]<>\"]+")
+_META_DESC_RE = re.compile(
+    r'<meta\b[^>]*\bname="description"[^>]*\bcontent="([^"]*)"', re.IGNORECASE
+)
+_SCRIPT_SRC_RE = re.compile(r"script-src[^;]*", re.IGNORECASE)
+
+
+class Failure(Exception):
+    """A deployed-site assertion that did not hold."""
 
 
 def dataset_paths() -> set[str]:
@@ -89,18 +79,6 @@ def dataset_paths() -> set[str]:
     }
 
 
-_SITEMAP_LINE_RE = re.compile(r"^Sitemap:\s*(\S+)", re.MULTILINE | re.IGNORECASE)
-_ADVERTISED_URL_RE = re.compile(r"https://[^\s\)\]<>\"]+")
-_META_DESC_RE = re.compile(
-    r'<meta\b[^>]*\bname="description"[^>]*\bcontent="([^"]*)"', re.IGNORECASE
-)
-_SCRIPT_SRC_RE = re.compile(r"script-src[^;]*", re.IGNORECASE)
-
-
-class Failure(Exception):
-    """A deployed-site assertion that did not hold."""
-
-
 def fetch(url: str) -> tuple[int, str, dict[str, str]]:
     req = urllib.request.Request(url, headers={"User-Agent": _UA})
     try:
@@ -109,9 +87,6 @@ def fetch(url: str) -> tuple[int, str, dict[str, str]]:
             return resp.status, body, {k.lower(): v for k, v in resp.headers.items()}
     except urllib.error.HTTPError as exc:
         return exc.code, "", {k.lower(): v for k, v in (exc.headers or {}).items()}
-    # OSError covers URLError, timeouts and resets; HTTPException covers a
-    # server that closes the connection before answering. Both are network
-    # problems, so they become a Failure, which main() retries.
     except (OSError, http.client.HTTPException) as exc:
         raise Failure(f"{url}: unreachable ({exc})") from exc
 
@@ -125,8 +100,6 @@ def advertised_paths(base: str) -> set[str]:
             raise Failure(f"{source}: HTTP {status}")
         if source.endswith("robots.txt"):
             found.update(_SITEMAP_LINE_RE.findall(body))
-            # Commented pointers in robots.txt are documentation, but a
-            # documented 404 is still a broken promise to a crawler.
             found.update(
                 m
                 for line in body.splitlines()
@@ -187,41 +160,150 @@ def check_csp(base: str) -> list[str]:
     return problems
 
 
-def main(argv: list[str] | None = None) -> int:
+def check_edge_headers(base: str, expect_worker_sha: str | None = None) -> list[str]:
+    """Compare live response security headers against lang-router.js values."""
+    status, _, headers = fetch(base if base.endswith("/") else base + "/")
+    if status != 200:
+        return [f"edge headers probe -> HTTP {status}"]
+    problems = [
+        f"header {name}: got {headers.get(name)!r}, expected {want!r}"
+        for name, want in EXPECTED_EDGE_HEADERS.items()
+        if headers.get(name) != want
+    ]
+    csp = headers.get("content-security-policy", "")
+    script_src = _SCRIPT_SRC_RE.search(csp)
+    if not csp or (script_src and "'unsafe-inline'" in script_src.group(0)):
+        problems.append("edge Content-Security-Policy missing or allows 'unsafe-inline'")
+    if expect_worker_sha and headers.get("x-worker-version") != expect_worker_sha:
+        problems.append(
+            f"x-worker-version: got {headers.get('x-worker-version')!r}, expected {expect_worker_sha!r}"
+        )
+    return problems
+
+
+def _fetch_json(url: str) -> tuple[dict[str, object] | None, str | None]:
+    status, body, _ = fetch(url)
+    if status != 200:
+        return None, f"{url} -> HTTP {status}"
+    try:
+        parsed = json.loads(body)
+    except json.JSONDecodeError as exc:
+        return None, f"{url} invalid JSON: {exc}"
+    return (parsed if isinstance(parsed, dict) else None), (
+        None if isinstance(parsed, dict) else f"{url} is not a JSON object"
+    )
+
+
+def check_build_manifest(base: str, expect_commit: str) -> list[str]:
+    data, err = _fetch_json(urljoin(base + "/", "build-manifest.json"))
+    if err or data is None:
+        return [err or "build-manifest.json missing"]
+    if data.get("commit") != expect_commit:
+        return [f"build-manifest.json commit {data.get('commit')!r} != {expect_commit!r}"]
+    return []
+
+
+def check_attestation(base: str) -> list[str]:
+    manifest, m_err = _fetch_json(urljoin(base + "/", "build-manifest.json"))
+    if m_err or manifest is None:
+        return [m_err or "build-manifest.json missing"]
+    status_doc, s_err = _fetch_json(urljoin(base + "/", "status.json"))
+    if s_err or status_doc is None:
+        return [s_err or "status.json missing"]
+    problems = []
+    if not status_doc.get("attestation"):
+        problems.append("status.json lacks non-empty 'attestation' field")
+    if status_doc.get("commit") and status_doc.get("commit") != manifest.get("commit"):
+        problems.append("status.json and build-manifest.json commit mismatch")
+    return problems
+
+
+def _extract_p75(metrics: dict[str, object], key: str) -> float | None:
+    entry = metrics.get(key)
+    if not isinstance(entry, dict):
+        return None
+    pct = entry.get("percentiles")
+    if not isinstance(pct, dict):
+        return None
+    raw = pct.get("p75")
+    return float(raw) if isinstance(raw, int | float | str) else None
+
+
+def check_crux(base: str, api_key: str | None = None) -> list[str]:
+    """Query Chrome UX Report API; skip with notice when no key or 404 (insufficient traffic)."""
+    key = api_key if api_key is not None else os.environ.get("CRUX_API_KEY", "")
+    if not key:
+        print("verify_deploy: CRUX_API_KEY not set; skipping CrUX check")
+        return []
+    payload = json.dumps({"origin": base}).encode("utf-8")
+    req = urllib.request.Request(
+        f"{CRUX_ENDPOINT}{key}",
+        data=payload,
+        headers={"Content-Type": "application/json", "User-Agent": _UA},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            doc = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            print(f"verify_deploy: CrUX has no field data yet for {base} (HTTP 404); skipping")
+            return []
+        return [f"CrUX API HTTP {exc.code}"]
+    except (OSError, http.client.HTTPException) as exc:
+        raise Failure(f"CrUX API unreachable ({exc})") from exc
+    metrics = doc.get("record", {}).get("metrics", {})
+    lcp = _extract_p75(metrics, "largest_contentful_paint")
+    inp = _extract_p75(metrics, "interaction_to_next_paint")
+    problems = []
+    if lcp is not None and lcp > CRUX_LCP_MAX_MS:
+        problems.append(f"CrUX p75 LCP {lcp} ms exceeds {CRUX_LCP_MAX_MS} ms")
+    if inp is not None and inp > CRUX_INP_MAX_MS:
+        problems.append(f"CrUX p75 INP {inp} ms exceeds {CRUX_INP_MAX_MS} ms")
+    return problems
+
+
+def _run_once(base: str, args: argparse.Namespace) -> tuple[set[str], list[str]]:
+    required = set(REQUIRED_PATHS) | dataset_paths()
+    paths = {urljoin(base + "/", p) for p in required} | advertised_paths(base)
+    problems = check_paths(base, paths) + check_home_description(base)
+    if not args.skip_csp:
+        problems += check_csp(base)
+    if args.edge_headers or args.expect_worker_sha:
+        problems += check_edge_headers(base, args.expect_worker_sha)
+    if args.expect_commit:
+        problems += check_build_manifest(base, args.expect_commit)
+    if args.crux:
+        problems += check_crux(base, args.crux_api_key)
+    if args.attestation:
+        problems += check_attestation(base)
+    return paths, problems
+
+
+def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", default=DEFAULT_BASE, help="origin to verify")
-    parser.add_argument(
-        "--skip-csp",
-        action="store_true",
-        help="skip the CSP assertions (edge headers are not applied on a bare origin)",
-    )
-    parser.add_argument(
-        "--retries",
-        type=int,
-        default=RETRIES,
-        help="attempts before a problem is treated as real (default: %(default)s)",
-    )
-    parser.add_argument(
-        "--retry-delay",
-        type=int,
-        default=RETRY_DELAY,
-        help="seconds between attempts (default: %(default)s)",
-    )
-    args = parser.parse_args(argv)
-    base = args.base.rstrip("/")
+    parser.add_argument("--skip-csp", action="store_true", help="skip CSP assertions")
+    parser.add_argument("--edge-headers", action="store_true", help="assert edge security headers")
+    parser.add_argument("--expect-worker-sha", default=None, help="expected X-Worker-Version SHA")
+    parser.add_argument("--expect-commit", default=None, help="expected build-manifest.json commit")
+    parser.add_argument("--crux", action="store_true", help="query CrUX field vitals")
+    parser.add_argument("--crux-api-key", default=None, help="CrUX API key override")
+    parser.add_argument("--attestation", action="store_true", help="verify status.json attestation")
+    parser.add_argument("--retries", type=int, default=RETRIES)
+    parser.add_argument("--retry-delay", type=int, default=RETRY_DELAY)
+    return parser
 
+
+def main(argv: list[str] | None = None) -> int:
+    args = _build_parser().parse_args(argv)
+    base = args.base.rstrip("/")
     attempts = max(1, args.retries)
     problems: list[str] = []
     paths: set[str] = set()
     for attempt in range(1, attempts + 1):
-        problems = []
         try:
-            required = set(REQUIRED_PATHS) | dataset_paths()
-            paths = {urljoin(base + "/", p) for p in required} | advertised_paths(base)
-            problems += check_paths(base, paths)
-            problems += check_home_description(base)
-            if not args.skip_csp:
-                problems += check_csp(base)
+            paths, problems = _run_once(base, args)
         except Failure as exc:
             problems = [str(exc)]
         if not problems:
@@ -229,8 +311,7 @@ def main(argv: list[str] | None = None) -> int:
         if attempt < attempts:
             print(
                 f"verify_deploy: {len(problems)} problem(s) on attempt "
-                f"{attempt}/{attempts}; the origin may still be serving the "
-                f"previous build: retrying in {args.retry_delay}s",
+                f"{attempt}/{attempts}; retrying in {args.retry_delay}s",
                 file=sys.stderr,
             )
             time.sleep(args.retry_delay)
@@ -248,4 +329,4 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())
