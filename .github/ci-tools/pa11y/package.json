@@ -10,7 +10,11 @@
     "@puppeteer/browsers": "^3.0.2",
     "brace-expansion": "^5.0.12",
     "cheerio": "^1.2.0",
+    "cheerio-select": "^2.1.0",
+    "css-select": "^7.0.0",
     "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
+    "htmlparser2": "^12.0.0",
     "ip-address": "^10.7.2",
     "js-yaml": "^4.3.2",
     "pa11y-ci": {

@@ -2944,6 +2944,32 @@ main article.tag-landing-card.tag-landing-card--ft {
 main article.tag-landing-card.tag-landing-card--ft > * {
   min-width: 0;
 }
+.qa-list,
+.qa-item,
+.qa-a,
+.ref-tools,
+.ref-tool,
+.ref-tool-body,
+.ref-params-wrap,
+.table-wrap,
+.ssg-table-scroll {
+  min-width: 0;
+}
+:is(.qa-list, .qa-item, .qa-a) {
+  grid-template-columns: minmax(0, 1fr);
+}
+:is(.ref-params-wrap, .table-wrap, .ssg-table-scroll) {
+  inline-size: 100%;
+  overflow-x: auto;
+}
+.ref-tool > summary .ref-tool-name {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.ref-tool > summary .ref-tool-name code {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
 @media (width >= 48em) and (width < 64em) {
   main article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured),
   main section.tag-landing-list > article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured):last-child:nth-child(odd) {
