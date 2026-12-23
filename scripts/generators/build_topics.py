@@ -404,7 +404,7 @@ def _dated_post_frontmatter() -> list[tuple[str, str, dict[str, str]]]:
     dated: list[tuple[str, str, dict[str, str]]] = []
     if not POSTS.is_dir():
         return dated
-    for md in POSTS.iterdir():
+    for md in sorted(POSTS.iterdir()):
         if not _DATED_FILE_RE.match(md.name):
             continue
         fm = _core_read_frontmatter(md)
@@ -429,8 +429,8 @@ def _discover_frontmatter_topic_assignments() -> dict[str, list[str]]:
     """
     out: dict[str, list[str]] = {}
     dated = _dated_post_frontmatter()
-    # Latest article first.
-    dated.sort(key=lambda r: r[0], reverse=True)
+    # Latest article first; tie-break by slug so same-day posts are deterministic across filesystems.
+    dated.sort(key=lambda r: (r[0], r[1]), reverse=True)
     for _date, slug, fm in dated:
         raw = (fm.get("topic_clusters") or "").strip()
         if not raw:

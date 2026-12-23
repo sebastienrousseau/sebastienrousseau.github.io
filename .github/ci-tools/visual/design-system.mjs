@@ -351,7 +351,7 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
               // A centred full-bleed band may need half-pixel negative margins
               // to reach both viewport edges. Verify its geometry instead.
               if (value < 0 && (property === 'margin-left' || property === 'margin-right') &&
-                  component.matches('.pl-stage > :is(.pl-hero, .pl-band), .profile-home-story :is(.read-as, .feat.offer)')) {
+                  component.matches('.pl-stage > :is(.pl-topper, .pl-hero, .pl-band, .pl-faq, .pl-everywhere), .profile-home-story :is(.read-as, .feat.offer)')) {
                 const box = component.getBoundingClientRect();
                 if (Math.abs(box.left) <= 2 && Math.abs(box.right - document.documentElement.clientWidth) <= 2) continue;
               }
@@ -557,7 +557,7 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
             if (cs.textAlign === 'center' || cs.textAlign === '-webkit-center') continue;
             if (
               h.closest(
-                'article, [class*=card], footer, .report-article, .offer-panel, .docs-flow, .spk-media, .spk-book-aside, .contact-aside, .author-card, .article-toc, .reuse, .cite-panel, .mcp-advisory, .tr-col, .story-grid, .narrative-section, .pl-hero-copy, .result',
+                'article, [class*=card], footer, .report-article, .offer-panel, .docs-flow, .spk-media, .spk-book-aside, .contact-aside, .author-card, .article-toc, .reuse, .cite-panel, .mcp-advisory, .mcp-explorer, .pillar-cta-section, .tr-col, .story-grid, .narrative-section, .pl-hero-copy, .result',
               )
             ) {
               continue;

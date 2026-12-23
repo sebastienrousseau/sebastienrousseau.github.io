@@ -2970,6 +2970,51 @@ main article.tag-landing-card.tag-landing-card--ft > * {
   overflow-wrap: anywhere;
   white-space: normal;
 }
+.tracker-chart {
+  margin: 0 0 var(--phi-md);
+  inline-size: 100%;
+  overflow-x: auto;
+}
+.tracker-chart svg {
+  display: block;
+  inline-size: 100%;
+  height: auto;
+}
+main :is(article.tracker-detail, article.iso-ref-page, article.qsbs-spec-page, article.media-kit-page) > h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-heading);
+  margin-block: 0 var(--phi-sm);
+}
+main :is(article.iso-ref-page, article.qsbs-spec-page, article.media-kit-page, .pillar-dates-section, .pillar-explainer, .pillar-cluster, .pillar-faq, .pillar-sources, aside.related-posts, section.editorial-corrections) > h2 {
+  font-size: var(--fs-h2-prose);
+  line-height: var(--lh-heading);
+  margin-block: var(--phi-md) var(--space-4);
+}
+main .pillar-cta-section > h2 {
+  font-size: var(--fs-h2-prose);
+  line-height: var(--lh-heading);
+  margin-block: 0 var(--phi-xs);
+}
+main :is(article.iso-ref-page, article.qsbs-spec-page, article.media-kit-page, section.editorial-corrections) > h3 {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-card);
+  margin-block: var(--space-6) var(--phi-xs);
+}
+main article.tag-landing-card:not(.tag-landing-card--ft) {
+  padding: var(--space-6);
+}
+main article.tag-landing-card:not(.tag-landing-card--ft) > :is(h2, h3) {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-card);
+  margin-block: 0 var(--phi-xs);
+}
+main :is(article.iso-ref-page, article.qsbs-spec-page, article.media-kit-page, .pillar-faq, .pillar-sources, aside.related-posts, section.editorial-corrections) > :is(ul, ol, dl) {
+  margin-block: 0 var(--phi-sm);
+}
+main :is(article.iso-ref-page, article.qsbs-spec-page, article.media-kit-page) > pre {
+  padding: var(--phi-sm) var(--space-6);
+  margin-block: 0 var(--phi-sm);
+}
 @media (width >= 48em) and (width < 64em) {
   main article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured),
   main section.tag-landing-list > article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured):last-child:nth-child(odd) {
