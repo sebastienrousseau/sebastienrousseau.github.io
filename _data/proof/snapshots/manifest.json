@@ -1,0 +1,66 @@
+{
+  "$comment": "WP-S8.5: Committed claim-to-artefact snapshot manifest for every index and scorecard dataset in _data/datasets.json.",
+  "generated_at": "2026-12-17T03:07:10+00:00",
+  "snapshots": [
+    {
+      "slug": "2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026",
+      "dataset_csv": "/data/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026.csv",
+      "dataset_json": "/data/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026.json"
+    },
+    {
+      "slug": "2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026",
+      "dataset_csv": "/data/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026.csv",
+      "dataset_json": "/data/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026.json"
+    },
+    {
+      "slug": "2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026",
+      "dataset_csv": "/data/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026.csv",
+      "dataset_json": "/data/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026.json"
+    },
+    {
+      "slug": "2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026",
+      "dataset_csv": "/data/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026.csv",
+      "dataset_json": "/data/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026.json"
+    },
+    {
+      "slug": "2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026",
+      "dataset_csv": "/data/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026.csv",
+      "dataset_json": "/data/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026.json"
+    },
+    {
+      "slug": "2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026",
+      "dataset_csv": "/data/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026.csv",
+      "dataset_json": "/data/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026.json"
+    },
+    {
+      "slug": "2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026",
+      "dataset_csv": "/data/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026.csv",
+      "dataset_json": "/data/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026.json"
+    },
+    {
+      "slug": "2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026",
+      "dataset_csv": "/data/2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026.csv",
+      "dataset_json": "/data/2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026.json"
+    },
+    {
+      "slug": "2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026",
+      "dataset_csv": "/data/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026.csv",
+      "dataset_json": "/data/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026.json"
+    },
+    {
+      "slug": "2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026",
+      "dataset_csv": "/data/2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026.csv",
+      "dataset_json": "/data/2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026.json",
+      "snapshot_file": "_data/proof/snapshots/2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026.json"
+    }
+  ]
+}

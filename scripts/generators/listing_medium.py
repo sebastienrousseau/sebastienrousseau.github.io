@@ -69,12 +69,22 @@ def medium_filter(current: str = "") -> str:
 
 
 def with_medium_filter(page: str, current: str = "") -> str:
-    """Append the Medium <select> to the page's filter bar, if it has one."""
+    """Append the Medium <select> to the filter bar and link /articles/medium/ in archive nav."""
     start = page.find('<div class="listing-filters"')
     if start < 0:
         return page
     end = page.find("</div>", start)
-    return page[:end] + medium_filter(current) + page[end:]
+    out = page[:end] + medium_filter(current) + page[end:]
+    nav_start = out.find('<nav class="page-nav listing-year-nav"')
+    if nav_start >= 0:
+        span_end = out.find("</span></nav>", nav_start)
+        if span_end >= 0:
+            out = (
+                out[:span_end]
+                + f'<a href="{PUBS_BASE}/" class="page-nav-num">Medium</a>'
+                + out[span_end:]
+            )
+    return out
 
 
 def _count(n: int) -> str:

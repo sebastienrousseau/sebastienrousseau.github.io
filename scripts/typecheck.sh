@@ -25,6 +25,7 @@ run() { # <mypypath> <mypy-target...>
 }
 
 run scripts/lib            scripts/lib
+run scripts/build          scripts/build
 run scripts/security       scripts/security
 run scripts/editorial      scripts/editorial
 run scripts/dev            scripts/dev

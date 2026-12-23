@@ -274,6 +274,7 @@ def test_lastmod_helpers() -> None:
     assert sl.url_path("https://elsewhere.example/x/") is None
     assert sl.split_locale("/fr/a/", codes) == ("fr", ["a"])
     assert sl.source_date("/a/b/", {"a": "2026-01-01"}, codes) == ""
+    assert sl.source_date("/trackers/a/b/", {"trackers/a/b": "2026-12-15"}, codes) == "2026-12-15"
 
 
 def test_lastmod_skips_a_listing_that_was_not_built(tmp_path: Path) -> None:

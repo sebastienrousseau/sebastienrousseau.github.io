@@ -248,7 +248,7 @@ site_software: "Static Site Generator, Rust"
 <p class="feat-eyebrow">Latest</p>
 <h2 id="latest" class="feat-headline center">From the desk.</h2>
 
-<div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="region" aria-labelledby="latest">
+<div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="group" aria-labelledby="latest">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-11-21-third-party-ai-governance-uk-firms/index.html" title="Third-Party AI Is Now the Governance Problem for UK Financial Firms" aria-label="Third-Party AI Is Now the Governance Problem for UK Financial Firms">

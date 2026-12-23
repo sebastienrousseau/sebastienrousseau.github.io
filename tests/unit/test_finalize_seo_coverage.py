@@ -41,6 +41,7 @@ def _tree(tmp_path: Path) -> Path:
     (public / "de" / "index.html").write_text(
         _page("de", "Startseite", f"{SITE}/de/"), encoding="utf-8"
     )
+    (public / "de" / "news-sitemap.xml").write_text("<urlset></urlset>", encoding="utf-8")
     (public / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -85,6 +86,7 @@ def test_main_noindexes_the_unindexed_locale(tmp_path: Path, monkeypatch, capsys
     assert f"<loc>{SITE}/sitemaps/en-pages.xml</loc>" in index
     assert "de-pages" not in index
     assert not (public / "sitemaps" / "de-pages.xml").exists()
+    assert not (public / "de" / "news-sitemap.xml").exists()
     sitemap = (public / "sitemaps" / "en-pages.xml").read_text(encoding="utf-8")
     assert f"<loc>{SITE}/</loc>" in sitemap
     assert f"{SITE}/de/" not in sitemap

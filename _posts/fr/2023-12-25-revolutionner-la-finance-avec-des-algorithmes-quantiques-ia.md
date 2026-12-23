@@ -60,7 +60,7 @@ Cette intégration permet aux institutions financières de simuler divers scéna
 
 ## Impact
 
-![Efficiency of AI-Enhanced Quantum Algorithms in Finance][01].class=\"m-10 w-100\"
+![Efficacité des algorithmes quantiques enrichis par l'IA en finance][01].class=\"m-10 w-100\"
 
 Les implications pratiques des algorithmes quantiques augmentés par l'IA en finance sont vastes et transformatrices.
 
@@ -106,7 +106,7 @@ L'intégration de l'IA à la conception d'algorithmes quantiques représente un 
 
 [divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
 
-[01]: https://cloudcdn.pro/stocks/diagrams/ai_quantum_algorithms_efficiency.svg "Efficiency of AI-Enhanced Quantum Algorithms in Finance"
+[01]: https://cloudcdn.pro/stocks/diagrams/ai_quantum_algorithms_efficiency.svg "Efficacité des algorithmes quantiques enrichis par l'IA en finance"
 [02]: https://www.jpmorgan.com/technology/applied-research "J.P. Morgan Applied Research"
 [03]: https://www.bmo.com/main/about-bmo/quantum-computing/ "BMO Quantum Computing"
 [04]: https://web.archive.org/web/2*/https://www.santander.com/en/press-room/press-releases/santander-and-d-wave-to-explore-the-use-of-quantum-computing-in-the-banking-industry "Santander and D-Wave to explore the use of quantum computing in the banking industry (archived)"

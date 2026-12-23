@@ -1,0 +1,27 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+#
+# Canonical site-wide corrections log rendered at /editorial/#corrections.
+# Ordered newest first. Every entry records a real, repository-evidenced correction.
+
+entries:
+  - date: "2026-12-12"
+    scope: "Medium cross-post canonical registry"
+    summary: "Medium story aa9df79969d2 was recorded against the 2026-07-01 Agentic AI Index article instead of the 2026-06-03 Agentic AI Index article whose canonical URL it declares; re-attached in _data/medium/publications.json (v0.0.81)."
+    url: "/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026/"
+  - date: "2026-12-10"
+    scope: "Banner and social-card image dimensions"
+    summary: "Corrected banner_width and banner_height metadata across 1,990 pages (259 carrying 100vw/100vh or empty strings and 1,731 carrying dimensions from another image) to match actual image file headers (v0.0.78)."
+    url: "/changelog/"
+  - date: "2026-11-29"
+    scope: "Article banner alt text"
+    summary: "Updated banner_alt on the 2026-10-24 progression-free sets article and its translations: the previous description named abstract geometric light structures, whereas the photograph shows a white Pepper humanoid robot holding a tablet (v0.0.68)."
+    url: "/2026-10-24-an-ai-s-attack-on-progression-free-sets-a-ledger-of-what-stalled/"
+  - date: "2026-11-09"
+    scope: "Author credentials and Person structured data"
+    summary: "Removed recognizedBy claims on three self-paced certificates, restricted alumniOf strictly to academic institutions, unified career experience wording to 'more than 20 years', clarified EPAA working-group contributor role, and marked all five talks 'Available to book' from _data/profile.yml."
+    url: "/about/"
+  - date: "2026-11-09"
+    scope: "Privacy notice third-party inventory"
+    summary: "Removed references to Google Analytics and Microsoft Clarity, which the site never loaded, and added explicit disclosures for Formspree and Google reCAPTCHA used on the contact form."
+    url: "/privacy/"

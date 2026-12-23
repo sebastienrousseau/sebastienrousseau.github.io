@@ -31,6 +31,7 @@ import handler, {
   CSP_DIRECTIVES,
   SECURITY_HEADERS,
   API_SECURITY_HEADERS,
+  WORKER_VERSION_HEADER,
   trySlugRedirects,
   tryDoubledLocaleRedirect,
   _resetRedirectMapCache,
@@ -434,6 +435,16 @@ test('CSP header has all required directives', () => {
   ]) {
     assert.match(header, new RegExp(`\\b${directive}\\b`), `expected ${directive}`);
   }
+});
+
+test('CSP header script-src forbids unsafe-inline and unsafe-eval while preserving speculation rules', () => {
+  const header = buildCspHeader();
+  const scriptClause = header.split(';').map(s => s.trim()).find(s => s.startsWith('script-src '));
+  assert.ok(scriptClause, 'script-src directive present');
+  assert.ok(!scriptClause.includes("'unsafe-inline'"), 'script-src must not contain unsafe-inline');
+  assert.ok(!scriptClause.includes("'unsafe-eval'"), 'script-src must not contain unsafe-eval');
+  assert.ok(scriptClause.includes("'self'"));
+  assert.ok(scriptClause.includes("'inline-speculation-rules'"));
 });
 
 test('CSP_DIRECTIVES is a non-empty array of strings', () => {
@@ -1109,4 +1120,95 @@ test('a page passed through shows the profile figures, not the built ones', asyn
     globalThis.fetch = savedFetch;
     delete globalThis.HTMLRewriter;
   }
+});
+
+// ---------------------------------------------------------------------------
+// Worker version stamping (X-Worker-Version) and /api/worker-version
+// ---------------------------------------------------------------------------
+
+test('handler: stamps X-Worker-Version when env.GIT_SHA is non-empty', async () => {
+  assert.equal(WORKER_VERSION_HEADER, 'X-Worker-Version');
+  const env = { GIT_SHA: '  deadbeef1234567890  ' };
+  const pageRes = await handler.fetch(makeRequest('https://sebastienrousseau.com/'), env, {});
+  assert.equal(pageRes.status, 200);
+  assert.equal(pageRes.headers.get('X-Worker-Version'), 'deadbeef1234567890');
+
+  const redirRes = await handler.fetch(
+    makeRequest('https://sebastienrousseau.com/', { headers: { Cookie: 'pref-lang=fr' } }),
+    env,
+    {},
+  );
+  assert.equal(redirRes.status, 302);
+  assert.equal(redirRes.headers.get('X-Worker-Version'), 'deadbeef1234567890');
+});
+
+test('handler: omits X-Worker-Version when env.GIT_SHA is missing, empty, or non-string', async () => {
+  for (const env of [undefined, {}, { GIT_SHA: '' }, { GIT_SHA: '   ' }, { GIT_SHA: 123 }]) {
+    const res = await handler.fetch(makeRequest('https://sebastienrousseau.com/'), env, {});
+    assert.equal(res.headers.get('X-Worker-Version'), null);
+  }
+});
+
+test('handler: GET and HEAD /api/worker-version report version with API security headers', async () => {
+  const withSha = await handler.fetch(
+    makeRequest('https://sebastienrousseau.com/api/worker-version'),
+    { GIT_SHA: 'abc1234' },
+    {},
+  );
+  assert.equal(withSha.status, 200);
+  assert.equal(withSha.headers.get('Cache-Control'), 'no-store');
+  assert.equal(withSha.headers.get('Content-Security-Policy'), API_SECURITY_HEADERS['Content-Security-Policy']);
+  assert.equal(withSha.headers.get('X-Worker-Version'), 'abc1234');
+  assert.deepEqual(await withSha.json(), { name: 'lang-router', version: 'abc1234' });
+
+  const withoutSha = await handler.fetch(
+    makeRequest('https://sebastienrousseau.com/api/worker-version'),
+    {},
+    {},
+  );
+  assert.equal(withoutSha.status, 200);
+  assert.equal(withoutSha.headers.get('X-Worker-Version'), null);
+  assert.deepEqual(await withoutSha.json(), { name: 'lang-router', version: 'unknown' });
+
+  const headRes = await handler.fetch(
+    makeRequest('https://sebastienrousseau.com/api/worker-version', { method: 'HEAD' }),
+    { GIT_SHA: 'abc1234' },
+    {},
+  );
+  assert.equal(headRes.status, 200);
+  assert.equal(await headRes.text(), '');
+
+  const postRes = await handler.fetch(
+    makeRequest('https://sebastienrousseau.com/api/worker-version', { method: 'POST' }),
+    { GIT_SHA: 'abc1234' },
+    {},
+  );
+  assert.equal(postRes.status, 405);
+  assert.equal(postRes.headers.get('Allow'), 'GET, HEAD');
+  assert.equal(postRes.headers.get('X-Worker-Version'), 'abc1234');
+});
+
+test('handler: POST /mcp reaches MCP JSON-RPC initialize even with curl User-Agent', async () => {
+  const req = new Request('https://sebastienrousseau.com/mcp', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'User-Agent': 'curl/8.7.1',
+    },
+    body: JSON.stringify({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'initialize',
+      params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '1.0' } },
+    }),
+  });
+  const res = await handler.fetch(req, { GIT_SHA: 'fedcba9' }, {});
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get('Cache-Control'), 'no-store');
+  assert.equal(res.headers.get('Content-Security-Policy'), API_SECURITY_HEADERS['Content-Security-Policy']);
+  assert.equal(res.headers.get('X-Worker-Version'), 'fedcba9');
+  const body = await res.json();
+  assert.equal(body.jsonrpc, '2.0');
+  assert.equal(body.id, 1);
+  assert.equal(body.result.protocolVersion, '2025-06-18');
 });

@@ -36,4 +36,4 @@ jobs:
       # CHANGELOG version. Only `make verify` ran this, so the three sat at
       # 0.0.40, 0.0.33 and a missing v0.0.44.md for a week unnoticed.
       - name: Version references agree with the newest CHANGELOG release
-        run: scripts/security/verify-release-versions.sh
+        run: scripts/security/verify-release-versions.sh --max-untagged-hours 24

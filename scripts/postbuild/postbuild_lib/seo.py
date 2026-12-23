@@ -1352,6 +1352,10 @@ _SELF_ALTERNATE_RE = re.compile(
     rf'[^>]*\bhref=["\']?{re.escape(BASE_URL)}["\'\s>][^>]*>',
     re.IGNORECASE,
 )
+_ANY_HREFLANG_LINK_RE = re.compile(
+    r'<link\b(?=[^>]*\brel=["\']?alternate["\']?[\s/>])(?=[^>]*\bhreflang=)[^>]*>',
+    re.IGNORECASE,
+)
 
 
 def _pretty_canonical_url(page: Path) -> str:
@@ -1380,8 +1384,14 @@ def normalize_canonical(page: Path, html_text: str) -> str:
 
     out = _CANONICAL_LINK_RE.sub(_set_href, html_text, count=1)
     out = _OGURL_META_RE.sub(_set_content, out, count=1)
+    # Repair a lone layout/shell self-alternate (for example a forked
+    # /articles shell carrying href="https://sebastienrousseau.com/articles"
+    # without a trailing slash) so fix_lang_switcher points at this page's
+    # canonical trailing-slash URL rather than a slashless /articles 301.
+    if len(_ANY_HREFLANG_LINK_RE.findall(out)) == 1:
+        out = _ANY_HREFLANG_LINK_RE.sub(_set_href, out, count=1)
     # Repair the home-page self-alternate whose href is the bare domain
-    # (no trailing slash) so it collapses onto the injected en alternate.
+    # (no trailing slash) when paired alternates are also present.
     if _pretty_canonical_url(page) == f"{BASE_URL}/":
         out = _SELF_ALTERNATE_RE.sub(
             lambda m: (

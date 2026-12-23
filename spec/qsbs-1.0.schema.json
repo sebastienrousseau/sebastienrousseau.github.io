@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sebastienrousseau.com/spec/qsbs-1.0.schema.json",
+  "title": "Quantum-Safe Banking Scorecard Self-Assessment v1.0",
+  "description": "Machine-readable self-assessment record conforming to the Quantum-Safe Banking Scorecard Specification v1.0 (QSBS-1.0).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "spec_version",
+    "organisation",
+    "assessed_at",
+    "metrics",
+    "dimension_scores",
+    "composite_score",
+    "band"
+  ],
+  "properties": {
+    "spec_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Specification version identifier."
+    },
+    "organisation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "Legal or operational name of the assessed financial institution or business unit."
+    },
+    "assessed_at": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO 8601 assessment date (YYYY-MM-DD)."
+    },
+    "scope": {
+      "type": "string",
+      "maxLength": 500,
+      "description": "Optional boundary description (for example wholesale payments clearing, treasury APIs, or group-wide estate)."
+    },
+    "cbom_reference": {
+      "type": "string",
+      "format": "uri",
+      "description": "Optional URI or digest reference to the backing CycloneDX v1.6 CBOM artefact."
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["icp", "her", "mpr", "cari"],
+      "properties": {
+        "icp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Inventory Completeness Percentage: (Identified Crypto Assets / Total Estimated Assets) * 100."
+        },
+        "her": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Harvest-Now-Decrypt-Later Exposure Rate: (Long-Lived Data on Legacy Crypto / Total Long-Lived Data) * 100."
+        },
+        "mpr": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "NIST Migration Progress Rate: (Critical Systems Running FIPS 203 or 204 / Total Critical Systems) * 100."
+        },
+        "cari": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Crypto-Agility Readiness Index: (Core Applications Behind Abstracted Crypto Interfaces / Total Core Applications) * 100."
+        }
+      }
+    },
+    "dimension_scores": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "description": "Positional readiness scores [icp, 100 - her, mpr, cari] fed into scoring.js compositeScore()."
+    },
+    "composite_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Weight-normalised composite score rounded half-up to 0 decimal places with weights [0.30, 0.30, 0.20, 0.20]."
+    },
+    "band": {
+      "type": "string",
+      "enum": ["exposed", "transitional", "operational", "governed"],
+      "description": "Resolved maturity band: exposed (0-49), transitional (50-74), operational (75-88), governed (89-100)."
+    }
+  }
+}

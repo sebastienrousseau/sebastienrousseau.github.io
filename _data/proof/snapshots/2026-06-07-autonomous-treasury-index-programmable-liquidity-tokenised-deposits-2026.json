@@ -1,0 +1,12 @@
+{
+  "slug": "2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026",
+  "article_url": "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/",
+  "dataset_csv": "/data/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026.csv",
+  "dataset_json": "/data/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026.json",
+  "verified_at": "2026-12-17",
+  "source_urls": [
+    "https://www.bis.org/about/bisih/topics/fmis/agora.htm",
+    "https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox",
+    "https://www.swift.com/standards/iso-20022"
+  ]
+}

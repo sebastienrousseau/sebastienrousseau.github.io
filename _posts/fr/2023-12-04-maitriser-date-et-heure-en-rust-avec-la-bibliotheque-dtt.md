@@ -11,7 +11,7 @@ banner_alt: "DateTime (DTT), votre boîte à outils essentielle pour les opérat
 keywords: "DateTime, DTT, bibliothèque Rust, parsing, validation, manipulation, formatage, dates, heures"
 ---
 
-[![DateTime (DTT), Your Essential Toolkit for Date and Time Operations](https://cloudcdn.pro/clients/dtt/v1/logos/dtt.svg).class=\"img-fluid clearfix\"][01]
+[![DateTime (DTT), boîte à outils Rust pour la gestion des dates et heures](https://cloudcdn.pro/clients/dtt/v1/logos/dtt.svg).class=\"img-fluid clearfix\"][01]
 
 ## Gestion efficace des dates et heures avec DateTime (DTT)
 
@@ -103,7 +103,7 @@ Employer DateTime (DTT) pour gérer dates et heures dans vos projets Rust offre 
 [DTT simplifie votre façon de travailler avec les dates et heures en Rust ⧉][00], fournissant une solution robuste et facile à utiliser pour gérer les données temporelles. Avec ses fonctionnalités complètes, son design intuitif et sa gestion d'erreurs fiable, DTT est la bibliothèque incontournable pour rationaliser les opérations de date et d'heure dans vos projets Rust.
 
 [00]: https://github.com/sebastienrousseau/dtt#readme "Getting Started"
-[01]: https://github.com/sebastienrousseau/dtt "DateTime (DTT), Your Essential Toolkit for Date and Time Operations"
+[01]: https://github.com/sebastienrousseau/dtt "DateTime (DTT), boîte à outils Rust pour la gestion des dates et heures"
 [02]: https://docs.rs/dtt/latest/dtt/ "DateTime (DTT) Documentation"
 [03]: https://github.com/sebastienrousseau/dtt "DateTime (DTT) GitHub Repository"
 

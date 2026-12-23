@@ -7,6 +7,7 @@ banner_alt: "A square processor chip lit from beneath by a blue glow, seated on 
 banner_height: "2584"
 banner_width: "1615"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-nQluVjXmycc-unsplash.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

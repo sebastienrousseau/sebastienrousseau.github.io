@@ -203,7 +203,7 @@ The PDF's 10-item programme risk register is calibrated to the explicit deltas b
 2. **Silent MT-to-MX data loss.** Banks emitting MT103 with truncated address or remittance data ingest cleanly into MX channels, but the structured fields stay empty. The downstream consequence (failed sanctions screening, missed AML triggers, reconciliation breaks) surfaces 30–90 days post cut-over, well past the change-window forensics. The register quantifies the expected back-book remediation cost per €1 bn of payment flow.
 3. **Agent action attribution.** When an LLM-backed treasury agent triggers a payment chain, three principals can claim ownership: the model owner, the rail provider, the policy author. Without an explicit attribution decision baked into the orchestration layer, the bank inherits all three liabilities. The register defines the attribution tree and the SR 11-7 evidence chain required to defend it.
 
-<p class="cta-actions"><a class="pill primary no-chev" href="https://cloudcdn.pro/stocks/documents/2026-banking-architecture-whitepaper.pdf" rel="noopener" title="Download the 2026 Banking Architecture Whitepaper (PDF)">Download the PDF briefing</a> <a class="pill ghost no-chev" href="/research" title="See all published white papers and research">All white papers</a></p>
+<p class="cta-actions"><a class="pill primary no-chev" href="https://cloudcdn.pro/stocks/documents/2026-banking-architecture-whitepaper.pdf" rel="noopener" title="Download the 2026 Banking Architecture Whitepaper (PDF)">Download the PDF briefing</a> <a class="pill ghost no-chev" href="/research/" title="See all published white papers and research">All white papers</a></p>
 
 ## Internal review summary
 

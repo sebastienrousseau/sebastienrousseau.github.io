@@ -135,6 +135,16 @@ def test_category_item_escapes_name_and_description() -> None:
     assert "<b>" not in out and "<i>" not in out
 
 
+def test_category_item_renders_bento_card_classes() -> None:
+    entry = {"name": "ISO 20022", "description": "Structured payment messaging."}
+    linked = tlr._render_category_tag_item("iso-20022", entry, tlr._LANDING_THRESHOLD)
+    emerging = tlr._render_category_tag_item("cbdc", entry, tlr._LANDING_THRESHOLD - 1)
+    assert 'class="tag-card tag-card--linked"' in linked
+    assert 'class="tag-card-arrow"' in linked
+    assert 'class="tag-card tag-card--emerging"' in emerging
+    assert "tag-card-arrow" not in emerging
+
+
 # ---------------------------------------------------------------------------
 # Recent posts across a pillar
 # ---------------------------------------------------------------------------

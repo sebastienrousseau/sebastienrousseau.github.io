@@ -19,7 +19,7 @@ Avec des configurations comme `Gemma 2B` et `7B`, il couvre une large gamme d'ap
 
 Cet article explore l'architecture de Gemma, son intégration à macOS et son potentiel à transformer les solutions entreprise et le paysage IA plus large.
 
-![Google Gemma Logo - Source: Google](https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/gemma.svg).class=\"fade-in w-25 p-5 float-end\"
+![Logo Google Gemma, source : Google](https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/gemma.svg).class=\"fade-in w-25 p-5 float-end\"
 
 ## Comprendre Gemma
 
@@ -43,7 +43,7 @@ En tant que sortie open source sous [**licences permissives ⧉**][03], Gemma re
 
 ![divider][divider].class=\"m-10 w-100\"
 
-![Ollama Logo - Source: Ollama](https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/ollama.svg).class=\"fade-in w-25 p-5 float-start\"
+![Logo Ollama, source : Ollama](https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/ollama.svg).class=\"fade-in w-25 p-5 float-start\"
 
 ## Intégrer Google Gemma à Ollama sur macOS
 

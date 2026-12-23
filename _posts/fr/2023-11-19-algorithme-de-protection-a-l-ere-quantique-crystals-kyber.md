@@ -11,7 +11,7 @@ banner_alt: "Un ordinateur quantique moderne et épuré"
 keywords: "calcul quantique, cryptographie quantique-résistante, CRYSTALS-Kyber, cryptographie, sécurité, banque, finance, chiffrement, protection des données, pérennité"
 ---
 
-![AI, Artificial Intelligence concept,3d rendering,conceptual image](https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp).class=\"img-fluid clearfix\"
+![Concept d'intelligence artificielle en rendu 3D](https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp).class=\"img-fluid clearfix\"
 
 ## Aperçu
 
@@ -51,7 +51,7 @@ L'encapsulation de clés est semblable à verrouiller un message dans une boîte
 
 Voyons comment `CRYSTALS-Kyber` utilise l'encapsulation de clés pour établir une communication sécurisée entre deux parties, Alice et Bob. Le diagramme de séquence ci-dessous illustre les étapes impliquées, en utilisant `CRYSTALS-Kyber`, un KEM conçu pour fournir un échange de clés sécurisé pour les protocoles cryptographiques. Le KyberServer joue ici un rôle pivot dans ce processus, générant et distribuant les clés cryptographiques requises.
 
-![CRYSTALS-Kyber Key Encapsulation Mechanism (KEM)][04].class=\"img-fluid clearfix\"
+![Mécanisme d'encapsulation de clés CRYSTALS-Kyber (KEM)][04].class=\"img-fluid clearfix\"
 
 ##### Légende
 
@@ -161,5 +161,5 @@ Merci encore pour votre temps, j'ai hâte d'avoir de vos nouvelles.
 [01]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
 [02]: https://www.linkedin.com/in/sebastienrousseau/ "Sebastien Rousseau on LinkedIn"
 [03]: /2023-10-16-protecting-data-in-the-quantum-age-the-hash-library-hsh/index.html "Protecting Data in the Quantum Age: The Hash Library (HSH)"
-[04]: https://cloudcdn.pro/stocks/diagrams/alice-bob-eve-kyber.svg "CRYSTALS-Kyber Key Encapsulation Mechanism (KEM)"
+[04]: https://cloudcdn.pro/stocks/diagrams/alice-bob-eve-kyber.svg "Mécanisme d'encapsulation de clés CRYSTALS-Kyber (KEM)"
 [05]: https://www.nist.gov/ "The National Institute of Standards and Technology (NIST)"

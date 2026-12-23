@@ -139,12 +139,13 @@ def test_process_page_normalises_a_weak_listing_policy(fake_public: Path) -> Non
     assert "'unsafe-inline'" not in page.read_text(encoding="utf-8")
 
 
-def test_sweep_duplicate_assets_removes_dupes(fake_public: Path, capsys) -> None:
+def test_sweep_duplicate_assets_removes_dupes(fake_public: Path, capsys, monkeypatch) -> None:
     csp = fake_public / "_csp"
     csp.mkdir()
     (csp / "a.css").write_text("x", encoding="utf-8")
     (csp / "b.css").write_text("x", encoding="utf-8")
     ctx = SimpleNamespace(asset_dupes={"/_csp/b.css": "/_csp/a.css"})
+    monkeypatch.setattr(pb, "split_article_stylesheets", lambda _pub: 1)
 
     pb._sweep_duplicate_assets(ctx, had_failures=True)
     assert (csp / "b.css").exists()
@@ -152,7 +153,9 @@ def test_sweep_duplicate_assets_removes_dupes(fake_public: Path, capsys) -> None
     pb._sweep_duplicate_assets(ctx, had_failures=False)
     assert not (csp / "b.css").exists()
     assert (csp / "a.css").exists()
-    assert "1 byte-identical /_csp/ asset(s) removed" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    assert "1 byte-identical /_csp/ asset(s) removed" in out
+    assert "1 dated article page(s) switched to slim bundle" in out
 
 
 def test_finalize_build_reports_cname_normalisation(fake_public: Path, capsys) -> None:

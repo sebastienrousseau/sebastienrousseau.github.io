@@ -122,8 +122,8 @@
       "alt=\"Retrato en blanco y negro de Sebastien Rousseau\""
     ],
     [
-      "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
-      "© Copyright 2007 - 2026 - Sebastien Rousseau. Todos los derechos reservados."
+      "© Copyright (\\d{4}) - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
+      "© Copyright \\1 - 2026 - Sebastien Rousseau. Todos los derechos reservados."
     ],
     [
       "<a href=\"?/accessibility/index\\.html\"?>Accessibility</a>",

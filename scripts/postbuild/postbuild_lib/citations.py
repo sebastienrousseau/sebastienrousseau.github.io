@@ -184,7 +184,7 @@ def inject_cite_popover(html: str) -> str:
 
 
 _NON_BODY_ASIDE_RE = re.compile(
-    r'<aside\s+class="(?:author-card|related-posts|post-lead|article-sources|article-toc)\b[^"]*"[\s\S]*?</aside>',
+    r'<(?:aside|section)\s+class="(?:author-card|related-posts|post-lead|article-sources|article-toc)\b[^"]*"[\s\S]*?</(?:aside|section)>',
     re.IGNORECASE,
 )
 

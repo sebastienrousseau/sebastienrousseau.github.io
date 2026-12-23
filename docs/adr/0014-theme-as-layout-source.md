@@ -85,3 +85,23 @@ The migration restores this ADR's decision: the site writes the keys
 into each page's build copy from one data file, the layout work made
 here since 8aaf093 moves into the theme as placeholders, and the CI job
 returns to failing on any difference between `_layouts/` and the theme.
+
+## Amendment, 21 December 2026: ssg-themes v0.0.6 renames profile to academic
+
+`ssg-themes.github.io` v0.0.6 renamed `themes/profile` to `themes/academic`
+(one-word theme naming rule) and published `themes/academic/INTEGRATION.md`
+mapping all 157 front-matter keys between the anonymous theme and this live
+site. `Makefile` (`THEME_DIR`), `scripts/dev/theme_sync.py` and the
+`layouts-theme` CI job now point at `themes/academic` (pinned at
+`7cee9f84b99f3db0ae6d1ce75dd091aa582202b9`).
+
+Compatible layout and performance improvements are synchronised in both
+directions: `.offer-media` mobile ordering (`order:1` under 960 px) and
+startup forced-reflow removal (`578846a`), quote-free `<head>` comments for
+`ssg 0.0.77` SRI verification (`1765a4a`), external `theme-init.js` under
+hash-only CSP (`ADR-0017`), Skeletonic Core `v0.0.17`, and the seven-section
+home cap with "Get in touch" as the single primary action (`D16`). The full
+`theme-sync` guard remains active while this site preserves its five-locale
+chrome (`en`, `fr`, `de`, `es`, `ja`) and self-hosted Inter/Newsreader
+typography (`D16`), which differ from the gallery's two-locale, system-font
+rules documented in `themes/academic/INTEGRATION.md`.

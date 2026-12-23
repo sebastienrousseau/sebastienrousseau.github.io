@@ -103,13 +103,24 @@ _theme_init_tag_re = re.compile(
 )
 
 
+def _resolve_theme_init_src() -> str:
+    """Return the fingerprinted ``/theme-init.<hash>.js`` path when present in
+    ``PUBLIC``, falling back to ``/theme-init.js``."""
+    if PUBLIC.is_dir():
+        for candidate in sorted(PUBLIC.glob("theme-init.*.js")):
+            if candidate.stem.count(".") == 1:
+                return f"/{candidate.name}"
+    return "/theme-init.js"
+
+
 def inline_theme_init(html: str) -> tuple[str, int]:
-    """Replace the external ``<script src="/theme-init.js">`` tag with an
-    inline ``<script>`` carrying the minified theme bootstrap. Returns
-    ``(new_html, replacements)``."""
+    """Rewrite ``<script src="/theme-init.js">`` to a synchronous external
+    ``<script src="/theme-init.<hash>.js">`` (or ``/theme-init.js`` fallback)
+    so ``<head>`` executes under ``script-src 'self'`` with zero inline JS
+    (ADR-0017). Returns ``(new_html, replacements)``."""
     if not THEME_INIT_MINIFIED:
         return html, 0
-    replacement = f"<script>{THEME_INIT_MINIFIED}</script>"
+    replacement = f'<script src="{_resolve_theme_init_src()}"></script>'
     new, n = _theme_init_tag_re.subn(replacement, html)
     return new, n
 
@@ -313,12 +324,39 @@ def _parse_lastmod_date(last: str) -> str:
     return last
 
 
+def _index_tracker_lastmods(out: dict[str, str]) -> None:
+    """Index committed primary-source ``last_verified`` dates for ``/trackers/*``."""
+    import csv
+
+    trackers_dir = Path("_data/trackers")
+    if not trackers_dir.is_dir():
+        return
+    all_dates: list[str] = []
+    for csv_path in sorted(trackers_dir.glob("*.csv")):
+        slug = csv_path.stem
+        row_dates: list[str] = []
+        with csv_path.open("r", encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                rid = (row.get("id") or "").strip()
+                ver = (row.get("last_verified") or "").strip()
+                if rid and ver:
+                    norm = _parse_lastmod_date(ver)
+                    out[f"trackers/{slug}/{rid}"] = norm
+                    row_dates.append(norm)
+        if row_dates:
+            out[f"trackers/{slug}"] = max(row_dates)
+            all_dates.extend(row_dates)
+    if all_dates:
+        out["trackers"] = max(all_dates)
+
+
 def build_comprehensive_lastmod_index() -> dict[str, str]:
-    """Walk _posts/ to parse last_reviewed for all pages (falling back to
-    last_build_date or date, normalized to YYYY-MM-DD format)."""
+    """Walk _posts/ and committed open-data trackers to parse real modification
+    dates normalized to YYYY-MM-DD format."""
     from _frontmatter import read_fm
 
     out: dict[str, str] = {}
+    _index_tracker_lastmods(out)
     posts_dir = Path("_posts")
     if not posts_dir.is_dir():
         return out

@@ -373,7 +373,9 @@ _NOISY_KEYWORD_TOKENS = frozenset(
 _POSTS_DIR = Path(__file__).resolve().parents[3] / "_posts"
 _TAGS_FM_RE = re.compile(r'^tags:\s*"?([^"\n]+)"?\s*$', re.MULTILINE)
 _PERMALINK_FM_RE = re.compile(r'^permalink:\s*"?([^\n"]+)"?\s*$', re.MULTILINE)
-_AUTHOR_CARD_OPEN_RE = re.compile(r'(<aside\s+class="author-card"[^>]*>)', re.IGNORECASE)
+_AUTHOR_CARD_OPEN_RE = re.compile(
+    r'(<(?:aside|section)\s+class="author-card"[^>]*>)', re.IGNORECASE
+)
 _KW_SPLIT_RE = re.compile(r"[,،、，]+")
 
 _CTA_BY_PILLAR: dict[str, tuple[str, str, str, str, str]] = {

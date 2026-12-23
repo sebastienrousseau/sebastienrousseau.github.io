@@ -347,6 +347,7 @@ def inject_prev_next_nav(
         if not entry:
             return '<span class="post-pagination-stub" aria-hidden="true"></span>'
         s, t = entry
+        title_attrs = ""
         if page_lang != "en":
             articles_map = _slug_maps(page_lang)["articles_en_to_lang"]
             if s in articles_map:
@@ -355,12 +356,13 @@ def inject_prev_next_nav(
                     t = fr_titles.get(s, t)
             else:
                 href = f"/{s}/"
+                title_attrs = ' lang="en" translate="no"'
         else:
             href = f"/{s}/"
         return (
             f'<a class="post-pagination-{direction}" href="{href}">'
             f'<span class="post-pagination-label">{label}</span>'
-            f'<span class="post-pagination-title">{t}</span>'
+            f'<span class="post-pagination-title"{title_attrs}>{t}</span>'
             f"</a>"
         )
 

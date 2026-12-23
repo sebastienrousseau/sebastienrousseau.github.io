@@ -36,8 +36,8 @@ serve: ## Build and serve public/ on http://127.0.0.1:8000
 # Refresh _layouts/ from the theme (ADR-0014). THEME_DIR points at a checkout
 # of ssg-themes.github.io; the flattened files are committed here so a build
 # never needs that checkout. theme_sync.py refuses, and writes nothing, while
-# the anonymous profile theme needs front-matter keys this site does not set.
-THEME_DIR ?= ../ssg-themes.github.io/themes/profile
+# the anonymous academic theme needs front-matter keys this site does not set.
+THEME_DIR ?= ../ssg-themes.github.io/themes/academic
 clock-sync: ## Refresh the stopped fallback copies of the profile's hero clock
 	@for mode in light dark; do \
 	  curl -q -fsSL -o "assets/clock/clock-$$mode.svg" \
@@ -106,6 +106,9 @@ lint: ## Run ruff, naming conventions, and complexity gates
 # PR #455 after local verification passed. Same check, same scope as CI.
 	@ruff format --check scripts/ tests/
 	@python3 scripts/dev/check_naming_conventions.py
+	@python3 scripts/dev/check_plan.py
+	@python3 scripts/dev/check_alarms.py --verify-docs
+	@python3 scripts/editorial/check_cadence.py
 	@bash scripts/dev/check-complexity.sh
 
 # Strict mypy over the strict-clean module tier (ratchets outward).

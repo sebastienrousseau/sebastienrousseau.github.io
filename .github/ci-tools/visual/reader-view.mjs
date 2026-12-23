@@ -35,12 +35,14 @@ function extract() {
   const h1 = document.querySelector('h1')?.cloneNode(true);
   for (const hidden of h1?.querySelectorAll('[aria-hidden="true"]') || []) hidden.remove();
   const heading = norm(h1?.textContent).toLowerCase();
+  const tldr = norm(document.querySelector('.post-lead-tldr')?.textContent).toLowerCase();
+  const bio = norm(document.querySelector('.author-card-bio')?.textContent).toLowerCase();
   const readerable = window.__isReaderable(document);
   const article = new window.__Readability(document.cloneNode(true)).parse();
   const text = norm(article?.textContent).toLowerCase();
   const mainText = norm(document.querySelector('main')?.innerText);
   const title = norm(article?.title).toLowerCase();
-  return { heading, readerable, text, title, ratio: mainText ? text.length / mainText.length : 0 };
+  return { heading, tldr, bio, readerable, text, title, ratio: mainText ? text.length / mainText.length : 0 };
 }
 
 function problems(path, r) {
@@ -51,6 +53,8 @@ function problems(path, r) {
   if (!r.heading) out.push('no H1');
   else if (!shown) out.push(`H1 "${r.heading}" is neither extracted nor the title ("${r.title}")`);
   else if (PROFILE.has(path) && r.text.indexOf(r.heading) > 200) out.push('extraction does not open with the H1');
+  if (r.tldr && !r.text.includes(r.tldr)) out.push('post-lead TL;DR missing from Reader View extraction (#618)');
+  if (r.bio && !r.text.includes(r.bio)) out.push('author-card bio missing from Reader View extraction (#618)');
   if (r.ratio < MIN_RATIO) out.push(`keeps ${Math.round(r.ratio * 100)}% of main (min ${MIN_RATIO * 100}%)`);
   return out;
 }

@@ -204,6 +204,11 @@ from postbuild_lib.content_blocks import (
     inject_section_rules,
     inject_speculation_rules,
 )
+from postbuild_lib.corrections_and_trust import (
+    inject_editorial_corrections,
+    inject_trust_footer,
+    load_corrections,
+)
 from postbuild_lib.en_feeds import write_en_feeds
 from postbuild_lib.feeds import (
     augment_sitemap_with_rendered_pages,
@@ -272,9 +277,14 @@ from postbuild_lib.output import (
     write_robots,
     write_security_txt,
 )
+from postbuild_lib.pageweight_opt import (
+    merge_jsonld_into_graph,
+    split_article_stylesheets,
+)
 
 # Legacy-URL redirect conversion (/papers -> /research + locale forks)
 from postbuild_lib.profile_person import apply_person_profile
+from postbuild_lib.reader_view import optimise_reader_view_dom
 from postbuild_lib.redirects import apply_article_redirects, apply_redirect_pages
 from postbuild_lib.schemas import (
     align_article_identity,
@@ -392,6 +402,7 @@ class _PostbuildContext:
         "analytics_token",
         "asset_dupes",
         "corpus",
+        "corrections",
         "counters",
         "fr_titles",
         "gh_stats",
@@ -417,6 +428,7 @@ class _PostbuildContext:
         self.taxonomy = load_taxonomy()
         self.corpus = load_corpus(taxonomy=self.taxonomy)
         self.alias_patterns = _alias_patterns(self.taxonomy)
+        self.corrections = load_corrections()
         # None unless CF_BEACON_TOKEN / _data/analytics.json is set.
         self.analytics_token = beacon_token()
         # Byte-identical /_csp/ assets ssg fingerprinted separately, mapped
@@ -685,10 +697,24 @@ def _sweep_duplicate_assets(ctx: _PostbuildContext, had_failures: bool) -> None:
     Runs after the page loop, never during it: a page not yet processed still
     points at them. Skipped when any page failed, since that page kept its
     original references."""
-    if had_failures or not ctx.asset_dupes:
+    if had_failures:
         return
-    n_removed = remove_duplicate_files(PUBLIC, ctx.asset_dupes)
-    print(f"  asset dedupe       : {n_removed} byte-identical /_csp/ asset(s) removed")
+    if ctx.asset_dupes:
+        n_removed = remove_duplicate_files(PUBLIC, ctx.asset_dupes)
+        print(f"  asset dedupe       : {n_removed} byte-identical /_csp/ asset(s) removed")
+    n_split = split_article_stylesheets(PUBLIC)
+    if n_split:
+        print(f"  article CSS split  : {n_split} dated article page(s) switched to slim bundle")
+
+
+def _apply_trust_and_graph_passes(html: str, page: Path, ctx: _PostbuildContext) -> str:
+    """Collapse JSON-LD into one @graph (WP-S2.5), optimise article DOM for
+    Reader View, and inject editorial corrections + trust footer (WP-S8.4)."""
+    out, _ = merge_jsonld_into_graph(html)
+    out = optimise_reader_view_dom(out)
+    if page.parent.name == "editorial" and page.parent.parent == PUBLIC:
+        out = inject_editorial_corrections(out, ctx.corrections)
+    return inject_trust_footer(out)
 
 
 def _apply_final_schema_passes(html: str, page: Path, ctr: _PostbuildCounters) -> str:
@@ -789,6 +815,7 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     # writer. Idempotent.
     patched_hl = normalize_canonical(page, patched_hl)
     patched_hl = _apply_final_schema_passes(patched_hl, page, ctx.counters)
+    patched_hl = _apply_trust_and_graph_passes(patched_hl, page, ctx)
     # Traffic beacon: inert unless a token is configured. Deferred and
     # appended last so measurement can never sit on the LCP path.
     prev_beacon = patched_hl

@@ -1,0 +1,67 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "pain-002"
+code: "pain.002"
+identifier: "pain.002.001.10"
+business_area: "Payments Initiation (pain)"
+plain_name: "Customer Payment Status Report"
+summary: >-
+  Account-servicing banks return pain.002 XML notifications to corporate clients
+  to report syntactic validation results, compliance holds, or execution
+  acceptance on previously submitted pain.001 or pain.008 files.
+flow_role: >-
+  Travels from the debtor's or creditor's bank back to the corporate ERP or
+  treasury gateway at multiple stages: technical schema ingestion (ACTC), batch
+  acceptance (ACCP), partial rejection (PART), or final rejection (RJCT) with
+  machine-readable ExternalStatusReason1Code diagnostics.
+fields:
+  - xpath: "CstmrPmtStsRpt/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Unique identifier assigned by the bank's gateway to this status notification."
+  - xpath: "CstmrPmtStsRpt/OrgnlGrpInfAndSts/OrgnlMsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Echoes the GrpHdr/MsgId of the original pain.001 or pain.008 batch being reported on."
+  - xpath: "CstmrPmtStsRpt/OrgnlGrpInfAndSts/OrgnlMsgNmId"
+    type: "Max35Text"
+    required: true
+    meaning: "Full message definition identifier of the inbound file, such as pain.001.001.09."
+  - xpath: "CstmrPmtStsRpt/OrgnlGrpInfAndSts/GrpSts"
+    type: "ExternalPaymentGroupStatus1Code"
+    required: false
+    meaning: "File-level verdict such as ACCP (accepted), PART (partially accepted), or RJCT (rejected)."
+  - xpath: "CstmrPmtStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId"
+    type: "Max35Text"
+    required: false
+    meaning: "Links an individual item status or rejection reason directly back to the ERP invoice reference."
+  - xpath: "CstmrPmtStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Cd"
+    type: "ExternalStatusReason1Code"
+    required: false
+    meaning: "Standardised four-character fault code (for example AC01 for invalid account number or AM04 for insufficient funds)."
+constraints:
+  - "OrgnlMsgId and OrgnlMsgNmId must match a previously received initiation batch."
+  - "When GrpSts is RJCT at file level, every child payment instruction is considered unexecuted."
+  - "When GrpSts is PART, individual TxInfAndSts blocks must identify which transactions failed and provide an ExternalStatusReason1Code."
+  - "Automated treasury pipelines should distinguish technical acknowledgement (ACTC) from clearing settlement (ACSC)."
+related_tools:
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+  - label: "Open-Source Payments Libraries"
+    url: "/projects-payments/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.002.001.10">
+    <CstmrPmtStsRpt>
+      <GrpHdr>
+        <MsgId>PSR-20261215-9901</MsgId>
+        <CreDtTm>2026-12-15T09:31:12Z</CreDtTm>
+        <InitgPty><FinInstnId><BICFI>EXAMPLEGB2L</BICFI></FinInstnId></InitgPty>
+      </GrpHdr>
+      <OrgnlGrpInfAndSts>
+        <OrgnlMsgId>BATCH-20261215-0001</OrgnlMsgId>
+        <OrgnlMsgNmId>pain.001.001.09</OrgnlMsgNmId>
+        <GrpSts>ACCP</GrpSts>
+      </OrgnlGrpInfAndSts>
+    </CstmrPmtStsRpt>
+  </Document>

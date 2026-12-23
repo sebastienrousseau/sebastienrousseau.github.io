@@ -386,11 +386,35 @@ def _render_category_tag_item(
     Tags below the landing threshold are listed (with count + deck) but
     not linked: their ``/tags/<slug>/`` page is not emitted, so a link
     would 404 and fail audit_links --strict-internal."""
-    meta = f' <span class="meta">{n} article{"s" if n != 1 else ""}</span>'
-    head = f"<strong>{_esc(entry['name'])}</strong>{meta}"
+    count_label = f"{n} article{'s' if n != 1 else ''}"
+    name_html = _esc(entry["name"])
+    desc_html = _esc(entry["description"].strip())
     if n >= _LANDING_THRESHOLD:
-        head = f'<a href="/tags/{slug}/">{head}</a>'
-    return f"<li>{head}<p>{_esc(entry['description'].strip())}</p></li>"
+        return (
+            f'<li class="tag-card tag-card--linked">'
+            f'<a class="tag-card-link" href="/tags/{slug}/">'
+            f'<span class="tag-card-head">'
+            f"<strong>{name_html}</strong> "
+            f'<span class="tag-card-badges">'
+            f'<span class="meta">{count_label}</span>'
+            f'<span class="tag-card-arrow" aria-hidden="true">→</span>'
+            f"</span>"
+            f"</span>"
+            f'<span class="tag-card-desc">{desc_html}</span>'
+            f"</a></li>"
+        )
+    return (
+        f'<li class="tag-card tag-card--emerging">'
+        f'<div class="tag-card-static">'
+        f'<span class="tag-card-head">'
+        f"<strong>{name_html}</strong> "
+        f'<span class="tag-card-badges">'
+        f'<span class="meta">{count_label}</span>'
+        f"</span>"
+        f"</span>"
+        f'<p class="tag-card-desc">{desc_html}</p>'
+        f"</div></li>"
+    )
 
 
 def _category_recent_posts(
@@ -430,16 +454,16 @@ def _render_category_body(
     ]
     recent = _category_recent_posts(pillar_slugs, posts)
     return (
-        f'<div class="wrap report-wrap">'
+        f'<div class="wrap report-wrap category-hub">'
         f'<header class="tag-landing-hero">'
         f'<p class="eyebrow">CATEGORY</p>'
         f"<h1>{_esc(PILLAR_LABELS[pillar])}</h1>"
         f'<p class="deck">{_esc(PILLAR_DECKS[pillar])}</p>'
         f'<p class="tag-landing-meta">{len(tag_items)} tags</p>'
         f"</header>"
-        f'<section aria-label="Tags under {_esc(PILLAR_LABELS[pillar])}">'
+        f'<section class="category-tags-section" aria-label="Tags under {_esc(PILLAR_LABELS[pillar])}">'
         f"<h2>Tags in this category</h2>"
-        f'<ul class="tag-list">' + "".join(tag_items) + "</ul>"
+        f'<ul class="tag-list tag-list--bento">' + "".join(tag_items) + "</ul>"
         f"</section>"
         f'<section class="tag-landing-list" aria-label="Recent articles">'
         f"<h2>Recent articles in {_esc(PILLAR_LABELS[pillar])}</h2>"

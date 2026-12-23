@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-12-17T03:07:10+00:00",
+  "source": "/api/event + CrUX",
+  "metrics": {
+    "lcp_p75_ms": null,
+    "inp_p75_ms": null,
+    "cls_p75": null,
+    "note": "Awaiting 28-day field sample"
+  }
+}

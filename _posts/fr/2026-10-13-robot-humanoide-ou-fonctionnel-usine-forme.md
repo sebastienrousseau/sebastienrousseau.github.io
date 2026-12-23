@@ -212,7 +212,7 @@ La plupart des bras robotiques industriels fonctionnent en commande de position 
 ## Références
 
 - Economist Enterprise, (2026). [Sommet Physical AI & Robotics : l'avantage opérationnel par les systèmes autonomes ⧉](https://events.economistenterprise.com/physical-ai-and-robotics-summit/ "Sommet Physical AI & Robotics"). Economist Enterprise.
-- Economist Enterprise, (2026). [Programme du sommet Physical AI & Robotics : Two legs good? Putting the human in humanoid ⧉](https://events.economistenterprise.com/physical-ai-and-robotics-summit/agenda/ "Programme du sommet"). Economist Enterprise.
+- Economist Enterprise, (2026). [Programme du sommet Physical AI & Robotics : <span lang="en" translate="no">Two legs good? Putting the human in humanoid</span> ⧉](https://events.economistenterprise.com/physical-ai-and-robotics-summit/agenda/ "Programme du sommet"). Economist Enterprise.
 - Cukier, K., (2026). [Remettre en cause le biais anthropomorphique en robotique autonome ⧉](https://www.economist.com/ "The Economist"). The Economist.
 - Jonas, S., (2026). [Une automatisation pragmatique dans l'assemblage structural aéronautique : leçons de l'atelier ⧉](https://www.airbus.com/ "Ingénierie de production Airbus"). Airbus Industrial Operations.
 - International Organization for Standardization, (2026). [ISO 10218-1:2026 Robots et dispositifs robotiques - Exigences de sécurité pour les robots industriels ⧉](https://www.iso.org/standard/iso-10218.html "ISO 10218"). ISO.

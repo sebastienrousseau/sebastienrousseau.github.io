@@ -7,6 +7,7 @@ banner_alt: "Strands of optical fibre glowing blue against a dark background, th
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mcdobbie-hu-5RgShZblKAQ.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

@@ -65,8 +65,13 @@ jobs:
       - name: Build site
         run: ./build.sh
 
-      - name: Run Lighthouse CI
-        run: lhci autorun
+      - name: Run Lighthouse CI (desktop)
+        run: lhci autorun --config=lighthouserc.json
+        env:
+          LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
+
+      - name: Run Lighthouse CI (mobile)
+        run: lhci autorun --config=lighthouserc.mobile.json
         env:
           LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
 

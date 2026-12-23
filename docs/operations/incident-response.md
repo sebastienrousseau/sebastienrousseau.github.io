@@ -17,8 +17,14 @@ is healthy.
 curl -s -o /dev/null -w '%{http_code}\n' "https://sebastienrousseau.com/?cb=$RANDOM"
 curl -s -o /dev/null -w '%{http_code}\n' "https://sebastienrousseau.com/<reported-path>/?cb=$RANDOM"
 
+# Is the edge Worker serving the expected commit SHA?
+curl -sI "https://sebastienrousseau.com/" | grep -i '^x-worker-version:'
+curl -s "https://sebastienrousseau.com/api/worker-version"
+
 # What deployed last, and did it pass?
 gh run list --branch main --workflow build-audit --limit 3 \
+  --json status,conclusion,headSha,createdAt
+gh run list --branch main --workflow workers --limit 3 \
   --json status,conclusion,headSha,createdAt
 git log --oneline -5 origin/main
 ```
@@ -54,12 +60,36 @@ gh run view <run-id> --log-failed | tail -40   # find the failing gate/job
 - Real failure → push a fix commit to `main` via a PR; it redeploys on
   merge.
 
-## 4. The deployed commit is bad → roll back
+## 4. The deployed commit is bad -> roll back
+
+### 4a. Static site / content regression
 
 Follow `rollback.md`: open a `git revert` PR for the bad commit, drive it
 green, `gh pr merge --squash --admin`, wait for `build-audit`, verify
 cache-busted, purge cache if user-visible. This is the default response to a
 content or code regression that actually reached production.
+
+### 4b. Edge Worker (`lang-router`) regression
+
+If a push to `main` deployed a broken `lang-router` Worker (wrong redirect,
+CSP header regression, 5xx at the edge, or broken `/mcp` endpoint; see
+[ADR-0016](../adr/0016-worker-deployed-from-ci.md)), promote the previous
+known-good Cloudflare Worker deployment immediately with pinned Wrangler:
+
+```bash
+# List recent Worker deployments to confirm the previous good version ID
+npx wrangler@4.173.1 deployments list --config workers/wrangler.toml
+
+# Roll back lang-router to the previous deployment immediately
+npx wrangler@4.173.1 rollback --config workers/wrangler.toml
+
+# Verify live headers and X-Worker-Version after rollback
+python3 scripts/seo_and_audit/verify_deploy.py --edge-headers
+```
+
+After restoring service at the edge, open a `git revert` or fix PR against
+`main` so the repository state matches production before the next `workers`
+workflow run.
 
 ## 5. Broken internal links reported live
 

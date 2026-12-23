@@ -7,6 +7,7 @@ banner_alt: "A long room lined floor to ceiling with identical grey metal drawer
 banner_height: "1421"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/aakash-dhage-WgFboNELszk-unsplash.webp"
+canonical: true
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
 cname: "sebastienrousseau.com"

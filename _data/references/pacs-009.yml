@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+slug: "pacs-009"
+code: "pacs.009"
+identifier: "pacs.009.001.08"
+business_area: "Payments Clearing and Settlement (pacs)"
+plain_name: "Financial Institution Credit Transfer"
+summary: >-
+  Banks and central-bank RTGS participants use pacs.009 to move wholesale
+  liquidity between financial institutions for their own account (replacing
+  MT202) or as a cover settlement leg (replacing MT202 COV) backing a customer
+  pacs.008 instruction.
+flow_role: >-
+  Sent by a debtor financial institution to a creditor financial institution
+  directly through an RTGS system (T2, CHAPS, Fedwire, MEPS+) or correspondent
+  nostro network. In the cover variant (pacs.009 COV), UndrlygCstmrCdtTrf
+  embeds the underlying customer debtor and creditor transparency data.
+fields:
+  - xpath: "FICdtTrf/GrpHdr/MsgId"
+    type: "Max35Text"
+    required: true
+    meaning: "Unique message identifier assigned by the instructing financial institution."
+  - xpath: "FICdtTrf/CdtTrfTxInf/PmtId/UETR"
+    type: "UUIDv4Identifier"
+    required: true
+    meaning: "UUIDv4 identifier; on a cover payment, carries the same UETR as the associated pacs.008."
+  - xpath: "FICdtTrf/CdtTrfTxInf/IntrBkSttlmAmt"
+    type: "ActiveCurrencyAndAmount"
+    required: true
+    meaning: "Wholesale settlement amount and ISO 4217 currency transferred between bank accounts."
+  - xpath: "FICdtTrf/CdtTrfTxInf/IntrBkSttlmDt"
+    type: "ISODate"
+    required: true
+    meaning: "Interbank settlement date on the RTGS or correspondent ledger."
+  - xpath: "FICdtTrf/CdtTrfTxInf/Dbtr/FinInstnId/BICFI"
+    type: "BICFIDec2014Identifier"
+    required: true
+    meaning: "Financial institution whose nostro or RTGS account is debited (always a financial institution, never a retail customer)."
+  - xpath: "FICdtTrf/CdtTrfTxInf/Cdtr/FinInstnId/BICFI"
+    type: "BICFIDec2014Identifier"
+    required: true
+    meaning: "Beneficiary financial institution receiving the wholesale liquidity or cover funds."
+  - xpath: "FICdtTrf/CdtTrfTxInf/UndrlygCstmrCdtTrf"
+    type: "CreditTransferTransaction36"
+    required: false
+    meaning: "Mandatory in pacs.009 COV flows to carry ultimate customer debtor/creditor details for sanctions screening."
+constraints:
+  - "Both Dbtr and Cdtr in pacs.009 must be financial institutions identified by BICFI, LEI, or clearing member ID."
+  - "Cover payments settling a pacs.008 with SttlmMtd=COVE must populate UndrlygCstmrCdtTrf and share the pacs.008 UETR."
+  - "Never omit UndrlygCstmrCdtTrf when moving cover funds for a third-party customer transfer (stripping transparency violates FATF Recommendation 16)."
+related_tools:
+  - label: "ISO 20022 MCP Suite"
+    url: "/iso20022-mcp/"
+  - label: "Open-Source Payments Libraries"
+    url: "/projects-payments/"
+sample_xml: |
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.08">
+    <FICdtTrf>
+      <GrpHdr>
+        <MsgId>PACS009-20261215-771</MsgId>
+        <CreDtTm>2026-12-15T11:15:00Z</CreDtTm>
+        <NbOfTxs>1</NbOfTxs>
+        <SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf>
+      </GrpHdr>
+      <CdtTrfTxInf>
+        <PmtId>
+          <InstrId>LIQ-20261215-09</InstrId>
+          <EndToEndId>NOSTRO-FUND-09</EndToEndId>
+          <UETR>4b3e7f10-1c82-4e0a-92f1-71d2c8f4a903</UETR>
+        </PmtId>
+        <IntrBkSttlmAmt Ccy="GBP">5000000.00</IntrBkSttlmAmt>
+        <IntrBkSttlmDt>2026-12-15</IntrBkSttlmDt>
+        <Dbtr><FinInstnId><BICFI>EXAMPLEGB2L</BICFI></FinInstnId></Dbtr>
+        <Cdtr><FinInstnId><BICFI>COUNTERDEFF</BICFI></FinInstnId></Cdtr>
+      </CdtTrfTxInf>
+    </FICdtTrf>
+  </Document>

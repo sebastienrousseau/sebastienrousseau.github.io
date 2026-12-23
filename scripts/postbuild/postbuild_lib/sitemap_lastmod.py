@@ -63,10 +63,13 @@ def split_locale(path: str, codes: frozenset[str]) -> tuple[str, list[str]]:
 
 
 def source_date(path: str, index: dict[str, str], codes: frozenset[str]) -> str:
-    """Front-matter date of the page's own source, or ''."""
+    """Front-matter or dataset verification date of the page's own source, or ''."""
     locale, parts = split_locale(path, codes)
     if not parts:
         return index.get("index", "")
+    joined = "/".join(parts)
+    if joined in index:
+        return index[joined]
     if len(parts) != 1:
         return ""
     slug = parts[0]

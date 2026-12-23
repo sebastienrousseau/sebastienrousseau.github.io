@@ -7,16 +7,21 @@ compatibility_date = "2026-05-16"
 # or user agent. Plan WP-S7.1.
 [observability]
 enabled = true
-# This Worker is published manually via the Cloudflare dashboard, but the
-# config lives in-repo so the deployment is reproducible.
+# Deployed from CI on pushes to `main` by `.github/workflows/workers.yml`
+# (`npx wrangler@4.173.1 deploy --config workers/wrangler.toml --var GIT_SHA:<sha>`).
+# See `docs/adr/0016-worker-deployed-from-ci.md`.
 #
-# Routes (set in the Cloudflare dashboard, not via wrangler, so they survive
-# repo moves):
+# Routes (configured on the Cloudflare zone so they survive repository moves):
 #   - sebastienrousseau.com/*
 #   - www.sebastienrousseau.com/*
 #
-# The Worker pre-empts the GitHub Pages origin: if it issues a 302 it never
-# reaches origin; otherwise the request passes through unchanged.
+# The Worker pre-empts the origin: redirects and API endpoints answer at the
+# edge; HTML and static assets pass through with strict security headers.
+
+[vars]
+# Stamped at deploy time via `--var GIT_SHA:<commit>` and emitted as
+# `X-Worker-Version` on responses and `/api/worker-version`.
+GIT_SHA = ""
 #
 # ----------------------------------------------------------------------------
 # Bindings: Cloudflare KV Free-tier strategy

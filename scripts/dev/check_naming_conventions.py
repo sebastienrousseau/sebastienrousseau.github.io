@@ -31,6 +31,7 @@ ALLOWED_ROOT_UPPERCASE = {
     "DEVELOPMENT.md",
     "GOVERNANCE.md",
     "KEYS.asc",
+    "MAINTAINERS.md",
     "ROADMAP.md",
     "SUPPORT.md",
 }

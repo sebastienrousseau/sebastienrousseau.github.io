@@ -63,7 +63,7 @@ def _french_author_card() -> str:
 
 
 _LEAD_ASIDE_RE = re.compile(
-    r'<aside\s+class="post-lead"[\s\S]*?</aside>',
+    r'<(?:aside|section)\s+class="post-lead"[\s\S]*?</(?:aside|section)>',
     re.IGNORECASE,
 )
 _RELATED_POSTS_ASIDE_RE = re.compile(
@@ -284,7 +284,7 @@ def _build_fr_lead(description: str, takeaways: list[tuple[str, str]]) -> str:
 
 
 _BODY_FURNITURE_RE = re.compile(
-    r'<aside\s+class="(?:author-card|related-posts|post-lead|lead|article-cta)\b[^"]*"[\s\S]*?</aside>'
+    r'<(?:aside|section)\s+class="(?:author-card|related-posts|post-lead|lead|article-cta)\b[^"]*"[\s\S]*?</(?:aside|section)>'
     r'|<p\s+class="post-reviewed"\b[^>]*>[\s\S]*?</p>',
     re.IGNORECASE,
 )

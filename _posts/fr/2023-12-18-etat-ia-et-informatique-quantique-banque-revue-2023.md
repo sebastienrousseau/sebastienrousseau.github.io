@@ -25,7 +25,7 @@ L'industrie bancaire traverse une transformation profonde, portée par la conver
 
 ### Croissance fulgurante du marché du logiciel d'IA : une visualisation
 
-![AI Software Market's Surging Revenue: A Visualization of Growth][21].class=\"img-fluid w-100 clearfix fade-in\"
+![Croissance des revenus du marché des logiciels d'intelligence artificielle][21].class=\"img-fluid w-100 clearfix fade-in\"
 
 Le marché du logiciel d'IA connaît une trajectoire de croissance remarquable, avec un chiffre d'affaires annuel projeté à un **stupéfiant 126 milliards de dollars d'ici 2025**.
 
@@ -67,7 +67,7 @@ Les LLM open source, tels que [**WizardLM** ⧉][07] et [**LLaMA 2** ⧉][08], o
 
 #### Croissance explosive des modèles d'IA open source en 2023
 
-![Explosive Growth of Open-Source AI Models in 2023][22].class=\"img-fluid w-100 clearfix fade-in\"
+![Croissance rapide des modèles d'IA open source en 2023][22].class=\"img-fluid w-100 clearfix fade-in\"
 
 Ce graphique illustre vivement la montée remarquable des modèles d'IA open source en 2023, avec une explosion du nombre de projets et de contributions. Cette tendance met en lumière l'importance croissante de l'IA open source pour stimuler l'innovation et favoriser la collaboration dans la communauté IA.
 
@@ -101,7 +101,7 @@ Adresser ces défis exigera une approche multi-parties prenantes impliquant gouv
 
 ## L'état de la gouvernance de l'IA
 
-![The State of AI Governance][28].class=\"fade-in w-100 p-3 me-3 img-thumbnail \"
+![État de la gouvernance de l'intelligence artificielle][28].class=\"fade-in w-100 p-3 me-3 img-thumbnail \"
 
 En 2023, **d'importantes initiatives mondiales et développements ont façonné le paysage de la gouvernance et de la régulation de l'IA**. Ces activités reflètent la reconnaissance croissante du [**besoin de cadres robustes pour superviser le développement et le déploiement des technologies d'IA** ⧉][19].
 
@@ -158,8 +158,8 @@ Merci encore pour votre temps, j'ai hâte d'avoir de vos nouvelles !
 [18]: https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023 "The Bletchley Declaration"
 [19]: https://www.spglobal.com/en/research-insights/featured/special-editorial/the-ai-governance-challenge "The AI Governance Challenge"
 [20]: https://news.mit.edu/2023/mit-group-releases-white-papers-governance-ai-1211 "MIT group releases white papers on governance of AI"
-[21]: https://cloudcdn.pro/stocks/diagrams/ai-software-market-revenue-2018-2025-professional.svg "AI Software Market's Surging Revenue: A Visualization of Growth"
-[22]: https://cloudcdn.pro/stocks/diagrams/rise-of-open-source-ai-models-bar-chart.svg "Explosive Growth of Open-Source AI Models in 2023"
+[21]: https://cloudcdn.pro/stocks/diagrams/ai-software-market-revenue-2018-2025-professional.svg "Croissance des revenus du marché des logiciels d'intelligence artificielle"
+[22]: https://cloudcdn.pro/stocks/diagrams/rise-of-open-source-ai-models-bar-chart.svg "Croissance rapide des modèles d'IA open source en 2023"
 [23]: https://www.whitehouse.gov/ostp/ "Office of Science and Technology Policy"
 [24]: https://www.youtube.com/@BankingOnQuantum "Banking on Quantum YouTube Channel"
 [25]: https://www.youtube.com/@BankingOnQuantum?sub_confirmation=1 "Subscribe to @BankingOnQuantum YouTube Channel"

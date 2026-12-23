@@ -36,11 +36,16 @@ date -u +%F
 
 Find `_drafts/<today>-*.md`. If none exists, stop with: *"no draft for `<today>`, drop one into `_drafts/` first."* If `_posts/<today>-*.md` already exists (a partial earlier run), skip step 2 and resume from step 3.
 
-### 2. Promote the draft
+### 2. Validate cadence consolidation and promote the draft
+
+Every queued draft in `_drafts/` and every English post dated after `2026-12-21` must declare either `canonical: true` (YAML boolean `true` for a net-new canonical topic) or `displaces: "<existing-slug>"` (consolidating an existing `_posts/<slug>.md` article) in its YAML front matter. Verify this gate **before** promoting the draft:
 
 ```bash
+python3 scripts/editorial/check_cadence.py _drafts/<today>-*.md --posts-dir _posts
 git mv _drafts/<today>-*.md _posts/
 ```
+
+**Translation graduation policy (100 impressions / 28 days):** New articles prove search demand in English first. A translated article only graduates into search indexing after the English original earns at least **100 impressions over 28 days** in Google Search Console and the target locale satisfies the reviewed-locale gate (`tests/validation/test_indexed_locales_reviewed.py`, ADR-0015).
 
 ### 3. Voice / style / structure gate
 

@@ -269,19 +269,32 @@ def test_fix_sri_handles_self_closing_link(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# inline_theme_init: replaces <script src="/theme-init.js"> with an inline
-# minified bootstrap.
+# inline_theme_init: rewrites <script src="/theme-init.js"> to an external
+# synchronous <script src="/theme-init.<hash>.js"> (or /theme-init.js when no
+# fingerprinted asset is present) so no executable inline JS is emitted.
 # ---------------------------------------------------------------------------
 
 
-def test_inline_theme_init_replaces_external_script_with_inline_body():
+def test_inline_theme_init_keeps_external_synchronous_script(tmp_path: Path, monkeypatch):
+    pub = tmp_path / "public"
+    pub.mkdir()
+    (pub / "theme-init.deadbeef.js").write_text("/*min*/\n", encoding="utf-8")
+    monkeypatch.setattr(_pt, "PUBLIC", pub)
     html = '<head><script src="/theme-init.js"></script></head>'
     out, n = pb.inline_theme_init(html)
     assert n == 1
-    assert '<script src="/theme-init.js"></script>' not in out
-    assert "<script>" in out
-    assert "data-theme" in out  # signature substring of the minified body
-    assert "</script>" in out
+    assert out == '<head><script src="/theme-init.deadbeef.js"></script></head>'
+    assert "data-theme" not in out
+
+
+def test_inline_theme_init_falls_back_to_external_bare_path_when_no_fingerprint(
+    tmp_path: Path, monkeypatch
+):
+    monkeypatch.setattr(_pt, "PUBLIC", tmp_path / "missing")
+    html = "<head><script src=/theme-init.js></script></head>"
+    out, n = pb.inline_theme_init(html)
+    assert n == 1
+    assert out == '<head><script src="/theme-init.js"></script></head>'
 
 
 def test_inline_theme_init_idempotent_no_external_tag():
@@ -291,11 +304,16 @@ def test_inline_theme_init_idempotent_no_external_tag():
     assert out == html
 
 
-def test_inline_theme_init_handles_unquoted_src():
+def test_inline_theme_init_handles_unquoted_src(tmp_path: Path, monkeypatch):
+    pub = tmp_path / "public"
+    pub.mkdir()
+    (pub / "theme-init.extra.bak.js").write_text("/*skip*/\n", encoding="utf-8")
+    (pub / "theme-init.abcd1234.js").write_text("/*min*/\n", encoding="utf-8")
+    monkeypatch.setattr(_pt, "PUBLIC", pub)
     html = "<head><script src=/theme-init.js></script></head>"
     out, n = pb.inline_theme_init(html)
     assert n == 1
-    assert "data-theme" in out
+    assert out == '<head><script src="/theme-init.abcd1234.js"></script></head>'
 
 
 def test_inline_theme_init_no_op_when_minified_body_empty(monkeypatch):

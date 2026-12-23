@@ -301,6 +301,33 @@ def _keep_snapshot() -> int:
     return 0
 
 
+def _sync_metrics_sources(generated_at: str, stats: list[dict[str, object]]) -> None:
+    """Keep sibling ``metrics-sources.json`` stamped with the same snapshot."""
+    sources_path = OUT_PATH.with_name("metrics-sources.json")
+    if not sources_path.is_file():
+        return
+    sources = json.loads(sources_path.read_text(encoding="utf-8"))
+    sources["$generated_at"] = generated_at
+    by_key = {str(s["key"]): s for s in stats}
+    for entry in sources.get("metrics", []):
+        stat = by_key.get(str(entry.get("key", "")))
+        if stat is not None:
+            entry["value"] = stat["value"]
+            entry["display"] = str(
+                stat.get(
+                    "display",
+                    _format_compact(stat["value"])
+                    if stat.get("format") == "compact" and isinstance(stat["value"], int)
+                    else stat["value"],
+                )
+            )
+            entry["verified_at"] = generated_at
+    sources_path.write_text(
+        json.dumps(sources, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> int:
     if os.environ.get(SKIP_ENV):
         return _keep_snapshot()
@@ -314,8 +341,9 @@ def main() -> int:
         "years_payments": _years_active(),
     }
     stats = _stats(values, display)
+    generated_at = _dt.datetime.now(tz=_dt.UTC).isoformat(timespec="seconds")
     payload = {
-        "$generated_at": _dt.datetime.now(tz=_dt.UTC).isoformat(timespec="seconds"),
+        "$generated_at": generated_at,
         "stats": stats,
     }
 
@@ -324,6 +352,7 @@ def main() -> int:
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
+    _sync_metrics_sources(generated_at, stats)
     summary = "  ".join(f"{s['key']}={s['value']}" for s in stats)
     print(f"fetch_metrics: {summary}")
     return 0

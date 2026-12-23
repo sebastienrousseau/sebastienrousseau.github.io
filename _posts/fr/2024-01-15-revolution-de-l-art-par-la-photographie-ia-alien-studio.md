@@ -61,7 +61,7 @@ Chez Alien Studio, chaque photographie n'est pas qu'une image mais une histoire,
 
 ![divider][divider].class=\"m-10 w-100\"
 
-![A lone silhouette against a fiery cosmic backdrop][03].class=\"fade-in w-25 m-3 img-thumbnail float-end rounded-circle\"
+![Silhouette solitaire devant un horizon cosmique flamboyant][03].class=\"fade-in w-25 m-3 img-thumbnail float-end rounded-circle\"
 
 ## Au-delà d'une simple galerie
 
@@ -81,7 +81,7 @@ L'impact d'Alien Studio réside dans la mise en valeur du potentiel immense de l
 
 ![divider][divider].class=\"m-10 w-100\"
 
-![Soulful explorer, sunset adventures await; freedom calls][01].class=\"fade-in w-25 m-3 img-thumbnail float-end rounded-circle\"
+![Explorateur face au coucher de soleil][01].class=\"fade-in w-25 m-3 img-thumbnail float-end rounded-circle\"
 
 ## Réflexions sur le voyage
 
@@ -91,7 +91,7 @@ Ce voyage a été bien plus qu'apprendre et appliquer la technologie. Il a été
 
 ![divider][divider].class=\"m-10 w-100\"
 
-![Glistening dawn serenity][05].class=\"fade-in w-25 m-3 img-thumbnail float-start rounded-circle\"
+![Sérénité d'une aube scintillante][05].class=\"fade-in w-25 m-3 img-thumbnail float-start rounded-circle\"
 
 ## Visiter Alien Studio
 
@@ -103,11 +103,11 @@ Je vous invite à visiter [**Alien Studio ⧉**][00], pour voir à travers les p
 
 [divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
 [00]: https://web.archive.org/web/2*/https://alienstudio.com/ "Alien Studio, pioneering the future of photography (archived)"
-[01]: https://cloudcdn.pro/clients/alienstudio/v1/collections/radiance/radiance-13.webp "Soulful explorer, sunset adventures await; freedom calls"
+[01]: https://cloudcdn.pro/clients/alienstudio/v1/collections/radiance/radiance-13.webp "Explorateur face au coucher de soleil"
 [02]: https://cloudcdn.pro/clients/alienstudio/v1/collections/odyssey/odyssey-01.webp "Marigold merchant's gaze"
-[03]: https://cloudcdn.pro/clients/alienstudio/v1/collections/ethereal/ethereal-01.webp "A lone silhouette against a fiery cosmic backdrop"
+[03]: https://cloudcdn.pro/clients/alienstudio/v1/collections/ethereal/ethereal-01.webp "Silhouette solitaire devant un horizon cosmique flamboyant"
 [04]: https://cloudcdn.pro/clients/alienstudio/v1/collections/metropolis/metropolis-08.webp "Youthful beauty, lit by day's end, amidst the urban flow, a silent story"
-[05]: https://cloudcdn.pro/clients/alienstudio/v1/collections/serenity/serenity-01.webp "Glistening dawn serenity"
+[05]: https://cloudcdn.pro/clients/alienstudio/v1/collections/serenity/serenity-01.webp "Sérénité d'une aube scintillante"
 [06]: https://www.rust-lang.org/ "Rust Programming Language"
 [07]: https://en.wikipedia.org/wiki/Artificial_intelligence "Artificial intelligence"
 [08]: https://en.wikipedia.org/wiki/Quantum_computing "Quantum computing"

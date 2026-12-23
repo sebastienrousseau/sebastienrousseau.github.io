@@ -381,7 +381,8 @@ function fallbackCopy(text, done) {
     var onScroll = function () {
         btn.classList.toggle("is-visible", window.scrollY > threshold());
     };
-    onScroll();
+    // No initial call: reading scrollY here forced a layout of the whole page
+    // during start-up, and a restored scroll position fires a scroll event.
     window.addEventListener("scroll", onScroll, { passive: true });
     btn.addEventListener("click", function () {
         var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1602,7 +1603,8 @@ document.addEventListener("click", function (event) {
         if (!french && language.indexOf('en') !== 0) controls.lang = 'en';
         track.id = track.id || id;
         track.setAttribute('tabindex', '0');
-        track.setAttribute('role', 'region');
+        var enclosingRegion = track.parentElement && track.parentElement.closest('section[aria-labelledby], [role="region"][aria-labelledby]');
+        track.setAttribute('role', enclosingRegion ? 'group' : 'region');
         var previous = button(controls, track, 0), next = button(controls, track, 1);
         track.insertAdjacentElement('afterend', controls);
         track.classList.add('profile-carousel-ready');

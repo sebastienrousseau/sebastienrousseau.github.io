@@ -30,6 +30,8 @@ sys.path.insert(0, str(ROOT / "scripts" / "generators"))
 sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 
 import _site_nav
+import build_compliance_pack as _compliance_pack
+import mcp_tools_explorer as _tools_explorer
 from build_case_studies import _swap_into_shell, _unescape_head_metas
 from build_speaking import _esc, _rich
 
@@ -212,15 +214,11 @@ def _load_data(path: Path, what: str) -> dict | None:
 
 
 def _tool_count() -> int | None:
-    """Suite-wide tool count, computed from the committed tools/list
-    captures (the gateway snapshot plus every per-server capture) so the
-    published figure can never drift from the evidence."""
+    """Suite-wide tool count, derived from the shared single-source catalog
+    so the hub, tools.json, and compliance-pack can never drift."""
     if not SCHEMAS_SRC.is_file():
         return None
-    total = len(json.loads(SCHEMAS_SRC.read_text(encoding="utf-8"))["tools"])
-    for f in sorted(SCHEMAS_SRC.parent.glob("*.tools.json")):
-        total += len(json.loads(f.read_text(encoding="utf-8"))["tools"])
-    return total
+    return int(_tools_explorer.load_suite_catalog(SCHEMAS_SRC.parent)["suite"]["tool_count"])
 
 
 # Audience lens tags per section id (PR #338 "Read as…" pattern, extended
@@ -1229,6 +1227,10 @@ def _security(d: dict, safety_d: dict) -> str:
             + f'<span class="spk-eyebrow">{_esc(it["eyebrow"])}</span>'
             f"<h3>{_esc(it['title'])}</h3><p>{_rich(it['body'])}</p></div>"
         )
+    compliance_html = ""
+    if SCHEMAS_SRC.is_file():
+        pack = _compliance_pack.build_compliance_data(data_dir=SCHEMAS_SRC.parent)
+        compliance_html = _compliance_pack.render_compliance_section(pack)
     return (
         '<section class="spk-band" id="mcp-security"><div class="spk-wrap">'
         + _head(d["eyebrow"], d["headline"])
@@ -1236,6 +1238,7 @@ def _security(d: dict, safety_d: dict) -> str:
         + '<div id="mcp-safety">'
         + _head(safety_d["eyebrow"], safety_d["headline"])
         + f'<div class="spk-paths">{"".join(safety_items)}</div></div>'
+        + compliance_html
         + "</div></section>"
     )
 
@@ -1688,6 +1691,11 @@ def _schemas(d: dict) -> str:
         '<summary class="mcp-lens-summary">Inspect all seven gateway meta-tools (tools/list capture)</summary>'
         f'<div class="qa-list mcp-schemas">{"".join(blocks)}</div>'
         f'<p class="mcp-schema-note">{_esc(d["note"])}</p></details>'
+        '<div class="spk-cta-row mcp-start-cta">'
+        '<a href="/iso20022-mcp-reference/index.html#mcp-explorer" class="spk-btn spk-btn-primary">'
+        "Interactive Tool Schema Explorer</a>"
+        '<a href="/iso20022-mcp/tools.json" class="spk-btn spk-btn-ghost">'
+        "Download tools.json</a></div>"
         "</div></section>"
     )
 
@@ -1780,12 +1788,13 @@ def _hub_finale() -> str:
         '<p class="feat-eyebrow">Newsletter</p>'
         '<h2 id="hub-newsletter-heading" class="feat-headline center">Banking On Quantum</h2>'
         '<p class="feat-sub center">Research notes on ISO 20022, agentic payments and post-quantum banking. One email when a new paper or release ships.</p>'
-        '<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="POST" aria-label="Newsletter signup">'
+        '<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">'
         '<label class="visually-hidden" for="ap-newsletter-email">Email address</label>'
+        '<div class="ap-newsletter-row">'
         '<input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />'
         '<input type="hidden" name="_subject" value="Newsletter signup - sebastienrousseau.com" />'
         '<button type="submit" class="pill">Subscribe</button>'
-        "</form></div></aside>"
+        "</div></form></div></aside>"
         '<aside class="feat dark feat-finale" aria-labelledby="hub-finale-headline">'
         '<div class="wrap">'
         '<p class="feat-eyebrow">Get in touch</p>'
@@ -2103,6 +2112,16 @@ def _fix_metas(html: str) -> str:
             '<meta name="application-name" content="ISO 20022 MCP">',
             "application-name",
         ),
+        (
+            r'<link rel="alternate" type="application/json" href="/iso20022-mcp/tools\.json"[^>]*>',
+            '<link rel="alternate" type="application/json" href="/iso20022-mcp/tools.json">',
+            "tools-json-contract",
+        ),
+        (
+            r'<link rel="stylesheet" href="/_csp/mcp-suite\.css"[^>]*>',
+            '<link rel="stylesheet" href="/_csp/mcp-suite.css">',
+            "mcp-suite-css",
+        ),
     ):
         html = _upsert_head_tag(html, pattern, tag, what)
 
@@ -2153,6 +2172,10 @@ def main() -> int:
     out = _lang_switcher_home(out)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(out, encoding="utf-8")
+    if SCHEMAS_SRC.is_file():
+        pub_root = OUT.parent.parent
+        _tools_explorer.build_explorer_artifacts(pub_root, SCHEMAS_SRC.parent)
+        _compliance_pack.build_compliance_artifacts(pub_root, SCHEMAS_SRC.parent)
     rel = OUT.relative_to(ROOT) if OUT.is_relative_to(ROOT) else OUT
     print(f"build_iso20022_mcp: wrote {rel}")
     return 0

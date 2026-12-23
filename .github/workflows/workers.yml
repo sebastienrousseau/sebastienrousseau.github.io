@@ -1,13 +1,15 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 #
-# Runs the Cloudflare Worker test suites (workers/test_*.mjs).
+# Tests and deploys the `lang-router` Cloudflare Worker (`workers/`).
 #
-# These suites were only ever run by hand: no workflow invoked them, so a
-# Worker change could merge with its tests failing. They are hermetic
-# (globalThis.fetch is stubbed) and need nothing but Node, so this job is
-# cheap. Kept out of ci.yml so it can land without touching the main
-# pipeline.
+# - `test`: runs every `workers/test_*.mjs` suite and enforces 100% line,
+#   branch, and function coverage across the Worker modules.
+# - `deploy`: on pushes to `main`, deploys `workers/wrangler.toml` with
+#   pinned `npx wrangler@4.173.1` in the `production` environment, stamps
+#   `GIT_SHA=${{ github.sha }}`, and verifies the live edge headers and
+#   deployed Worker SHA via `verify_deploy.py` (ADR-0016). When the
+#   Cloudflare secrets are not yet configured, prints a notice and exits 0.
 name: workers
 
 on:
@@ -32,6 +34,29 @@ jobs:
           node-version: "22"
       - name: All Worker suites
         run: node --test workers/test_*.mjs
+      - name: Router and edge modules at 100% coverage
+        run: |
+          node --test --experimental-test-coverage \
+            --test-coverage-include='workers/lang-router.js' \
+            --test-coverage-include='workers/edge-routes.js' \
+            --test-coverage-include='workers/crawl-redirects.js' \
+            --test-coverage-include='workers/live-kpi.js' \
+            --test-coverage-include='workers/clock.js' \
+            --test-coverage-include='workers/locale.js' \
+            --test-coverage-include='workers/retired-locales.js' \
+            --test-coverage-functions=100 --test-coverage-lines=100 \
+            --test-coverage-branches=100 \
+            workers/test_lang_router.mjs workers/test_edge_routes.mjs \
+            workers/test_edge_redirects.mjs workers/test_crawl_redirects.mjs \
+            workers/test_live_kpi.mjs workers/test_clock.mjs \
+            workers/test_locale_routing.mjs workers/test_site_origin.mjs
+      - name: MCP Streamable HTTP and REST routes at 100% coverage
+        run: |
+          node --test --experimental-test-coverage \
+            --test-coverage-include='workers/mcp.js' \
+            --test-coverage-functions=100 --test-coverage-lines=100 \
+            --test-coverage-branches=100 \
+            workers/test_mcp.mjs
       - name: Clock and event routes at 100% coverage
         run: |
           node --test --experimental-test-coverage \
@@ -48,3 +73,44 @@ jobs:
             --test-coverage-functions=100 --test-coverage-lines=100 \
             --test-coverage-branches=100 \
             workers/test_locale_routing.mjs
+
+  deploy:
+    name: Deploy lang-router Worker
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    permissions:
+      contents: read
+    env:
+      HAS_CLOUDFLARE_CREDS: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - name: Notice when Cloudflare secrets are not configured
+        if: env.HAS_CLOUDFLARE_CREDS != 'true'
+        run: |
+          echo "::notice::Skipping lang-router deploy: CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set in the production environment."
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: env.HAS_CLOUDFLARE_CREDS == 'true'
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
+        if: env.HAS_CLOUDFLARE_CREDS == 'true'
+        with:
+          node-version: "22"
+
+      - name: Deploy lang-router via pinned Wrangler
+        if: env.HAS_CLOUDFLARE_CREDS == 'true'
+        env:
+          NPM_CONFIG_YES: "true"
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx wrangler@4.173.1 deploy --config workers/wrangler.toml --var GIT_SHA:${{ github.sha }}
+
+      - name: Verify live edge headers and deployed Worker SHA
+        if: env.HAS_CLOUDFLARE_CREDS == 'true'
+        run: |
+          python3 scripts/seo_and_audit/verify_deploy.py --edge-headers --expect-worker-sha "${{ github.sha }}"

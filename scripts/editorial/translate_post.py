@@ -200,7 +200,7 @@ def emit_frontmatter(fm: dict[str, str]) -> str:
 # test_i18n_labels.py fails any locale post that keeps the English name, so
 # the stub carries the locale's value from the start, not after translation.
 _FURNITURE_LABEL_RE = re.compile(
-    r'(<aside class="(?:post-lead|author-card)" aria-label=")'
+    r'(<(?:aside|section) class="(?:post-lead|author-card)" aria-label=")'
     r'(Article summary|About the author)(")'
 )
 

@@ -71,7 +71,6 @@ def _render_hero_stage(
 
     return (
         '<section class="cs-stage cs-hero" data-stage>'
-        + media_html
         + '<div class="cs-stage-row">'
         + '<div class="cs-hero-text">'
         + breadcrumb
@@ -81,6 +80,7 @@ def _render_hero_stage(
         + f'<a class="cs-hero-cta" href="#story">{_esc(lbl.get("Read case study", "Read more"))}</a>'
         + "</div>"
         + "</div>"
+        + media_html
         + "</section>"
     )
 
@@ -417,9 +417,7 @@ def _render_index_body(
             "</figure>"
         )
     hero_stage = (
-        '<section class="cs-stage cs-hero cs-hub-hero" data-stage>'
-        + hero_media
-        + '<div class="cs-stage-row">'
+        '<section class="cs-stage cs-hero cs-hub-hero" data-stage>' + '<div class="cs-stage-row">'
         '<div class="cs-hero-text">'
         + breadcrumb
         + f'<p class="cs-kicker">{_esc(lbl["eyebrow_plural"])}</p>'
@@ -427,6 +425,7 @@ def _render_index_body(
         + f'<p class="cs-deck">{_esc(lbl["deck"])}</p>'
         + f'<a class="cs-hero-cta" href="#hub-grid">{_esc(lbl.get("Read case study", "Browse"))}</a>'
         + "</div></div>"
+        + hero_media
         + "</section>"
     )
 

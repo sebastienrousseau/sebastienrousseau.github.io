@@ -87,7 +87,7 @@ def test_entries_are_english_dated_titled_and_ordered(site: Path) -> None:
     ]
     may = entries[-1]
     assert may.keywords == ("AI", "ai", "risk")
-    assert may.url == f"{BASE}/2026-05-12-may"
+    assert may.url == f"{BASE}/2026-05-12-may/"
 
 
 def test_unparseable_date_stops_the_build(site: Path) -> None:
@@ -104,14 +104,14 @@ def test_root_rss_and_atom_carry_every_english_article_only(site: Path) -> None:
     assert channel.findtext("title") == "Site & title"  # ssg's header is kept
     links = [i.findtext("link") for i in channel.iter("item")]
     assert links == [
-        f"{BASE}/2026-10-28-other",
-        f"{BASE}/2026-10-28-fca",
-        f"{BASE}/2026-06-02-june",
-        f"{BASE}/2026-05-12-may",
+        f"{BASE}/2026-10-28-other/",
+        f"{BASE}/2026-10-28-fca/",
+        f"{BASE}/2026-06-02-june/",
+        f"{BASE}/2026-05-12-may/",
     ]
     fca = channel.findall("item")[1]
     assert fca.findtext("title") == "FCA & AI"
-    assert fca.findtext("guid") == f"{BASE}/2026-10-28-fca"
+    assert fca.findtext("guid") == f"{BASE}/2026-10-28-fca/"
     assert fca.findtext("pubDate") == "Wed, 28 Oct 2026 00:00:00 +0000"
     enclosure = fca.find("enclosure")
     assert enclosure is not None and enclosure.get("url") == "https://x/b.webp"
