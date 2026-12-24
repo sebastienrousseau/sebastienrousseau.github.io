@@ -102,3 +102,24 @@ def test_tagged_release_older_than_24h_passes(tmp_path: Path) -> None:
         env=env,
     )
     assert proc.returncode == 0
+
+
+def test_ci_workflow_verifies_origin_after_site_worker_and_pins_v0_0_6_theme() -> None:
+    """site-worker must deploy sebastienrousseau-site BEFORE verify_deploy.py --attestation runs."""
+    import yaml
+
+    ci_doc = yaml.safe_load((ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8"))
+    jobs = ci_doc["jobs"]
+
+    theme_sha = jobs["layouts-theme"]["env"]["THEME_SHA"]
+    assert theme_sha == "b025ea3e66b7f2d6fb5828e72c251968a3429698"
+
+    finalise_steps = [s.get("name", "") for s in jobs["finalise"]["steps"]]
+    assert "Verify the deployed origin" not in finalise_steps
+
+    sw_steps = [s.get("name", "") for s in jobs["site-worker"]["steps"]]
+    assert "Deploy sebastienrousseau-site" in sw_steps
+    assert "Verify the deployed origin" in sw_steps
+    assert sw_steps.index("Deploy sebastienrousseau-site") < sw_steps.index(
+        "Verify the deployed origin"
+    )

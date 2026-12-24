@@ -61,6 +61,24 @@ jobs:
           python-version: "3.12"
           cache: 'pip'
 
+      - name: Classify PR scope (content-only fast path)
+        id: scope
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "${EVENT_NAME}" = "pull_request" ] && [ -n "${BASE_REF}" ]; then
+            git fetch --no-tags --depth=1 origin "${BASE_REF}"
+            python3 scripts/dev/classify_ci_scope.py \
+              --base FETCH_HEAD \
+              --event "${EVENT_NAME}" \
+              --github-output "${GITHUB_OUTPUT}"
+          else
+            python3 scripts/dev/classify_ci_scope.py \
+              --event "${EVENT_NAME}" \
+              --github-output "${GITHUB_OUTPUT}"
+          fi
+
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
@@ -73,12 +91,15 @@ jobs:
         run: pip install --quiet --require-hashes -r requirements-dev.lock
 
       - name: Lint (ruff)
+        if: steps.scope.outputs.content-only != 'true'
         run: ruff check scripts/ tests/
 
       - name: Format (ruff format)
+        if: steps.scope.outputs.content-only != 'true'
         run: ruff format --check scripts/ tests/
 
       - name: Type check (mypy strict tier)
+        if: steps.scope.outputs.content-only != 'true'
         # Strict mypy over the strict-clean module tier; ratchets outward as
         # modules are typed. See scripts/typecheck.sh + improvement-plan Phase 1.2.
         run: bash scripts/typecheck.sh
@@ -125,6 +146,7 @@ jobs:
         run: scripts/security/audit-locks.sh
 
       - name: Cyclomatic complexity (radon, ratcheted over all of scripts/)
+        if: steps.scope.outputs.content-only != 'true'
         # Covers ALL of scripts/, not the four directories it used to. The
         # narrow scope left editorial/, security/ and seo_and_audit/ ungated
         # while the README described complexity as a CI gate without
@@ -144,6 +166,7 @@ jobs:
           bash scripts/dev/check-complexity.sh
 
       - name: Code duplication (jscpd)
+        if: steps.scope.outputs.content-only != 'true'
         run: |
           npx --yes jscpd@4 scripts/ tests/ _layouts/ \
             --min-tokens 50 \
@@ -165,7 +188,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "7cee9f84b99f3db0ae6d1ce75dd091aa582202b9"
+      THEME_SHA: "b025ea3e66b7f2d6fb5828e72c251968a3429698"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -205,6 +228,8 @@ jobs:
     timeout-minutes: 120
     outputs:
       pa11y-needed: ${{ steps.partition.outputs.pa11y-needed }}
+      content-only: ${{ steps.scope.outputs.content-only }}
+      visual-paths: ${{ steps.scope.outputs.visual-paths }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -241,6 +266,24 @@ jobs:
           python-version: "3.12"
           cache: 'pip'
 
+      - name: Classify PR scope (content-only fast path)
+        id: scope
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "${EVENT_NAME}" = "pull_request" ] && [ -n "${BASE_REF}" ]; then
+            git fetch --no-tags --depth=1 origin "${BASE_REF}"
+            python3 scripts/dev/classify_ci_scope.py \
+              --base FETCH_HEAD \
+              --event "${EVENT_NAME}" \
+              --github-output "${GITHUB_OUTPUT}"
+          else
+            python3 scripts/dev/classify_ci_scope.py \
+              --event "${EVENT_NAME}" \
+              --github-output "${GITHUB_OUTPUT}"
+          fi
+
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
@@ -263,7 +306,12 @@ jobs:
         # coverage. On failure, commit the map ./build.sh wrote.
         run: python3 scripts/seo_and_audit/check_redirect_map.py
 
+      - name: Editorial unit gates (content-only PR fast path)
+        if: steps.scope.outputs.content-only == 'true'
+        run: pytest tests/unit/test_no_em_dashes.py tests/unit/test_article_diagrams.py -ra
+
       - name: Unit tests + post-build smoke tests (one run, coverage of scripts/)
+        if: steps.scope.outputs.content-only != 'true'
         # The only pytest run in this job. It runs after the build so the
         # SKIP_IF_NO_BUILD smoke suites execute; a pre-build run skipped them
         # and was a strict subset of this one. Coverage of all of scripts/ is
@@ -275,6 +323,7 @@ jobs:
         run: pytest tests/unit/ -ra --cov=scripts --cov-report=
 
       - name: Coverage gate (postbuild_lib + build_translations 100 %)
+        if: steps.scope.outputs.content-only != 'true'
         # Holds the two packages perfect. build_translations only reaches
         # 100 % with the smoke suites live, which is why the run is post-build.
         run: |
@@ -283,6 +332,7 @@ jobs:
             --fail-under=100
 
       - name: Whole-tree coverage gate (scripts/ 100 %)
+        if: steps.scope.outputs.content-only != 'true'
         # Measured on the post-build run above. A pre-build run skips every
         # SKIP_IF_NO_BUILD smoke test, so only this run can hold the floor.
         #
@@ -537,17 +587,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
+      - name: Content-only PR fast path (build pipeline unchanged)
+        if: needs.build.outputs.content-only == 'true'
+        run: |
+          echo "content-only PR: build pipeline unchanged; full byte-identical rebuild runs on code PRs and main"
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: needs.build.outputs.content-only != 'true'
 
       - name: Download first build artifact
+        if: needs.build.outputs.content-only != 'true'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           name: build-output
 
       - name: Install Rust toolchain (cached)
+        if: needs.build.outputs.content-only != 'true'
         uses: dtolnay/rust-toolchain@4be7066ada62dd38de10e7b70166bc74ed198c30 # stable
 
       - name: Cache cargo registry + git
+        if: needs.build.outputs.content-only != 'true'
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
@@ -557,33 +616,40 @@ jobs:
           key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}-ssg-${{ env.SSG_VERSION }}
 
       - name: Add cargo bin to PATH
+        if: needs.build.outputs.content-only != 'true'
         run: echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
 
       - name: Install Static Site Generator (ssg)
+        if: needs.build.outputs.content-only != 'true'
         uses: ./.github/actions/setup-ssg
         with:
           version: ${{ env.SSG_VERSION }}
 
       - name: Install wasm-pack + wasm32 target
+        if: needs.build.outputs.content-only != 'true'
         run: |
           rustup target add wasm32-unknown-unknown
           command -v wasm-pack >/dev/null 2>&1 || cargo install wasm-pack --version 0.15.0 --locked
 
       - name: Setup Python
+        if: needs.build.outputs.content-only != 'true'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: 'pip'
 
       - name: Setup Node
+        if: needs.build.outputs.content-only != 'true'
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
           node-version: "22"
 
       - name: Install Python tooling
+        if: needs.build.outputs.content-only != 'true'
         run: pip install --quiet --require-hashes -r requirements-dev.lock
 
       - name: Rebuild once against Build artifact and diff
+        if: needs.build.outputs.content-only != 'true'
         # Reuse Build's public/ + _data/proof/metrics.json (WP-S2.2) instead of
         # compiling twice from scratch, halving job runtime while still failing
         # on any non-deterministic or non-idempotent build pass.
@@ -716,7 +782,22 @@ jobs:
           python3 -m http.server 8200 --directory public --bind 127.0.0.1 &
           sleep 2
 
+      - name: Check layout, typography and responsive controls (content-only PR fast path)
+        if: needs.build.outputs.content-only == 'true'
+        env:
+          VISUAL_PATHS: ${{ needs.build.outputs.visual-paths }}
+        run: |
+          node .github/ci-tools/visual/reader-structure.mjs public
+          node .github/ci-tools/visual/reader-view.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /fr/
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ja/
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --paths "${VISUAL_PATHS}" --all-spacing \
+            --widths 320,768,1440,3840 --concurrency 4
+
       - name: Check layout, typography and responsive controls
+        if: needs.build.outputs.content-only != 'true'
         run: |
           node .github/ci-tools/visual/reader-structure.mjs public
           node .github/ci-tools/visual/finale-contrast.mjs http://127.0.0.1:8200
@@ -803,6 +884,8 @@ jobs:
     # is actually going to deploy (main push) so PRs can still get a real
     # build / lint / test / Lighthouse / pa11y signal.
     environment: ${{ github.ref == 'refs/heads/main' && 'github-pages' || '' }}
+    outputs:
+      page-url: ${{ steps.deployment_first.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -818,6 +901,7 @@ jobs:
           node-version: "22"
 
       - name: Install Lighthouse CI
+        if: needs.build.outputs.content-only != 'true'
         # Hash-pinned via .github/ci-tools/lighthouse/package-lock.json (npm ci,
         # OpenSSF Scorecard Pinned-Dependencies; version is ADR-0002).
         run: |
@@ -901,6 +985,7 @@ jobs:
           key: pa11y-cache-v1-${{ runner.os }}-${{ github.run_id }}
 
       - name: Run Lighthouse CI
+        if: needs.build.outputs.content-only != 'true'
         # lhci starts the gzip+cache fixture server itself via
         # collect.startServerCommand (.github/ci-tools/lighthouse/serve.js),
         # so scores reflect Cloudflare's compressed, long-cached delivery.
@@ -1011,33 +1096,13 @@ jobs:
         id: deployment_retry
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
 
-      - name: Verify the deployed origin
-        # Every other gate runs against public/ on the runner. This is the
-        # only check that looks at what a browser actually receives, which is
-        # the gap that hid the .well-known/ deploy loss for months: the files
-        # were in the build output and 404 in production. Asserts that every
-        # path robots.txt and llms.txt advertise resolves, that the home page
-        # carries a real meta description, and that neither CSP channel
-        # allows 'unsafe-inline'.
-        #
-        # Runs against the Pages origin, not the Cloudflare hostname: the
-        # edge caches HTML, so checking the public hostname immediately after
-        # a deploy tests the previous release. --skip-csp for the same
-        # reason: the security headers are Cloudflare Transform Rules and
-        # are not present on the origin.
-        if: github.ref == 'refs/heads/main'
-        run: |
-          python3 scripts/seo_and_audit/verify_deploy.py \
-            --base "${{ steps.deployment_first.outputs.page_url || steps.deployment_retry.outputs.page_url }}" \
-            --expect-commit "${GITHUB_SHA}" \
-            --attestation \
-            --skip-csp
   # Deploys the exact tarball Pages just served (the github-pages artifact,
   # build-id.txt included) as the static assets of sebastienrousseau-site,
   # which lang-router reads through its SITE service binding
-  # (workers/site/README.md). A job of its own so no cache is restored
-  # where it publishes. Skipped until the CLOUDFLARE_API_TOKEN secret is
-  # set, so main stays green before then.
+  # (workers/site/README.md). Verify the deployed origin runs AFTER this
+  # deploy so status.json and build-manifest.json are checked against the
+  # newly published sebastienrousseau-site assets rather than the previous
+  # release's SITE binding.
   site-worker:
     name: Deploy the site Worker
     needs: finalise
@@ -1053,6 +1118,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
 
       - name: Fetch the deployed Pages artifact
         if: env.HAS_CLOUDFLARE_TOKEN == 'true'
@@ -1084,3 +1154,11 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4.173.1"
           command: deploy -c workers/site/wrangler.jsonc
+
+      - name: Verify the deployed origin
+        run: |
+          python3 scripts/seo_and_audit/verify_deploy.py \
+            --base "${{ needs.finalise.outputs.page-url || 'https://sebastienrousseau.com' }}" \
+            --expect-commit "${GITHUB_SHA}" \
+            --attestation \
+            --skip-csp

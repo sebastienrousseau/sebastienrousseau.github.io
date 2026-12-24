@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help bootstrap build demo serve clock-sync theme-sync regenerate audit audit-external validate test-search-index test-i18n clean test lint typecheck sbom coverage publish-today verify verify-versions
+.PHONY: help bootstrap build demo serve preview-post publish-fast clock-sync theme-sync regenerate audit audit-external validate test-search-index test-i18n clean test lint typecheck sbom coverage publish-today verify verify-versions
 
 # Single source of truth for the ssg pin, parsed straight out of the CI
 # workflow so `make bootstrap` can never install a version CI would reject.
@@ -32,6 +32,15 @@ demo: ## Generate .github/demo.gif from visual baselines
 # Build and serve on http://127.0.0.1:8000
 serve: ## Build and serve public/ on http://127.0.0.1:8000
 	@./build.sh --serve
+
+PORT ?= 8090
+preview-post: ## Build and serve an isolated <1s single-article + homepage preview (POST=_posts/YYYY-MM-DD-*.md)
+	@test -n "$(POST)" || { echo "usage: make preview-post POST=_posts/YYYY-MM-DD-slug.md [PORT=8090]" >&2; exit 2; }
+	@python3 scripts/dev/preview_article.py "$(POST)" --serve --port "$(PORT)"
+
+publish-fast: ## Validate 5-locale article, export Medium package, and stage source metadata (<3s, no full build)
+	@chmod +x scripts/editorial/publish-fast.sh
+	@./scripts/editorial/publish-fast.sh $(if $(POST),"$(POST)",--today)
 
 # Refresh _layouts/ from the theme (ADR-0014). THEME_DIR points at a checkout
 # of ssg-themes.github.io; the flattened files are committed here so a build

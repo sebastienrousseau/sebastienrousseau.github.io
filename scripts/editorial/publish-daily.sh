@@ -3,13 +3,12 @@
 #
 # The flow:
 #   1. Find _drafts/<today>-*.md, git mv it to _posts/.
-#   2. Scaffold 27 locale stubs + slug-map entries.
-#   3. Refresh every gen_*.py listing.
-#   4. Full ./build.sh: all i18n + CSP gates pass against stubs.
-#   5. STOP. The actual translation work is done IN Claude Code by
-#      reading each stub and rewriting its body in-conversation, using
-#      your existing Claude subscription. The slash command at
-#      .claude/commands/publish-today.md walks you through it.
+#   2. Scaffold 4 active non-EN locale stubs (fr, de, es, ja per ADR-0015) + slug-map entries.
+#   3. Refresh derived source metadata (gen_articles, facts.json, slug maps).
+#   4. Fast mode (--fast, default when SKIP_LOCAL_BUILD=1): run 14-point
+#      preflight_article.py + medium_syndicate.py export in < 3s (CI runs
+#      build.sh in the cloud). Pass --full-build to run ./build.sh locally.
+#   5. STOP for interactive translation when stubs remain.
 #
 # No ANTHROPIC_API_KEY anywhere. No cloud cron. No CI translation.
 # Translation = a human-in-the-loop step in your Claude Code session.
@@ -17,6 +16,10 @@ set -euo pipefail
 
 cd "$(dirname "$0")/../.."
 TODAY="${PUBLISH_DATE:-$(date -u +%F)}"
+FAST_MODE=0
+if [[ "${1:-}" == "--fast" || "${1:-}" == "--no-build" || "${SKIP_LOCAL_BUILD:-0}" == "1" ]]; then
+  FAST_MODE=1
+fi
 
 # 1. Find today's draft and enforce the cadence/consolidation gate before promotion.
 DRAFT=$(find _drafts -maxdepth 1 -type f -name "${TODAY}-*.md" | head -1 || true)
@@ -54,12 +57,20 @@ python3 scripts/postbuild/topic_link.py --dir _posts
 python3 scripts/generators/build_topics.py
 python3 scripts/generators/build_lang_feeds.py
 python3 scripts/generators/build_agent_api.py
+python3 scripts/dev/render_docs_facts.py
 
-# 4. Full build with all i18n + CSP gates.
-./build.sh
+# 4. Either fast source-only preflight (<3s) or full local ./build.sh.
+if [[ "${FAST_MODE}" -eq 1 ]]; then
+  python3 scripts/editorial/preflight_article.py "_posts/$SLUG.md" --fix-dashes --fix-slugs
+  mkdir -p /tmp/sebastienrousseau.github.io
+  python3 scripts/editorial/medium_syndicate.py export "_posts/$SLUG.md" \
+    --out "/tmp/sebastienrousseau.github.io/medium-${SLUG}.md"
+else
+  ./build.sh
+fi
 
 # 5. Stage source changes: never public/, CI rebuilds it.
-git add _posts/ _data/i18n/ _drafts/ scripts/generators/gen_articles.py scripts/generators/build_topics.py 2>/dev/null || true
+git add _posts/ _data/i18n/ _drafts/ project-docs/facts.json scripts/generators/gen_articles.py scripts/generators/build_topics.py 2>/dev/null || true
 
 echo
 echo "publish_daily: ready ($SLUG)"

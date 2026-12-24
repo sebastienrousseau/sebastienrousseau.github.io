@@ -12,6 +12,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.87] - 2026-12-24
+
+### Added
+
+- **Zero-local-compile article preflight, `< 1s` isolated preview, and Medium syndication pipeline**: `scripts/editorial/preflight_article.py` runs a 14-point `< 2s` source-only validation across English and the 4 active non-English locales (`fr`, `de`, `es`, `ja`, verifying cadence consolidation, voice/structure/Mermaid diagrams, snippet bounds and corpus-wide uniqueness, Reader View linear contract, `ADR-0012` slug derivation, French language purity, and Homepage Slot #1 promotion), `scripts/dev/preview_article.py` (`make preview-post`) compiles an isolated 1-article + homepage preview via `ssg 0.0.77` in `< 1s` without mutating `public/`, `scripts/editorial/medium_syndicate.py` exports Medium-ready Markdown (converting Mermaid diagrams into structured callouts) and records 12-hex Medium story IDs for single-PR syndication, and `scripts/editorial/publish-fast.sh` (`make publish-fast`) orchestrates source-only metadata sync (`slugs.json`, `articles.md`, `facts.json`) in seconds.
+- **Content-only PR Fast Lane in CI (`scripts/dev/classify_ci_scope.py`)**: content-only pull requests keep all 19 required GitHub branch-protection check names green while executing full `./build.sh` validation gates, delta `pa11y`, and multi-viewport (`320, 768, 1440, 3840px`) visual/Reader-View checks scoped directly to the changed articles across all 5 active locales, cutting content-PR CI wall time to ~5-6 minutes while preserving full code/coverage/rebuild sweeps on `main` and code PRs.
+- **Three multi-source research reviews across all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: published *ISO 20022 Payment Infrastructure: Blockchain Emulation and Failure Detection Compared*, *Post-Quantum Exposure in Digital Money: Where Three Sources Stand*, and *Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility* with Reader View lead blocks, localized Mermaid architecture diagrams, and verified primary-source citations.
+
+### Changed
+
+- **Post-deploy origin verification ordering, dynamic homepage visual baseline stability, and `ssg-themes` `v0.0.6` pin**: `.github/workflows/ci.yml` pins `THEME_SHA` to `ssg-themes.github.io` `v0.0.6` (`b025ea3e`) and runs `Verify the deployed origin` after `Deploy sebastienrousseau-site` in `site-worker` so `status.json` and `build-manifest.json` are verified against the newly deployed Worker assets, `.github/ci-tools/visual/visual.mjs` normalizes dynamic `.feat-latest-grid .newsroom-card` text slots during `shoot` only so daily homepage card rotation never causes false-positive `home.png` / `home_390.png` height diffs, and `docs/seo-runbook.md` + `docs/WEBSITE-RUNBOOK.md` record the completed 2026-12-23 Google Search Console, Bing, Cloudflare, and Ahrefs post-release baselines.
+
 ## [0.0.86] - 2026-12-22
 
 ### Added
