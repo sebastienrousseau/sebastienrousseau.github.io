@@ -108,14 +108,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Two recent papers approach ISO 20022 payments from opposite ends: one builds a blockchain framework that emulates cross-border transfers, the other engineers features to catch failures in live instant-payment systems, and both show that a standard message format is only the start of a working payment system.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Two research papers build on ISO 20022 from opposite vantage points: arXiv:2407.19283 emulates CBPR+ cross-border payment flows (`pacs.008` and `pacs.004`) on an EVM smart-contract network, while arXiv:2510.21710 extracts processing-time features from SEPA Instant Credit Transfer (SCT Inst) exchanges to localise failures inside a Clearing and Settlement Mechanism. Neither paper benchmarks against the other, and both state clear operational boundaries around finality, compliance, and sudden outages without warning signs.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Two research papers build on ISO 20022 from opposite vantage points: arXiv:2407.19283 emulates CBPR+ cross-border payment flows (<code>pacs.008</code> and <code>pacs.004</code>) on an EVM smart-contract network, while arXiv:2510.21710 extracts processing-time features from SEPA Instant Credit Transfer (SCT Inst) exchanges to localise failures inside a Clearing and Settlement Mechanism. Neither paper benchmarks against the other, and both state clear operational boundaries around finality, compliance, and sudden outages without warning signs.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>One standard, two roles.</strong> The CBPR+ study treats ISO 20022 as a message contract to replicate on-chain; the SCT Inst study treats ISO 20022 traces as telemetry for anomaly localisation.</li>
-  <li><strong>Contract logic stays scenario-dependent.</strong> Replicating `pacs.008` and `pacs.004` via `PassISOMessageAlong` events still leaves transaction finality, cross-chain interoperability, and regulatory compliance open.</li>
-  <li><strong>Processing times localise degradation.</strong> Indexing three settled-payment timing features in Elasticsearch surfaces internal component degradation (`Scenario 4`) within real-time sampling bounds (`epsilon < eta`).</li>
+  <li><strong>Contract logic stays scenario-dependent.</strong> Replicating <code>pacs.008</code> and <code>pacs.004</code> via <code>PassISOMessageAlong</code> events still leaves transaction finality, cross-chain interoperability, and regulatory compliance open.</li>
+  <li><strong>Processing times localise degradation.</strong> Indexing three settled-payment timing features in Elasticsearch surfaces internal component degradation (<code>Scenario 4</code>) within real-time sampling bounds (<code>epsilon &lt; eta</code>).</li>
   <li><strong>Sudden outages remain outside scope.</strong> Processing-time anomaly scores narrow root-cause analysis when warning signs exist, but cannot anticipate instantaneous network disconnections.</li>
 </ul>
 </aside>

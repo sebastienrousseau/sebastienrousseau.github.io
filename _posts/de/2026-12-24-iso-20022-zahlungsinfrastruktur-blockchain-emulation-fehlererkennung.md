@@ -91,14 +91,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Zwei aktuelle Studien nähern sich ISO-20022-Zahlungen von entgegengesetzten Seiten: Die eine entwickelt ein Blockchain-Framework zur Emulation grenzüberschreitender Überweisungen, die andere konstruiert Merkmale zur Fehlererkennung in produktiven Echtzeitzahlungssystemen, und beide zeigen, dass ein standardisiertes Nachrichtenformat erst der Anfang eines funktionierenden Zahlungssystems ist.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Zwei Forschungsarbeiten setzen auf ISO 20022 aus gegensätzlichen Blickwinkeln auf: arXiv:2407.19283 emuliert grenzüberschreitende CBPR+-Zahlungsflüsse (`pacs.008` und `pacs.004`) auf einem EVM-kompatiblen Smart-Contract-Netzwerk, während arXiv:2510.21710 Verarbeitungszeitmerkmale aus Nachrichtenaustauschen von SEPA Instant Credit Transfer (SCT Inst) gewinnt, um Störungen innerhalb eines Clearing- und Abwicklungsmechanismus einzugrenzen. Keine der beiden Arbeiten misst sich an der anderen, und beide benennen klare operative Grenzen hinsichtlich Endgültigkeit, Regulatorik und plötzlicher Ausfälle ohne Vorwarnzeichen.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Zwei Forschungsarbeiten setzen auf ISO 20022 aus gegensätzlichen Blickwinkeln auf: arXiv:2407.19283 emuliert grenzüberschreitende CBPR+-Zahlungsflüsse (<code>pacs.008</code> und <code>pacs.004</code>) auf einem EVM-kompatiblen Smart-Contract-Netzwerk, während arXiv:2510.21710 Verarbeitungszeitmerkmale aus Nachrichtenaustauschen von SEPA Instant Credit Transfer (SCT Inst) gewinnt, um Störungen innerhalb eines Clearing- und Abwicklungsmechanismus einzugrenzen. Keine der beiden Arbeiten misst sich an der anderen, und beide benennen klare operative Grenzen hinsichtlich Endgültigkeit, Regulatorik und plötzlicher Ausfälle ohne Vorwarnzeichen.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ein Standard, zwei Rollen.</strong> Die CBPR+-Studie behandelt ISO 20022 als Nachrichtenvertrag für die On-Chain-Nachbildung; die SCT-Inst-Studie nutzt ISO-20022-Spuren als Telemetrie zur Anomalielokalisierung.</li>
-  <li><strong>Vertragslogik bleibt szenarioabhängig.</strong> Die Nachbildung von `pacs.008` und `pacs.004` über `PassISOMessageAlong`-Events lässt Endgültigkeit, Chain-übergreifende Interoperabilität und regulatorische Compliance weiter offen.</li>
-  <li><strong>Verarbeitungszeiten grenzen Degradation ein.</strong> Die Indexierung dreier Zeitmerkmale abgewickelter Zahlungen in Elasticsearch macht interne Komponentendegradation (`Szenario 4`) innerhalb der Echtzeit-Abtastgrenze (`epsilon < eta`) sichtbar.</li>
+  <li><strong>Vertragslogik bleibt szenarioabhängig.</strong> Die Nachbildung von <code>pacs.008</code> und <code>pacs.004</code> über <code>PassISOMessageAlong</code>-Events lässt Endgültigkeit, Chain-übergreifende Interoperabilität und regulatorische Compliance weiter offen.</li>
+  <li><strong>Verarbeitungszeiten grenzen Degradation ein.</strong> Die Indexierung dreier Zeitmerkmale abgewickelter Zahlungen in Elasticsearch macht interne Komponentendegradation (<code>Szenario 4</code>) innerhalb der Echtzeit-Abtastgrenze (<code>epsilon &lt; eta</code>) sichtbar.</li>
   <li><strong>Plötzliche Ausfälle liegen außerhalb des Rahmens.</strong> Anomaliewerte auf Verarbeitungszeiten verkürzen die Ursachenanalyse bei vorhandenen Vorboten, können sofortige Verbindungsabbrüche jedoch nicht vorhersagen.</li>
 </ul>
 </aside>
