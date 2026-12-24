@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **A bankok nem a kriptográfiai leltár befejezésével válnak kvantumbiztossá. Úgy jutnak el idáig, hogy felelős vezetőt neveznek ki, egyetlen fizetési folyamatot az elejétől a végéig végigkövetnek, és arra építik a következő lépéseket, amit ez a nyomkövetés a szállítókról, a partnerekről és a közös infrastruktúráról feltár.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Szingapúr és Hongkong szabályozói elvárásokat fogalmaznak meg a kvantumbiztos felkészültséggel szemben, Hongkong bankszektora pedig 10-ből 2,3 pontot ért el a Quantum Preparedness Indexen. Az EPAA új tanulmánya szerint a haladás ott kezdődik, ahol valaki felelőssé válik; a mindenre kiterjedő leltár megakaszthatja a munkát; egyetlen fizetési folyamat feltérképezése pedig a kezdeményezéstől a klíringen át a kiegyenlítésig felszínre hozza azokat a függőségeket, amelyeket a fizetési alkalmazás elrejt.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

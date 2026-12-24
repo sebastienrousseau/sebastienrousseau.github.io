@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Badanie Bank of England i FCA pokazuje, że brytyjskie firmy finansowe kupują coraz większą część swojej AI, w tym większość systemów o wysokiej istotności, a rozumieją te kupione systemy głównie dzięki zapewnieniom dostawców i umowom, a nie dzięki dogłębnej wiedzy, jaką mają o tym, co budują same.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Czwarte badanie Bank of England i Financial Conduct Authority dotyczące AI i uczenia maszynowego w brytyjskich usługach finansowych pokazuje szersze wykorzystanie, przesunięcie w stronę generatywnej AI, powszechnych, ale głównie doradczych agentów oraz rosnący udział systemów dostawców zewnętrznych. Wdrożenia dostawców zewnętrznych odpowiadają już za 53% systemów AI o wysokiej istotności, wobec 35% w 2024 roku. W przypadku tych systemów firmy polegają głównie na zapewnieniach dostawców i umowach, a nadzór nad AI dostawców zewnętrznych był najczęściej zgłaszanym obszarem niepewności lub trudności wdrożeniowych w zakresie ładu.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

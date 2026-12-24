@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Treasuryavdelningar har ägnat ett decennium åt att digitalisera betalningar, men bara 39 % beskriver sina system som till största delen eller helt automatiserade, och det är i det gapet som likviditet i realtid, utan gränser och med motståndskraft vinns eller förloras.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> 87 % av organisationerna har viss automatisering inom treasury, men bara 39 % kallar sina system till största delen eller helt automatiserade, och manuell hantering är den största smärtpunkten för betalningsinfrastrukturen i en undersökning från J.P. Morgan och ASUG med 107 svarande. Skiftet mot likviditet i realtid, utan gränser och med motståndskraft hänger på att gapet sluts, samtidigt som snabbare transaktioner ger större risk och AI-drivna bedrägerier ökar.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

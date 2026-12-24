@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **天球全息提出，平直时空中的引力S矩阵是一个二维共形场论中的关联函数。认真对待这一提议的最有力理由在于：早在有人写下这一对偶之前，对称性、软定理和可观测的记忆效应就已经在讲述同一个故事。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 天球全息提出，引力S矩阵与天球上共形场论的关联函数之间存在对偶。其动机来自渐近对称性，而渐近对称性与记忆效应和软定理等价。天球振幅的变换方式与CFT关联函数相同，其极点和留数携带物理信息，Ward恒等式则给出共线数据的递推关系。关于自旋记忆和色记忆的实验问题仍未解决。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

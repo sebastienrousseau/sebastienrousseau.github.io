@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code, libsignal için yaklaşık 6,3 milyon satır makine tarafından denetlenmiş Lean ispatı yazmak üzere AI ajan ekipleri kullandı; bu ispatların konusu ise değiştirilmemiş, derlenmiş ikili dosyanın kendisi.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code, gerçek dünya yazılımlarının biçimsel spesifikasyonu ve doğrulaması için çok ajanlı bir çerçevedir. Signal protokolünün referans uygulaması olan libsignal'e uygulandığında, yaklaşık 27.000 satır güvenilen spesifikasyon ve AArch64 semantiği üzerine kurulu, yaklaşık 6,3 milyon satır Lean ispatı üretti. İspatlar kuantum sonrası PQXDH el sıkışmasını ve Triple Ratchet'i kapsıyor. Asıl ilginç olan güven modeli: ajanlara güvenilmiyor, hakem Lean çekirdeği, önemli olan ise insan tarafından onaylanmış spesifikasyon.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A DBS és az EY 422 pénzügyi vezetőre kiterjedő tanulmánya szerint a treasury már nem működtethető egyetlen banki modellel, devizával vagy fizetési infrastruktúrával. A legerősebb bizonyíték: a vezetők a likviditási, FX- és banki döntéseket ma már folyosónként bontják szét, és sokan már most több devizát tartanak.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A DBS megbízásából az EY által készített, 11 piac 422 vezetőjére kiterjedő tanulmány szerint a treasury összetettsége egyszerre több fronton nő. A vezetők a likviditási, devizapiaci (FX) és banki igényeket ma már folyosóról folyosóra értékelik. A jövő működési modellje többdevizás, több eszközre épülő és több csatornás, a vezetők pedig azt várják a bankoktól, hogy átláthatóságot, kapcsolódást és tanácsadást nyújtó partnerként lépjenek fel.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

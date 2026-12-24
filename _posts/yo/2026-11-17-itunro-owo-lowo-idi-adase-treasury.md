@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Àwọn ẹgbẹ́ treasury ti lo ọdún mẹ́wàá láti sọ ìsanwó di oní-dígítà, síbẹ̀ 39% péré ló sọ pé ètò wọn ń ṣiṣẹ́ láìfọwọ́kàn ní ọ̀pọ̀lọpọ̀ tàbí pátápátá, àlàfo yìí sì ni ibi tí a ó ti jèrè tàbí pàdánù owó lọ́wọ́ ní àkókò gidi, láìní ààlà, tí ó sì dúró ṣinṣin.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% àwọn ilé-iṣẹ́ sọ pé wọ́n ní àdáṣe díẹ̀ nínú treasury, ṣùgbọ́n 39% péré ló pe ètò wọn ní àdáṣe ní ọ̀pọ̀lọpọ̀ tàbí pátápátá, iṣẹ́ ọwọ́ sì ni ìṣòro tí ó tóbi jù lọ fún ìsanwó nínú ìwádìí J.P. Morgan àti ASUG lórí àwọn olùdáhùn 107. Ìyípadà sí owó lọ́wọ́ ní àkókò gidi, láìní ààlà, tí ó sì dúró ṣinṣin dá lórí dídí àlàfo yẹn, nígbà tí ìdúnàádúrà tí ó yára ń mú ewu tí ó pọ̀ sí i wá, jìbìtì tí AI ń darí sì ń pọ̀ sí i.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

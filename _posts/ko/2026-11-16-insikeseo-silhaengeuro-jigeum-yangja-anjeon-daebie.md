@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **은행은 암호 자산 목록을 완성한다고 해서 양자 안전에 도달하지 않습니다. 책임 임원을 지정하고, 결제 흐름 하나를 처음부터 끝까지 추적하고, 그 추적이 벤더, 거래상대방, 공동 인프라에 관해 드러낸 사실을 바탕으로 다음에 할 일을 정할 때 도달합니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 싱가포르와 홍콩의 규제당국이 양자 안전 대비에 대한 기대 수준을 제시하고 있으며, 홍콩 은행권은 양자 대비 지수(Quantum Preparedness Index)에서 10점 만점에 2.3점을 받았습니다. 아시아 신흥결제협회(EPAA)의 새 백서는 누군가 책임을 맡을 때 진전이 시작되고, 빠짐없는 목록 작성은 작업을 멈춰 세울 수 있으며, 단일 결제 흐름을 개시부터 청산·결제까지 매핑하면 결제 애플리케이션이 가리고 있는 의존성이 드러난다고 주장합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

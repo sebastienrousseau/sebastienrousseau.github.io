@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **DBS ve EY'nin 422 finans lideriyle yaptığı çalışma, hazine fonksiyonunun artık tek bir bankacılık modeli, tek bir para birimi ya da tek bir ödeme altyapısıyla yönetilemediğini gösteriyor. En güçlü kanıt, liderlerin likidite, kur ve bankacılık kararlarını artık koridor bazında ayırması ve kaçının şimdiden birden fazla para birimi tuttuğu.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> DBS'in görevlendirmesiyle EY'nin yürüttüğü ve 11 pazardaki 422 lideri kapsayan bir çalışma, hazinedeki karmaşıklığın aynı anda birkaç cephede arttığını ortaya koyuyor. Liderler likidite, kur (FX) ve bankacılık ihtiyaçlarını artık koridor koridor değerlendiriyor. Geleceğin işletim modeli çoklu para birimli, çoklu enstrümanlı ve çoklu kanallı; liderler bankaların görünürlük, bağlantı ve danışmanlık sunan ortaklar gibi davranmasını istiyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

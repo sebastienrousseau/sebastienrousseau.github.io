@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code lo àwọn ẹgbẹ́ AI agents láti kọ nǹkan bí ìlà mílíọ̀nù 6.3 ti Lean proof tí ẹ̀rọ ti ṣàyẹ̀wò fún libsignal, binary tí a kó jọ láìsí àyípadà sì ni ohun tí àwọn proof náà ń sọ nípa rẹ̀.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code jẹ́ framework olónírúurú agents fún formal specification àti verification ti software gidi. Nígbà tí a lò ó fún libsignal, reference implementation ti Signal protocol, ó ṣe nǹkan bí ìlà mílíọ̀nù 6.3 ti Lean proof tí ó dúró lórí nǹkan bí ìlà 27,000 ti specifications tí a gbẹ́kẹ̀lé àti AArch64 semantics. Àwọn proof náà bo PQXDH handshake post-quantum àti Triple Ratchet. Trust model ni apá tí ó fani mọ́ra: a kò gbẹ́kẹ̀lé àwọn agents, kernel ti Lean ni onídàájọ́, specification tí ènìyàn ti ṣàyẹ̀wò sì ni ohun tí ó ṣe pàtàkì.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

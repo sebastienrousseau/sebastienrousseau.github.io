@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Itinuturo ng pag-aaral ng DBS at EY sa 422 finance leader ang isang treasury function na hindi na mapapatakbo mula sa iisang banking model, currency o payment rail. Ang pinakamatibay na ebidensya ay kung paano hinahati na ngayon ng mga lider ang mga desisyon sa liquidity, FX at banking ayon sa corridor, at kung ilan na ang may hawak ng higit sa isang currency.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ayon sa isang pag-aaral na ipinagawa ng DBS at isinagawa ng EY, na sumaklaw sa 422 lider sa 11 merkado, sabay-sabay na tumataas ang complexity ng treasury sa maraming larangan. Tinitimbang na ngayon ng mga lider ang pangangailangan sa liquidity, FX at banking nang isa-isang corridor. Multi-currency, multi-instrument at multi-modal ang operating model sa hinaharap, at gusto ng mga lider na kumilos ang mga bangko bilang partner na nag-aalok ng visibility, connectivity at payo.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

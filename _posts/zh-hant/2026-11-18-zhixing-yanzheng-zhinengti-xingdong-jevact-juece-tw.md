@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **多數智能體迴圈會在模型一提出工具呼叫時就立即執行；JevAct 的結果顯示，在執行前設置一道低成本、以機率為基礎的檢查點，可以讓使用工具的智能體更可靠，但效益因基準測試而有顯著差異。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong>JevAct 是一套執行期驗證框架，會在選定的智能體行動執行前加以攔截，並回傳針對性的回饋，讓智能體在有限次數內修正。它結合了針對工具狀態的可執行檢查，以及一個名為 Kev 的僅預填（prefill-only）決策模型。與使用相同智能體 LLM 的 ReAct 執行框架相比，在 Telecom 上測試的八個智能體，在「至少一次成功」與「三次執行皆成功」兩項指標上全部進步；在 BFCL 上的九個智能體，三次執行皆成功的比率全部提升，但至少一次成功的結果好壞參半；Airline 的效果較小，且因智能體而異。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

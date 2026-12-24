@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **英格兰银行与FCA的调查显示，英国金融机构外购的AI占比持续上升，其中包括大部分高重要性系统；而机构了解这些外购系统，主要依靠供应商保证和合同，而非它们对自建系统所掌握的深入认识。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>英格兰银行与英国金融行为监管局（FCA）第四次针对英国金融服务业人工智能与机器学习的调查显示：AI使用更加广泛，重心转向生成式AI，智能体部署普遍但以辅助为主，第三方系统占比持续上升。第三方实施如今占高重要性AI系统的53%，2024年为35%。对于这些系统，机构主要依靠供应商保证和合同；而对第三方AI的监督，是最常被报告的治理不确定性或实施难题。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

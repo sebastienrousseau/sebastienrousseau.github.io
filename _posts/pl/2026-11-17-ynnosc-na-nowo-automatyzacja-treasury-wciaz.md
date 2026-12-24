@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Działy treasury od dekady cyfryzują płatności, a mimo to tylko 39% organizacji określa swoje systemy jako w większości lub w pełni zautomatyzowane. To w tej luce rozstrzygnie się, kto zyska płynność w czasie rzeczywistym, transgraniczną i odporną.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% organizacji deklaruje pewien poziom automatyzacji treasury, ale tylko 39% uznaje swoje systemy za w większości lub w pełni zautomatyzowane, a ręczne przetwarzanie jest największym problemem infrastruktury płatniczej w badaniu J.P. Morgan i ASUG obejmującym 107 respondentów. Przejście do płynności w czasie rzeczywistym, transgranicznej i odpornej zależy od zamknięcia tej luki, a szybsze transakcje niosą większe ryzyko, przy rosnącej liczbie oszustw napędzanych przez AI.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

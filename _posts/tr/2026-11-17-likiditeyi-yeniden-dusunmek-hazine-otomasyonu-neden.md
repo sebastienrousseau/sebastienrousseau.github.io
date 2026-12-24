@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Hazine ekipleri on yıldır ödemeleri dijitalleştiriyor; ancak yalnızca %39'u sistemlerini büyük ölçüde ya da tamamen otomatik olarak tanımlıyor. Gerçek zamanlı, sınır ötesi ve dayanıklı likiditenin kazanılacağı ya da kaybedileceği yer tam da bu açık.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> J.P. Morgan ve ASUG'un 107 katılımcıyla yürüttüğü ankete göre kuruluşların %87'si hazinede bir düzeyde otomasyon bildiriyor, ancak yalnızca %39'u sistemlerini büyük ölçüde ya da tamamen otomatik olarak nitelendiriyor; ödemelerdeki en büyük sorun da manuel işlem. Gerçek zamanlı, sınır ötesi ve dayanıklı likiditeye geçiş bu açığın kapanmasına bağlı. Öte yandan daha hızlı işlemler daha büyük risk getiriyor ve yapay zekâ destekli dolandırıcılık artıyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

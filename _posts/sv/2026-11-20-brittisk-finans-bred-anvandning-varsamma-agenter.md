@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Åttiosex procent av de tillfrågade företagen använder nu AI, men de mer avslöjande siffrorna ligger under rubriken: de flesta driftsatta agenter ger råd i stället för att agera, externa leverantörer står för en växande andel av de system som betyder mest, och tillsynen över dessa leverantörer är den styrningsutmaning företagen oftast rapporterar.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> I en undersökning 2026 av 196 företag rapporterade 86 % att de använder AI, upp från 75 % 2024. Generativ AI utgjorde 56 % av de rapporterade systemen, 80 % av dem som besvarade hela undersökningen driver agenter för beslutsstöd, och bara 2 % driftsätter agenter med bred autonomi. Tredjepartsimplementationer står för 53 % av systemen med hög väsentlighet, upp från 35 %, medan löpande övervakning rapporteras av bara ungefär hälften av företagen.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

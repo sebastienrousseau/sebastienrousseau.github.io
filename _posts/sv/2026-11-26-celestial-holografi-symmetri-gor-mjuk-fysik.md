@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Celestial holografi föreslår att den gravitationella S-matrisen i platt rum är en korrelator i en tvådimensionell konform fältteori. Det starkaste skälet att ta förslaget på allvar är att symmetrier, mjuka teorem och observerbara minneseffekter redan berättade samma historia innan någon skrev ner dualiteten.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Celestial holografi föreslår en dualitet mellan den gravitationella S-matrisen och korrelatorer i en konform fältteori på himmelssfären. Motivationen kommer från asymptotiska symmetrier, som är ekvivalenta med minneseffekter och mjuka teorem. Celestial amplituder transformerar som CFT-korrelatorer, deras poler och residyer bär fysikalisk information, och Wardidentiteter ger rekursionsrelationer för kollineära data. Experimentella frågor om spinnminne och färgminne är fortfarande öppna.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

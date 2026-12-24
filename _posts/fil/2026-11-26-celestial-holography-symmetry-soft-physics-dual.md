@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Iminumungkahi ng celestial holography na ang gravitational S-matrix sa flat space ay isang correlator sa isang two-dimensional conformal field theory. Ang pinakamatibay na dahilan para seryosohin ito: iisang kuwento na ang sinasabi ng symmetries, soft theorems at mga nakikitang memory effect bago pa may sumulat ng duality.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Nagmumungkahi ang celestial holography ng duality sa pagitan ng gravitational S-matrix at ng mga correlator sa isang conformal field theory sa celestial sphere. Nagmumula ang motibasyon sa asymptotic symmetries, na katumbas ng memory effects at soft theorems. Nagta-transform ang celestial amplitudes na parang CFT correlators, may dalang pisikal na impormasyon ang kanilang poles at residues, at nagbibigay ang Ward identities ng recursion relations para sa collinear data. Bukas pa ang mga eksperimental na tanong tungkol sa spin memory at colour memory.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **86 Prozent der befragten Firmen nutzen inzwischen KI, doch die aufschlussreicheren Zahlen liegen unter dieser Schlagzeile: Die meisten eingesetzten Agents beraten, statt zu handeln, externe Anbieter stellen einen wachsenden Anteil der wichtigsten Systeme, und die Aufsicht über diese Anbieter ist die Governance-Herausforderung, die Firmen am häufigsten nennen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> In einer Umfrage von 2026 unter 196 Firmen gaben 86 % an, KI zu nutzen, gegenüber 75 % im Jahr 2024. Generative KI macht 56 % der gemeldeten Systeme aus, 80 % der Teilnehmer an der vollständigen Umfrage betreiben Agents zur Entscheidungsunterstützung, und nur 2 % setzen Agents mit weitgehender Autonomie ein. Implementierungen von Drittanbietern stellen 53 % der Systeme mit hoher Wesentlichkeit, nach 35 %, während nur rund die Hälfte der Firmen eine laufende Überwachung meldet.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

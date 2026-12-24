@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Süperiletken kedi kübitleri üzerinde RSA-2048'i çarpanlarına ayırmak için uçtan uca bir kaynak tahmini, alan zamana karşılık takas edildiğinde makineyi yaklaşık 611.000 kedi kübiti ve 1,25 saat olarak hesaplıyor. Bit çevirmesi olmadığı varsayımı, yaklaşık 100 yıllık bir bit çevirme süresine karşılık geliyor; ek bir kod katmanıyla bu süreyi yaklaşık bir saate indirmek, tahmini maliyeti yaklaşık 45.000 kedi kübitine çıkarıyor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Shor algoritmasının süperiletken kedi kübitleri üzerinde derlenmiş, uçtan uca tahmini, RSA-2048 için yaklaşık 611.000 kedi kübiti ve 1,25 saat veriyor. Ara bir kıyaslama noktası olan FFDLP-512, yaklaşık 6.700 kedi kübiti ve 21 dakika gerektiriyor. Bit çevirme gereksinimini yaklaşık 100 yıldan yaklaşık bir saate gevşetmenin, ek bir birleştirme katmanı olarak mesafe-3 bir bit çevirme kodu kullanılarak, RSA-2048'in maliyetini yaklaşık 45.000 kedi kübitine çıkaracağı tahmin ediliyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

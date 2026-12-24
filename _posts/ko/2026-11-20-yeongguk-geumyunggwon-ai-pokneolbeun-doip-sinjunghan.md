@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **조사에 참여한 기업의 86%가 이제 AI를 사용합니다. 그러나 더 많은 것을 말해 주는 숫자는 이 헤드라인 아래에 있습니다. 배포된 에이전트 대부분은 실행하지 않고 조언하며, 가장 중요한 시스템에서 외부 공급업체가 차지하는 비중은 커지고 있고, 그 공급업체에 대한 감독은 기업이 가장 자주 꼽는 거버넌스 과제입니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 196개 기업을 대상으로 한 2026년 조사에서 86%가 AI를 사용한다고 답했으며, 이는 2024년의 75%에서 상승한 수치입니다. 생성형 AI는 보고된 시스템의 56%를 차지했고, 전체 설문 응답 기업의 80%가 의사결정 지원 에이전트를 운영하며, 광범위한 자율성을 갖춘 에이전트를 배포한 곳은 2%에 불과합니다. 제3자 구현은 고중요도 시스템의 53%를 차지해 35%에서 상승했지만, 지속적 모니터링을 보고한 기업은 절반 정도에 그칩니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

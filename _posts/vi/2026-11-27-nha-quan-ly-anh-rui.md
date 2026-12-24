@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Các cơ quan quản lý Anh đã công bố những thông lệ hiệu quả về rủi ro an ninh mạng liên quan đến lượng tử, và thông điệp trung tâm của họ là: quản lý rủi ro này đòi hỏi nhiều hơn việc áp dụng các thuật toán mật mã mới. Nó cần một bản kiểm kê, một kế hoạch, những người chịu trách nhiệm rõ ràng và một tầm nhìn nhiều năm.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ngày 19 tháng 11 năm 2026, PRA, FCA và Ngân hàng Trung ương Anh cùng công bố các thông lệ hiệu quả về quản lý rủi ro an ninh mạng liên quan đến lượng tử. Chúng không thuộc các kỳ vọng chính thức của cơ quan quản lý, nhưng vạch ra một lộ trình rõ ràng: quản trị và chiến lược, kiểm kê mật mã và phân tích rủi ro, chuyển đổi theo từng giai đoạn, rồi kiểm thử, phối hợp với bên thứ ba và giám sát liên tục. Văn bản gọi công việc này là một hoạt động liên tục chứ không phải một đợt chuyển đổi một lần.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

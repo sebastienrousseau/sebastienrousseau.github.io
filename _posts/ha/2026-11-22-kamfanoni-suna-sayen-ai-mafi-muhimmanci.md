@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Binciken Bank of England da FCA ya nuna kamfanonin kuɗi na UK suna sayen ƙarin kaso na AI ɗinsu, har da yawancin tsarin high-materiality, kuma suna fahimtar waɗannan tsarin da aka saya galibi ta hanyar vendor assurance da kwangiloli, ba ta zurfin ilimin da suke da shi kan abin da suke ginawa da kansu ba.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Bincike na huɗu na Bank of England da Financial Conduct Authority kan AI da machine learning a fannin hada-hadar kuɗi na UK ya nuna amfani mai faɗi, karkata zuwa generative AI, agents da suka yaɗu amma galibi masu ba da shawara ne, da ƙaruwar kason tsarin ɓangare na uku (third-party). Third-party implementations yanzu sun kai 53% na tsarin AI na high-materiality, sama da 35% a 2024. Kan waɗannan tsarin, kamfanoni sun dogara ne galibi kan vendor assurance da kwangiloli, kuma sa ido kan AI na ɓangare na uku shi ne fannin rashin tabbas na gudanarwa ko ƙalubalen aiwatarwa da aka fi ambata.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

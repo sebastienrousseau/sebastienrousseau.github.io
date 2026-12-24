@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Zesentachtig procent van de ondervraagde instellingen gebruikt inmiddels AI, maar de veelzeggender cijfers liggen onder die kop: de meeste ingezette agents adviseren in plaats van te handelen, externe leveranciers leveren een groeiend deel van de systemen die er het meest toe doen, en het toezicht op die leveranciers is de governance-uitdaging die instellingen het vaakst noemen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> In een enquête uit 2026 onder 196 instellingen meldde 86% AI te gebruiken, tegen 75% in 2024. Generatieve AI was goed voor 56% van de gemelde systemen, 80% van de respondenten op de volledige enquête heeft agents voor beslissingsondersteuning draaien, en slechts 2% zet agents met brede autonomie in. Implementaties van derden zijn goed voor 53% van de systemen met hoge materialiteit, tegen 35% eerder, terwijl slechts ongeveer de helft van de instellingen doorlopende monitoring meldt.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Az RSA-2048 szupravezető macskaqubiteken történő faktorizálására készült teljes körű erőforrásbecslés szerint a gép mintegy 611 000 macskaqubittel 1,25 óra alatt végez, ha a teret időre cseréljük. A bitflip-mentesség feltételezése nagyjából 100 éves bitflip-időnek felel meg; ha egy további kódréteggel ezt körülbelül egy órára lazítjuk, a becsült költség mintegy 45 000 macskaqubitre nő.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Shor algoritmusának szupravezető macskaqubitekre lefordított, teljes körű becslése szerint az RSA-2048-hoz mintegy 611 000 macskaqubit és 1,25 óra kell. Egy köztes viszonyítási pont, az FFDLP-512, mintegy 6 700 macskaqubitet és 21 percet igényel. Ha a bitflip-követelményt nagyjából 100 évről körülbelül egy órára lazítjuk, egy 3-as távolságú bitflip-kódot további konkatenációs rétegként használva, a becslés szerint az RSA-2048 költsége mintegy 45 000 macskaqubitre nő.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

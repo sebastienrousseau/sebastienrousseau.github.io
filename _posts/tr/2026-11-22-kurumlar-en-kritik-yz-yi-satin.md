@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Bank of England ve FCA anketi, İngiliz finans kurumlarının YZ'lerinin giderek artan bir payını, yüksek önemlilikteki sistemlerinin çoğu dahil, satın aldığını gösteriyor. Kurumlar bu satın alınan sistemleri, kendi geliştirdiklerine dair taşıdıkları derin bilgiyle değil, büyük ölçüde tedarikçi güvencesi ve sözleşmeler üzerinden anlıyor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Bank of England ve Financial Conduct Authority'nin (FCA) Birleşik Krallık finansal hizmetlerinde yapay zekâ (YZ) ve makine öğrenmesi üzerine dördüncü anketi; daha yaygın kullanımı, üretken YZ'ye kaymayı, yaygın ama çoğunlukla danışman rolündeki ajanları ve üçüncü taraf sistemlerin büyüyen payını raporluyor. Üçüncü taraf uygulamaları artık yüksek önemlilikteki YZ sistemlerinin %53'ünü oluşturuyor; 2024'te bu oran %35'ti. Kurumlar bu sistemler için ağırlıklı olarak tedarikçi güvencesine ve sözleşmelere dayanıyor; üçüncü taraf YZ'nin gözetimi de yönetişim belirsizliği ya da uygulama güçlüğü olarak en sık bildirilen alan oldu.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

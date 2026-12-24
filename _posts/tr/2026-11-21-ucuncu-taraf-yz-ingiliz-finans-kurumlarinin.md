@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ankete katılan İngiliz finans kurumlarında YZ kullanımı %86'ya ulaştı; ancak en önemli rakamlar başlığın altında: yüksek önemlilikteki sistemlerin yarısından fazlasını artık üçüncü taraflar sağlıyor ve bunların gözetimi, kurumların en sık bildirdiği yönetişim sorunu.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Bank of England ve FCA'nın 2026 anketinde katılımcıların %86'sı yapay zekâ (YZ) kullandığını bildirdi; 2024'te bu oran %75'ti. Üçüncü taraf uygulamaları yüksek önemlilikteki YZ sistemlerinin %53'ünü oluşturdu (önceki oran %35) ve üçüncü taraf YZ sistemlerinin gözetimi, yönetişim belirsizliği ya da uygulama güçlüğü olarak en sık bildirilen alan oldu. Ajanlar yaygın; ancak geniş özerkliğe sahip ajan bildiren katılımcıların oranı yalnızca %2.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

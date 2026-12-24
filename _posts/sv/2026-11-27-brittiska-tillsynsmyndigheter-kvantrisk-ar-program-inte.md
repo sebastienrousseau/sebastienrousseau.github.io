@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Brittiska tillsynsmyndigheter har publicerat effektiv praxis för kvantrelaterad cyberrisk, och deras centrala budskap är att hanteringen kräver mer än nya kryptografiska algoritmer: den kräver en inventering, en plan, ansvariga ägare och ett flerårigt perspektiv.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Den 19 november 2026 publicerade PRA, FCA och Bank of England gemensamt effektiv praxis för hantering av kvantrelaterad cyberrisk. Den ingår inte i myndigheternas formella förväntningar, men den beskriver en tydlig båge: styrning och strategi, en kryptografisk inventering och riskanalys, etappvis migrering och därefter testning, samordning med tredje part och löpande uppföljning. Publikationen kallar arbetet en pågående verksamhet, inte en engångsmigrering.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

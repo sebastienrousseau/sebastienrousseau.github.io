@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Satu tugas dihadkan oleh keupayaan model, tetapi pelbagai tugas dihadkan oleh perhatian manusia, dan penyelesaiannya ialah seni bina, bukan model yang lebih baik.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ejen arus perdana melayan satu sesi terasing sebagai unit kerja, jadi seseorang akhirnya menjadi penjadual bagi tugas selari. Penulis mencadangkan Super-agent: satu entiti berterusan yang dibina atas seni bina dua peringkat, dengan lapisan Router berumur panjang yang mengendalikan semua interaksi manusia dan lapisan Worker dengan konteks terasing yang menjalankan tugas secara serentak.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

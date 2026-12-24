@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Bank tidak menjadi selamat kuantum dengan menyiapkan inventori kriptografi. Mereka sampai ke tahap itu dengan melantik seorang eksekutif yang bertanggungjawab, menjejak satu aliran pembayaran dari hujung ke hujung, dan menggunakan apa yang didedahkan oleh jejakan itu tentang vendor, pihak berlawanan dan infrastruktur bersama untuk memutuskan langkah seterusnya.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pengawal selia di Singapura dan Hong Kong sedang menetapkan jangkaan bagi kesediaan selamat kuantum, dan sektor perbankan Hong Kong mencatat skor 2.3 daripada 10 dalam Indeks Kesediaan Kuantum (Quantum Preparedness Index). Kertas putih baharu EPAA berhujah bahawa kemajuan bermula apabila seseorang dipertanggungjawabkan, bahawa inventori yang menyeluruh boleh membantutkan kerja, dan bahawa pemetaan satu aliran pembayaran dari permulaan hingga penjelasan dan penyelesaian mendedahkan kebergantungan yang tersembunyi di sebalik aplikasi pembayaran.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

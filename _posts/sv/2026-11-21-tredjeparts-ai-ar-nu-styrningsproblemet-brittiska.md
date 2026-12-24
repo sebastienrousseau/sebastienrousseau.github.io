@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AI-användningen bland de tillfrågade brittiska finansföretagen har nått 86 %, men de siffror som betyder mest ligger under rubriken: tredje part levererar nu mer än hälften av systemen med hög väsentlighet, och tillsynen över dem är den styrningsutmaning företagen oftast rapporterar.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> I Bank of Englands och FCA:s undersökning 2026 rapporterade 86 % av respondenterna att de använder AI, upp från 75 % 2024. Tredjepartsimplementationer stod för 53 % av AI-systemen med hög väsentlighet, upp från 35 %, och tillsyn över tredjeparts-AI-system var det vanligast rapporterade området för osäkerhet i styrningen eller utmaningar i genomförandet. Agenter är utbredda, men bara 2 % av respondenterna rapporterade agenter med bred autonomi.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

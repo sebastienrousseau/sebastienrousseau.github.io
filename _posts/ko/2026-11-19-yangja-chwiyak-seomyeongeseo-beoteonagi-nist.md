@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547은 양자내성암호로의 전환을 한 번의 교체가 아니라 길고 고르지 않은 엔지니어링 프로그램으로 다루며, 디지털 서명에 관한 내용이 그 이유를 보여 줍니다. 기존 알고리즘은 모두 쇼어 알고리즘(Shor's Algorithm)에 취약하고, 새 알고리즘은 여러 형태로 나뉘며, 과거의 암호 전환 사례는 이 작업에 10년에서 20년이 걸린다고 말합니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> NIST 내부 보고서 NIST IR 8547 "Transition to Post-Quantum Cryptography Standards"는 조직이 양자 취약 알고리즘에서 양자내성 디지털 서명 알고리즘과 키 설정 방식으로 어떻게 전환할지를 설명합니다. 역사적으로 표준화에서 완전한 통합까지는 10년에서 20년이 걸릴 수 있으며, '지금 수집하고 나중에 해독하기(harvest now, decrypt later)' 위협은 전환이 시급한 주된 이유 가운데 하나입니다. 서명 분야에서는 FIPS 204(ML-DSA)와 FIPS 205(SLH-DSA)가 양자내성 표준이며, FALCON에서 파생된 FIPS가 개발 중입니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

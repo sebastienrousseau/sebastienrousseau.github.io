@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **הפרסום המשותף של ה-PRA, ה-FCA ו-Bank of England מ-19 בנובמבר 2026 טוען שה-AI מצמצם את העלות, המיומנות והזמן שגורמי איום צריכים כדי לגלות פגיעויות ולנצל אותן, ולכן על החברות לעבור מניהול פגיעויות מסורתי לניהול חשיפות רציף וללמוד לפעול במהירות מכונה.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="תקציר המאמר">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> ה-Prudential Regulation Authority, ה-Financial Conduct Authority ו-Bank of England פרסמו במשותף פרקטיקות אפקטיביות לניהול חוסן סייבר וסיכונים הקשורים לבינה מלאכותית. הפרקטיקות אינן חלק מהציפיות הפורמליות של הרגולטורים, אבל הן מתארות שינוי: ה-AI מצמצם את העלות, המיומנות והזמן שגורמי איום צריכים, ולכן האתגרים המרכזיים של החברות הופכים לתעדוף, אימות, תיקון והתאוששות מאיומים במהירות מכונה, החל בזיהוי החשיפות שלהן.</p>
 <p class="post-lead-heading"><strong>עיקרי הדברים</strong></p>

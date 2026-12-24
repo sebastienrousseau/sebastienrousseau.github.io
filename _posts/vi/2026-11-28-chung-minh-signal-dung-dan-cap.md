@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code dùng các nhóm tác nhân AI viết khoảng 6,3 triệu dòng chứng minh Lean được máy kiểm tra cho libsignal, và đối tượng của các chứng minh đó là chính tệp nhị phân đã biên dịch, không hề sửa đổi.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code là một khung đa tác nhân cho việc đặc tả và kiểm chứng hình thức phần mềm thực tế. Áp dụng cho libsignal, bản triển khai tham chiếu của giao thức Signal, khung này tạo ra khoảng 6,3 triệu dòng chứng minh Lean dựa trên khoảng 27.000 dòng đặc tả được tin cậy và ngữ nghĩa AArch64. Các chứng minh bao quát handshake hậu lượng tử PQXDH và Triple Ratchet. Điểm đáng chú ý là mô hình tin cậy: tác nhân không được tin, nhân Lean là trọng tài, và đặc tả do con người thẩm định mới là thứ quyết định.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

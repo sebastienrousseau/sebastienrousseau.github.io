@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Pojedyncze zadanie ogranicza możliwość modelu, ale wielozadaniowość ogranicza uwaga człowieka, a rozwiązaniem jest architektura, a nie lepszy model.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Popularne rozwiązania agentowe traktują jedną izolowaną sesję jako jednostkę pracy, więc to człowiek staje się harmonogramem zadań równoległych. Autorzy proponują Super-agenta: jeden ciągły byt zbudowany na architekturze dwupoziomowej, z długo żyjącą warstwą Router obsługującą całą interakcję z człowiekiem i izolowaną kontekstowo warstwą Worker, która wykonuje zadania współbieżnie.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

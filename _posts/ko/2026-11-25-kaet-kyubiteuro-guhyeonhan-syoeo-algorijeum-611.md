@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **초전도 캣 큐비트에서 RSA-2048을 소인수분해하는 엔드투엔드 자원 추정은 공간을 시간과 맞바꿀 경우 약 611,000개의 캣 큐비트와 1.25시간을 제시합니다. 비트 플립이 없다는 가정은 약 100년의 비트 플립 시간에 해당하며, 추가 코드 계층으로 이를 약 1시간으로 완화하면 추정 비용은 약 45,000개의 캣 큐비트로 늘어납니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 초전도 캣 큐비트에서 쇼어 알고리즘을 컴파일한 엔드투엔드 추정은 RSA-2048에 약 611,000개의 캣 큐비트와 1.25시간을 제시합니다. 중간 벤치마크인 FFDLP-512에는 약 6,700개의 캣 큐비트와 21분이 필요합니다. 거리 3 비트 플립 코드를 추가 연접 계층으로 사용해 비트 플립 요구 조건을 약 100년에서 약 1시간으로 완화하면, RSA-2048의 비용은 약 45,000개의 캣 큐비트로 늘어나는 것으로 추정됩니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

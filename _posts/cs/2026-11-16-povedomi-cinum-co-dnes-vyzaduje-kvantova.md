@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Banky se ke kvantové bezpečnosti nedostanou tím, že dokončí inventuru kryptografie. Dostanou se k ní tak, že jmenují odpovědného člena vedení, zmapují jeden platební tok od začátku do konce a podle toho, co toto mapování odhalí o dodavatelích, protistranách a sdílené infrastruktuře, rozhodnou o dalším postupu.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Regulátoři v Singapuru a Hongkongu stanovují očekávání v oblasti kvantové připravenosti a hongkongský bankovní sektor získal v indexu Quantum Preparedness Index 2,3 bodu z 10. Nová studie EPAA tvrdí, že pokrok začíná ve chvíli, kdy za věc někdo převezme odpovědnost, že vyčerpávající inventura může práci zablokovat a že zmapování jediného platebního toku od zadání přes zúčtování až po vypořádání odhalí závislosti, které platební aplikace skrývá.</p>
 <p class="post-lead-heading"><strong>Klíčová zjištění</strong></p>

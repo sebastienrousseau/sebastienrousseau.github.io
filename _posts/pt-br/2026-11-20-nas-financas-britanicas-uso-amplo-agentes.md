@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Oitenta e seis por cento das empresas pesquisadas já usam IA, mas os números mais reveladores estão abaixo da manchete: a maioria dos agentes em produção aconselha em vez de agir, fornecedores externos respondem por uma fatia crescente dos sistemas que mais importam, e a supervisão desses fornecedores é o desafio de governança que as empresas mais relatam.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Em uma pesquisa de 2026 com 196 empresas, 86% relataram usar IA, ante 75% em 2024. A IA generativa respondeu por 56% dos sistemas relatados, 80% dos respondentes da pesquisa completa operam agentes de apoio à decisão e apenas 2% usam agentes com ampla autonomia. Implementações de terceiros respondem por 53% dos sistemas de alta materialidade, ante 35%, enquanto o monitoramento contínuo é relatado por apenas cerca de metade das empresas.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

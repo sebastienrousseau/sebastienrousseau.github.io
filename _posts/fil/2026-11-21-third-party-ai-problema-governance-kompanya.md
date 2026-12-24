@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Umabot na sa 86% ang paggamit ng AI sa mga sinarbey na kompanya sa pananalapi sa UK, pero nasa ilalim ng headline ang mga numerong pinakamahalaga: third party na ang nagsu-supply ng mahigit kalahati ng mga high-materiality system, at ang pangangasiwa sa mga ito ang hamon sa governance na pinakamadalas iulat ng mga kompanya.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Sa sarbey ng Bank of England at FCA noong 2026, 86% ng mga sumagot ang nag-ulat na gumagamit ng AI, mula 75% noong 2024. Ang mga third-party implementation ay 53% ng mga high-materiality AI system, mula 35%, at ang pangangasiwa sa mga third-party AI system ang pinakamadalas iulat na lugar ng kawalang-katiyakan sa governance o hamon sa implementasyon. Laganap ang agents, pero 2% lang ng mga sumagot ang nag-ulat ng agents na may malawak na autonomy.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

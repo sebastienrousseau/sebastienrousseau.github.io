@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **천구 홀로그래피는 평탄 시공간의 중력 S-행렬이 2차원 등각장론의 상관함수라고 제안합니다. 이 제안을 진지하게 받아들여야 할 가장 강력한 이유는, 누군가 쌍대성을 적어 내리기 전부터 대칭성, 소프트 정리, 관측 가능한 기억 효과가 이미 같은 이야기를 하고 있었다는 점입니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 천구 홀로그래피는 중력 S-행렬과 천구 위 등각장론의 상관함수 사이의 쌍대성을 제안합니다. 동기는 점근 대칭성에서 나오며, 점근 대칭성은 기억 효과 및 소프트 정리와 등가입니다. 천구 진폭은 CFT 상관함수처럼 변환하고, 그 극과 유수는 물리적 정보를 담으며, Ward 항등식은 공선 데이터에 대한 점화식을 줍니다. 스핀 기억과 색 기억에 관한 실험적 질문은 아직 열려 있습니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

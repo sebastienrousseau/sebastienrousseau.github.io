@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 pojímá přechod na postkvantovou kryptografii jako dlouhý, nerovnoměrný inženýrský program, nikoli jednorázové přepnutí, a jeho pohled na digitální podpisy ukazuje proč: staré algoritmy jsou všechny zranitelné Shorovým algoritmem, nové mají několik různých podob a historie kryptografických migrací říká, že práce trvá deset až dvacet let.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Interní zpráva NIST IR 8547 „Transition to Post-Quantum Cryptography Standards“ popisuje, jak organizace přejdou od kvantově zranitelných algoritmů k postkvantovým algoritmům digitálního podpisu a schématům ustavení klíčů. Cesta od standardizace k plné integraci historicky trvá 10 až 20 let a hrozba „harvest now, decrypt later“ (sesbírej teď, dešifruj později) je jedním z hlavních důvodů, proč je přechod naléhavý. U podpisů jsou kvantově odolnými standardy FIPS 204 (ML-DSA) a FIPS 205 (SLH-DSA) a ve vývoji je FIPS odvozený od FALCON.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

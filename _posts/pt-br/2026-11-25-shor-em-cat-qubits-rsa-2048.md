@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Uma estimativa de recursos de ponta a ponta para fatorar o RSA-2048 em cat qubits supercondutores chega a cerca de 611,000 cat qubits e 1.25 hora quando se troca espaço por tempo. A premissa de ausência de bit-flips corresponde a um tempo de bit-flip de cerca de 100 anos; relaxá-la para cerca de uma hora com uma camada de código adicional eleva o custo estimado para cerca de 45,000 cat qubits.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Uma estimativa compilada, de ponta a ponta, do algoritmo de Shor em cat qubits supercondutores chega a cerca de 611,000 cat qubits e 1.25 hora para o RSA-2048. Um benchmark intermediário, o FFDLP-512, exige cerca de 6,700 cat qubits e 21 minutos. Relaxar o requisito de bit-flip de cerca de 100 anos para cerca de uma hora, usando um código de bit-flip de distância 3 como camada extra de concatenação, eleva o custo estimado do RSA-2048 para cerca de 45,000 cat qubits.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Tek bir görevi model yeteneği sınırlar; çoklu görevi ise insan dikkati sınırlar. Çözüm daha iyi bir model değil, bir mimari.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Yaygın ajanlar yalıtılmış tek bir oturumu iş birimi olarak ele alıyor; bu yüzden paralel görevlerin zamanlayıcısı insan oluyor. Yazarlar bir Süper ajan öneriyor: iki katmanlı bir mimari üzerine kurulu tek ve sürekli bir varlık; uzun ömürlü bir Router katmanı tüm insan etkileşimini üstleniyor, bağlamı yalıtılmış bir Worker katmanı ise görevleri eşzamanlı yürütüyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

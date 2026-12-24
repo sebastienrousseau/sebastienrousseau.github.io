@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **영란은행과 FCA 조사는 영국 금융회사가 고중요도 시스템 대부분을 포함해 점점 더 많은 AI를 외부에서 사들이고 있으며, 이렇게 사들인 시스템을 자체 개발 시스템처럼 깊이 아는 대신 주로 벤더 보증과 계약을 통해 이해하고 있음을 보여 줍니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 영란은행(Bank of England)과 금융행위감독청(FCA)이 영국 금융 서비스의 AI와 머신러닝에 관해 실시한 네 번째 조사는 사용 확대, 생성형 AI로의 이동, 널리 퍼졌지만 대부분 자문 역할에 머무는 에이전트, 그리고 커지는 제3자 시스템 비중을 보고합니다. 제3자 구현은 이제 고중요도 AI 시스템의 53%를 차지하며, 2024년의 35%에서 상승했습니다. 이러한 시스템에 대해 기업은 주로 벤더 보증과 계약에 의존하며, 제3자 AI에 대한 감독은 거버넌스 불확실성 또는 이행상 과제로 가장 많이 보고된 영역이었습니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

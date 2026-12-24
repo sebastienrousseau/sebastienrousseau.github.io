@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A publicação conjunta da PRA, da FCA e do Banco da Inglaterra de 19 de novembro de 2026 argumenta que a IA está reduzindo o custo, as habilidades e o tempo de que os atores de ameaça precisam para descobrir e explorar vulnerabilidades, de modo que as instituições precisam evoluir da gestão tradicional de vulnerabilidades para a gestão contínua de exposição e aprender a agir na velocidade da máquina.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A Prudential Regulation Authority, a Financial Conduct Authority e o Banco da Inglaterra publicaram em conjunto práticas eficazes para a gestão da resiliência cibernética e dos riscos relacionados à inteligência artificial. As práticas não fazem parte das expectativas formais dos reguladores, mas descrevem uma mudança: a IA reduz o custo, as habilidades e o tempo de que os atores de ameaça precisam, e o desafio central das instituições passa a ser priorizar, validar, remediar e se recuperar de ameaças na velocidade da máquina, começando pela identificação de suas exposições.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **天球ホログラフィーは、平坦時空における重力のS行列を2次元共形場理論の相関関数とみなすことを提案します。この提案を真剣に受け止めるべき最大の理由は、誰かが双対性を書き下す以前から、対称性、ソフト定理、観測可能なメモリー効果がすでに同じことを語っていた点にあります。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 天球ホログラフィーは、重力のS行列と、天球上の共形場理論における相関関数との双対性を提案します。その動機は漸近対称性にあり、漸近対称性はメモリー効果やソフト定理と等価です。天球振幅はCFTの相関関数のように変換し、その極と留数は物理的な情報を担い、Ward恒等式はコリニアなデータに対する漸化式を与えます。スピンメモリーとカラーメモリーをめぐる実験的な問いは未解決のままです。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

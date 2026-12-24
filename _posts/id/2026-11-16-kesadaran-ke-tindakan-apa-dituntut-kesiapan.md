@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Bank tidak menjadi aman-kuantum dengan menuntaskan inventaris kriptografi. Bank sampai ke sana dengan menunjuk eksekutif yang akuntabel, menelusuri satu alur pembayaran dari ujung ke ujung, dan memakai apa yang terungkap dari penelusuran itu tentang vendor, pihak lawan (counterparty), dan infrastruktur bersama untuk memutuskan langkah berikutnya.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Regulator di Singapura dan Hong Kong mulai menetapkan ekspektasi atas kesiapan aman-kuantum, dan sektor perbankan Hong Kong meraih skor 2,3 dari 10 pada Quantum Preparedness Index. Buku putih baru EPAA berpendapat bahwa kemajuan dimulai ketika seseorang memikul akuntabilitas, bahwa inventaris yang menyeluruh dapat membuat pekerjaan macet, dan bahwa memetakan satu alur pembayaran mulai dari inisiasi hingga kliring dan setelmen memperlihatkan ketergantungan yang tersembunyi di balik aplikasi pembayaran.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

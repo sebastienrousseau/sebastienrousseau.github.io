@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A Bank of England és az FCA felmérése szerint a brit pénzügyi cégek MI-jük egyre nagyobb részét vásárolják, beleértve nagy lényegességű rendszereik többségét, és ezeket a megvásárolt rendszereket főként beszállítói garanciákon és szerződéseken keresztül értik, nem azon a mély ismereten keresztül, amellyel a saját fejlesztéseikről rendelkeznek.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A Bank of England és a Financial Conduct Authority (FCA, a brit pénzügyi magatartás-felügyeleti hatóság) negyedik felmérése a mesterséges intelligenciáról és a gépi tanulásról a brit pénzügyi szolgáltatásokban szélesebb használatról, a generatív MI felé tolódásról, elterjedt, de többnyire tanácsadó szerepű ügynökökről és a harmadik féltől származó rendszerek növekvő arányáról számol be. A nagy lényegességű MI-rendszerek 53%-a ma már harmadik féltől származó implementáció, szemben a 2024-es 35%-kal. Ezeknél a rendszereknél a cégek főként beszállítói garanciákra és szerződésekre támaszkodnak, és a harmadik féltől származó MI felügyelete volt az irányítási bizonytalanság vagy megvalósítási kihívás leggyakrabban jelzett területe.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Ngân hàng không đạt được an toàn lượng tử bằng cách hoàn tất một bản kiểm kê mật mã. Họ đạt được điều đó bằng cách chỉ định một lãnh đạo chịu trách nhiệm giải trình, truy vết trọn vẹn một luồng thanh toán từ đầu đến cuối, và dùng những gì cuộc truy vết đó phơi bày về nhà cung cấp, đối tác giao dịch và hạ tầng dùng chung để quyết định bước tiếp theo.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Các cơ quan quản lý ở Singapore và Hồng Kông đang đặt ra kỳ vọng về mức độ sẵn sàng an toàn lượng tử, và ngành ngân hàng Hồng Kông chỉ đạt 2,3 trên 10 điểm theo Chỉ số Sẵn sàng Lượng tử (Quantum Preparedness Index). Sách trắng mới của EPAA lập luận rằng tiến triển bắt đầu khi có người chịu trách nhiệm giải trình, rằng một bản kiểm kê toàn diện có thể làm công việc đình trệ, và rằng việc lập bản đồ một luồng thanh toán duy nhất từ khâu khởi tạo qua bù trừ đến quyết toán sẽ phơi bày những phụ thuộc mà ứng dụng thanh toán che khuất.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

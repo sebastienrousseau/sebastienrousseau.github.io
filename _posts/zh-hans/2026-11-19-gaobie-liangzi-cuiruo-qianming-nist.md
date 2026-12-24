@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547把向后量子密码的迁移视为一项漫长且进度不均的工程计划，而非一次性切换。它对数字签名的论述说明了原因：旧算法全部易受Shor算法攻击，新算法形态各异，而密码迁移的历史表明，这项工作需要十到二十年。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>NIST内部报告NIST IR 8547《Transition to Post-Quantum Cryptography Standards》（向后量子密码标准过渡）阐述了各机构如何从量子脆弱算法迁移到后量子数字签名算法和密钥建立方案。从历史上看，从标准化到全面集成可能需要10到20年，而“先收集、后解密”（harvest now, decrypt later）威胁是这一过渡紧迫的主要原因之一。在签名方面，FIPS 204（ML-DSA）和FIPS 205（SLH-DSA）是抗量子标准，另有一项源自FALCON的FIPS正在制定中。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

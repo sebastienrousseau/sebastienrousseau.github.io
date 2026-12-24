@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **As tesourarias passaram uma década digitalizando pagamentos, mas só 39% descrevem seus sistemas como majoritária ou totalmente automatizados, e é nessa lacuna que a liquidez em tempo real, sem fronteiras e resiliente será ganha ou perdida.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> 87% das organizações relatam algum grau de automação na tesouraria, mas só 39% dizem que seus sistemas são majoritária ou totalmente automatizados, e o processamento manual é o maior ponto de dor na infraestrutura de pagamentos segundo uma pesquisa do J.P. Morgan e do ASUG com 107 respondentes. A transição para a liquidez em tempo real, sem fronteiras e resiliente depende de fechar essa lacuna, enquanto transações mais rápidas trazem mais risco e a fraude movida a IA cresce.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

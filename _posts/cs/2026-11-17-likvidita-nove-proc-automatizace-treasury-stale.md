@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Treasury týmy deset let digitalizují platby, přesto jen 39 % označuje své systémy za převážně nebo plně automatizované. Právě v této mezeře se rozhodne o likviditě v reálném čase, bez hranic a odolné vůči otřesům.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87 % organizací uvádí určitou míru automatizace treasury, ale jen 39 % označuje své systémy za převážně nebo plně automatizované. Manuální zpracování je podle průzkumu J.P. Morgan a ASUG mezi 107 respondenty největší bolestí platební infrastruktury. Posun k likviditě v reálném čase, bez hranic a odolné vůči otřesům závisí na uzavření této mezery, zatímco rychlejší transakce přinášejí vyšší riziko a podvody poháněné AI přibývají.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

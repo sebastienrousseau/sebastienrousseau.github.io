@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kebanyakan gelung ejen melaksanakan panggilan alat sebaik sahaja model mencadangkannya, dan keputusan JevAct menunjukkan bahawa satu titik semak berasaskan kebarangkalian yang murah, diletakkan sejurus sebelum pelaksanaan, boleh menjadikan ejen yang menggunakan alat lebih boleh dipercayai, walaupun hasilnya berbeza dengan ketara mengikut penanda aras.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct ialah rangka kerja pengesahan masa jalan yang memintas tindakan ejen terpilih sebelum pelaksanaan dan memulangkan maklum balas bersasar untuk semakan semula yang terhad. Ia menggabungkan semakan boleh laksana ke atas keadaan alat dengan model keputusan prefill sahaja yang dinamakan Kev. Berbanding abah-abah ReAct yang menggunakan LLM ejen yang sama, kesemua lapan ejen yang diuji pada Telecom bertambah baik dalam kejayaan sekurang-kurangnya sekali dan kejayaan tiga larian, dan kesemua sembilan pada BFCL bertambah baik dalam kejayaan tiga larian, walaupun keputusan sekurang-kurangnya sekali mereka bercampur; kesan pada Airline lebih kecil dan berbeza mengikut ejen.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

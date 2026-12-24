@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **De enquête van de Bank of England en de FCA laat zien dat Britse financiële instellingen een groeiend deel van hun AI inkopen, waaronder de meeste systemen met hoge materialiteit, en die ingekochte systemen vooral begrijpen via leveranciersgaranties en contracten in plaats van via de diepgaande kennis die ze hebben van wat ze zelf bouwen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> De vierde enquête van de Bank of England en de Financial Conduct Authority naar AI en machine learning in de Britse financiële sector meldt breder gebruik, een verschuiving naar generatieve AI, wijdverbreide maar overwegend adviserende agents en een groeiend aandeel systemen van derden. Implementaties van derden zijn nu goed voor 53% van de AI-systemen met hoge materialiteit, tegen 35% in 2024. Voor die systemen steunen instellingen vooral op leveranciersgaranties en contracten, en toezicht op AI van derden was het vaakst gemelde gebied van governance-onzekerheid of implementatieproblemen.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

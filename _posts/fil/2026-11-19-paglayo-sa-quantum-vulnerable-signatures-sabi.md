@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Itinuturing ng NIST IR 8547 ang paglipat sa post-quantum cryptography bilang isang mahaba at hindi pantay na engineering programme at hindi iisang switch-over, at ipinakikita ng pagtalakay nito sa mga digital signature kung bakit: lahat ng lumang algorithm ay bulnerable sa Shor's Algorithm, iba-iba ang hugis ng mga bago, at sinasabi ng kasaysayan ng cryptographic migration na isa o dalawang dekada ang inaabot ng trabaho.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Inilalarawan ng NIST Internal Report NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", kung paano lilipat ang mga organisasyon mula sa mga quantum-vulnerable algorithm tungo sa mga post-quantum digital signature algorithm at key-establishment scheme. Sa kasaysayan, maaaring abutin ng 10 hanggang 20 taon ang paglalakbay mula standardisation hanggang ganap na integration, at ang bantang "harvest now, decrypt later" ang isa sa mga pangunahing dahilan kung bakit apurahan ang transisyon. Sa mga signature, ang FIPS 204 (ML-DSA) at FIPS 205 (SLH-DSA) ang mga quantum-resistant na pamantayan, at may FIPS na hango sa FALCON na binubuo pa.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

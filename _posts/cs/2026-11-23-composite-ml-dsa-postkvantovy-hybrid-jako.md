@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Nejsilnější myšlenkou tohoto RFC ze Standards Track je, že postkvantový hybrid nemusí měnit váš protokol: Composite ML-DSA předkládá jeden veřejný klíč a jednu hodnotu podpisu, takže práci odvedou stávající mechanismy kryptografické agility, zatímco záměrně široká nabídka kombinací slouží spíše regulátorům než implementátorům.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> RFC ze Standards Track organizace IETF, publikované v listopadu 2026, definuje Composite ML-DSA, schéma, které páruje ML-DSA s tradičním podpisovým algoritmem a vystavuje dvojici jako jediný veřejný klíč a jedinou hodnotu podpisu. Protože protokoly vidí jeden algoritmus, nemusejí se stát „hybrid aware". Dlouhý seznam kombinací existuje hlavně kvůli regulatorní recertifikaci a dokument otevřeně uvádí, co vynechává, včetně zpětné kompatibility, povinně implementovaných algoritmů a silnější vlastnosti SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

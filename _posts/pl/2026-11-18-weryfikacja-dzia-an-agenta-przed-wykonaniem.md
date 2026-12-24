@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Większość pętli agentowych wykonuje wywołanie narzędzia w chwili, gdy model je zaproponuje. Wyniki JevAct sugerują, że tani, probabilistyczny punkt kontrolny umieszczony tuż przed wykonaniem może zwiększyć niezawodność agentów korzystających z narzędzi, choć zyski mocno różnią się w zależności od benchmarku.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct to framework weryfikacji w czasie wykonania, który przechwytuje wybrane działania agenta przed ich wykonaniem i zwraca ukierunkowaną informację zwrotną umożliwiającą ograniczoną korektę. Łączy wykonywalne sprawdzenia stanu narzędzi z modelem decyzyjnym typu prefill-only o nazwie Kev. W porównaniu z harnessem ReAct używającym tego samego LLM agenta wszystkie osiem agentów testowanych w domenie Telecom poprawiło zarówno skuteczność co najmniej raz, jak i skuteczność we wszystkich trzech przebiegach, a wszystkie dziewięć w BFCL poprawiło skuteczność w trzech przebiegach, przy mieszanych wynikach co najmniej raz; w domenie Airline efekty były mniejsze i zależały od agenta.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

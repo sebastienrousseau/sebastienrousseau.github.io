@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ankete katılan kurumların yüzde seksen altısı artık yapay zekâ kullanıyor; ancak asıl anlamlı rakamlar bu başlığın altında: devreye alınan ajanların çoğu eyleme geçmiyor, tavsiye veriyor; en kritik sistemlerin giderek artan bir payını dış tedarikçiler sağlıyor ve bu tedarikçilerin gözetimi, kurumların en sık bildirdiği yönetişim sorunu.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> 196 kurumun katıldığı 2026 anketinde katılımcıların %86'sı yapay zekâ (YZ) kullandığını bildirdi; bu oran 2024'te %75'ti. Bildirilen sistemlerin %56'sını üretken YZ oluşturuyor, tam anketi yanıtlayanların %80'i karar destek ajanları çalıştırıyor ve yalnızca %2'si geniş özerkliğe sahip ajanlar kullanıyor. Yüksek önemlilikteki sistemlerin %53'ü üçüncü taraf uygulamalarından oluşuyor (önceki oran %35); sürekli izlemeyi ise kurumların yalnızca yaklaşık yarısı bildiriyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

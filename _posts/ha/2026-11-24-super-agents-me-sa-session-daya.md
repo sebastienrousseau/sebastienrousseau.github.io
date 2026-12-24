@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Aiki ɗaya yana da iyaka ta ƙarfin model, amma yin ayyuka da yawa a lokaci ɗaya yana da iyaka ta hankalin ɗan adam, kuma mafita gine-gine ce (architecture), ba model mafi kyau ba.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Agents na gama-gari suna ɗaukar session ɗaya keɓaɓɓe a matsayin sashin aiki, don haka mutum ya zama mai tsara jadawalin ayyukan da ke gudana a lokaci ɗaya. Marubutan sun ba da shawarar Super-agent: abu ɗaya mai ci gaba da aka gina a kan gine-gine mai matakai biyu, inda Router layer mai tsawon rai ke sarrafa dukkan mu'amala da ɗan adam, kuma Worker layer mai keɓaɓɓen context ke gudanar da ayyuka a lokaci guda.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

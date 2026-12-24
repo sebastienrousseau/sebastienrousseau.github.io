@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Holografi samawi mencadangkan bahawa matriks S graviti dalam ruang rata ialah korelator dalam teori medan konformal dua dimensi, dan hujah terkuat untuk mengambil cadangan itu dengan serius ialah simetri, teorem lembut dan kesan memori yang boleh dicerap sudah pun menceritakan kisah yang sama sebelum sesiapa menulis dualiti itu.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Holografi samawi mencadangkan dualiti antara matriks S graviti dan korelator dalam teori medan konformal pada sfera samawi. Motivasinya datang daripada simetri asimptot, yang setara dengan kesan memori dan teorem lembut. Amplitud samawi berubah seperti korelator CFT, kutub dan residunya membawa maklumat fizikal, dan identiti Ward memberikan hubungan rekursi bagi data kolinear. Persoalan eksperimen tentang memori spin dan memori warna masih terbuka.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

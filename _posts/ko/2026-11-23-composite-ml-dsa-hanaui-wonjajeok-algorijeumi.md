@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **이 표준 트랙 RFC의 가장 강력한 아이디어는 양자내성 하이브리드가 프로토콜을 바꿀 필요가 없다는 점입니다. Composite ML-DSA는 하나의 공개 키와 하나의 서명 값을 제시함으로써 기존 암호 민첩성 메커니즘이 일을 하게 하며, 의도적으로 방대한 조합 목록은 구현자보다 규제 당국을 위해 존재합니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 2026년 11월 발행된 IETF 표준 트랙 RFC는 Composite ML-DSA를 정의합니다. 이 방식은 ML-DSA를 전통적 서명 알고리즘과 결합하고, 그 쌍을 하나의 공개 키와 하나의 서명 값으로 노출합니다. 프로토콜은 하나의 알고리즘만 보므로 "하이브리드 인식(hybrid aware)" 상태가 될 필요가 없습니다. 긴 조합 목록은 주로 규제상 재인증을 지원하기 위해 존재하며, 문서는 하위 호환성, 필수 구현 알고리즘, 더 강력한 SUF-CMA 속성 등 다루지 않는 부분을 솔직하게 밝힙니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

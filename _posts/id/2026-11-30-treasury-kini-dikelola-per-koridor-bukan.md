@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Studi DBS dan EY terhadap 422 pemimpin keuangan menunjukkan fungsi treasury yang tidak lagi bisa dijalankan dengan satu model perbankan, satu mata uang atau satu jalur pembayaran. Bukti terkuatnya adalah cara para pemimpin kini memecah keputusan likuiditas, FX dan perbankan per koridor, serta berapa banyak yang sudah memegang lebih dari satu mata uang.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Studi yang ditugaskan DBS dan dikerjakan EY, mencakup 422 pemimpin di 11 pasar, menemukan bahwa kompleksitas treasury naik di beberapa front sekaligus. Para pemimpin kini menilai kebutuhan likuiditas, FX dan perbankan per koridor. Model operasi masa depan bersifat multimata uang, multi-instrumen dan multimoda, dan para pemimpin ingin bank bertindak sebagai mitra yang menawarkan visibilitas, konektivitas dan nasihat.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

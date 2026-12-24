@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547, kuantum sonrası kriptografiye geçişi tek seferlik bir değişim değil, uzun ve dengesiz bir mühendislik programı olarak ele alıyor. Dijital imzalara yaklaşımı nedenini gösteriyor: eski algoritmaların tamamı Shor Algoritması'na karşı savunmasız, yenileri birkaç farklı biçimde geliyor ve kriptografik geçişlerin tarihi bu işin on ila yirmi yıl sürdüğünü söylüyor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> NIST İç Raporu NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", kuruluşların kuantuma karşı savunmasız algoritmalardan kuantum sonrası dijital imza algoritmalarına ve anahtar oluşturma şemalarına nasıl geçeceğini anlatıyor. Tarihsel olarak standardizasyondan tam entegrasyona geçiş 10 ila 20 yıl sürebiliyor ve "şimdi topla, sonra çöz" (harvest now, decrypt later) tehdidi geçişi acil kılan başlıca nedenlerden biri. İmzalar tarafında FIPS 204 (ML-DSA) ve FIPS 205 (SLH-DSA) kuantuma dayanıklı standartlar; FALCON'dan türetilen bir FIPS ise geliştirme aşamasında.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

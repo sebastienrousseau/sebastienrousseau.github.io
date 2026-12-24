@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code menggerakkan pasukan ejen AI untuk menulis kira-kira 6.3 juta baris bukti Lean yang disemak mesin bagi libsignal, dan bukti itu memperkatakan binari terkompil yang tidak diubah langsung.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code ialah rangka kerja berbilang ejen untuk spesifikasi dan pengesahan formal perisian dunia sebenar. Apabila digunakan pada libsignal, pelaksanaan rujukan protokol Signal, ia menghasilkan kira-kira 6.3 juta baris bukti Lean yang bersandar pada kira-kira 27,000 baris spesifikasi dipercayai dan semantik AArch64. Bukti itu meliputi handshake pascakuantum PQXDH dan Triple Ratchet. Model kepercayaannya yang menarik: ejen tidak dipercayai, kernel Lean menjadi hakim, dan spesifikasi yang disemak manusia ialah perkara yang menentukan.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

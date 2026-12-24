@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **단일 작업은 모델 역량에 의해 제한되지만, 멀티태스킹은 사람의 주의력에 의해 제한됩니다. 해법은 더 나은 모델이 아니라 아키텍처입니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 주류 에이전트는 격리된 세션 하나를 작업 단위로 삼기 때문에, 결국 사람이 병렬 작업의 스케줄러가 됩니다. 작성자들은 슈퍼 에이전트(Super-agent)를 제안합니다. 이는 2계층 아키텍처 위에 세운 하나의 연속된 개체로, 수명이 긴 Router 계층이 사람과의 모든 상호작용을 처리하고 컨텍스트가 격리된 Worker 계층이 작업을 동시에 실행합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

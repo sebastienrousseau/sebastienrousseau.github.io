@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **企業資金管理團隊花了十年推動支付數位化，但只有39%認為自家系統已大致或完全自動化；即時、無國界與具韌性的流動性，成敗就取決於這道落差。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong>在 J.P. Morgan 與 ASUG 針對107位受訪者所做的調查中，87%的組織已導入某種程度的資金管理自動化，但只有39%認為自家系統已大致或完全自動化，而人工處理是支付作業最大的痛點。邁向即時、無國界與具韌性的流動性，關鍵在於補上這道落差；同時，交易速度越快，風險越高，而由 AI 驅動的詐欺正在增加。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

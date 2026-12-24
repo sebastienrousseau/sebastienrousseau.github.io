@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Os reguladores britânicos publicaram boas práticas para o risco cibernético ligado à computação quântica, e a mensagem central é que gerenciá-lo exige mais do que adotar novos algoritmos criptográficos: exige um inventário, um plano, responsáveis definidos e uma visão de vários anos.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Em 19 de novembro de 2026, a PRA, a FCA e o Banco da Inglaterra publicaram em conjunto boas práticas para a gestão do risco cibernético ligado à computação quântica. Elas não fazem parte das expectativas formais dos reguladores, mas descrevem um arco claro: governança e estratégia, inventário criptográfico e análise de risco, migração em fases e, depois, testes, coordenação com terceiros e monitoramento contínuo. A publicação trata o trabalho como uma atividade contínua, e não como um exercício pontual de migração.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

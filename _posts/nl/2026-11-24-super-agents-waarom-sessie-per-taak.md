@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Eén taak wordt begrensd door het vermogen van het model, maar multitasken door menselijke aandacht, en de oplossing is een architectuur, geen beter model.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Gangbare agents behandelen één geïsoleerde sessie als werkeenheid, waardoor een mens de planner van parallelle taken wordt. De auteurs stellen een Super-agent voor: één doorlopende entiteit op een architectuur met twee niveaus, met een langlevende Router-laag die alle menselijke interactie afhandelt en een Worker-laag met geïsoleerde context die taken gelijktijdig uitvoert.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

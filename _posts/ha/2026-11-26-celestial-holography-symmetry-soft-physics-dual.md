@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Celestial holography na ba da shawarar cewa gravitational S-matrix a flat space correlator ce a cikin conformal field theory mai girma biyu. Babbar hujjar ɗaukar wannan shawara da muhimmanci ita ce symmetries, soft theorems da memory effects da ake iya gani sun riga sun faɗi labari ɗaya kafin kowa ya rubuta duality ɗin.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Celestial holography na ba da shawarar duality tsakanin gravitational S-matrix da correlators a cikin conformal field theory a kan celestial sphere. Dalilin ya samo asali ne daga asymptotic symmetries, waɗanda suke daidai da memory effects da soft theorems. Celestial amplitudes suna sauyawa kamar CFT correlators, poles da residues ɗinsu suna ɗauke da bayanan zahiri, kuma Ward identities suna ba da recursion relations don collinear data. Tambayoyin gwaji game da spin memory da colour memory har yanzu a buɗe suke.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code ließ Teams von KI-Agenten rund 6,3 Millionen Zeilen maschinell geprüften Lean-Beweis für libsignal schreiben, und diese Beweise beziehen sich auf das unveränderte kompilierte Binary.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code ist ein Multi-Agenten-Framework für die formale Spezifikation und Verifikation realer Software. Angewandt auf libsignal, die Referenzimplementierung des Signal-Protokolls, entstanden rund 6,3 Millionen Zeilen Lean-Beweis, gestützt auf rund 27.000 Zeilen vertrauenswürdiger Spezifikationen und AArch64-Semantik. Die Beweise decken den Post-Quanten-Handshake PQXDH und den Triple Ratchet ab. Entscheidend ist das Vertrauensmodell: Den Agenten wird nicht vertraut, der Lean-Kernel entscheidet, und es zählt die von Menschen geprüfte Spezifikation.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

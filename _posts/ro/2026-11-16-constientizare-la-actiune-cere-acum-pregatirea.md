@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Băncile nu devin rezistente cuantic terminând un inventar criptografic. Ajung acolo numind un director responsabil, urmărind cap-coadă un singur flux de plăți și folosind ceea ce dezvăluie acest traseu despre furnizori, contrapărți și infrastructura comună pentru a decide pasul următor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Autoritățile de reglementare din Singapore și Hong Kong stabilesc așteptări privind pregătirea cuantică, iar sectorul bancar din Hong Kong a obținut 2,3 din 10 în Quantum Preparedness Index. Noul raport al EPAA susține că progresul începe când cineva devine responsabil, că un inventar exhaustiv poate bloca munca și că maparea unui singur flux de plăți, de la inițiere până la compensare și decontare, scoate la iveală dependențele pe care o aplicație de plăți le ascunde.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

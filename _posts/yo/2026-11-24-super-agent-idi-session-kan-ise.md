@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Agbára model ló ń ká iṣẹ́ kan lọ́wọ́ kò, ṣùgbọ́n àfiyèsí ènìyàn ló ń ká ṣíṣe iṣẹ́ púpọ̀ lẹ́ẹ̀kan náà lọ́wọ́ kò, ojútùú rẹ̀ sì jẹ́ architecture, kì í ṣe model tí ó dára jù.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Àwọn agent gbajúmọ̀ ń ka session kan tí ó dá wà sí ẹyọ iṣẹ́, nítorí náà ènìyàn ló ń di olùṣètò fún àwọn iṣẹ́ tí ń lọ ní ìbámu. Àwọn òǹkọ̀wé dábàá Super-agent: ẹ̀dá kan tí ń bá a lọ láìdúró tí a kọ́ lórí architecture onípele méjì, pẹ̀lú ìpele Router tí ó pẹ́ láàyè tí ń bójú tó gbogbo ìbáṣepọ̀ ènìyàn àti ìpele Worker tí context rẹ̀ dá wà tí ń ṣe iṣẹ́ lẹ́ẹ̀kan náà.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

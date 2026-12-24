@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **財務リーダー422人を対象としたDBSとEYの調査は、トレジャリー機能がもはや単一の銀行モデル、単一の通貨、単一の決済レールでは運営できないことを示しています。最も強い根拠は、リーダーが流動性、FX、銀行取引の判断をコリドーごとに分けるようになったこと、そして多くがすでに複数の通貨を保有していることです。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>DBSが委託しEYが実施した、11市場の422人のリーダーを対象とする調査によれば、トレジャリーの複雑さは複数の方面で同時に高まっています。リーダーはいま、流動性、FX、銀行取引のニーズをコリドーごとに評価しています。将来のオペレーティングモデルは多通貨、多商品、マルチモーダルであり、リーダーは銀行に対し、可視性、接続性、助言を提供するパートナーとしての役割を求めています。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

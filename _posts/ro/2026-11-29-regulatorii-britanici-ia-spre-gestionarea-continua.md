@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Publicația comună PRA, FCA și Banca Angliei din 19 noiembrie 2026 susține că IA reduce costul, competențele și timpul de care actorii de amenințare au nevoie pentru a descoperi și exploata vulnerabilități, așa că firmele trebuie să treacă de la gestionarea tradițională a vulnerabilităților la gestionarea continuă a expunerii și să învețe să acționeze cu viteza mașinilor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority și Banca Angliei au publicat în comun practici eficace pentru gestionarea rezilienței cibernetice și a riscurilor legate de inteligența artificială. Practicile nu fac parte din așteptările formale ale autorităților, dar descriu o schimbare: IA reduce costul, competențele și timpul de care au nevoie actorii de amenințare, astfel că provocarea cheie pentru firme devine prioritizarea, validarea, remedierea și recuperarea după amenințări cu viteza mașinilor, începând cu identificarea propriilor expuneri.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

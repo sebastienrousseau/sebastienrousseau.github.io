@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ìwádìí Bank of England àti FCA fi hàn pé àwọn ilé-iṣẹ́ ìnáwó UK ń ra ìpín AI wọn tí ń pọ̀ sí i, títí kan èyí tí ó pọ̀ jùlọ nínú àwọn ètò high-materiality wọn, wọ́n sì ń mọ àwọn ètò tí wọ́n rà wọ̀nyí ní pàtàkì nípasẹ̀ ìdánilójú olùtajà àti àdéhùn, kì í ṣe nípasẹ̀ ìmọ̀ jíjinlẹ̀ tí wọ́n ní nípa ohun tí wọ́n kọ́ fúnra wọn.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ìwádìí kẹrin ti Bank of England àti Financial Conduct Authority lórí AI àti machine learning nínú iṣẹ́ ìnáwó UK ròyìn lílò tí ó gbòòrò sí i, ìyípadà sí generative AI, agent tí ó tàn kálẹ̀ ṣùgbọ́n tí ó jẹ́ olùgbaninímọ̀ràn jùlọ, àti ìpín ètò third-party tí ń pọ̀ sí i. Ìmúṣẹ third-party jẹ́ 53% àwọn ètò AI high-materiality báyìí, láti 35% ní 2024. Fún àwọn ètò wọ̀nyẹn, àwọn ilé-iṣẹ́ gbára lé ìdánilójú olùtajà àti àdéhùn ní pàtàkì, àbójútó AI third-party sì ni agbègbè àìdánilójú governance tàbí ìpèníjà ìmúṣẹ tí a ròyìn jùlọ.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

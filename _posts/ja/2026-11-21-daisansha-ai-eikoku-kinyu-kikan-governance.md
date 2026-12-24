@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **調査対象の英国金融機関でAI利用率は86%に達しました。しかし、最も重要な数字は見出しの下にあります。重要度の高いシステムの半数超を第三者が提供するようになり、その監督が、企業の最も多く挙げるガバナンス上の課題となっています。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>イングランド銀行とFCAによる2026年の調査では、回答者の86%がAIを利用していると報告し、2024年の75%から上昇しました。第三者による実装は重要度の高いAIシステムの53%を占め（35%から上昇）、第三者AIシステムの監督は、ガバナンス上の不確実性または実装上の課題として最も多く報告された領域でした。エージェントは広く普及していますが、広範な自律性を持つエージェントを報告した回答者はわずか2%です。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Iginigiit ng magkasanib na publikasyon ng PRA, FCA at Bank of England noong 19 Nobyembre 2026 na binabawasan ng AI ang gastos, kasanayan at oras na kailangan ng mga threat actor para tumuklas at magsamantala ng mga kahinaan, kaya kailangang umusad ang mga firm mula sa tradisyonal na vulnerability management tungo sa tuloy-tuloy na exposure management at matutong kumilos sa bilis ng makina.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Magkasamang inilathala ng Prudential Regulation Authority, Financial Conduct Authority at Bank of England ang mga epektibong kasanayan sa pamamahala ng cyber resilience at ng mga panganib na may kinalaman sa artificial intelligence. Hindi bahagi ang mga kasanayang ito ng pormal na mga inaasahan ng mga regulator, pero inilalarawan nila ang isang pagbabago: binabawasan ng AI ang gastos, kasanayan at oras na kailangan ng mga threat actor, kaya ang pangunahing hamon sa mga firm ay ang mag-prioritize, mag-validate, mag-remediate at makabawi mula sa mga banta sa bilis ng makina, simula sa pagtukoy ng kanilang mga exposure.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

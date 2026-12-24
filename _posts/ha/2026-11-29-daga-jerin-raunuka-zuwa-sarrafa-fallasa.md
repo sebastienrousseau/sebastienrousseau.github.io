@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wallafar haɗin gwiwa ta PRA, FCA da Bank of England ta 19 ga Nuwamba 2026 ta nuna cewa AI na rage kuɗi, ƙwarewa da lokacin da masu kai hari ke buƙata don gano raunuka da amfani da su, don haka dole kamfanoni su ci gaba daga tsohon tsarin vulnerability management zuwa exposure management mai ci gaba, su kuma koyi aiki da saurin na'ura.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority da Bank of England sun wallafa tare ingantattun hanyoyin aiki don sarrafa cyber resilience da haɗurran da suka shafi artificial intelligence. Waɗannan hanyoyin ba sa cikin tsammanin hukumomin a hukumance, amma suna bayyana wani sauyi: AI na rage kuɗi, ƙwarewa da lokacin da masu kai hari ke buƙata, don haka manyan ƙalubalen kamfanoni sun zama fifita, tabbatarwa, gyarawa da farfaɗowa daga barazana da saurin na'ura, farawa da gano exposures ɗinsu.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

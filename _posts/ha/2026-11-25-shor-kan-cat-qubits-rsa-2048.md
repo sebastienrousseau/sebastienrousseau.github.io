@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ƙididdigar albarkatu daga farko zuwa ƙarshe don rarrabe RSA-2048 a kan superconducting cat qubits ta sanya na'urar a kimanin cat qubits 611,000 da awa 1.25 idan aka musanya sarari da lokaci. Hasashenta na rashin bit-flip yana daidai da bit-flip time na kimanin shekaru 100; sassauta shi zuwa kimanin awa ɗaya da ƙarin code layer yana ɗaga kuɗin da aka ƙiyasta zuwa kimanin cat qubits 45,000.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Ƙididdigar Shor's algorithm da aka tattara (compiled) daga farko zuwa ƙarshe a kan superconducting cat qubits ta ba da kimanin cat qubits 611,000 da awa 1.25 ga RSA-2048. Wani ma'aunin tsaka-tsaki, FFDLP-512, yana buƙatar kimanin cat qubits 6,700 da mintuna 21. Sassauta buƙatar bit-flip daga kimanin shekaru 100 zuwa kimanin awa ɗaya, ta amfani da distance-3 bit-flip code a matsayin ƙarin concatenation layer, an ƙiyasta zai ɗaga kuɗin RSA-2048 zuwa kimanin cat qubits 45,000.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

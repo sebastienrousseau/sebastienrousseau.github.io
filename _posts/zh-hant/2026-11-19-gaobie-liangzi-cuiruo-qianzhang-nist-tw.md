@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 將遷移至後量子密碼學視為一項漫長且進度不一的工程計畫，而非一次性切換；它對數位簽章的處理說明了原因：舊演算法全都無法抵禦 Shor 演算法，新演算法有好幾種不同型態，而密碼遷移的歷史顯示，這項工作需要十到二十年。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong>NIST 內部報告 NIST IR 8547〈Transition to Post-Quantum Cryptography Standards〉說明組織將如何從量子脆弱演算法，遷移至後量子數位簽章演算法與金鑰建立機制。從歷史經驗看，從標準化到全面整合可能需要10到20年，而「先收集、後解密」威脅是這項轉換之所以急迫的主要原因之一。在簽章方面，FIPS 204（ML-DSA）與 FIPS 205（SLH-DSA）是抗量子標準，另有一項源自 FALCON 的 FIPS 正在制定中。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

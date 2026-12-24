@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A holografia celeste propõe que a matriz S gravitacional no espaço plano é um correlator de uma teoria de campos conforme bidimensional, e o argumento mais forte para levar essa proposta a sério é que simetrias, teoremas soft e efeitos de memória observáveis já contavam a mesma história antes que alguém escrevesse a dualidade.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A holografia celeste propõe uma dualidade entre a matriz S gravitacional e os correlatores de uma teoria de campos conforme na esfera celeste. A motivação vem das simetrias assintóticas, equivalentes aos efeitos de memória e aos teoremas soft. As amplitudes celestes se transformam como correlatores de uma CFT, seus polos e resíduos carregam informação física, e as identidades de Ward fornecem relações de recorrência para os dados colineares. As questões experimentais sobre a memória de spin e a memória de cor seguem em aberto.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

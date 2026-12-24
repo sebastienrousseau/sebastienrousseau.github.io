@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Tim treasury telah menghabiskan satu dekade mendigitalkan pembayaran, tetapi hanya 39% yang menyebut sistemnya sebagian besar atau sepenuhnya terotomasi. Di celah itulah likuiditas real-time, lintas batas, dan tangguh akan dimenangkan atau hilang.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% organisasi melaporkan sebagian otomasi treasury, tetapi hanya 39% yang menyebut sistemnya sebagian besar atau sepenuhnya terotomasi, dan pemrosesan manual menjadi titik sakit terbesar infrastruktur pembayaran dalam survei J.P. Morgan dan ASUG terhadap 107 responden. Peralihan menuju likuiditas real-time, lintas batas, dan tangguh bergantung pada penutupan celah itu, sementara transaksi yang lebih cepat membawa risiko lebih besar dan penipuan berbasis AI terus meningkat.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A megkérdezett cégek 86%-a már használ MI-t, de a beszédesebb számok a főcím alatt vannak: a bevezetett ügynökök többsége tanácsot ad, nem cselekszik, a legfontosabb rendszerek egyre nagyobb részét külső beszállítók adják, és e beszállítók felügyelete az az irányítási kihívás, amelyet a cégek a leggyakrabban jeleznek.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Egy 196 céget érintő 2026-os felmérésben a válaszadók 86%-a jelezte, hogy használ MI-t, szemben a 2024-es 75%-kal. A bejelentett rendszerek 56%-a generatív MI volt, a teljes felmérést kitöltők 80%-a döntéstámogató ügynököket futtat, és mindössze 2% alkalmaz széles autonómiájú ügynököket. A nagy lényegességű rendszerek 53%-a harmadik féltől származó implementáció (a korábbi 35% után), miközben folyamatos monitorozásról csak a cégek nagyjából fele számol be.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

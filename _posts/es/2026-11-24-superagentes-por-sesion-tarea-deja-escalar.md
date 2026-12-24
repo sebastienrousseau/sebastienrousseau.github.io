@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Una sola tarea está limitada por la capacidad del modelo, pero la multitarea está limitada por la atención humana, y la solución es una arquitectura, no un modelo mejor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Los agentes dominantes tratan una sesión aislada como la unidad de trabajo, de modo que la persona acaba haciendo de planificador de las tareas en paralelo. Los autores proponen un Super-agent: una entidad continua construida sobre una arquitectura de dos niveles, con una capa Router de larga duración que gestiona toda la interacción humana y una capa Worker con contextos aislados que ejecuta las tareas de forma concurrente.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

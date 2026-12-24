@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **單一任務受限於模型能力，多工卻受限於人的注意力；解方是架構，而不是更好的模型。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 主流智能體把一個彼此隔離的工作階段（session）當作工作單位，結果人反而成了平行任務的排程器。作者提出超級智能體（Super-agent）：一個建立在雙層架構上的連續實體，由長期存活的 Router 層處理所有人機互動，由上下文隔離的 Worker 層並行執行任務。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

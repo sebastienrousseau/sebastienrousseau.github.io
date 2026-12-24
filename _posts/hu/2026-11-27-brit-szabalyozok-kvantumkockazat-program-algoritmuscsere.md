@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A brit szabályozók bevált gyakorlatokat tettek közzé a kvantumszámítástechnikához kapcsolódó kiberkockázat kezelésére, és központi üzenetük az, hogy ez több új kriptográfiai algoritmusok bevezetésénél: leltár, terv, felelős gazdák és többéves szemlélet kell hozzá.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 2026. november 19-én a PRA, az FCA és a Bank of England közösen tett közzé bevált gyakorlatokat a kvantumszámítástechnikához kapcsolódó kiberkockázat kezelésére. Ezek nem részei a szabályozók formális elvárásainak, de világos ívet rajzolnak meg: irányítás és stratégia, kriptográfiai leltár és kockázatelemzés, szakaszos migráció, majd tesztelés, harmadik felekkel való koordináció és folyamatos monitoring. A kiadvány a munkát folyamatos tevékenységnek nevezi, nem egyszeri migrációs feladatnak.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

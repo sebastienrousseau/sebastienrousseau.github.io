@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Bankuna ba sa zama quantum-safe ta hanyar kammala cryptographic inventory. Suna kaiwa can ne ta hanyar naɗa babban jami'i mai alhaki, bin hanyar biyan kuɗi ɗaya daga farko zuwa ƙarshe, da amfani da abin da wannan bibiya ta bayyana game da dillalai, abokan hulɗa da ababen more rayuwa na tarayya wajen yanke shawarar mataki na gaba.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Hukumomin sa ido a Singapore da Hong Kong suna shimfiɗa abin da suke tsammani game da shirin quantum-safe, kuma ɓangaren bankunan Hong Kong ya samu maki 2.3 cikin 10 a Quantum Preparedness Index (Ma'aunin Shirin Quantum). Sabuwar farar takardar EPAA ta ce ci gaba yana farawa ne idan wani ya ɗauki alhaki, cewa inventory mai neman kowane abu zai iya tsayar da aikin, kuma taswirar hanyar biyan kuɗi ɗaya, daga farawa ta clearing har zuwa settlement, tana fallasa dogaron da manhajar biyan kuɗi ke ɓoyewa.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

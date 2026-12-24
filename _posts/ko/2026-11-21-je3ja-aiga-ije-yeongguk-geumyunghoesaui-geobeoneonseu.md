@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **조사에 참여한 영국 금융회사의 AI 사용률은 86%에 이르렀습니다. 그러나 가장 중요한 숫자는 헤드라인 아래에 있습니다. 이제 고중요도 시스템의 절반 이상을 제3자가 공급하며, 그들에 대한 감독은 기업이 가장 자주 보고하는 거버넌스 과제입니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 영란은행과 FCA의 2026년 조사에서 응답 기업의 86%가 AI를 사용한다고 답했으며, 이는 2024년의 75%에서 상승한 수치입니다. 제3자 구현은 고중요도 AI 시스템의 53%를 차지해 35%에서 상승했고, 제3자 AI 시스템에 대한 감독은 거버넌스 불확실성 또는 이행상 과제로 가장 많이 보고된 영역이었습니다. 에이전트는 널리 퍼져 있지만, 광범위한 자율성을 갖춘 에이전트를 보고한 응답 기업은 2%에 불과합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

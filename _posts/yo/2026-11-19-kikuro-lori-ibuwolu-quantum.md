@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 ka ìyípadà sí post-quantum cryptography sí ètò ẹ̀rọ-ìmọ̀ gígùn tí kò dọ́gba, kì í ṣe ìyípadà ẹ̀ẹ̀kan, ọ̀nà tí ó gbà ṣe ìbuwọ́lù oní-dígítà sì fi ìdí rẹ̀ hàn: gbogbo algorithm àtijọ́ ni Shor's Algorithm lè kọlù, àwọn tuntun wá ní oríṣiríṣi ìrísí, ìtàn ìyípadà cryptographic sì sọ pé iṣẹ́ náà ń gba ọdún mẹ́wàá sí ogún.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ìròyìn Inú NIST, NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", ṣàpèjúwe bí àwọn ilé-iṣẹ́ yóò ṣe kúrò lórí algorithm tí quantum lè fọ́ lọ sí algorithm ìbuwọ́lù oní-dígítà post-quantum àti ètò key-establishment. Nínú ìtàn, láti ìgbà ìṣètò ìlànà títí dé ìṣọ̀kan pípé lè gba ọdún 10 sí 20, ewu "harvest now, decrypt later" sì jẹ́ ọ̀kan lára àwọn ìdí pàtàkì tí ìyípadà náà fi jẹ́ kánjúkánjú. Ní ti ìbuwọ́lù, FIPS 204 (ML-DSA) àti FIPS 205 (SLH-DSA) ni àwọn ìlànà tí ó lè dènà quantum, FIPS kan tí a fà yọ láti FALCON sì wà lẹ́nu ìdàgbàsókè.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

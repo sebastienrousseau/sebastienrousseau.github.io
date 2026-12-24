@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Banken worden niet kwantumveilig door een cryptografische inventaris af te ronden. Ze komen er door een verantwoordelijke bestuurder aan te wijzen, één betaalstroom van begin tot eind te traceren en wat die tracering blootlegt over leveranciers, tegenpartijen en gedeelde infrastructuur te gebruiken om te bepalen wat er daarna moet gebeuren.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Toezichthouders in Singapore en Hongkong stellen verwachtingen vast voor kwantumveilige paraatheid, en de Hongkongse bankensector scoorde 2,3 op 10 op de Quantum Preparedness Index. De nieuwe whitepaper van EPAA betoogt dat vooruitgang begint wanneer iemand verantwoordelijk wordt, dat een uitputtende inventaris het werk kan laten vastlopen, en dat het in kaart brengen van één betaalstroom, van initiatie via clearing tot afwikkeling, de afhankelijkheden blootlegt die een betaalapplicatie verbergt.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

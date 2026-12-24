@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'idée la plus forte de cette RFC du Standards Track est qu'un hybride post-quantique n'a pas à modifier votre protocole : en présentant une clé publique et une valeur de signature uniques, Composite ML-DSA laisse les mécanismes d'agilité cryptographique existants faire le travail, tandis qu'un éventail volontairement large de combinaisons sert les régulateurs plutôt que les implémenteurs.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Une RFC du Standards Track de l'IETF publiée en novembre 2026 définit Composite ML-DSA, un schéma qui associe ML-DSA à un algorithme de signature classique et expose la paire sous la forme d'une clé publique unique et d'une valeur de signature unique. Comme les protocoles ne voient qu'un algorithme, ils n'ont pas besoin de devenir « conscients de l'hybride ». La longue liste de combinaisons existe surtout pour faciliter la recertification réglementaire, et le document dit franchement ce qu'il laisse de côté, dont la rétrocompatibilité, les algorithmes obligatoires à implémenter et la propriété plus forte SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

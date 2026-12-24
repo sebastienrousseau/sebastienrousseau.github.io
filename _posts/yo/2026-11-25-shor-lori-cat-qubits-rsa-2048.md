@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ìṣirò ohun èlò láti ìbẹ̀rẹ̀ dé òpin fún factoring RSA-2048 lórí superconducting cat qubits fi ẹ̀rọ náà sí nǹkan bí cat qubit 611,000 àti wákàtí 1.25 nígbà tí a bá fi àyè ra àkókò. Àròsọ rẹ̀ pé kò sí bit-flip bá bit-flip time tó nǹkan bí ọdún 100 mu; dídẹ̀ ẹ́ kù sí nǹkan bí wákàtí kan pẹ̀lú ìpele code àfikún gbé iye owó tí a ṣírò sókè sí nǹkan bí cat qubit 45,000.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ìṣirò tí a ṣe compile rẹ̀ láti ìbẹ̀rẹ̀ dé òpin fún Shor's algorithm lórí superconducting cat qubits fúnni ní nǹkan bí cat qubit 611,000 àti wákàtí 1.25 fún RSA-2048. Benchmark àárín kan, FFDLP-512, nílò nǹkan bí cat qubit 6,700 àti ìṣẹ́jú 21. Dídẹ̀ ìbéèrè bit-flip kù láti nǹkan bí ọdún 100 sí nǹkan bí wákàtí kan, pẹ̀lú bit-flip code distance-3 gẹ́gẹ́ bí ìpele concatenation àfikún, ni a ṣírò pé yóò gbé iye owó RSA-2048 sókè sí nǹkan bí cat qubit 45,000.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

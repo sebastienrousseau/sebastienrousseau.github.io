@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code הפעיל צוותים של סוכני AI שכתבו כ-6.3 מיליון שורות של הוכחת Lean הנבדקת במכונה עבור libsignal, וההוכחות האלה עוסקות בקובץ הבינארי המהודר, ללא שום שינוי.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="תקציר המאמר">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code היא מסגרת מרובת סוכנים למפרט ולאימות פורמליים של תוכנה בעולם האמיתי. כשהופעלה על libsignal, מימוש הייחוס של פרוטוקול Signal, היא הפיקה כ-6.3 מיליון שורות של הוכחת Lean, הנשענות על כ-27,000 שורות של מפרטים מהימנים וסמנטיקה של AArch64. ההוכחות מכסות את לחיצת היד הפוסט-קוונטית PQXDH ואת ה-Triple Ratchet. החלק המעניין הוא מודל האמון: הסוכנים אינם מהימנים, הליבה (kernel) של Lean היא השופטת, ומה שקובע הוא המפרט שאדם בדק ואישר.</p>
 <p class="post-lead-heading"><strong>עיקרי הדברים</strong></p>

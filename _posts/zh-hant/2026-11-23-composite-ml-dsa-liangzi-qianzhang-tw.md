@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **這份標準軌 RFC 最有力的主張是：後量子混合方案不必改動你的協定。Composite ML-DSA 以單一公鑰與單一簽章值對外呈現，讓既有的密碼敏捷性機制承擔工作；而刻意擴大的組合清單，服務的是監理機關，而非實作者。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> IETF 於 2026 年 11 月發布的一份標準軌 RFC 定義了 Composite ML-DSA：這個方案將 ML-DSA 與一種傳統簽章演算法配對，並把這一對以單一公鑰與單一簽章值對外呈現。由於協定看到的是一個演算法，協定本身不必變成「混合感知」。冗長的組合清單主要是為了支援監理上的重新認證，而文件也坦白說明它沒有涵蓋的部分，包括向後相容、強制實作演算法，以及更強的 SUF-CMA 性質。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A ideia mais forte desta RFC Standards Track é que um híbrido pós-quântico não precisa mudar o seu protocolo: ao apresentar uma única chave pública e um único valor de assinatura, o Composite ML-DSA deixa os mecanismos existentes de agilidade criptográfica fazerem o trabalho, enquanto um cardápio deliberadamente grande de combinações atende a reguladores, não a implementadores.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Uma RFC Standards Track da IETF publicada em novembro de 2026 define o Composite ML-DSA, um esquema que combina o ML-DSA com um algoritmo de assinatura tradicional e expõe o par como uma única chave pública e um único valor de assinatura. Como os protocolos enxergam um só algoritmo, eles não precisam se tornar "cientes do híbrido". A longa lista de combinações existe sobretudo para apoiar a recertificação regulatória, e o documento é franco sobre o que deixa de fora, incluindo compatibilidade retroativa, algoritmos de implementação obrigatória e a propriedade mais forte SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

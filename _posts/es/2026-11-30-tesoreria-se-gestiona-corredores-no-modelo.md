@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **El estudio de DBS y EY con 422 líderes financieros describe una función de tesorería que ya no puede gestionarse con un único modelo bancario, una única divisa o un único rail de pagos. La prueba más sólida es cómo los líderes reparten ahora sus decisiones de liquidez, divisas y banca por corredor, y cuántos ya operan con más de una divisa.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Un estudio encargado por DBS y realizado por EY, con 422 líderes en 11 mercados, concluye que la complejidad de la tesorería crece en varios frentes a la vez. Los líderes evalúan ahora sus necesidades de liquidez, divisas y servicios bancarios corredor a corredor. El modelo operativo del futuro es multidivisa, multiinstrumento y multimodal, y los líderes quieren que los bancos actúen como socios que aporten visibilidad, conectividad y asesoramiento.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

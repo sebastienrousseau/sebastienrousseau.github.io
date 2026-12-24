@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Banker blir inte kvantsäkra genom att göra klart en kryptografisk inventering. De kommer dit genom att utse en ansvarig chef, följa ett enda betalflöde hela vägen och använda det som spårningen avslöjar om leverantörer, motparter och gemensam infrastruktur för att avgöra nästa steg.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> Tillsynsmyndigheterna i Singapore och Hongkong formulerar nu förväntningar på kvantsäker beredskap, och Hongkongs banksektor fick 2,3 av 10 på Quantum Preparedness Index. EPAA:s nya vitbok hävdar att arbetet tar fart först när någon blir ansvarig, att en uttömmande inventering kan få arbetet att stanna av, och att en kartläggning av ett enda betalflöde, från initiering via clearing till avveckling, blottlägger de beroenden som en betalapplikation döljer.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

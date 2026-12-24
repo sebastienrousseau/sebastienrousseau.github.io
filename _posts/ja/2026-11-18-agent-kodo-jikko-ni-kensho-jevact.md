@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **多くのエージェントループは、モデルが提案した瞬間にツール呼び出しを実行します。JevActの結果は、実行直前に置いた低コストで確率ベースのチェックポイントが、ツールを使うエージェントの信頼性を高め得ることを示唆していますが、その効果はベンチマークによって大きく異なります。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>JevActは、エージェントの特定の行動を実行前に捕捉し、範囲を限定した修正のために的を絞ったフィードバックを返すランタイム検証フレームワークです。ツールの状態に対する実行可能なチェックと、Kevと呼ばれるプレフィル専用の意思決定モデルを組み合わせています。同じエージェントLLMを使うReActハーネスと比べると、Telecomで評価した8つのエージェントはすべて、「少なくとも1回」の成功率と「3回すべて」の成功率の両方で改善しました。BFCLでは9つのエージェントすべてが「3回すべて」の成功率で改善しましたが、「少なくとも1回」の結果はまちまちでした。Airlineでの効果はより小さく、エージェントによって異なりました。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

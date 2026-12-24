@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 behandlar övergången till postkvantkryptografi som ett långt och ojämnt tekniskt program snarare än ett enda byte, och rapportens behandling av digitala signaturer visar varför: de gamla algoritmerna är alla sårbara för Shors algoritm, de nya finns i flera olika former, och erfarenheten från tidigare kryptografiska migreringar säger att arbetet tar ett eller två decennier.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> NIST:s interna rapport NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", beskriver hur organisationer ska gå från kvantsårbara algoritmer till postkvantalgoritmer för digitala signaturer och nyckeletablering. Historiskt kan vägen från standardisering till full integration ta 10 till 20 år, och hotet "harvest now, decrypt later" (samla in nu, dekryptera senare) är ett av huvudskälen till att övergången är brådskande. För signaturer är FIPS 204 (ML-DSA) och FIPS 205 (SLH-DSA) de kvantresistenta standarderna, och en FIPS härledd från FALCON är under utveckling.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Le banche non diventano quantum-safe completando un inventario crittografico. Ci arrivano nominando un dirigente responsabile, tracciando un flusso di pagamento end to end e usando ciò che quel tracciamento rivela su fornitori, controparti e infrastrutture condivise per decidere il passo successivo.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> Le autorità di vigilanza di Singapore e Hong Kong stanno fissando aspettative sulla prontezza quantum-safe, e il settore bancario di Hong Kong ha ottenuto 2,3 su 10 nel Quantum Preparedness Index. Il nuovo white paper dell'EPAA sostiene che i progressi iniziano quando qualcuno ne diventa responsabile, che un inventario esaustivo può bloccare il lavoro e che mappare un singolo flusso di pagamento, dall'avvio alla compensazione e al regolamento, porta alla luce le dipendenze che un'applicazione di pagamento nasconde.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

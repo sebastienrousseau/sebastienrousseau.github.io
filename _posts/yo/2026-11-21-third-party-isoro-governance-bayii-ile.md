@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Lílò AI láàrin àwọn ilé-iṣẹ́ ìnáwó UK tí a ṣe ìwádìí wọn ti dé 86%, ṣùgbọ́n àwọn nọ́mbà tí ó ṣe pàtàkì jùlọ wà nísàlẹ̀ àkọlé náà: third-party ń pèsè ju ìdajì àwọn ètò high-materiality lọ báyìí, àbójútó wọn sì ni ìpèníjà governance tí àwọn ilé-iṣẹ́ ń ròyìn jùlọ.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Nínú ìwádìí Bank of England àti FCA 2026, 86% àwọn olùdáhùn ròyìn pé àwọn ń lo AI, láti 75% ní 2024. Ìmúṣẹ third-party jẹ́ 53% àwọn ètò AI high-materiality, láti 35%, àbójútó àwọn ètò AI third-party sì ni agbègbè àìdánilójú governance tàbí ìpèníjà ìmúṣẹ tí a ròyìn jùlọ. Agent ti tàn kálẹ̀, ṣùgbọ́n 2% àwọn olùdáhùn péré ló ròyìn agent tí ó ní òmìnira gbòòrò.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code ha impiegato squadre di agenti di IA per scrivere circa 6,3 milioni di righe di prova Lean verificata dalla macchina per libsignal, e quelle prove riguardano il binario compilato non modificato.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> AlphaProof Code è un framework multi-agente per la specifica e la verifica formali di software reale. Applicato a libsignal, l'implementazione di riferimento del protocollo Signal, ha prodotto circa 6,3 milioni di righe di prova Lean che poggiano su circa 27.000 righe di specifiche fidate e di semantica AArch64. Le prove coprono l'handshake post-quantistico PQXDH e il Triple Ratchet. Il punto interessante è il modello di fiducia: gli agenti non sono fidati, il kernel di Lean è il giudice e ciò che conta è la specifica validata da un essere umano.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

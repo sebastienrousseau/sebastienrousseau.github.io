@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **PRA、FCA 與英格蘭銀行於 2026 年 11 月 19 日聯合發布的文件認為，AI 正在降低威脅行為者發現與利用漏洞所需的成本、技能與時間，因此機構需要從傳統的漏洞管理演進到持續的暴露面管理，並學會以機器速度行動。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 審慎監理總署（PRA）、金融行為監理總署（FCA）與英格蘭銀行聯合發布了管理與人工智慧相關之網路韌性與風險的有效實務。這些實務不屬於監理機關的正式期望，但它們描述了一種轉變：AI 降低了威脅行為者所需的成本、技能與時間，因此機構面臨的關鍵挑戰，變成以機器速度對威脅進行優先排序、驗證、修補與復原，而第一步是辨識自身的暴露面。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

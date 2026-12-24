@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **86%的受访机构已在使用AI，但更说明问题的数字藏在这一标题之下：已部署的智能体大多只提供建议而不执行，外部供应商提供的关键系统占比持续上升，而对这些供应商的监督是机构最常提及的治理难题。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>在2026年一项覆盖196家机构的调查中，86%的受访机构表示正在使用AI，高于2024年的75%。生成式AI占已申报系统的56%；在完整问卷受访者中，80%运行决策支持型智能体，仅2%部署了具有广泛自主权的智能体。第三方实施占高重要性系统的53%，高于此前的35%，而报告开展持续监控的机构只有约一半。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

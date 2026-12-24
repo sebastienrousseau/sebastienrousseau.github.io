@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Die britischen Aufsichtsbehörden haben wirksame Praktiken für quantenbezogene Cyberrisiken vorgelegt. Ihre Kernbotschaft: Das Risiko zu steuern verlangt mehr als neue kryptografische Algorithmen, nämlich ein Inventar, einen Plan, verantwortliche Eigentümer und einen mehrjährigen Horizont.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Am 19. November 2026 haben PRA, FCA und Bank of England gemeinsam wirksame Praktiken zur Steuerung quantenbezogener Cyberrisiken veröffentlicht. Sie gehören nicht zu den formellen Erwartungen der Aufsicht, beschreiben aber einen klaren Bogen: Governance und Strategie, ein kryptografisches Inventar und eine Risikoanalyse, eine gestufte Migration, danach Tests, Abstimmung mit Drittparteien und laufende Überwachung. Die Veröffentlichung nennt die Arbeit eine fortlaufende Aufgabe, keine einmalige Migrationsübung.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

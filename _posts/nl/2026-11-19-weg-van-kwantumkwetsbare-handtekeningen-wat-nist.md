@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 behandelt de overstap naar post-kwantumcryptografie als een lang, ongelijkmatig engineeringprogramma en niet als één omschakeling, en de behandeling van digitale handtekeningen laat zien waarom: de oude algoritmen zijn allemaal kwetsbaar voor het algoritme van Shor, de nieuwe komen in verschillende vormen, en de geschiedenis van cryptografische migraties leert dat het werk een tot twee decennia duurt.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> NIST Internal Report NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", beschrijft hoe organisaties overstappen van kwantumkwetsbare algoritmen naar post-kwantumalgoritmen voor digitale handtekeningen en sleuteluitwisseling. Historisch kan de weg van standaardisatie naar volledige integratie 10 tot 20 jaar duren, en de dreiging van "harvest now, decrypt later" is een van de belangrijkste redenen waarom de transitie urgent is. Voor handtekeningen zijn FIPS 204 (ML-DSA) en FIPS 205 (SLH-DSA) de kwantumbestendige standaarden, met een van FALCON afgeleide FIPS in ontwikkeling.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

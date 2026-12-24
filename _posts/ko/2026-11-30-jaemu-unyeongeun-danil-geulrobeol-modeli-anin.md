@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **재무 리더 422명을 대상으로 한 DBS와 EY의 연구는 재무 기능을 더 이상 단일 은행 모델, 단일 통화, 단일 결제 레일로 운영할 수 없음을 보여 줍니다. 가장 강력한 근거는 리더들이 이제 유동성, FX, 은행 거래 결정을 코리도별로 나누고 있으며, 상당수가 이미 둘 이상의 통화를 보유하고 있다는 점입니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> DBS가 의뢰하고 EY가 수행한, 11개 시장의 리더 422명을 대상으로 한 연구에 따르면 재무의 복잡성이 여러 방면에서 동시에 커지고 있습니다. 리더들은 이제 유동성, FX, 은행 거래 니즈를 코리도별로 평가합니다. 미래의 운영 모델은 다통화, 다상품, 멀티모달이며, 리더들은 은행이 가시성, 연결성, 자문을 제공하는 파트너 역할을 하기를 원합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

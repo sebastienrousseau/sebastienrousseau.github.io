@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Treasury-Teams digitalisieren den Zahlungsverkehr seit einem Jahrzehnt, doch nur 39 % bezeichnen ihre Systeme als weitgehend oder vollständig automatisiert. In dieser Lücke entscheidet sich, wer Echtzeit-, grenzenlose und resiliente Liquidität beherrscht.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurz gefasst.</strong> 87 % der Unternehmen melden eine gewisse Automatisierung im Treasury, aber nur 39 % nennen ihre Systeme weitgehend oder vollständig automatisiert. Manuelle Bearbeitung ist laut einer Umfrage von J.P. Morgan und ASUG unter 107 Teilnehmenden das größte Problem der Zahlungsinfrastruktur. Der Wandel hin zu Echtzeit-, grenzenloser und resilienter Liquidität hängt davon ab, diese Lücke zu schließen, während schnellere Transaktionen höhere Risiken bringen und KI-gestützter Betrug zunimmt.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

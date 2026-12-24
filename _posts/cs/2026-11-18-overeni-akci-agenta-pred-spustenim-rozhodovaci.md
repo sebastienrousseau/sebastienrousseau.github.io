@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Většina smyček agentů spustí volání nástroje ve chvíli, kdy ho model navrhne. Výsledky JevAct naznačují, že levný pravděpodobnostní kontrolní bod těsně před spuštěním může agenty s nástroji zpolehlivit, zisky se však mezi benchmarky výrazně liší.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct je framework pro runtime verifikaci, který zachytí vybrané akce agenta před spuštěním a vrátí cílenou zpětnou vazbu pro omezenou revizi. Kombinuje spustitelné kontroly nad stavem nástrojů s rozhodovacím modelem typu prefill-only jménem Kev. Oproti harnessu ReAct se stejným LLM agenta se u všech osmi agentů testovaných v Telecom zlepšila úspěšnost alespoň jednou i ve všech třech bězích a u všech devíti v BFCL úspěšnost ve třech bězích, výsledky „alespoň jednou“ však byly smíšené; efekty v Airline byly menší a lišily se podle agenta.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ennek a Standards Track RFC-nek a legerősebb gondolata az, hogy egy posztkvantum hibridnek nem kell megváltoztatnia a protokollt: azzal, hogy egyetlen nyilvános kulcsot és egyetlen aláírásértéket mutat, a Composite ML-DSA a meglévő kriptográfiai agilitási mechanizmusokra bízza a munkát, a kombinációk szándékosan bő választéka pedig inkább a szabályozókat szolgálja, mint az implementálókat.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Egy 2026 novemberében megjelent IETF Standards Track RFC definiálja a Composite ML-DSA-t, amely az ML-DSA-t egy hagyományos aláírási algoritmussal párosítja, és a párt egyetlen nyilvános kulcsként és egyetlen aláírásértékként teszi elérhetővé. Mivel a protokollok egyetlen algoritmust látnak, nem kell „hibridtudatossá” válniuk. A kombinációk hosszú listája főként a szabályozói újratanúsítást szolgálja, és a dokumentum nyíltan vállalja, mit hagy ki, köztük a visszafelé kompatibilitást, a kötelezően implementálandó algoritmusokat és az erősebb SUF-CMA tulajdonságot.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

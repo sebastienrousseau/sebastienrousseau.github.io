@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Mức sử dụng AI trong các doanh nghiệp tài chính Vương quốc Anh được khảo sát đã đạt 86%, nhưng những con số quan trọng nhất nằm bên dưới tiêu đề đó: bên thứ ba hiện cung cấp hơn một nửa số hệ thống có mức trọng yếu cao, và việc giám sát họ là thách thức quản trị mà doanh nghiệp báo cáo thường xuyên nhất.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Trong khảo sát năm 2026 của Bank of England và FCA, 86% doanh nghiệp trả lời cho biết đang dùng AI, tăng từ 75% năm 2024. Triển khai của bên thứ ba chiếm 53% số hệ thống AI có mức trọng yếu cao, tăng từ 35%, và giám sát các hệ thống AI của bên thứ ba là lĩnh vực bất định hoặc thách thức triển khai về quản trị được báo cáo phổ biến nhất. Tác nhân đã phổ biến, nhưng chỉ 2% doanh nghiệp báo cáo có tác nhân với quyền tự chủ rộng.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

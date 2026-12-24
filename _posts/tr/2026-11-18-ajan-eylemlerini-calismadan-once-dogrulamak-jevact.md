@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Çoğu ajan döngüsü, model bir araç çağrısı önerdiği anda onu çalıştırır. JevAct'in sonuçları, yürütmeden hemen önce konumlanan ucuz, olasılık tabanlı bir kontrol noktasının araç kullanan ajanları daha güvenilir hale getirebileceğine işaret ediyor; ancak kazanımlar kıyaslama setine göre keskin biçimde değişiyor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> JevAct, seçili ajan eylemlerini yürütmeden önce yakalayan ve sınırlı bir revizyon için hedefli geri bildirim döndüren bir çalışma zamanı doğrulama çerçevesi. Araç durumu üzerinde çalıştırılabilir kontrolleri, Kev adlı yalnızca ön doldurma (prefill-only) tabanlı bir karar modeliyle birleştiriyor. Aynı ajan LLM'ini kullanan bir ReAct düzeneğine kıyasla, Telecom'da test edilen sekiz ajanın tamamı hem en az bir kez hem de üç çalıştırmalık başarıda gelişti; BFCL'de dokuz ajanın tamamı üç çalıştırmalık başarıda gelişti, ancak en az bir kez sonuçları karışıktı. Airline'daki etkiler daha küçüktü ve ajana göre değişti.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

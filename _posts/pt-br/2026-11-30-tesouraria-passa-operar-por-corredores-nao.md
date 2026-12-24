@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **O estudo da DBS e da EY com 422 líderes financeiros mostra uma tesouraria que já não pode ser conduzida com um único modelo bancário, uma única moeda ou um único trilho de pagamento. A evidência mais forte é como os líderes agora dividem as decisões de liquidez, câmbio e bancos por corredor, e quantos já mantêm mais de uma moeda.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Um estudo encomendado pela DBS e conduzido pela EY, com 422 líderes em 11 mercados, conclui que a complexidade da tesouraria cresce em várias frentes ao mesmo tempo. Os líderes agora avaliam suas necessidades de liquidez, câmbio e serviços bancários corredor a corredor. O modelo operacional do futuro é multimoeda, multi-instrumento e multimodal, e os líderes querem que os bancos atuem como parceiros que ofereçam visibilidade, conectividade e aconselhamento.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

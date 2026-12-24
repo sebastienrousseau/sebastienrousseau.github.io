@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Hindi nagiging quantum-safe ang mga bangko sa pagtatapos ng isang cryptographic inventory. Nararating nila ito sa pagtatalaga ng isang accountable executive, sa pag-trace ng isang payment flow mula simula hanggang dulo, at sa paggamit ng ibinubunyag ng trace na iyon tungkol sa mga vendor, counterparty at shared infrastructure para magpasya kung ano ang susunod na gagawin.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Nagtatakda na ng mga inaasahan para sa quantum-safe readiness ang mga regulator sa Singapore at Hong Kong, at nakakuha lamang ng 2.3 sa 10 ang sektor ng pagbabangko ng Hong Kong sa Quantum Preparedness Index. Ayon sa bagong white paper ng EPAA, nagsisimula ang pag-usad kapag may isang taong nananagot, maaaring mapatigil ng isang exhaustive na inventory ang trabaho, at ang pagmamapa ng iisang payment flow mula initiation hanggang clearing at settlement ay naglalantad ng mga dependency na itinatago ng isang payment application.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

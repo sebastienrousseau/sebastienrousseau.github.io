@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Nebeská holografie navrhuje, že gravitační matice S v plochém časoprostoru je korelátorem dvourozměrné konformní teorie pole, a nejsilnějším důvodem brát tento návrh vážně je to, že symetrie, měkké teorémy a pozorovatelné paměťové jevy vyprávěly stejný příběh dřív, než kdokoli tuto dualitu zapsal.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Nebeská holografie navrhuje dualitu mezi gravitační maticí S a korelátory konformní teorie pole na nebeské sféře. Motivace pochází z asymptotických symetrií, které jsou ekvivalentní paměťovým jevům a měkkým teorémům. Nebeské amplitudy se transformují jako korelátory CFT, jejich póly a rezidua nesou fyzikální informaci a Wardovy identity dávají rekurentní vztahy pro kolineární data. Experimentální otázky ohledně spinové a barevné paměti zůstávají otevřené.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

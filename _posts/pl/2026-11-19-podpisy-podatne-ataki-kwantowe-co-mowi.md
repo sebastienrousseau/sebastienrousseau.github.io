@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 traktuje przejście na kryptografię postkwantową jako długi, nierównomierny program inżynieryjny, a nie jednorazowe przełączenie, a jego podejście do podpisów cyfrowych pokazuje dlaczego: wszystkie dotychczasowe algorytmy są podatne na algorytm Shora, nowe występują w kilku różnych postaciach, a historia migracji kryptograficznych wskazuje, że ta praca trwa dekadę lub dwie.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Raport wewnętrzny NIST IR 8547, „Transition to Post-Quantum Cryptography Standards”, opisuje, jak organizacje przejdą od algorytmów podatnych na ataki kwantowe do postkwantowych algorytmów podpisu cyfrowego i schematów ustalania klucza. Historycznie droga od standaryzacji do pełnej integracji może trwać od 10 do 20 lat, a zagrożenie „zbierz teraz, odszyfruj później” (harvest now, decrypt later) jest jednym z głównych powodów pilności tego przejścia. W obszarze podpisów standardami odpornymi na ataki kwantowe są FIPS 204 (ML-DSA) i FIPS 205 (SLH-DSA), a FIPS oparty na FALCON jest w przygotowaniu.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

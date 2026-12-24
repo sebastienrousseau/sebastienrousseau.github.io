@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'usage de l'IA atteint 86 % parmi les établissements financiers britanniques interrogés, mais les chiffres qui comptent le plus se trouvent sous ce titre : les tiers fournissent désormais plus de la moitié des systèmes à forte matérialité, et leur supervision est le défi de gouvernance que les établissements citent le plus souvent.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Dans l'enquête 2026 de la Banque d'Angleterre et de la FCA, 86 % des répondants déclarent utiliser l'IA, contre 75 % en 2024. Les implémentations tierces représentent 53 % des systèmes d'IA à forte matérialité, contre 35 %, et la supervision des systèmes d'IA tiers est le domaine d'incertitude ou de difficulté de mise en œuvre en matière de gouvernance le plus souvent cité. Les agents sont répandus, mais seuls 2 % des répondants déclarent des agents dotés d'une large autonomie.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

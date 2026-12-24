@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **De meeste agentlussen voeren een tool-aanroep uit zodra het model die voorstelt, en de resultaten van JevAct suggereren dat een goedkoop, op kansen gebaseerd controlepunt vlak vóór uitvoering agents met tools betrouwbaarder kan maken, al verschilt de winst sterk per benchmark.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct is een raamwerk voor runtimeverificatie dat geselecteerde agentacties vóór uitvoering onderschept en gerichte feedback teruggeeft voor een begrensde herziening. Het combineert uitvoerbare controles op de toolstatus met een prefill-only beslismodel genaamd Kev. Tegenover een ReAct-harnas met dezelfde agent-LLM verbeterden alle acht geteste agents op Telecom zowel op minstens-één-keer- als op drie-runs-succes, en alle negen op BFCL verbeterden op drie-runs-succes, al waren hun minstens-één-keer-resultaten wisselend; op Airline waren de effecten kleiner en verschilden ze per agent.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

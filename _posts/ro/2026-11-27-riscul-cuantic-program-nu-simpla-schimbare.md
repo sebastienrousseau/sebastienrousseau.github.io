@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Autoritățile de reglementare britanice au stabilit practici eficiente pentru riscul cibernetic legat de calculul cuantic, iar mesajul lor central este că gestionarea acestuia înseamnă mai mult decât adoptarea unor noi algoritmi criptografici: cere un inventar, un plan, responsabili asumați și o perspectivă pe mai mulți ani.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pe 19 noiembrie 2026, PRA, FCA și Bank of England au publicat împreună practici eficiente pentru gestionarea riscului cibernetic legat de calculul cuantic. Ele nu fac parte din așteptările formale ale autorităților, dar descriu un parcurs clar: guvernanță și strategie, un inventar criptografic și o analiză a riscurilor, migrare etapizată, apoi testare, coordonare cu terții și monitorizare continuă. Publicația numește această muncă o activitate continuă, nu un exercițiu de migrare punctual.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ọ̀pọ̀ agent loop ń ṣe tool call ní kété tí model bá dábàá rẹ̀, àbájáde JevAct sì dábàá pé ibi àyẹ̀wò olówó-pọ́ọ́kú tí ó dá lórí probability, tí a gbé síwájú ìmúṣẹ, lè mú kí àwọn agent tí ń lo irinṣẹ́ ṣeé gbẹ́kẹ̀lé sí i, bí ó tilẹ̀ jẹ́ pé èrè náà yàtọ̀ gidigidi láti benchmark kan sí òmíràn.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct jẹ́ ìlànà runtime verification tí ó ń dá àwọn ìgbésẹ̀ agent tí a yàn dúró ṣáájú ìmúṣẹ, tí ó sì ń dá ìdáhùn pàtó padà fún àtúnṣe tí ó ní ààlà. Ó so àwọn àyẹ̀wò tí a lè ṣiṣẹ́ lórí ipò irinṣẹ́ pọ̀ mọ́ decision model prefill-only tí a ń pè ní Kev. Ní ìfiwéra pẹ̀lú ReAct harness tí ó ń lo agent LLM kan náà, gbogbo agent mẹ́jọ tí a dánwò lórí Telecom ló sunwọ̀n sí i lórí àṣeyọrí ó-kéré-tán-lẹ́ẹ̀kan àti àṣeyọrí ìgbà mẹ́ta, gbogbo mẹ́sàn-án lórí BFCL sì sunwọ̀n sí i nínú àṣeyọrí ìgbà mẹ́ta, bí ó tilẹ̀ jẹ́ pé àbájáde ó-kéré-tán-lẹ́ẹ̀kan wọn dàpọ̀; ipa lórí Airline kéré, ó sì yàtọ̀ láti agent kan sí òmíràn.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Èrò tí ó lágbára jùlọ nínú RFC Standards Track yìí ni pé hybrid post-quantum kò ní láti yí protocol rẹ padà: nípa fífi public key kan àti signature value kan hàn, Composite ML-DSA jẹ́ kí àwọn ẹ̀rọ cryptographic agility tí ó wà tẹ́lẹ̀ ṣe iṣẹ́ náà, nígbà tí àtòjọ àpapọ̀ tí a mọ̀ọ́mọ̀ ṣe ní gbòòrò ń sin àwọn olùṣàkóso ju àwọn olùmúṣẹ lọ.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> RFC Standards Track ti IETF tí a tẹ̀ jáde ní November 2026 ṣàlàyé Composite ML-DSA, ètò kan tí ó so ML-DSA pọ̀ mọ́ signature algorithm àtijọ́ kan, tí ó sì fi àwọn méjèèjì hàn gẹ́gẹ́ bí public key kan àti signature value kan. Nítorí pé protocol rí algorithm kan ṣoṣo, kò nílò láti di "hybrid aware". Àtòjọ àpapọ̀ gígùn wà ní pàtàkì láti ṣe àtìlẹ́yìn fún ìfọwọ́sí ìlànà tuntun (re-certification), ìwé náà sì sọ òótọ́ nípa ohun tí ó fi sílẹ̀, títí kan backwards compatibility, algorithm mandatory-to-implement àti ànímọ́ SUF-CMA tí ó lágbára jù.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **I regolatori britannici hanno definito le prassi efficaci per il rischio cyber legato al calcolo quantistico, e il messaggio centrale è che gestirlo richiede più dell'adozione di nuovi algoritmi crittografici: servono un inventario, un piano, responsabili chiari e una visione pluriennale.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> Il 19 novembre 2026 la PRA, la FCA e la Bank of England hanno pubblicato congiuntamente le prassi efficaci per gestire il rischio cyber legato al calcolo quantistico. Non rientrano nelle aspettative formali dei regolatori, ma tracciano un percorso chiaro: governance e strategia, inventario crittografico e analisi del rischio, migrazione per fasi, poi test, coordinamento con le terze parti e monitoraggio continuo. La pubblicazione definisce questo lavoro un'attività continuativa, non un esercizio di migrazione una tantum.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **PRA, FCA, 영란은행이 2026년 11월 19일 공동으로 발표한 문서는 AI가 위협 행위자가 취약점을 발견하고 악용하는 데 필요한 비용, 기술, 시간을 줄이고 있다고 주장합니다. 따라서 기업은 전통적인 취약점 관리에서 지속적인 노출 관리로 진화하고, 기계 속도로 행동하는 법을 익혀야 합니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 건전성감독청(PRA), 금융행위감독청(FCA), 영란은행은 인공지능과 관련된 사이버 복원력과 리스크 관리에 관한 효과적인 실무 관행을 공동으로 발표했습니다. 이 실무 관행은 규제 당국의 공식적인 기대 사항에 포함되지 않습니다. 그러나 하나의 전환을 보여 줍니다. AI는 위협 행위자에게 필요한 비용, 기술, 시간을 줄입니다. 따라서 기업의 핵심 과제는 자사의 노출을 식별하는 데서 출발해, 위협의 우선순위 지정, 검증, 조치, 복구를 기계 속도로 수행하는 것이 됩니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

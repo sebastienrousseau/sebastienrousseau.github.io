@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **司库团队用了十年推进支付数字化，但只有39%的机构认为自己的系统已基本或完全实现自动化。实时、无界与韧性流动性的成败，就取决于这道缺口。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>在摩根大通与美洲SAP用户组（ASUG）对107名受访者开展的调查中，87%的机构已在司库领域实现某种程度的自动化，但只有39%认为其系统已基本或完全自动化，而人工处理是支付基础设施最大的痛点。向实时、无界和韧性流动性转型，取决于能否弥合这道缺口；与此同时，交易越快风险越大，AI驱动的欺诈正在上升。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

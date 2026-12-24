@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Satu tugas dibatasi oleh kapabilitas model, tetapi banyak tugas sekaligus dibatasi oleh perhatian manusia, dan solusinya adalah arsitektur, bukan model yang lebih baik.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Agen arus utama memperlakukan satu sesi terisolasi sebagai unit kerja, sehingga manusia akhirnya menjadi penjadwal untuk tugas-tugas paralel. Para penulis mengusulkan Super-agent: satu entitas berkelanjutan yang dibangun di atas arsitektur dua tingkat, dengan lapisan Router berumur panjang yang menangani semua interaksi manusia dan lapisan Worker berkonteks terisolasi yang menjalankan tugas secara konkuren.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

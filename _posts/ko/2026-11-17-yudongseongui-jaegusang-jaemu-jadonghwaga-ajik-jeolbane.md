@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **재무 조직은 지난 10년간 결제를 디지털화해 왔지만, 시스템이 대부분 또는 완전히 자동화되었다고 답한 곳은 39%에 불과합니다. 실시간·국경 없는·회복탄력적 유동성의 성패는 바로 이 격차에서 갈립니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> J.P. Morgan과 ASUG가 107명의 응답자를 대상으로 실시한 조사에서 조직의 87%는 어느 정도의 재무 자동화를 갖추고 있다고 답했지만, 시스템이 대부분 또는 완전히 자동화되었다고 답한 곳은 39%에 그쳤으며, 수작업 처리가 결제 인프라의 가장 큰 고충으로 꼽혔습니다. 실시간·국경 없는·회복탄력적 유동성으로의 전환은 이 격차를 메우는 데 달려 있습니다. 동시에 거래가 빨라질수록 리스크도 커지고, AI를 이용한 사기도 늘고 있습니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **De flesta agentloopar kör ett verktygsanrop i samma ögonblick som modellen föreslår det, och JevActs resultat tyder på att en billig, sannolikhetsbaserad kontrollpunkt precis före exekveringen kan göra verktygsanvändande agenter mer tillförlitliga, även om vinsterna varierar kraftigt mellan benchmarks.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>Kortfattat.</strong> JevAct är ett ramverk för verifiering under körning som fångar upp utvalda agenthandlingar före exekvering och returnerar riktad återkoppling för en begränsad omarbetning. Det kombinerar exekverbara kontroller av verktygens tillstånd med en prefill-only-beslutsmodell kallad Kev. Jämfört med en ReAct-harness med samma agent-LLM förbättrades alla åtta testade agenter på Telecom både i lyckande minst en gång och i lyckande i alla tre körningar, och alla nio på BFCL förbättrades i lyckande i alla tre körningar, även om resultaten för minst en gång var blandade; effekterna på Airline var mindre och varierade mellan agenter.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Anggaran sumber hujung ke hujung bagi pemfaktoran RSA-2048 pada qubit kucing superkonduktor meletakkan mesin itu pada kira-kira 611,000 qubit kucing dan 1.25 jam apabila ruang ditukar dengan masa. Andaian tanpa balikan bit di sebaliknya bersamaan dengan masa balikan bit kira-kira 100 tahun; melonggarkannya kepada kira-kira satu jam dengan lapisan kod tambahan menaikkan anggaran kos kepada kira-kira 45,000 qubit kucing.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Anggaran hujung ke hujung yang dikompil bagi algoritma Shor pada qubit kucing superkonduktor memberikan kira-kira 611,000 qubit kucing dan 1.25 jam untuk RSA-2048. Penanda aras perantaraan, FFDLP-512, memerlukan kira-kira 6,700 qubit kucing dan 21 minit. Melonggarkan keperluan balikan bit daripada kira-kira 100 tahun kepada kira-kira satu jam, menggunakan kod balikan bit berjarak 3 sebagai lapisan gabungan tambahan, dianggarkan menaikkan kos RSA-2048 kepada kira-kira 45,000 qubit kucing.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Regulator Inggris telah menetapkan praktik efektif untuk risiko siber terkait kuantum, dan pesan utamanya jelas: mengelola risiko ini menuntut lebih dari sekadar mengadopsi algoritma kriptografi baru. Yang dibutuhkan adalah inventaris, rencana, pemilik yang akuntabel, dan cakrawala multi-tahun.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pada 19 November 2026, PRA, FCA, dan Bank of England bersama-sama menerbitkan praktik efektif untuk mengelola risiko siber terkait kuantum. Praktik ini bukan bagian dari ekspektasi formal regulator, tetapi menggambarkan alur yang jelas: tata kelola dan strategi, inventaris kriptografi dan analisis risiko, migrasi bertahap, lalu pengujian, koordinasi dengan pihak ketiga, dan pemantauan berkelanjutan. Publikasi ini menyebut pekerjaan tersebut sebagai aktivitas berkelanjutan, bukan latihan migrasi satu kali.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

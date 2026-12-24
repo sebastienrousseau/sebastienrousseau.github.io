@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **O estimare completă a resurselor pentru factorizarea RSA-2048 pe qubiți cat supraconductori indică o mașină de circa 611.000 de qubiți cat și 1,25 ore, atunci când spațiul este schimbat pe timp. Ipoteza fără bit-flip corespunde unui timp de bit-flip de circa 100 de ani; relaxarea lui la circa o oră, cu un strat de cod suplimentar, ridică costul estimat la circa 45.000 de qubiți cat.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> O estimare compilată, de la un capăt la altul, a algoritmului lui Shor pe qubiți cat supraconductori dă circa 611.000 de qubiți cat și 1,25 ore pentru RSA-2048. Un reper intermediar, FFDLP-512, cere circa 6.700 de qubiți cat și 21 de minute. Relaxarea cerinței de bit-flip de la circa 100 de ani la circa o oră, cu un cod de bit-flip de distanță 3 ca strat suplimentar de concatenare, ridică costul estimat al RSA-2048 la circa 45.000 de qubiți cat.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

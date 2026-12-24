@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Bu Standards Track RFC'nin en güçlü fikri, kuantum sonrası bir hibritin protokolünüzü değiştirmek zorunda olmadığı: Composite ML-DSA tek bir açık anahtar ve tek bir imza değeri sunarak işi mevcut kriptografik çeviklik mekanizmalarına bırakıyor; bilinçli olarak geniş tutulan kombinasyon menüsü ise uygulayıcılardan çok düzenleyicilere hizmet ediyor.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Kasım 2026'da yayımlanan bir IETF Standards Track RFC'si, ML-DSA'yı geleneksel bir imza algoritmasıyla eşleştiren ve bu çifti tek bir açık anahtar ve tek bir imza değeri olarak sunan Composite ML-DSA şemasını tanımlıyor. Protokoller tek bir algoritma gördüğü için "hibrit farkındalığı" kazanmaları gerekmiyor. Uzun kombinasyon listesi esas olarak düzenleyici yeniden sertifikasyonu desteklemek için var ve belge; geriye dönük uyumluluk, uygulanması zorunlu algoritmalar ve daha güçlü SUF-CMA özelliği dahil, neyi kapsam dışında bıraktığı konusunda açık sözlü.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

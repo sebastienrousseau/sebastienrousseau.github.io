@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Az égi holográfia azt javasolja, hogy a sík téridőbeli gravitációs S-mátrix egy kétdimenziós konform térelmélet korrelátora, és a javaslat komolyan vételének legerősebb érve az, hogy a szimmetriák, a lágy tételek és a megfigyelhető memóriaeffektusok már akkor ugyanazt a történetet mesélték, amikor a dualitást még senki sem írta le.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Az égi holográfia dualitást javasol a gravitációs S-mátrix és az égi gömbön élő konform térelmélet korrelátorai között. A motiváció az aszimptotikus szimmetriákból ered, amelyek egyenértékűek a memóriaeffektusokkal és a lágy tételekkel. Az égi amplitúdók CFT-korrelátorokként transzformálódnak, pólusaik és reziduumaik fizikai információt hordoznak, a Ward-azonosságok pedig rekurziós relációkat adnak a kollineáris adatokra. A spinmemóriára és a színmemóriára vonatkozó kísérleti kérdések nyitottak maradnak.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

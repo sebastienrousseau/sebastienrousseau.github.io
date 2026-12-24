@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **英国监管机构发布了应对量子相关网络风险的有效做法，核心信息是：管理这一风险远不止采用新的密码算法，它需要一份清单、一项计划、明确的责任人，以及跨越多年的视野。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年11月19日，英国审慎监管局（PRA）、金融行为监管局（FCA）与英格兰银行联合发布了管理量子相关网络风险的有效做法。这些做法不属于监管机构的正式预期，但勾勒出一条清晰的路径：先是治理与战略，再是密码清单与风险分析，然后是分阶段迁移，最后是测试、第三方协调与持续监测。该文件将这项工作定性为一项持续性活动，而非一次性的迁移任务。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

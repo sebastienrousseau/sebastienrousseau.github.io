@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ìwádìí DBS àti EY lórí àwọn aṣáájú ìnáwó 422 tọ́ka sí iṣẹ́ treasury tí a kò lè ṣe láti inú àwòṣe báńkì kan, owó kan tàbí ojú ọ̀nà ìsanwó kan mọ́. Ẹ̀rí tí ó lágbára jù ni bí àwọn aṣáájú ṣe ń pín ìpinnu owó lọ́wọ́, FX àti báńkì ní corridor kọ̀ọ̀kan báyìí, àti iye àwọn tí ó ti ní ju owó kan lọ.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ìwádìí kan tí DBS gbé kalẹ̀ tí EY sì ṣe, tí ó kan àwọn aṣáájú 422 ní ọjà 11, rí i pé ìdíjú treasury ń pọ̀ sí i ní ọ̀pọ̀ ẹ̀ka lẹ́ẹ̀kan náà. Àwọn aṣáájú ń wọn àìní owó lọ́wọ́, FX àti báńkì ní corridor kọ̀ọ̀kan báyìí. Àwòṣe iṣẹ́ ọjọ́ iwájú yóò ní owó púpọ̀, ohun èlò ìnáwó púpọ̀ àti ọ̀nà ìsanwó púpọ̀, àwọn aṣáájú sì fẹ́ kí báńkì ṣe bí alábàáṣiṣẹ́pọ̀ tí ń pèsè ìríran kedere, ìsopọ̀ àti ìmọ̀ràn.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code ने AI एजेंटों की टीमों से libsignal के लिए मशीन द्वारा जाँचे गए लगभग 6.3 मिलियन पंक्तियों के Lean प्रमाण लिखवाए, और ये प्रमाण बिना बदली गई संकलित बाइनरी के बारे में ही हैं।**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="लेख सारांश">
 <p class="post-lead-tldr"><strong>संक्षेप में।</strong> AlphaProof Code वास्तविक सॉफ़्टवेयर के औपचारिक विनिर्देश और सत्यापन के लिए एक बहु-एजेंट फ़्रेमवर्क है। Signal प्रोटोकॉल के संदर्भ कार्यान्वयन libsignal पर लागू करने पर इसने लगभग 6.3 मिलियन पंक्तियों का Lean प्रमाण तैयार किया, जो विश्वसनीय विनिर्देशों और AArch64 शब्दार्थ की लगभग 27,000 पंक्तियों पर टिका है। प्रमाण पोस्ट-क्वांटम PQXDH हैंडशेक और Triple Ratchet को कवर करते हैं। दिलचस्प हिस्सा भरोसे का मॉडल है: एजेंटों पर भरोसा नहीं किया जाता, Lean का कर्नेल निर्णायक है, और मनुष्य द्वारा जाँचा गया विनिर्देश ही असली मायने रखता है।</p>
 <p class="post-lead-heading"><strong>मुख्य निष्कर्ष</strong></p>

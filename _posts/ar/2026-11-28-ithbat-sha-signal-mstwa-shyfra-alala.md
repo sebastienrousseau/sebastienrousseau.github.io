@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **استعان AlphaProof Code بفرق من وكلاء الذكاء الاصطناعي لكتابة نحو 6.3 مليون سطر من براهين Lean المُتحقَّق منها آلياً لمكتبة libsignal، وموضوع هذه البراهين هو الثنائي المُجمَّع نفسه دون أي تعديل.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="ملخص المقال">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code إطار عمل متعدد الوكلاء للمواصفة الرسمية والتحقق الرسمي من البرمجيات الواقعية. وعند تطبيقه على libsignal، التنفيذ المرجعي لبروتوكول Signal، أنتج نحو 6.3 مليون سطر من براهين Lean تستند إلى نحو 27,000 سطر من المواصفات الموثوقة ودلالات AArch64. وتغطي البراهين مصافحة PQXDH ما بعد الكمومية وTriple Ratchet. والجزء اللافت هو نموذج الثقة: الوكلاء غير موثوقين، ونواة Lean هي الحَكَم، والمواصفة التي راجعها البشر هي ما يهم فعلاً.</p>
 <p class="post-lead-heading"><strong>أهم النتائج</strong></p>
