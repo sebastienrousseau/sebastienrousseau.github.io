@@ -17,7 +17,16 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
+__all__ = [
+    "ACTIVE_NON_EN_LOCALES",
+    "ScopeResult",
+    "build_parser",
+    "classify_paths",
+    "main",
+]
+
 ACTIVE_NON_EN_LOCALES: frozenset[str] = frozenset({"fr", "de", "es", "ja"})
+_LOCALE_ALT: str = "|".join(sorted(ACTIVE_NON_EN_LOCALES))
 
 _EXACT_CONTENT_FILES: frozenset[str] = frozenset(
     {
@@ -32,10 +41,12 @@ _EXACT_CONTENT_FILES: frozenset[str] = frozenset(
 )
 
 _DATED_EN_POST_RE = re.compile(r"^_posts/\d{4}-\d{2}-\d{2}-([a-z0-9-]+)\.md$")
-_DATED_LOCALE_POST_RE = re.compile(r"^_posts/(fr|de|es|ja)/\d{4}-\d{2}-\d{2}-([a-z0-9-]+)\.md$")
+_DATED_LOCALE_POST_RE = re.compile(
+    rf"^_posts/({_LOCALE_ALT})/\d{{4}}-\d{{2}}-\d{{2}}-([a-z0-9-]+)\.md$"
+)
 _OTHER_EN_POST_RE = re.compile(r"^_posts/[^/]+\.md$")
 _DRAFT_RE = re.compile(r"^_drafts/.+\.md$")
-_SLUGS_JSON_RE = re.compile(r"^_data/i18n/(fr|de|es|ja)/slugs\.json$")
+_SLUGS_JSON_RE = re.compile(rf"^_data/i18n/({_LOCALE_ALT})/slugs\.json$")
 _RELEASE_NOTE_RE = re.compile(r"^docs/releases/v\d+\.\d+\.\d+\.md$")
 
 _DEFAULT_VISUAL_URLS: tuple[str, ...] = ("/", "/fr/", "/articles/")

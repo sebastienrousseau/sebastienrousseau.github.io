@@ -412,7 +412,17 @@ def align_article_identity(html: str) -> str:
 # the body can never be mistaken for a question.
 
 _FAQ_HEADING_RE = re.compile(
-    r'<h2\b[^>]*\bid="(?:frequently-asked-questions|faq|questions?)"[^>]*>.*?</h2>',
+    r'<h2\b(?![^>]*\bid="pillar-)(?:'
+    r'[^>]*\bid="(?:\d+-)?(?:'
+    r"frequently-asked-questions|faq|questions?"
+    r"|questions-frequentes|foire-aux-questions"
+    r"|haufig(?:-gestellte|e)-fragen"
+    r"|preguntas-frecuentes"
+    r')"[^>]*>.*?</h2>'
+    r"|"
+    r"[^>]*>\s*(?:\d+\.\s*)?よくあるご?質問(?:\s*[（(]FAQ[）)])?"
+    r"\s*(?:<a\b[^>]*>.*?</a>\s*)?</h2>"
+    r")",
     re.IGNORECASE | re.DOTALL,
 )
 _NEXT_H2_RE = re.compile(r"<h2\b", re.IGNORECASE)

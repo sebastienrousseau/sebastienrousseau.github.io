@@ -41,6 +41,21 @@ def test_classify_paths_content_only_pr_extracts_locale_urls() -> None:
     )
 
 
+def test_active_non_en_locales_drives_locale_patterns() -> None:
+    assert set(ccs.ACTIVE_NON_EN_LOCALES) == {"fr", "de", "es", "ja"}
+    assert "ACTIVE_NON_EN_LOCALES" in ccs.__all__
+    for locale in sorted(ccs.ACTIVE_NON_EN_LOCALES):
+        res = ccs.classify_paths(
+            [
+                f"_posts/{locale}/2026-12-24-localized-slug.md",
+                f"_data/i18n/{locale}/slugs.json",
+            ],
+            event_name="pull_request",
+        )
+        assert res.content_only is True
+        assert f"/{locale}/localized-slug/" in res.article_urls
+
+
 def test_classify_paths_rejects_code_layout_empty_and_non_pr_events() -> None:
     assert ccs.classify_paths([], event_name="pull_request").content_only is False
     assert (
@@ -110,3 +125,4 @@ def test_cli_writes_github_output_from_git_diff_and_handles_git_error(
         )
     assert rc_err == 0
     assert "content-only=false" in gh_out_err.read_text(encoding="utf-8").splitlines()
+    assert ccs.main(["--event", "push"]) == 0
