@@ -1108,6 +1108,36 @@ def test_build_post_nav_index_chronological_order(tmp_path, monkeypatch):
     assert idx["2026-05-14-c"][1] is None
 
 
+def test_build_post_nav_index_breaks_same_day_ties_by_slug(tmp_path, monkeypatch):
+    """Same-day posts must sort by (date, slug) regardless of filesystem rglob order."""
+    monkeypatch.chdir(tmp_path)
+    pages = []
+    for stem, title in [
+        ("2026-12-24-zulu", "Zulu"),
+        ("2026-12-24-alpha", "Alpha"),
+        ("2026-12-24-mike", "Mike"),
+    ]:
+        d = tmp_path / "public" / stem
+        d.mkdir(parents=True)
+        (d / "index.html").write_text(
+            '<script type="application/ld+json">{"@type":"BlogPosting"}</script>'
+            f'<section class="ap-hero"><h1>{title}</h1></section>',
+            encoding="utf-8",
+        )
+        pages.append(d / "index.html")
+    from postbuild_lib.navigation import build_post_nav_index
+
+    forward = build_post_nav_index(pages)
+    reverse = build_post_nav_index(list(reversed(pages)))
+    assert forward == reverse
+    assert forward["2026-12-24-alpha"] == (None, ("2026-12-24-mike", "Mike"))
+    assert forward["2026-12-24-mike"] == (
+        ("2026-12-24-alpha", "Alpha"),
+        ("2026-12-24-zulu", "Zulu"),
+    )
+    assert forward["2026-12-24-zulu"] == (("2026-12-24-mike", "Mike"), None)
+
+
 # ---------------------------------------------------------------------------
 # inject_mermaid
 # ---------------------------------------------------------------------------
