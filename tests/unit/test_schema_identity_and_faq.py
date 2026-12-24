@@ -21,9 +21,9 @@ CANON = "https://sebastienrousseau.com/2026-08-04-slug/"
 PAGE = Path("public/2026-08-04-slug/index.html")
 
 
-def _page(head_extra: str = "", body: str = "") -> str:
+def _page(head_extra: str = "", body: str = "", lang: str = "en-GB") -> str:
     return (
-        f'<html lang="en-GB"><head><link rel="canonical" href="{CANON}">{head_extra}'
+        f'<html lang="{lang}"><head><link rel="canonical" href="{CANON}">{head_extra}'
         f"</head><body>{body}</body></html>"
     )
 
@@ -217,10 +217,61 @@ def test_html_entities_are_decoded_in_questions() -> None:
     assert faq["mainEntity"][0]["name"] == "Isn't it done?"
 
 
-@pytest.mark.parametrize("anchor", ["faq", "questions", "frequently-asked-questions"])
+@pytest.mark.parametrize(
+    "anchor",
+    [
+        "faq",
+        "questions",
+        "frequently-asked-questions",
+        "07-frequently-asked-questions",
+        "questions-frequentes",
+        "foire-aux-questions",
+        "07-foire-aux-questions",
+        "haufig-gestellte-fragen",
+        "haufige-fragen",
+        "08-haufig-gestellte-fragen",
+        "preguntas-frecuentes",
+        "09-preguntas-frecuentes",
+    ],
+)
 def test_recognised_faq_anchors(anchor: str) -> None:
     html = _page(body=f'<h2 id="{anchor}">FAQ</h2><p><strong>Q here?</strong><br />{_ANSWER}</p>')
     assert "FAQPage" in inject_faq_schema(PAGE, html)
+
+
+@pytest.mark.parametrize(
+    "h2_markup",
+    [
+        '<h2 id="section-15">よくある質問 <a class="heading-anchor" href="#section-15">#</a></h2>',
+        '<h2 id="section-10">よくあるご質問 <a class="heading-anchor" href="#section-10">#</a></h2>',
+        '<h2 id="07">07. よくある質問 <a class="heading-anchor" href="#07">#</a></h2>',
+        '<h2 id="faq">よくある質問（FAQ）</h2>',
+    ],
+)
+def test_japanese_faq_headings_emit_faqpage(h2_markup: str) -> None:
+    html = _page(
+        lang="ja",
+        body=f"{h2_markup}<p><strong>なぜ重要ですか?</strong><br />{_ANSWER}</p>",
+    )
+    faq = next(b for b in _blocks(inject_faq_schema(PAGE, html)) if b["@type"] == "FAQPage")
+    assert faq["inLanguage"] == "ja"
+    assert faq["mainEntity"][0]["name"] == "なぜ重要ですか?"
+
+
+@pytest.mark.parametrize(
+    "non_faq_h2",
+    [
+        '<h2 id="open-questions">Open questions</h2>',
+        '<h2 id="questions-ouvertes">Questions ouvertes</h2>',
+        '<h2 id="offene-fragen">Offene Fragen</h2>',
+        '<h2 id="preguntas-abiertas">Preguntas abiertas</h2>',
+        '<h2 id="section-16">残された問い <a class="heading-anchor" href="#section-16">#</a></h2>',
+        '<h2 id="pillar-faq-h">Frequently asked questions</h2>',
+    ],
+)
+def test_non_faq_and_pillar_headings_do_not_emit_faqpage(non_faq_h2: str) -> None:
+    html = _page(body=f"{non_faq_h2}<p><strong>Bold lead-in?</strong><br />{_ANSWER}</p>")
+    assert "FAQPage" not in inject_faq_schema(PAGE, html)
 
 
 # ---------------------------------------------------- defensive branches

@@ -232,7 +232,7 @@ def build_post_nav_index(
         m = H1_RE.search(html)
         title = m.group(1).strip() if m else slug
         dated.append((slug[:10], slug, title))
-    dated.sort(key=lambda t: t[0])
+    dated.sort(key=lambda t: (t[0], t[1]))
     out: dict[str, tuple[tuple[str, str] | None, tuple[str, str] | None]] = {}
     for i, entry in enumerate(dated):
         prev_e = (dated[i - 1][1], dated[i - 1][2]) if i > 0 else None

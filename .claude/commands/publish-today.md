@@ -1,5 +1,5 @@
 ---
-description: Promote today's _drafts/ article, validate voice/style, pick a banner if needed, translate 34 locale stubs with native SEO + tone, open a feat/<slug> PR, and wait for CI to land green. Invoked manually by Sebastien each evening.
+description: Promote today's _drafts/ article, validate voice/style, pick a banner if needed, translate the 4 active non-EN locale stubs (fr, de, es, ja) with native SEO + tone, export/record Medium syndication, run <3s publish-fast preflight (zero local full build), open/update feat/v<next> PR, and verify Content-Fast-Lane CI lands green.
 ---
 
 You are publishing today's article on `sebastienrousseau.com`. Your job is to ship today's source content end-to-end as a reviewable PR: Sebastien merges it from GitHub the next morning.
@@ -89,19 +89,19 @@ Update the `banner:` line in `_posts/<slug>.md` with your chosen URL. Also updat
 
 > **Fallback (cloud mode only):** if you need deterministic output and don't have full article context, `python3 scripts/editorial/pick_banner.py --hint <kw>` is still available. Local-mode runs should prefer semantic selection.
 
-### 5. Scaffold the 34 locale stubs
+### 5. Scaffold the 4 active non-EN locale stubs (`fr`, `de`, `es`, `ja`)
 
-> Since ADR-0015 (v0.0.45) only English is indexed: the 34 translations are published for readers with `noindex, follow`. Translate them as before; the i18n gates still require every locale.
+> Under ADR-0015 (17 Dec 2026 five-language architecture), only 5 languages are active (`en` + reviewed `fr` indexed; `de`, `es`, `ja` published with `noindex, follow`; 30 legacy locales retired with `410 Gone`). Never create files in retired locale directories.
 
 ```bash
-python3 scripts/editorial/translate_post.py <slug>          # writes 34 _posts/<lang>/<slug>.md + slug-map entries
+python3 scripts/editorial/translate_post.py <slug>          # writes fr, de, es, ja stubs + slug-map entries
 ```
 
-`translate_post.py` is Python-only: identical in both modes. The stubs inherit the EN frontmatter (translation in step 6 also localises frontmatter title/subtitle/description/keywords for SEO).
+`translate_post.py` scaffolds strictly `active_non_en_locales()` (`fr`, `de`, `es`, `ja`).
 
-### 6. Translate all 34 stubs: Executive Pragmatist framework
+### 6. Translate all 4 active non-EN stubs: Executive Pragmatist framework
 
-Dispatch one sub-agent per locale **in parallel batches** (7-at-a-time keeps tool budget reasonable). Each agent edits its locale's stub file via a single `Edit` tool call. The sub-agent prompt is the global Executive Pragmatist framework at `~/.claude/commands/translate.md`, instantiated with the locale code, locale name, and per-locale glossary.
+Dispatch 4 sub-agents **in parallel in a single batch** (`fr`, `de`, `es`, `ja`). Each agent edits its locale's stub file via a single `Edit` tool call, translates frontmatter `title`, `seo_title` (<= 70 chars), `subtitle`, `description` (70..160 chars), `excerpt`, `tags`, `banner_alt`, and Mermaid node labels, and removes the `<!-- translation-stub -->` marker. `publish-fast.sh` (`--fix-slugs`) will automatically rename each `_posts/<lang>/<stem>.md` to `derive_slug(translated_title, lang, year)` so `test_slug_derivable.py` and `test_slug_policy.py` pass 100%.
 
 Use this template: replace `<LOC>` (locale code), `<LOCALE_NAME>` (human-readable register), and `<PER_LOCALE_GLOSSARY>` (one-line key term mappings from the framework):
 

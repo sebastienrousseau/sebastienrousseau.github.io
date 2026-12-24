@@ -934,7 +934,7 @@ def main() -> None:
     pipeline; then run the post-loop finalisation tasks (sitemap,
     robots, feeds) and print the summary line.
     """
-    pages = list(PUBLIC.rglob("*.html"))
+    pages = sorted(PUBLIC.rglob("*.html"))
     ctx = _PostbuildContext(pages)
     # Contain per-page failures so one malformed page can't abort the
     # whole pass silently mid-tree; collect and fail loudly at the end.

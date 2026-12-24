@@ -202,7 +202,7 @@ site_software: "Static Site Generator, Rust"
 <div class="wrap section-content">
 <p class="feat-eyebrow">Proof</p>
 <h2 id="proof" class="feat-headline center">By the numbers.</h2>
-<section class="proof-rail" aria-label="Open source by the numbers">
+<div class="proof-rail" aria-label="Open source by the numbers" role="group">
 <div class="kpi-cell">
   <span class="kpi-cell-value" data-kpi="downloads_total">54.7M</span>
   <span class="kpi-cell-label">All-time downloads</span>
@@ -219,7 +219,7 @@ site_software: "Static Site Generator, Rust"
   <span class="kpi-cell-value" data-kpi="packages_published">199</span>
   <span class="kpi-cell-label">Packages published</span>
 </div>
-</section>
+</div>
 <p class="proof-note">Most downloads come from transitive dependencies in CI/CD pipelines and production services across PyPI, crates.io, and npm &middot; <span class="proof-updated">Updated <time datetime="2026-10-15">15 Oct 2026</time>.</span></p>
 <p class="feat-eyebrow">Career</p>
 <h3 id="trusted" class="feat-headline center">Where I've worked.</h3>
@@ -251,77 +251,76 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="group" aria-labelledby="latest">
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-21-third-party-ai-governance-uk-firms/index.html" title="Third-Party AI Is Now the Governance Problem for UK Financial Firms" aria-label="Third-Party AI Is Now the Governance Problem for UK Financial Firms">
-<img alt="St Paul's Cathedral and the Millennium Bridge over the Thames at night" src="https://cloudcdn.pro/stocks/images/vadim-sherbakov-xS_RzdD5CFE.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility" aria-label="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">
+<img alt="Systems engineer working across dual telemetry monitors in a darkened operations laboratory" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">AI · AI Governance · Third-Party Risk</span>
-<h3><a href="/2026-11-21-third-party-ai-governance-uk-firms/index.html">Third-Party AI Is Now the Governance Problem for UK Financial Firms</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-21">November 21, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> AI use among surveyed UK financial firms has reached 86%, but the numbers that matter most sit beneath the headline: third parties now supply more than half of the high-materiality systems, and...</p>
+<span class="newsroom-eyebrow">Quantum Safe · Banking · Post Quantum Cryptography</span>
+<h3><a href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html">Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-24">December 24, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> What a five-node banking QKD and PQC testbed, an Australian NPP real-time payments simulation, and a central-bank agility study show on PQC migration.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-20-ai-adoption-uk-financial-services-2026/index.html" title="AI in UK Finance: Broad Use, Cautious Agents, Third-Party Reliance" aria-label="AI in UK Finance: Broad Use, Cautious Agents, Third-Party Reliance">
-<img alt="The Canary Wharf London Underground roundel on a dimly lit platform" src="https://cloudcdn.pro/stocks/images/7eaven-HkA-V2dw9yA.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/index.html" title="Post-Quantum Exposure in Digital Money: Where Three Sources Stand" aria-label="Post-Quantum Exposure in Digital Money: Where Three Sources Stand">
+<img alt="Repeating steel and glass architectural latticework seen in sharp perspective, reflecting layered cryptographic structure" src="https://cloudcdn.pro/stocks/images/alan-w-ScSbXg86z2U-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">AI · Financial Services · Bank of England</span>
-<h3><a href="/2026-11-20-ai-adoption-uk-financial-services-2026/index.html">AI in UK Finance: Broad Use, Cautious Agents, Third-Party Reliance</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-20">November 20, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Eighty-six per cent of surveyed firms now use AI, but the more telling numbers sit underneath that headline: most deployed agents advise rather than act, outside suppliers provide a growing share of...</p>
+<span class="newsroom-eyebrow">Post Quantum Cryptography · CBDC · Digital Assets</span>
+<h3><a href="/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/index.html">Post-Quantum Exposure in Digital Money: Where Three Sources Stand</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-24">December 24, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Rolling CBDC upgrades, lattice-based multi-asset ledgers (PQ-TaDL), and VASP custody exposure compared across three post-quantum digital money studies.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-19-nist-ir-8547-quantum-vulnerable-signatures/index.html" title="Moving Off Quantum-Vulnerable Signatures: What NIST IR 8547 Says" aria-label="Moving Off Quantum-Vulnerable Signatures: What NIST IR 8547 Says">
-<img alt="A square microchip lit from within on a dark circuit board" src="https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared/index.html" title="ISO 20022 Payment Infrastructure: Blockchain Emulation and Failure Detection Compared" aria-label="ISO 20022 Payment Infrastructure: Blockchain Emulation and Failure Detection Compared">
+<img alt="Architectural concrete and glass colonnade in geometric daylight, evoking structured payment rails and telemetry paths" src="https://cloudcdn.pro/stocks/images/parrish-freeman-7cWE5Mwg65Q-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Quantum · Post-Quantum Cryptography · NIST</span>
-<h3><a href="/2026-11-19-nist-ir-8547-quantum-vulnerable-signatures/index.html">Moving Off Quantum-Vulnerable Signatures: What NIST IR 8547 Says</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-19">November 19, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> NIST IR 8547 treats the move to post-quantum cryptography as a long, uneven engineering programme rather than a single switch-over, and its treatment of digital signatures shows why: the old...</p>
+<span class="newsroom-eyebrow">ISO 20022 · Wholesale Payments · Instant Payments</span>
+<h3><a href="/2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared/index.html">ISO 20022 Payment Infrastructure: Blockchain Emulation and Failure Detection Compared</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-24">December 24, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> How two ISO 20022 payment studies contrast CBPR+ smart-contract emulation with processing-time anomaly detection on SCT Inst instant payment rails.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-18-jevact-verifying-agent-actions/index.html" title="Verifying Agent Actions Before They Run: JevAct's Decision-Model Gate" aria-label="Verifying Agent Actions Before They Run: JevAct's Decision-Model Gate">
-<img alt="Glowing blue hexagonal shapes linked across a dark background" src="https://cloudcdn.pro/stocks/images/fabio-oyXis2kALVg.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/index.html" title="Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution" aria-label="Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution">
+<img alt="Glass office towers in a financial district, seen from street level against a clear blue sky" src="https://cloudcdn.pro/stocks/images/getty-images-f9bcOaV5zbU.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">AI · AI Agents · Runtime Verification</span>
-<h3><a href="/2026-11-18-jevact-verifying-agent-actions/index.html">Verifying Agent Actions Before They Run: JevAct's Decision-Model Gate</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-18">November 18, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Most agent loops run a tool call the moment the model proposes it, and JevAct's results suggest that a cheap, probability-based checkpoint placed just before execution can make tool-using agents more...</p>
+<span class="newsroom-eyebrow">Agentic Payments · Wholesale Payments · Agentic AI</span>
+<h3><a href="/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/index.html">Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-09">December 9, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> An agentic payment is defined by delegated decision authority, not by automated execution alone.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-17-treasury-automation-half-done/index.html" title="Liquidity Reimagined: Why Treasury Automation Is Still Only Half Done" aria-label="Liquidity Reimagined: Why Treasury Automation Is Still Only Half Done">
-<img alt="Close-up of red and green digits glowing on a digital display board" src="https://cloudcdn.pro/stocks/images/compagnons-R401qwThw7w-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement" aria-label="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">
+<img alt="Front of a server rack, rows of drive bays lit by green and amber status lights" src="https://cloudcdn.pro/stocks/images/domaintechnik-VHmBX7FnXw0-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Finance · Treasury · Liquidity</span>
-<h3><a href="/2026-11-17-treasury-automation-half-done/index.html">Liquidity Reimagined: Why Treasury Automation Is Still Only Half Done</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-17">November 17, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Treasury teams have spent a decade digitising payments, yet only 39% describe their systems as mostly or fully automated, and that gap is where real-time, borderless and resilient liquidity will be...</p>
+<span class="newsroom-eyebrow">MCP · Tool Poisoning · Agentic AI</span>
+<h3><a href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html">Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-03">December 3, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Dynatrace researchers ran 9,720 MCP tool-poisoning tests across 12 agent frameworks and 18 models. 22.9% succeeded, and no framework had a deliberate defence.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-11-16-quantum-safe-readiness-epaa/index.html" title="From Awareness to Action: What Quantum-Safe Readiness Requires Now" aria-label="From Awareness to Action: What Quantum-Safe Readiness Requires Now">
-<img alt="Glowing violet and teal circuit traces running across a dark board, like data moving along a network of connections" src="https://cloudcdn.pro/stocks/images/getty-images-uEGPW7Q6Uhc.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/2026-12-02-spot-checking-cloud-ai-inference/index.html" title="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees" aria-label="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees">
+<img alt="Bars of white light cutting diagonally through darkness" src="https://cloudcdn.pro/stocks/images/maximalfocus-76McKuOlI5U.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Payments · Post-Quantum Cryptography · EPAA</span>
-<h3><a href="/2026-11-16-quantum-safe-readiness-epaa/index.html">From Awareness to Action: What Quantum-Safe Readiness Requires Now</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-16">November 16, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Regulators in Singapore and Hong Kong are setting expectations for quantum-safe readiness, and Hong Kong's banking sector scored 2.3 out of 10 on the Quantum Preparedness Index. EPAA's new white paper argues that progress...</p>
+<span class="newsroom-eyebrow">AI · Verifiable Inference · Verifiable AI</span>
+<h3><a href="/2026-12-02-spot-checking-cloud-ai-inference/index.html">Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-02">December 2, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A sampling-based protocol commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds.</p>
 </div>
 </article>
-
 
 
 </div>
@@ -344,24 +343,24 @@ site_software: "Static Site Generator, Rust"
 <!-- medium-publications:start -->
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonai.co/" title="Banking On AI on Medium" aria-label="Banking On AI on Medium" rel="noopener">
-<img alt="Blue light lines crossing in a network over a dark reflective floor" src="https://cloudcdn.pro/stocks/images/johann-juraver-qyFaXDPecSQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Glass office towers in a financial district, seen from street level against a clear blue sky" src="https://cloudcdn.pro/stocks/images/getty-images-f9bcOaV5zbU.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 28 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 45 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="The Milky Way above a dark horizon with an orange glow" src="https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 29 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 31 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>

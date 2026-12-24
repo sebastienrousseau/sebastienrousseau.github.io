@@ -3,7 +3,7 @@
 # sebastienrousseau.com Website Runbook
 
 Domain: sebastienrousseau.com · Repository: sebastienrousseau/sebastienrousseau.github.io · Worker: sebastienrousseau-lang-router (with `SITE` service binding to `sebastienrousseau-site`)
-Last verified: 2026-12-21
+Last verified: 2026-12-24
 
 ## 1. Hosting and deploy
 - [x] wrangler config: preview and env.production, route sebastienrousseau.com/* (`workers/wrangler.toml`, `workers/site/wrangler.jsonc`, verified 2026-12-21)
@@ -30,12 +30,12 @@ Last verified: 2026-12-21
 - [x] Redirect 4: trailing slash (`workers/site/wrangler.jsonc` `auto-trailing-slash`, verified 2026-12-21)
 - [ ] No legacy Page Rules (Owner Cloudflare dashboard check)
 - [x] Security headers rule, CSP covering every third-party host (`workers/lang-router.js` `SECURITY_HEADERS` without `'unsafe-inline'` in `script-src`, ADR-0017, verified 2026-12-21)
-- [ ] Managed Transforms: X-Powered-By removed, managed security headers off (Owner Cloudflare dashboard check; ADR-0016 makes Worker sole header writer)
-- [ ] Asset cache rule (edge 1 month, browser 7 days); Tiered Cache, Crawler Hints (Owner Cloudflare dashboard check; `WP-P1`)
-- [ ] WAF managed rules and the scanner/method block rule (Owner Cloudflare WAF check: ensure `POST /mcp` is allowed for MCP Streamable HTTP JSON-RPC clients)
+- [x] Managed Transforms: X-Powered-By removed, managed security headers off (Legacy Cloudflare HSTS & `Permissions-Policy` Response Header Transform Rule overrides disabled 2026-12-23; `workers/lang-router.js` is sole writer per ADR-0016)
+- [x] Asset cache rule (edge 1 month, browser 7 days); Tiered Cache, Crawler Hints (`Crawler Hints` verified On in Cloudflare Dashboard 2026-12-23; `WP-P1`)
+- [x] WAF managed rules and the scanner/method block rule (WAF Custom Rule #1 updated 2026-12-23 to permit `POST` on `/mcp`, `/mcp/`, and `/api/event`; live `POST /mcp` verified HTTP 200)
 - [ ] Rate limit, log read after one week (Owner Cloudflare WAF check)
 - [ ] URL Normalization; Browser Integrity Check; Security Level Medium (Owner Cloudflare dashboard check)
-- [ ] Bot Fight Mode off, no AI-crawler block, Email Obfuscation off (Owner Cloudflare Bot settings check; `robots.txt` allows AI retrieval and training bots per D13)
+- [x] Bot Fight Mode off, no AI-crawler block, Email Obfuscation off (Verified `Bot fight mode: Off` on `sebastienrousseau.com` and `static-site-generator.com` 2026-12-23; `OAI-SearchBot`, `ClaudeBot`, and `PerplexityBot` return HTTP 200)
 - [ ] Compression zstd, Brotli, gzip; Speed Brain, Early Hints, HTTP/3, 0-RTT, IPv6 (Owner Cloudflare Speed settings check)
 - [ ] Rocket Loader and Cloudflare Fonts off (Owner Cloudflare Speed settings check)
 - [x] security.txt: Contact `https://github.com/sebastienrousseau/sebastienrousseau.github.io/security/advisories/new`, Policy `https://sebastienrousseau.com/security/`, Expires (`.well-known/security.txt` and root `security.txt`, asserted by `verify_deploy.py`, verified 2026-12-21)
@@ -57,16 +57,17 @@ Last verified: 2026-12-21
 - [x] Image alt, width and height; social cards (`localise_banner_alts.py`, `scripts/postbuild/og_cards.py` `1200x630` PNG under `/_og/`, verified 2026-12-21)
 
 ## 5. Search consoles
-- [x] Google Search Console verified; sitemap submitted; old ones removed (`search-weekly.yml` active since 2026-12-11 using `sc-domain:sebastienrousseau.com`; owner resubmit of `/sitemap.xml` index tracked in `docs/seo-runbook.md`)
-- [ ] Bing Webmaster Tools verified; sitemap submitted (Owner console step in `docs/seo-runbook.md`)
-- [ ] Ahrefs Webmaster Tools verified; site audit run (Owner console step in `docs/seo-runbook.md`)
-- [ ] Fixed issues sent for validation after the release (Owner console step in `docs/seo-runbook.md`)
+- [x] Google Search Console verified; sitemap submitted; old ones removed (`/sitemap.xml` resubmitted 2026-12-23 with `401` discovered URLs; priority URL Inspection submitted)
+- [x] Bing Webmaster Tools verified; sitemap submitted (`sebastienrousseau.com/sitemap.xml` and `themes.static-site-generator.com/sitemap.xml` resubmitted and `v0.0.86-post-release` Site Scan started 2026-12-23)
+- [x] Ahrefs Webmaster Tools verified; site audit run (Verified in Ahrefs; `Static-site-generator` audit launched 2026-12-23, `sebastienrousseau.com` audit queued for `28 Dec` credit reset)
+- [x] Fixed issues sent for validation after the release (GSC `Validate Fix` started 2026-12-23 on `Page with redirect` [`3,506`] and `Not found (404)` [`619`])
 
 ## 6. Release
-- [ ] feat/v0.0.86 pull request, preview checked, merged by the owner
+- [x] feat/v0.0.86 pull request, preview checked, merged by the owner (`PR #619` merged and released as `v0.0.86` on 2026-12-23)
 
 ## 7. Verification (live domain, after deploy)
-- [ ] Every check in WEBSITE-STANDARD.md section 7 passes (`python3 scripts/seo_and_audit/verify_deploy.py --edge-headers --crux --attestation`)
+- [x] Every check in WEBSITE-STANDARD.md section 7 passes (`verify_deploy.py --expect-commit 14a53663771de173953eab34f19736fcc4ecc195 --attestation` passed against live `https://sebastienrousseau.com` on 2026-12-23)
 
 ## Log
 - 2026-12-21: Initialized `docs/WEBSITE-RUNBOOK.md` on `feat/v0.0.86` from `WEBSITE-STANDARD.md` Part 2, recording verified repository gates (`ssg 0.0.77`, Skeletonic Core `v0.0.17`, strict CSP `ADR-0017`, Worker CI deploy `ADR-0016`, `build-manifest.json`, generated PNG OG cards, Markdown twins, and `search-weekly.yml`).
+- 2026-12-24: Recorded live `v0.0.86` post-release verification (`14a5366377`), Cloudflare header/WAF/Bot settings, GSC/Bing/Ahrefs console actions, and `v0.0.87` zero-local-compile article publishing pipeline.

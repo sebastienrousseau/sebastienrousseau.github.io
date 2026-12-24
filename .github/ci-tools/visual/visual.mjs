@@ -73,6 +73,139 @@ const FREEZE_CSS = `
   }
 `;
 
+// Canonical v0.0.86 editorial slot fixtures so daily article publishing and
+// Medium syndication counts never trigger false-positive height/pixel shifts
+// against committed baselines while preserving 100% CSS/layout sensitivity.
+const BASELINE_HOME_CARDS = [
+  {
+    eyebrow: 'Agentic Payments · Wholesale Payments · Agentic AI',
+    title: 'Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution',
+    dateIso: '2026-12-09',
+    dateText: 'December 9, 2026',
+    tldr: 'An agentic payment is defined by delegated decision authority, not by automated execution alone.',
+  },
+  {
+    eyebrow: 'MCP · Tool Poisoning · Agentic AI',
+    title: 'Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement',
+    dateIso: '2026-12-03',
+    dateText: 'December 3, 2026',
+    tldr: 'Dynatrace researchers ran 9,720 MCP tool-poisoning tests across 12 agent frameworks and 18 models. 22.9% succeeded, and no framework had a deliberate defence.',
+  },
+  {
+    eyebrow: 'AI · Verifiable Inference · Verifiable AI',
+    title: 'Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees',
+    dateIso: '2026-12-02',
+    dateText: 'December 2, 2026',
+    tldr: "A sampling-based protocol commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds.",
+  },
+  {
+    eyebrow: 'Cybersecurity · Linux Kernel · Privilege Escalation',
+    title: '948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost',
+    dateIso: '2026-12-01',
+    dateText: 'December 1, 2026',
+    tldr: "OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million. Triage, not discovery, was the bottleneck.",
+  },
+  {
+    eyebrow: 'Treasury · Payments · FX',
+    title: 'Treasury Is Going Corridor by Corridor, Not One Global Model',
+    dateIso: '2026-11-30',
+    dateText: 'November 30, 2026',
+    tldr: 'DBS and EY surveyed 422 finance leaders in 11 markets and found treasury teams now judge liquidity, FX and banking needs corridor by corridor, not globally.',
+  },
+  {
+    eyebrow: 'AI Governance · AI Cyber Risk · Exposure Management',
+    title: 'From Vulnerability Lists to Exposure Management: UK Regulators on AI',
+    dateIso: '2026-11-29',
+    dateText: 'November 29, 2026',
+    tldr: 'The PRA, FCA and Bank of England say AI cuts the cost, skills and time needed to exploit flaws, so firms need to move from vulnerability to exposure management.',
+  },
+];
+
+const BASELINE_MEDIUM_COUNTS = {
+  'Banking On AI': 'Build the Bank of Tomorrow. Intelligently. · 28 articles on Medium',
+  'Banking On Quantum': 'Secure the Bank of Tomorrow. Quantum-Safe. · 29 articles on Medium',
+  'Banking On Cloud Native': 'Scale the Bank of Tomorrow. Natively. · 5 articles on Medium',
+};
+
+const BASELINE_RELATED_CARDS = [
+  {
+    title: 'Modernisation Never Finishes, and the Exceptions Are What Pile Up',
+    date: '2026-10-24',
+  },
+  {
+    title: 'Physical AI and Workforce Governance: Trust, Liability, and the Redesign of Frontline Operations',
+    date: '2026-10-13',
+  },
+  {
+    title: 'Your DORA Exit Plan Was Priced, Not Planned. The Price Disappears in January.',
+    date: '2026-08-04',
+  },
+];
+
+async function normalizeDynamicEditorialSlots(page, name) {
+  await page.evaluate(
+    ({ shotName, homeCards, mediumCounts, relatedCards }) => {
+      if (shotName === 'home' || shotName === 'home_390') {
+        const cards = document.querySelectorAll('.newsroom-grid.feat-latest-grid .newsroom-card');
+        cards.forEach((card, idx) => {
+          const spec = homeCards[idx];
+          if (!spec) return;
+          const eb = card.querySelector('.newsroom-eyebrow');
+          const link = card.querySelector('h3 a');
+          const tm = card.querySelector('.newsroom-meta time');
+          const tldr = card.querySelector('.newsroom-tldr');
+          if (eb) eb.textContent = spec.eyebrow;
+          if (link) link.textContent = spec.title;
+          if (tm) {
+            tm.setAttribute('datetime', spec.dateIso);
+            tm.textContent = spec.dateText;
+          }
+          if (tldr) {
+            const lbl = tldr.querySelector('.newsroom-tldr-label');
+            const labelHtml = lbl ? lbl.outerHTML : '<span class="newsroom-tldr-label">TL;DR</span>';
+            tldr.innerHTML = `${labelHtml} `;
+            tldr.append(document.createTextNode(spec.tldr));
+          }
+        });
+        document.querySelectorAll('.newsroom-card').forEach((card) => {
+          const heading = card.querySelector('h3 a');
+          const meta = card.querySelector('.newsroom-meta');
+          if (heading && meta && mediumCounts[heading.textContent.trim()]) {
+            meta.textContent = mediumCounts[heading.textContent.trim()];
+          }
+        });
+      } else if (shotName === 'article') {
+        const rels = document.querySelectorAll('.related-grid .related-card');
+        rels.forEach((card, idx) => {
+          const spec = relatedCards[idx];
+          if (!spec) return;
+          const link = card.querySelector('.related-body h3 a:not(.heading-anchor)');
+          const tm = card.querySelector('.related-body time');
+          if (link) link.textContent = spec.title;
+          if (tm) {
+            tm.setAttribute('datetime', spec.date);
+            tm.textContent = spec.date;
+          }
+        });
+      } else if (shotName === 'trust') {
+        document.querySelectorAll('tr').forEach((row) => {
+          const th = row.querySelector('th');
+          const strong = row.querySelector('td a[href="/data/metrics-sources.json"] strong');
+          if (th && strong && /articles published/i.test(th.textContent || '')) {
+            strong.textContent = '139';
+          }
+        });
+      }
+    },
+    {
+      shotName: name,
+      homeCards: BASELINE_HOME_CARDS,
+      mediumCounts: BASELINE_MEDIUM_COUNTS,
+      relatedCards: BASELINE_RELATED_CARDS,
+    },
+  );
+}
+
 function findChrome() {
   if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
   const candidates = [
@@ -164,6 +297,7 @@ async function screenshotFullPage(page, path) {
 async function capturePage(page, name, url, out) {
   await page.goto(url, { waitUntil: 'networkidle0', timeout: 60000 });
   await page.addStyleTag({ content: FREEZE_CSS });
+  await normalizeDynamicEditorialSlots(page, name);
   // Self-hosted woff2 fonts must be rasterised before capture, or
   // a FOUT frame becomes a phantom whole-page diff.
   await page.evaluate(() => document.fonts.ready);
