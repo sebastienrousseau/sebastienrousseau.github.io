@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol đưa thẳng văn bản do kẻ tấn công kiểm soát vào mô hình, và một phép đo chéo trên 12 framework và 18 mô hình cho thấy chính mô hình, chứ không phải framework, là lớp chắn duy nhất.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Một nghiên cứu đo lường mang tên "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" đã chạy 9.720 ô thử nghiệm trên 12 framework, 18 mô hình và 45 kịch bản tấn công. Kết quả: tỷ lệ tấn công thành công chung là 22,9%, mã nguồn của không framework nào có cơ chế phòng thủ chủ đích, và kết quả theo mô hình trải từ 0,4% đến 49,7%. Một bộ quét regex có ích, nhưng chỉ một phần. Cả năm lần công bố có phối hợp gửi tới các nhà cung cấp đều bị từ chối.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

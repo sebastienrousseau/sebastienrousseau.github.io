@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **도매결제는 이미 자동화되어 있습니다. 부족한 것은 결제를 둘러싼 의사결정을 통제된 방식으로 위임하는 수단이며, 에이전틱 결제의 근거는 더 빠른 실행보다 바로 이 점에 있습니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 에이전틱 결제를 규정하는 것은 자동화된 실행 그 자체가 아니라 위임된 의사결정 권한입니다. 이 글의 바탕이 된 Deutsche Bank와 Ant Digital Technologies의 백서는 도매금융의 세 가지 활용 사례를 검토하고, 그 가치를 검증해야 할 가설로 다루며, 어떤 행위의 진행 여부는 에이전트가 아니라 독립적인 통제 장치가 결정해야 한다고 강조합니다. 기관 차원의 도입은 아직 초기 단계에 머물러 있습니다.</p>
 <p class="post-lead-heading"><strong>핵심 요점</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol（模型上下文协议）把攻击者可控的文本直接交给模型；一项覆盖 12 个框架、18 个模型的跨框架测量显示，挡在攻击前面的只有模型，而不是框架。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong> 一项名为“MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study”的测量研究，在 12 个框架、18 个模型和 45 个攻击场景上运行了 9,720 个测试单元。研究发现，总体攻击成功率为 22.9%，没有任何框架的代码包含有意设计的防御，各模型的结果从 0.4% 到 49.7% 不等。正则表达式扫描器有帮助，但只是部分有效。向厂商提交的五份协调披露全部被拒。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

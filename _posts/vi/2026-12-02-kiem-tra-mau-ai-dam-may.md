@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Chứng minh mật mã cho suy luận mang lại bảo đảm chính xác nhưng đặt gánh nặng chi phí lớn lên bên chứng minh. Một giao thức dựa trên lấy mẫu đánh đổi một phần soundness để có thời gian chứng minh tính bằng mili giây, nhằm bắt được nhà cung cấp phục vụ một mô hình khác với mô hình đã quảng cáo.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Khách hàng của các mô hình AI lưu trữ trên đám mây không có gì bảo đảm rằng câu trả lời là đúng hoặc đến từ đúng mô hình đã định. Chứng minh dựa trên SNARK có thể cung cấp bảo đảm đó, nhưng các tác giả gọi chi phí phía bên chứng minh là quá đắt. Anchuri và các đồng tác giả đề xuất một giao thức trong đó máy chủ cam kết vết suy luận bằng cam kết vector dựa trên cây Merkle và chỉ mở một vài mục dọc theo các đường được lấy mẫu ngẫu nhiên. Trên Llama-2-7B, việc cam kết vết mất 5,8 mili giây, so với 388,3 giây chứng minh của zkLLM trên cùng máy, đổi lại là chứng minh lớn hơn và bảo đảm an ninh yếu hơn, được nêu rõ ràng.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

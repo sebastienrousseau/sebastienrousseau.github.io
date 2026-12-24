@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **ホールセール決済はすでに自動化されています。欠けているのは、その周辺の意思決定を統制された形で委任する仕組みです。執行の高速化以上に、そこにこそエージェント型決済の意義があります。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> エージェント型決済を定義するのは、自動執行そのものではなく、委任された意思決定権限です。本稿が取り上げるDeutsche BankとAnt Digital Technologiesの白書は、ホールセール分野の3つのユースケースを検討し、その価値を検証すべき仮説として扱っています。そして、ある行為を進めてよいかを判断するのはエージェントではなく独立した統制である、と強調しています。機関による導入はまだ初期段階にあります。</p>
 <p class="post-lead-heading"><strong>要点</strong></p>

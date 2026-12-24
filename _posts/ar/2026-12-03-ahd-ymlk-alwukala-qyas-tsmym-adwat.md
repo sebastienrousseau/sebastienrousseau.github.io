@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **يمرّر Model Context Protocol نصًا يتحكم فيه المهاجم مباشرة إلى النموذج، ويُظهر قياس عابر لأطر العمل شمل 12 إطار عمل و18 نموذجًا أن النموذج، لا إطار العمل، هو الحاجز الوحيد في وجه الهجوم.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="ملخص المقال">
 <p class="post-lead-tldr"><strong>الخلاصة.</strong> أجرت دراسة قياسية بعنوان "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" ما مجموعه 9,720 خلية اختبار عبر 12 إطار عمل و18 نموذجًا و45 سيناريو هجوم. ووجدت معدلًا إجماليًا لنجاح الهجمات بلغ 22.9%، وغيابًا تامًا لأي دفاع مقصود في شيفرة أي إطار عمل، ونتائج على مستوى النماذج تتراوح بين 0.4% و49.7%. يساعد ماسح قائم على التعابير النمطية (regex)، لكن بصورة جزئية فقط. ورُفضت الإفصاحات المنسّقة الخمسة المقدّمة إلى الموردين جميعها.</p>
 <p class="post-lead-heading"><strong>النقاط الرئيسية</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kryptografische Inferenzbeweise liefern exakte Garantien, verursachen aber hohen Aufwand beim Beweiser. Ein stichprobenbasiertes Protokoll opfert einen Teil der Soundness für Beweiszeiten im Millisekundenbereich und zielt auf Anbieter, die ein anderes Modell ausliefern als das beworbene.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Kunden von KI-Modellen in der Cloud haben keine Garantie, dass Antworten korrekt sind oder vom vorgesehenen Modell stammen. SNARK-basierte Beweise können diese Garantie liefern, doch die Autoren nennen den Aufwand des Beweisers prohibitiv. Anchuri und Mitautoren schlagen ein Protokoll vor, bei dem sich der Server mit Merkle-Baum-basierten Vektor-Commitments auf die Inferenz-Trace festlegt und nur wenige Einträge entlang zufällig gezogener Pfade öffnet. Auf Llama-2-7B dauerte das Commitment auf die Trace 5,8 Millisekunden, gegenüber 388,3 Sekunden Beweiszeit für zkLLM auf derselben Maschine, bei einem größeren Beweis und einer schwächeren, ausdrücklich benannten Sicherheitsgarantie.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

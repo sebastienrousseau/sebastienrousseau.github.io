@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Un pipeline automatizat, construit în jurul unui viitor model cibernetic, a validat și a generat patch-uri pentru 948 de vulnerabilități Linux de escaladare locală a privilegiilor într-o singură rulare, cu un cost API de 1,2 milioane USD. Cifra care contează nu este numărul de descoperiri. Contează faptul că descoperirea nu mai este partea grea.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Un prototip de cercetare în cinci etape a scanat aproximativ 7% din codul kernelului Linux, a reprodus dinamic 1.724 de vulnerabilități și a produs 948 de exploit-uri de escaladare locală a privilegiilor pentru 1.213.430 USD în credite API, adică 1.279 USD per exploit. Un cercetător uman în securitate verifică fiecare rezultat înainte să ajungă la mentenanți. Autorii susțin că generarea automată de patch-uri este acum esențială și că un sistem fără patch-uri trebuie tratat ca echivalent funcțional cu root pentru un atacator cu resurse.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wani automated pipeline da ke amfani da cyber model mai zuwa ya tabbatar kuma ya samar da patches ga raunuka 948 na local privilege escalation a Linux a gudu ɗaya, kan kuɗin API na $1.2 miliyan. Lambar da ta fi ɗaukar hankali ba yawan raunukan da aka gano ba ce. Ita ce ganowa ta daina zama ɓangare mafi wahala.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Wani research prototype mai matakai biyar ya duba kusan 7% na code base na Linux kernel, ya sake haifar da raunuka 1,724 ta hanyar dynamic reproduction, kuma ya samar da local privilege escalation exploits 948 kan $1,213,430 na API credits, wato $1,279 kan kowane exploit. Wani mai binciken tsaro ɗan adam yana duba kowane sakamako kafin ya isa ga maintainers. Marubutan sun ce automated patch generation ya zama dole yanzu, kuma ya kamata a ɗauki tsarin da ba a yi masa patch ba a matsayin daidai da root ga maharin da ke da albarkatu masu yawa.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol हल्लेखोराच्या नियंत्रणातील मजकूर थेट मॉडेलपर्यंत पोहोचवतो, आणि 12 फ्रेमवर्क व 18 मॉडेलवर केलेले एक क्रॉस-फ्रेमवर्क मापन दाखवते की वाटेत उभी असलेली एकमेव गोष्ट मॉडेल आहे, फ्रेमवर्क नाही.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="लेखाचा सारांश">
 <p class="post-lead-tldr"><strong>थोडक्यात.</strong> "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" नावाच्या एका मापन अभ्यासाने 12 फ्रेमवर्क, 18 मॉडेल आणि 45 हल्ला परिस्थितींमध्ये 9,720 चाचणी सेल चालवले. त्यात एकूण हल्ला यश दर 22.9% आढळला, कोणत्याही फ्रेमवर्कच्या कोडमध्ये हेतुपुरस्सर संरक्षण आढळले नाही, आणि मॉडेल-स्तरावरचे निकाल 0.4% ते 49.7% इतके पसरलेले होते. एक regex स्कॅनर मदत करतो, पण केवळ अंशतः. विक्रेत्यांना (vendors) पाठवलेली पाचही समन्वित प्रकटीकरणे (coordinated disclosure) नाकारली गेली.</p>
 <p class="post-lead-heading"><strong>मुख्य निष्कर्ष</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Automatizovaná pipeline postavená na připravovaném kybernetickém modelu v jediném běhu ověřila 948 zranitelností lokální eskalace oprávnění v Linuxu a vygenerovala k nim záplaty, při nákladech na API 1,2 mil. USD. Ohromující není počet nálezů. Ohromující je, že hledání přestalo být tou těžkou částí.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pětifázový výzkumný prototyp prohledal asi 7 % kódové základny jádra Linux, dynamicky reprodukoval 1 724 zranitelností a vytvořil 948 exploitů lokální eskalace oprávnění za 1 213 430 USD v kreditech API, tedy 1 279 USD za exploit. Každý výsledek kontroluje bezpečnostní výzkumník dříve, než se dostane ke správcům. Autoři tvrdí, že automatické generování záplat je nyní nezbytné a že nezáplatovaný systém je třeba pro útočníka s dostatkem zdrojů považovat za funkčně rovnocenný přístupu root.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

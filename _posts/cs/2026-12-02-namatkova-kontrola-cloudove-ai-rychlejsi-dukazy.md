@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kryptografické důkazy inference dávají přesné záruky, ale na straně proveru nesou vysokou režii. Protokol založený na vzorkování vyměňuje část spolehlivosti za dobu dokazování v milisekundách a míří na poskytovatele, který servíruje jiný model, než jaký inzeroval.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Klienti modelů AI provozovaných v cloudu nemají záruku, že odpovědi jsou správné nebo že pocházejí ze zamýšleného modelu. Důkazy založené na SNARK tuto záruku poskytnout umějí, ale autoři označují jejich režii na straně proveru za neúnosnou. Anchuri a spoluautoři navrhují protokol, v němž se server zaváže ke stopě inference pomocí vektorových závazků založených na Merkleově stromu a otevře jen několik položek podél náhodně vybraných cest. Na Llama-2-7B trvalo zavázání ke stopě 5,8 milisekundy oproti 388,3 sekundy dokazování u zkLLM na stejném stroji, za cenu většího důkazu a slabší, výslovně uvedené bezpečnostní záruky.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

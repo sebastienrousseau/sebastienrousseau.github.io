@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Một pipeline tự động chạy trên một mô hình an ninh mạng sắp ra mắt đã xác thực và tạo bản vá cho 948 lỗ hổng leo thang đặc quyền cục bộ trong Linux chỉ trong một lần chạy, với chi phí API $1,2 triệu. Con số đáng chú ý không phải là số lượng phát hiện. Điều đáng chú ý là việc phát hiện không còn là phần khó nhất.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Một nguyên mẫu nghiên cứu năm giai đoạn đã quét khoảng 7% mã nguồn nhân Linux, tái hiện động 1.724 lỗ hổng và tạo ra 948 mã khai thác leo thang đặc quyền cục bộ với $1.213.430 tín dụng API, tức $1.279 cho mỗi mã khai thác. Một nhà nghiên cứu bảo mật là con người xem xét mọi kết quả trước khi chuyển đến người bảo trì. Các tác giả cho rằng tự động tạo bản vá nay là điều thiết yếu, và một hệ thống chưa vá nên được coi là tương đương về chức năng với quyền root đối với kẻ tấn công có nguồn lực dồi dào.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

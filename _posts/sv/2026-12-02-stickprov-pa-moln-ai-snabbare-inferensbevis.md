@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kryptografiska inferensbevis ger exakta garantier men kräver tung beräkning av den som bevisar. Ett stickprovsbaserat protokoll byter en del sundhet mot bevistider på millisekunder och är byggt för att avslöja en leverantör som kör en annan modell än den som utlovats.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Kunder som använder molnbaserade AI-modeller har ingen garanti för att svaren är korrekta eller kommer från den avsedda modellen. SNARK-baserade bevis kan ge den garantin, men författarna kallar beviskostnaden oöverkomlig. Anchuri med medförfattare föreslår ett protokoll där servern binder sig till inferensspåret med Merkleträdsbaserade vektoråtaganden och bara öppnar ett fåtal poster längs slumpvis valda vägar. På Llama-2-7B tog åtagandet mot spåret 5,8 millisekunder, mot 388,3 sekunders bevisande för zkLLM på samma maskin, med ett större bevis och en svagare, uttryckligen angiven säkerhetsgaranti.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

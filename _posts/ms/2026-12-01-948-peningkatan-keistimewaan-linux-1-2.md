@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Satu saluran automatik yang dikuasakan oleh model siber yang bakal dilancarkan mengesahkan dan menjana tampalan untuk 948 kerentanan peningkatan keistimewaan setempat dalam Linux dalam satu larian, dengan kos API $1.2 juta. Angka yang menonjol bukan jumlah penemuan. Yang menonjol ialah penemuan bukan lagi bahagian yang sukar.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Satu prototaip penyelidikan lima peringkat mengimbas kira-kira 7% asas kod kernel Linux, menghasilkan semula 1,724 kerentanan secara dinamik dan menghasilkan 948 eksploit peningkatan keistimewaan setempat dengan kredit API $1,213,430, atau $1,279 bagi setiap eksploit. Seorang penyelidik keselamatan manusia menyemak setiap hasil sebelum ia sampai kepada penyelenggara. Para penulis berhujah bahawa penjanaan tampalan automatik kini penting, dan sistem yang belum ditampal patut dianggap setara dari segi fungsi dengan akses root bagi penyerang yang bersumber besar.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

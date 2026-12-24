@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Plățile wholesale sunt deja automatizate. Le lipsește un mod controlat de a delega deciziile din jurul lor, iar acesta, mai mult decât o execuție mai rapidă, este argumentul pentru plățile agentice.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> O plată agentică se definește prin autoritate decizională delegată, nu doar prin execuție automată. Documentul Deutsche Bank și Ant Digital Technologies pe care se sprijină acest articol examinează trei cazuri de utilizare wholesale, tratează valoarea lor drept ipoteze de testat și insistă ca decizia privind continuarea unei acțiuni să aparțină controalelor independente, nu agentului. Adopția instituțională se află încă într-un stadiu incipient.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

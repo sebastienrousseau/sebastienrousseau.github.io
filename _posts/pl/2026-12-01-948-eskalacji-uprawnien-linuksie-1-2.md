@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Zautomatyzowany pipeline oparty na przygotowywanym do premiery modelu cybernetycznym w jednym przebiegu potwierdził 948 podatności lokalnej eskalacji uprawnień w Linuksie i wygenerował dla nich poprawki, przy koszcie API 1,2 mln USD. Uderza nie liczba znalezisk. Uderza to, że wykrywanie przestało być najtrudniejszą częścią.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pięcioetapowy prototyp badawczy przeskanował około 7% bazy kodu jądra Linux, dynamicznie odtworzył 1724 podatności i wytworzył 948 exploitów lokalnej eskalacji uprawnień za 1 213 430 USD w kredytach API, czyli 1279 USD za exploit. Każdy wynik sprawdza badacz bezpieczeństwa, zanim trafi on do opiekunów kodu. Autorzy twierdzą, że automatyczne generowanie poprawek jest teraz niezbędne, a system bez aktualizacji należy traktować jako funkcjonalny odpowiednik dostępu root dla atakującego z dużymi zasobami.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

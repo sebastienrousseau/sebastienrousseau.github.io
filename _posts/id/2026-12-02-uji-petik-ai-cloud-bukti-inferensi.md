@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Bukti kriptografis atas inferensi memberi jaminan yang pasti, tetapi membebani prover dengan overhead besar. Protokol berbasis sampel menukar sebagian soundness dengan waktu pembuktian dalam milidetik, untuk menangkap penyedia yang menyajikan model berbeda dari yang diiklankannya.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Klien model AI yang di-hosting di cloud tidak punya jaminan bahwa jawaban yang diterima benar atau berasal dari model yang dimaksud. Bukti berbasis SNARK dapat memberi jaminan itu, tetapi para penulis menyebut overhead prover-nya terlalu mahal. Anchuri dan rekan-rekannya mengusulkan protokol di mana server mengikat jejak inferensi dengan komitmen vektor berbasis pohon Merkle dan hanya membuka beberapa entri di sepanjang jalur yang diambil secara acak. Pada Llama-2-7B, komitmen atas jejak itu memakan 5,8 milidetik, dibandingkan 388,3 detik pembuktian untuk zkLLM pada mesin yang sama, dengan bukti yang lebih besar dan jaminan keamanan yang lebih lemah serta dinyatakan secara eksplisit.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

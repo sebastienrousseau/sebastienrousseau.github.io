@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Biyan kuɗi na manyan cibiyoyi (wholesale payments) ya riga ya zama na atomatik. Abin da ya rasa shi ne hanyar da aka sarrafa don wakilta shawarwarin da ke kewaye da shi, kuma wannan, fiye da aiwatarwa cikin sauri, shi ne hujjar agentic payments (biyan kuɗi inda wakilin manhaja ke yanke shawara a madadin cibiya, cikin iyakokin da aka ba shi).**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ana bayyana agentic payment ne ta ikon yanke shawara da aka wakilta, ba ta aiwatarwa ta atomatik kawai ba. Takardar Deutsche Bank da Ant Digital Technologies da wannan labari ya dogara a kai ta yi nazarin amfani uku a ɓangaren wholesale, ta ɗauki ƙimarsu a matsayin hasashe da za a gwada, kuma ta dage cewa matakan sarrafawa masu zaman kansu, ba wakilin ba, su ne ke yanke ko wani mataki zai ci gaba. Karɓuwar wannan tsari a cibiyoyi tana matakin farko har yanzu.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Um pipeline automatizado, movido por um futuro modelo cyber, validou 948 vulnerabilidades de escalação local de privilégio no Linux e gerou os patches correspondentes em uma única execução, a um custo de API de US$ 1,2 milhão. O número que chama a atenção não é a contagem de descobertas. É que descobrir deixou de ser a parte difícil.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Um protótipo de pesquisa em cinco etapas varreu cerca de 7% da base de código do kernel Linux, reproduziu dinamicamente 1.724 vulnerabilidades e produziu 948 exploits de escalação local de privilégio por US$ 1.213.430 em créditos de API, ou US$ 1.279 por exploit. Um pesquisador de segurança humano revisa cada resultado antes que ele chegue aos mantenedores. Os autores argumentam que a geração automatizada de patches tornou-se essencial e que um sistema sem patches deve ser tratado como funcionalmente equivalente a root para um atacante com muitos recursos.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

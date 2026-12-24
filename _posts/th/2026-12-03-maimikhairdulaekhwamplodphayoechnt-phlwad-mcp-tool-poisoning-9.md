@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol ส่งข้อความที่ผู้โจมตีควบคุมตรงถึงโมเดล และการวัดผลข้ามเฟรมเวิร์กครอบคลุม 12 เฟรมเวิร์กและ 18 โมเดลแสดงให้เห็นว่าตัวโมเดล ไม่ใช่เฟรมเวิร์ก คือสิ่งเดียวที่ขวางทางอยู่**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="สรุปบทความ">
 <p class="post-lead-tldr"><strong>สรุปสั้น.</strong> งานวิจัยเชิงวัดผลชื่อ "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" ทดสอบ 9,720 เซลล์ ครอบคลุม 12 เฟรมเวิร์ก 18 โมเดล และ 45 สถานการณ์โจมตี พบอัตราการโจมตีสำเร็จโดยรวม 22.9% ไม่พบกลไกป้องกันโดยเจตนาในโค้ดของเฟรมเวิร์กใดเลย และผลระดับโมเดลกระจายตั้งแต่ 0.4% ถึง 49.7% ตัวสแกน regex ช่วยได้ แต่เพียงบางส่วน การเปิดเผยช่องโหว่แบบประสานงานถึงผู้ให้บริการทั้งห้าครั้งถูกปฏิเสธทั้งหมด</p>
 <p class="post-lead-heading"><strong>ประเด็นสำคัญ</strong></p>

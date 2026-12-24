@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **פרוטוקול Model Context Protocol מעביר טקסט שבשליטת התוקף ישירות אל המודל, ומדידה חוצת-פריימוורקים של 12 פריימוורקים ו-18 מודלים מראה שהמודל, ולא הפריימוורק, הוא הדבר היחיד שעומד בדרך.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="תקציר המאמר">
 <p class="post-lead-tldr"><strong>בקצרה.</strong> מחקר מדידה בשם "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" הריץ 9,720 תאי בדיקה על פני 12 פריימוורקים, 18 מודלים ו-45 תרחישי תקיפה. הוא מצא שיעור הצלחת תקיפה כולל של 22.9%, היעדר הגנה מכוונת בקוד של כל אחד מהפריימוורקים, ותוצאות ברמת המודל שנעות בין 0.4% ל-49.7%. סורק מבוסס regex עוזר, אבל רק באופן חלקי. כל חמשת הגילויים המתואמים לספקים נדחו.</p>
 <p class="post-lead-heading"><strong>נקודות מרכזיות</strong></p>

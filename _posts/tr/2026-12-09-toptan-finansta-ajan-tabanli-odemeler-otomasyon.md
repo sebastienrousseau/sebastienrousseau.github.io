@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Toptan ödemeler zaten otomatik. Eksik olan, bu ödemeleri çevreleyen kararları kontrollü biçimde devretmenin bir yolu; ajan tabanlı ödemelerin gerekçesi de daha hızlı yürütmeden çok budur.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Özetle.</strong> Ajan tabanlı ödemeyi tanımlayan, yalnızca otomatik yürütme değil, devredilmiş karar yetkisidir. Bu makalenin dayandığı Deutsche Bank ve Ant Digital Technologies raporu, toptan finansta üç kullanım alanını inceliyor, bunların değerini test edilmesi gereken hipotezler olarak ele alıyor ve bir işlemin ilerleyip ilerleyemeyeceğine ajanın değil, bağımsız kontrollerin karar vermesi gerektiğinde ısrar ediyor. Kurumsal benimseme henüz erken bir aşamada.</p>
 <p class="post-lead-heading"><strong>Öne çıkan noktalar</strong></p>

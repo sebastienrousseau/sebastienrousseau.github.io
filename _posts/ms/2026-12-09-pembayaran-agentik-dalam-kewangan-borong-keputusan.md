@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Pembayaran borong sudah pun diautomasikan. Yang masih tiada ialah cara terkawal untuk mewakilkan keputusan di sekelilingnya, dan itulah, lebih daripada pelaksanaan yang lebih pantas, hujah untuk pembayaran agentik.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>Ringkasnya.</strong> Pembayaran agentik ditentukan oleh kuasa keputusan yang diwakilkan, bukan oleh pelaksanaan automatik semata-mata. Kertas Deutsche Bank dan Ant Digital Technologies yang menjadi asas artikel ini meneliti tiga kes penggunaan borong, menganggap nilainya sebagai hipotesis yang perlu diuji, dan menegaskan bahawa kawalan bebas, bukan ejen, yang memutuskan sama ada sesuatu tindakan boleh diteruskan. Penerimaan institusi masih di peringkat awal.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Cryptographic proofs of inference ń fúnni ní ìdánilójú pípé, ṣùgbọ́n wọ́n ń di ẹrù wúwo lé prover lọ́wọ́. Protocol sampling kan ń pààrọ̀ díẹ̀ nínú soundness fún àkókò proving ti millisecond, láti mú olùpèsè tí ń lo model mìíràn yàtọ̀ sí èyí tí ó polówó.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Àwọn oníbàárà AI models tí a gbé sí cloud kò ní ìdánilójú pé àwọn ìdáhùn tọ̀nà tàbí pé wọ́n wá láti model tí a pinnu. SNARK-based proofs lè fúnni ní ìdánilójú yẹn, ṣùgbọ́n àwọn òǹkọ̀wé pe prover overhead wọn ní èyí tí kò ṣeé gbé. Anchuri àti àwọn alábàáṣiṣẹ́ rẹ̀ dábàá protocol kan nínú èyí tí server ń ṣe commit sí inference trace pẹ̀lú Merkle-tree-based vector commitments, tí ó sì ń ṣí àwọn àkọsílẹ̀ díẹ̀ péré lórí àwọn ọ̀nà tí a yàn láìròtẹ́lẹ̀. Lórí Llama-2-7B, ṣíṣe commit sí trace gba millisecond 5.8, ní ìfiwéra pẹ̀lú ìṣẹ́jú-àáyá 388.3 ti proving fún zkLLM lórí ẹ̀rọ kan náà, pẹ̀lú proof tí ó tóbi jù àti security guarantee tí kò lágbára tó, tí a sọ ní gbangba.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

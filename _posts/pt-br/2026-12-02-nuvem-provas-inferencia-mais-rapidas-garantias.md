@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **As provas criptográficas de inferência dão garantias exatas, mas impõem um custo pesado ao provador. Um protocolo baseado em amostragem abre mão de parte da solidez em troca de tempos de prova na casa dos milissegundos, com o objetivo de flagrar um provedor que serve um modelo diferente do anunciado.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Os clientes de modelos de IA hospedados na nuvem não têm garantia de que as respostas estão corretas nem de que vieram do modelo pretendido. Provas baseadas em SNARKs podem dar essa garantia, mas os autores consideram proibitivo o custo do provador. Anchuri e coautores propõem um protocolo em que o servidor se compromete com o traço de inferência usando compromissos vetoriais baseados em árvores de Merkle e abre apenas algumas entradas ao longo de caminhos amostrados aleatoriamente. No Llama-2-7B, o compromisso com o traço levou 5,8 milissegundos, contra 388,3 segundos de prova do zkLLM na mesma máquina, com uma prova maior e uma garantia de segurança mais fraca, declarada de forma explícita.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

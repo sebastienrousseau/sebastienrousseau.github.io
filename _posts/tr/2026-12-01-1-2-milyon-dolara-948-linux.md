@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Yakında çıkacak bir siber modelle çalışan otomatik bir hat, tek bir çalıştırmada Linux'taki 948 yerel yetki yükseltme zafiyetini doğruladı ve bunlar için yamalar üretti; API maliyeti 1,2 milyon dolar oldu. Çarpıcı olan keşif sayısı değil. Keşfin artık işin zor kısmı olmaktan çıkması.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Beş aşamalı bir araştırma prototipi Linux çekirdeği kod tabanının yaklaşık %7'sini taradı, 1.724 zafiyeti dinamik olarak yeniden üretti ve 1.213.430 dolarlık API kredisiyle, yani istismar başına 1.279 dolarla, 948 yerel yetki yükseltme istismarı üretti. Her sonuç bakımcılara ulaşmadan önce bir insan güvenlik araştırmacısı tarafından inceleniyor. Yazarlar otomatik yama üretiminin artık zorunlu olduğunu ve yaması yapılmamış bir sistemin, kaynakları güçlü bir saldırgan için işlevsel olarak root ile eşdeğer sayılması gerektiğini savunuyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

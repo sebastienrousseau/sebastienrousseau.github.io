@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol yana miƙa rubutun da maharin ke iko da shi kai tsaye ga model, kuma wani gwaji da ya haɗa tsare-tsaren aiki 12 da samfura 18 ya nuna cewa model, ba tsarin aiki ba, shi kaɗai ne ke tsaye a hanya.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Wani bincike na aunawa mai suna "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" ya gudanar da sel na gwaji 9,720 a kan tsare-tsaren aiki 12, samfura 18 da yanayin hari 45. Ya gano adadin nasarar hari gaba ɗaya na kashi 22.9%, babu kariya da gangan a lambar kowane tsarin aiki, kuma sakamakon samfura ya kama daga kashi 0.4% zuwa kashi 49.7%. Na'urar dubawa ta regex tana taimakawa, amma kaɗan kawai. An ƙi dukkan bayanai biyar na coordinated disclosure da aka aika wa kamfanoni.</p>
 <p class="post-lead-heading"><strong>Muhimman abubuwa</strong></p>

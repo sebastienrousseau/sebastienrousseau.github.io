@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wholesale-betalingen zijn al geautomatiseerd. Wat ontbreekt, is een beheerste manier om de beslissingen eromheen te delegeren, en dat, meer dan snellere uitvoering, is het argument voor agentische betalingen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Een agentische betaling wordt bepaald door gedelegeerde beslissingsbevoegdheid, niet alleen door geautomatiseerde uitvoering. De paper van Deutsche Bank en Ant Digital Technologies waarop dit artikel steunt, onderzoekt drie wholesale-toepassingen, behandelt hun waarde als hypothesen die getoetst moeten worden en houdt vast aan het principe dat onafhankelijke controles, niet de agent, bepalen of een handeling mag doorgaan. Institutionele adoptie staat nog in een vroeg stadium.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

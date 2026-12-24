@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **추론의 암호학적 증명은 정확한 보장을 제공하지만 증명자에게 큰 부담을 지웁니다. 샘플링 기반 프로토콜은 건전성 일부를 내주는 대신 증명 시간을 밀리초 단위로 줄이며, 광고한 모델과 다른 모델을 제공하는 사업자를 잡아내는 것을 목표로 합니다.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 클라우드에서 호스팅되는 AI 모델의 이용자는 응답이 정확한지, 의도한 모델에서 나온 것인지 보장받지 못합니다. SNARK 기반 증명은 그 보장을 제공할 수 있지만, 저자들은 증명자 측 부담이 감당하기 어려운 수준이라고 말합니다. Anchuri와 공저자들은 서버가 머클 트리 기반 벡터 커밋먼트로 추론 트레이스에 커밋하고, 무작위로 추출한 경로를 따라 소수의 항목만 공개하는 프로토콜을 제안합니다. Llama-2-7B에서 트레이스 커밋에는 5.8밀리초가 걸렸고, 같은 기기에서 zkLLM의 증명에는 388.3초가 걸렸습니다. 대신 증명은 더 크고, 보안 보장은 더 약하며, 그 점이 명시되어 있습니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

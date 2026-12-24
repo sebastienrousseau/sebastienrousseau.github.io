@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Un pipeline automatisé, adossé à un futur modèle cyber, a validé 948 vulnérabilités d'élévation locale de privilèges dans Linux et généré leurs correctifs en une seule exécution, pour un coût d'API de 1,2 million de dollars. Le chiffre frappant n'est pas le nombre de découvertes. C'est que la découverte a cessé d'être la partie difficile.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Un prototype de recherche en cinq étapes a analysé environ 7 % de la base de code du noyau Linux, reproduit dynamiquement 1 724 vulnérabilités et produit 948 exploits d'élévation locale de privilèges pour 1 213 430 $ de crédits d'API, soit 1 279 $ par exploit. Un chercheur en sécurité humain examine chaque résultat avant qu'il ne parvienne aux mainteneurs. Les auteurs soutiennent que la génération automatisée de correctifs est désormais indispensable, et qu'un système non corrigé doit être considéré comme fonctionnellement équivalent à un accès root pour un attaquant doté de moyens importants.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

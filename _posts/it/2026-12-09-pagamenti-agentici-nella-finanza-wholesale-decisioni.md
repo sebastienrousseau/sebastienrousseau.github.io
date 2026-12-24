@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **I pagamenti wholesale sono già automatizzati. Ciò che manca è un modo controllato per delegare le decisioni che li circondano, ed è questo, più di un'esecuzione più rapida, l'argomento a favore dei pagamenti agentici.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Un pagamento agentico si definisce per l'autorità decisionale delegata, non per la sola esecuzione automatizzata. Il paper di Deutsche Bank e Ant Digital Technologies da cui nasce questo articolo esamina tre casi d'uso wholesale, tratta il loro valore come un insieme di ipotesi da verificare e insiste su un punto: a decidere se un'azione può procedere sono controlli indipendenti, non l'agente. L'adozione istituzionale resta in una fase iniziale.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

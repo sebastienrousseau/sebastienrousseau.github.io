@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Sebuah pipeline otomatis yang ditenagai model siber yang segera dirilis memvalidasi dan membuat patch untuk 948 kerentanan eskalasi hak akses lokal di Linux dalam satu kali jalan, dengan biaya API $1,2 juta. Angka yang mencolok bukan jumlah temuan. Yang mencolok, penemuan tidak lagi menjadi bagian tersulit.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prototipe riset lima tahap memindai sekitar 7% basis kode kernel Linux, mereproduksi 1.724 kerentanan secara dinamis, dan menghasilkan 948 eksploit eskalasi hak akses lokal dengan kredit API $1.213.430, atau $1.279 per eksploit. Seorang peneliti keamanan manusia meninjau setiap hasil sebelum sampai ke maintainer. Para penulis berpendapat bahwa pembuatan patch otomatis kini mutlak diperlukan, dan bahwa sistem yang belum di-patch harus diperlakukan setara secara fungsional dengan akses root bagi penyerang bersumber daya besar.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **批发支付早已实现自动化。它欠缺的，是一种受控的方式，把围绕支付的决策委托出去。比起更快的执行，这才是推行智能体支付的真正理由。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong> 智能体支付的界定标准是委托决策权，而不仅是自动执行。本文所依据的 Deutsche Bank 与 Ant Digital Technologies 联合白皮书考察了三个批发场景，把其价值视为有待检验的假设，并坚持由独立的控制机制而非智能体本身来决定一项操作能否执行。机构层面的采用仍处于早期阶段。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Awtomatiko na ang wholesale payments. Ang kulang ay isang kontroladong paraan para ipagkatiwala ang mga desisyong nakapaligid dito, at iyon, higit sa mas mabilis na execution, ang tunay na batayan ng agentic payments.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ang agentic payment ay tinutukoy ng ipinagkatiwalang awtoridad sa pagpapasya (delegated decision authority), hindi lamang ng awtomatikong execution. Sinusuri ng papel ng Deutsche Bank at Ant Digital Technologies na pinagbatayan ng artikulong ito ang tatlong wholesale use case, itinuturing ang halaga ng mga ito bilang mga hypothesis na dapat subukan, at iginigiit na mga independiyenteng kontrol, hindi ang agent, ang nagpapasya kung maaaring ituloy ang isang aksyon. Nasa maagang yugto pa lamang ang pag-aampon ng mga institusyon.</p>
 <p class="post-lead-heading"><strong>Mahahalagang punto</strong></p>

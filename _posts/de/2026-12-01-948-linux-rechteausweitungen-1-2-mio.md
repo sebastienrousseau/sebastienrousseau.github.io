@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Eine automatisierte Pipeline auf Basis eines kommenden Cyber-Modells hat in einem einzigen Lauf 948 Schwachstellen zur lokalen Rechteausweitung in Linux validiert und Patches dafür erzeugt, bei API-Kosten von 1,2 Millionen Dollar. Die bemerkenswerte Zahl ist nicht die Zahl der Funde. Bemerkenswert ist, dass das Finden nicht mehr der schwierige Teil ist.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ein fünfstufiger Forschungsprototyp hat rund 7 % der Codebasis des Linux-Kernels untersucht, 1.724 Schwachstellen dynamisch reproduziert und 948 Exploits zur lokalen Rechteausweitung erzeugt, für 1.213.430 $ an API-Guthaben, also 1.279 $ pro Exploit. Ein menschlicher Sicherheitsforscher prüft jedes Ergebnis, bevor es die Maintainer erreicht. Die Autoren argumentieren, dass automatisierte Patch-Erstellung inzwischen unverzichtbar ist und dass ein ungepatchtes System für einen gut ausgestatteten Angreifer als funktional gleichwertig mit Root gelten muss.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

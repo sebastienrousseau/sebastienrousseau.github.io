@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Egy készülő kibermodellre épülő automatizált folyamat egyetlen futtatásban validált és javított 948 helyi jogosultság-kiterjesztési sérülékenységet a Linuxban, 1,2 millió USD API-költséggel. Nem a felfedezések száma a megdöbbentő. Hanem az, hogy a felfedezés már nem a nehéz rész.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Egy ötlépcsős kutatási prototípus a Linux-kernel kódbázisának nagyjából 7%-át vizsgálta át, 1724 sérülékenységet dinamikusan reprodukált, és 948 helyi jogosultság-kiterjesztési exploitot állított elő 1 213 430 USD API-kreditből, vagyis exploitonként 1279 USD-ért. Minden eredményt egy emberi biztonsági kutató ellenőriz, mielőtt az a karbantartókhoz kerül. A szerzők szerint az automatikus javításgenerálás mostanra elengedhetetlen, és egy javítatlan rendszert egy jól felszerelt támadó szemszögéből funkcionálisan a root-hozzáféréssel egyenértékűnek kell tekinteni.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>
