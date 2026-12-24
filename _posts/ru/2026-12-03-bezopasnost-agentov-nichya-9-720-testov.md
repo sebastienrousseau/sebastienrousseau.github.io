@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol передаёт подконтрольный атакующему текст прямо модели, а сравнительный замер на 12 фреймворках и 18 моделях показывает: на пути атаки стоит только модель, а не фреймворк.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Краткое содержание статьи">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Измерительное исследование «MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study» охватило 9 720 тестовых ячеек: 12 фреймворков, 18 моделей и 45 сценариев атак. Общая доля успешных атак составила 22,9%, в коде ни одного фреймворка не нашлось намеренной защиты, а результаты по моделям разошлись от 0,4% до 49,7%. Сканер на регулярных выражениях помогает, но лишь частично. Все пять скоординированных раскрытий, направленных вендорам, были отклонены.</p>
 <p class="post-lead-heading"><strong>Главные выводы</strong></p>

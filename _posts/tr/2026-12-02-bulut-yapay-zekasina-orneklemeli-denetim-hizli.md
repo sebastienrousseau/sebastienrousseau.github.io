@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kriptografik çıkarım kanıtları kesin güvence verir ama kanıtlayıcıya ağır bir yük bindirir. Örneklemeye dayalı bir protokol, sağlamlığın bir kısmından vazgeçerek kanıtlama süresini milisaniyelere indiriyor; hedefi, ilan ettiğinden farklı bir model sunan sağlayıcıyı yakalamak.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Bulutta barındırılan yapay zekâ modellerinin müşterileri, yanıtların doğru olduğuna ya da vaat edilen modelden geldiğine dair hiçbir güvenceye sahip değil. SNARK tabanlı kanıtlar bu güvenceyi sağlayabilir, ancak yazarlar kanıtlayıcı tarafındaki yükü engelleyici buluyor. Anchuri ve ortak yazarları, sunucunun çıkarım izine Merkle ağacı tabanlı vektör taahhütleriyle bağlandığı ve yalnızca rastgele örneklenen yollar boyunca birkaç girdiyi açtığı bir protokol öneriyor. Llama-2-7B üzerinde ize taahhüt 5,8 milisaniye sürdü; aynı makinede zkLLM için kanıtlama 388,3 saniyeydi. Karşılığında kanıt daha büyük, güvenlik güvencesi ise açıkça belirtilmiş biçimde daha zayıf.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

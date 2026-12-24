@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Mercados digitales mayoristas en el Reino Unido: gilts tokenizados, liquidación y el nuevo rol de campeón
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> El Reino Unido ha nombrado un Campeón de Mercados Digitales Mayoristas. El cargo no es ceremonial. Es la capa de coordinación sin contemplaciones entre HM Treasury, la FCA y el Bank of England: la figura diseñada para forzar la interoperabilidad del sector privado dentro del Digital Securities Sandbox (DSS). Los gilts tokenizados resuelven esta pregunta primero: HQLA sobre DLT, atómico contra efectivo tokenizado, con el repo intradía como premio inmediato.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **La maggior parte dei cicli di un agente esegue una chiamata di strumento nel momento stesso in cui il modello la propone. I risultati di JevAct indicano che un punto di controllo economico, basato su probabilità e collocato subito prima dell'esecuzione, può rendere più affidabili gli agenti che usano strumenti, anche se i miglioramenti variano molto da un benchmark all'altro.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> JevAct è un framework di verifica a runtime che intercetta determinate azioni dell'agente prima dell'esecuzione e restituisce un feedback mirato per una revisione delimitata. Combina controlli eseguibili sullo stato degli strumenti con un modello decisionale prefill-only chiamato Kev. Rispetto a un harness ReAct con lo stesso LLM dell'agente, tutti gli otto agenti testati su Telecom migliorano sia nel successo almeno una volta sia nel successo su tre esecuzioni, e tutti i nove su BFCL migliorano nel successo su tre esecuzioni, pur con risultati contrastanti sul successo almeno una volta; su Airline gli effetti sono più contenuti e variano da agente ad agente.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

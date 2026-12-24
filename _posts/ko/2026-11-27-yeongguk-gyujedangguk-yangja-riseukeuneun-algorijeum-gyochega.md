@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **영국 규제당국이 양자 컴퓨팅 관련 사이버 리스크에 대한 효과적 관행을 제시했습니다. 핵심 메시지는 이 리스크의 관리가 새로운 암호 알고리즘 도입에 그치지 않는다는 것입니다. 인벤토리, 계획, 책임 있는 소유자, 그리고 다년간의 시야가 필요합니다.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 2026년 11월 19일, PRA, FCA, 영란은행은 양자 컴퓨팅 관련 사이버 리스크 관리를 위한 효과적 관행을 공동으로 발표했습니다. 이는 규제당국의 공식 기대사항에 속하지 않지만, 분명한 흐름을 제시합니다. 거버넌스와 전략, 암호 인벤토리와 리스크 분석, 단계적 전환, 그리고 테스트, 제3자 조율, 지속적 모니터링입니다. 이 문서는 이 작업을 일회성 전환 작업이 아니라 지속적인 활동으로 규정합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

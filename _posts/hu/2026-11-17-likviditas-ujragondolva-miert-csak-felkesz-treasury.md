@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A treasury-csapatok egy évtizede digitalizálják a fizetéseket, mégis csak 39%-uk nevezi rendszereit nagyrészt vagy teljesen automatizáltnak, és ebben a résben dől el, ki nyeri meg és ki veszíti el a valós idejű, határokon átívelő és ellenálló likviditást.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A szervezetek 87%-a számol be valamilyen treasury-automatizálásról, de csak 39%-uk nevezi rendszereit nagyrészt vagy teljesen automatizáltnak, és a J.P. Morgan és az ASUG 107 válaszadós felmérésében a manuális feldolgozás a fizetések legnagyobb fájdalompontja. A valós idejű, határokon átívelő és ellenálló likviditás felé vezető út ennek a résnek a bezárásán múlik, miközben a gyorsabb tranzakciók nagyobb kockázattal járnak, és terjed az AI-vezérelt csalás.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

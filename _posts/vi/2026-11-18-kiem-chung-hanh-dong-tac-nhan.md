@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Phần lớn vòng lặp tác nhân thực thi một lệnh gọi công cụ ngay khi mô hình đề xuất, và kết quả của JevAct cho thấy một điểm kiểm tra rẻ, dựa trên xác suất, đặt ngay trước khi thực thi có thể giúp tác nhân dùng công cụ đáng tin cậy hơn, dù mức cải thiện chênh lệch rất mạnh giữa các bộ đánh giá.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> JevAct là một khung kiểm chứng lúc chạy (runtime verification), chặn một số hành động được chọn của tác nhân trước khi thực thi và trả về phản hồi có mục tiêu để sửa đổi trong giới hạn. Nó kết hợp các kiểm tra thực thi được trên trạng thái công cụ với một mô hình quyết định chỉ-prefill có tên Kev. So với một bộ khung ReAct dùng cùng LLM tác nhân, cả tám tác nhân được thử trên Telecom đều cải thiện cả tỷ lệ thành công ít nhất một lần lẫn thành công cả ba lượt chạy, và cả chín tác nhân trên BFCL đều cải thiện tỷ lệ thành công cả ba lượt, dù kết quả ít nhất một lần thì lẫn lộn; tác động trên Airline nhỏ hơn và khác nhau tùy tác nhân.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

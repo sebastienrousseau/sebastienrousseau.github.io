@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Banki nie osiągają bezpieczeństwa postkwantowego, kończąc inwentaryzację kryptografii. Osiągają je, wyznaczając odpowiedzialnego członka kierownictwa, śledząc jeden przepływ płatności od początku do końca i wykorzystując to, co ten przegląd ujawni o dostawcach, kontrahentach i współdzielonej infrastrukturze, do decyzji o kolejnych krokach.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Regulatorzy w Singapurze i Hongkongu formułują oczekiwania dotyczące gotowości postkwantowej, a sektor bankowy Hongkongu uzyskał 2,3 na 10 punktów w Quantum Preparedness Index (indeksie gotowości kwantowej). Nowy raport EPAA dowodzi, że postęp zaczyna się wtedy, gdy ktoś bierze na siebie odpowiedzialność, że wyczerpująca inwentaryzacja może zatrzymać prace oraz że odwzorowanie jednego przepływu płatności, od inicjacji przez rozliczenie po rozrachunek, ujawnia zależności, których nie widać z poziomu aplikacji płatniczej.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

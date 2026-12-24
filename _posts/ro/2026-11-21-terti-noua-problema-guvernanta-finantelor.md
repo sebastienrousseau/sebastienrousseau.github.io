@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Utilizarea AI în firmele financiare britanice chestionate a ajuns la 86%, dar cifrele care contează cel mai mult stau sub acest titlu: terții furnizează acum mai mult de jumătate din sistemele cu materialitate ridicată, iar supravegherea lor este provocarea de guvernanță pe care firmele o raportează cel mai des.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> În sondajul Bank of England și FCA din 2026, 86% dintre respondenți au raportat că folosesc AI, față de 75% în 2024. Implementările terților au reprezentat 53% din sistemele AI cu materialitate ridicată, față de 35%, iar supravegherea sistemelor AI ale terților a fost zona cel mai des raportată de incertitudine în guvernanță sau de dificultate de implementare. Agenții sunt larg răspândiți, dar doar 2% dintre respondenți au raportat agenți cu autonomie largă.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Studiul DBS și EY realizat pe 422 de lideri financiari arată o funcție de trezorerie care nu mai poate fi condusă printr-un singur model bancar, o singură monedă sau o singură infrastructură de plăți. Cea mai solidă dovadă: liderii își împart acum deciziile de lichiditate, FX și bancare pe coridoare, iar mulți dețin deja mai multe monede.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Un studiu comandat de DBS și realizat de EY, care acoperă 422 de lideri din 11 piețe, constată că trezoreria devine tot mai complexă pe mai multe fronturi simultan. Liderii evaluează acum nevoile de lichiditate, FX și bancare coridor cu coridor. Modelul operațional de viitor este multivalută, multiinstrument și multimodal, iar liderii vor ca băncile să acționeze ca parteneri care oferă vizibilitate, conectivitate și consiliere.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

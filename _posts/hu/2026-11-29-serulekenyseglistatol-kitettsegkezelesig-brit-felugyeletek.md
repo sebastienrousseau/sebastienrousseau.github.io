@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A PRA, az FCA és a Bank of England 2026. november 19-i közös kiadványa szerint az AI csökkenti azt a költséget, szakértelmet és időt, amelyre a támadóknak a sérülékenységek felfedezéséhez és kihasználásához szükségük van, ezért a cégeknek a hagyományos sérülékenységkezeléstől a folyamatos kitettségkezelés felé kell elmozdulniuk, és meg kell tanulniuk gépi sebességgel cselekedni.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A Prudential Regulation Authority, a Financial Conduct Authority és a Bank of England közösen tett közzé bevált gyakorlatokat a mesterséges intelligenciához kapcsolódó kiberellenálló-képesség és kockázatok kezelésére. A gyakorlatok nem részei a felügyeletek formális elvárásainak, de egy elmozdulást írnak le: az AI csökkenti a támadók számára szükséges költséget, szakértelmet és időt, így a cégek fő kihívása az lesz, hogy gépi sebességgel priorizálják, validálják, elhárítsák a fenyegetéseket és helyreálljanak azokból, kezdve a saját kitettségeik azonosításával.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Àwọn alákòóso UK ti gbé effective practices kalẹ̀ fún cyber risk tó jẹ mọ́ quantum, ọ̀rọ̀ pàtàkì wọn sì ni pé ṣíṣàkóso rẹ̀ ju gbígba cryptographic algorithms tuntun lọ: ó nílò inventory, ètò, àwọn olùdarí tí ó ní ojúṣe àti ìwòye ọlọ́dún-púpọ̀.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ní ọjọ́ 19 November 2026, PRA, FCA àti Bank of England jọ tẹ effective practices jáde fún ṣíṣàkóso cyber risk tó jẹ mọ́ quantum. Wọn kì í ṣe ara formal expectations ti àwọn alákòóso, ṣùgbọ́n wọ́n ṣàpèjúwe ọ̀nà tí ó ṣe kedere: governance àti strategy, cryptographic inventory àti risk analysis, migration onípele, lẹ́yìn náà testing, ìfọwọ́sowọ́pọ̀ pẹ̀lú third parties àti monitoring tí ń bá a lọ. Ìwé náà pe iṣẹ́ náà ní ìgbòkègbodò tí ń bá a lọ, kì í ṣe migration exercise ẹ̀ẹ̀kan ṣoṣo.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

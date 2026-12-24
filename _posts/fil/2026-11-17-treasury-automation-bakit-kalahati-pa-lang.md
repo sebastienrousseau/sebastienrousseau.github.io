@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Isang dekada nang dini-digitise ng mga treasury team ang mga pagbabayad, pero 39% lang ang nagsasabing halos o ganap nang automated ang kanilang mga sistema, at sa agwat na iyon mapagwawagian o matatalo ang real-time, borderless at resilient liquidity.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% ng mga organisasyon ang may kahit kaunting treasury automation, pero 39% lang ang nagsasabing halos o ganap nang automated ang kanilang mga sistema, at manual processing ang pinakamalaking pain point sa pagbabayad ayon sa survey ng J.P. Morgan at ASUG sa 107 respondent. Nakasalalay sa pagsasara ng agwat na iyon ang paglipat tungo sa real-time, borderless at resilient liquidity, habang mas malaking panganib ang kasama ng mas mabibilis na transaksyon at tumataas ang AI-driven fraud.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

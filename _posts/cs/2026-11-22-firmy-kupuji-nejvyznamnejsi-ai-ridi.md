@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Průzkum Bank of England a FCA ukazuje, že britské finanční firmy nakupují rostoucí podíl své AI, včetně většiny vysoce významných systémů, a nakoupeným systémům rozumějí hlavně přes ujištění dodavatele a smlouvy, nikoli přes hlubokou znalost, kterou mají o tom, co samy vyvíjejí.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Čtvrtý průzkum Bank of England a Financial Conduct Authority (FCA) o umělé inteligenci a strojovém učení v britských finančních službách popisuje širší využívání, posun ke generativní AI, rozšířené, ale převážně poradní agenty a rostoucí podíl systémů třetích stran. Implementace třetích stran dnes tvoří 53 % vysoce významných AI systémů, oproti 35 % v roce 2024. U těchto systémů se firmy opírají hlavně o ujištění dodavatele a smlouvy a dohled nad AI od třetích stran byl nejčastěji uváděnou oblastí nejistoty ve správě a řízení nebo výzvou při implementaci.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

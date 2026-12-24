@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Penggunaan AI dalam kalangan firma kewangan UK yang ditinjau telah mencapai 86%, tetapi angka yang paling penting terletak di bawah tajuk utama itu: pihak ketiga kini membekalkan lebih separuh daripada sistem materialiti tinggi, dan pengawasan terhadap mereka ialah cabaran tadbir urus yang paling kerap dilaporkan firma.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Dalam tinjauan Bank of England dan FCA 2026, 86% responden melaporkan penggunaan AI, naik daripada 75% pada 2024. Pelaksanaan pihak ketiga merangkumi 53% sistem AI materialiti tinggi, naik daripada 35%, dan pengawasan sistem AI pihak ketiga ialah bidang ketidakpastian tadbir urus atau cabaran pelaksanaan yang paling kerap dilaporkan. Ejen digunakan secara meluas, tetapi hanya 2% responden melaporkan ejen berautonomi luas.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

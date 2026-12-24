@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ìwé àpapọ̀ tí PRA, FCA àti Bank of England tẹ̀ jáde ní 19 Oṣù Kọkànlá 2026 jiyàn pé AI ń dín owó, ọgbọ́n àti àkókò tí àwọn olùkọlù nílò láti ṣàwárí àìlera àti láti lò ó kù, nítorí náà àwọn ilé-iṣẹ́ gbọ́dọ̀ kúrò ní vulnerability management ìbílẹ̀ lọ sí exposure management tí kò dáwọ́ dúró, kí wọ́n sì kọ́ láti ṣiṣẹ́ ní ìyára ẹ̀rọ.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority àti Bank of England ti jọ tẹ àwọn ìlànà iṣẹ́ tó múná dóko jáde fún ìṣàkóso cyber resilience àti àwọn ewu tó jẹ mọ́ artificial intelligence. Àwọn ìlànà náà kò sí lára àwọn ìrètí aláṣẹ ti àwọn alábòójútó, ṣùgbọ́n wọ́n ṣàpèjúwe ìyípadà kan: AI ń dín owó, ọgbọ́n àti àkókò tí àwọn olùkọlù nílò kù, nítorí náà ìpèníjà pàtàkì fún àwọn ilé-iṣẹ́ di fífi nǹkan ṣáájú, fífìdí rẹ̀ múlẹ̀, ṣíṣe àtúnṣe àti ìmúpadàbọ̀sípò kúrò lọ́wọ́ ewu ní ìyára ẹ̀rọ, bẹ̀rẹ̀ pẹ̀lú dídá àwọn exposure wọn mọ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

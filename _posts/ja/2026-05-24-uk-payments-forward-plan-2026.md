@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # UK Payments Forward Plan 2026:ステーブルコイン・オープンバンキング・トークン化預金・エージェント型決済
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>UK Payments Forward Plan と 2026 年 4 月の政策パッケージは、伝統的決済、ステーブルコイン、トークン化預金、オープンバンキング、エージェント型決済に対し単一の規制パリメター(規制対象範囲)を設定しました。英国の銀行にとっての戦略課題は「どの製品を投入するか」から「どのアーキテクチャをオーケストレートするか」へと移行しており、政策、製品、データ、レール選択、リスクコントロール、エビデンスを、規制当局が監督可能で顧客が利用可能な単一のオペレーティングモデルに統合する必要があります。勝ち残る金融機関は、リアルタイムの不正、流動性、コンプライアンス、決済、オペレーショナルリスクの判断を単一の設計問題として扱う先進機関となります。</p>
 <p class="post-lead-heading"><strong>主要ポイント</strong></p>

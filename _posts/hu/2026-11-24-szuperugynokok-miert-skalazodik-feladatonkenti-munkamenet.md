@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Egyetlen feladatot a modell képessége korlátoz, a párhuzamos munkát viszont az emberi figyelem, és a megoldás egy architektúra, nem egy jobb modell.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A mai elterjedt ügynökök egyetlen elszigetelt munkamenetet tekintenek a munka egységének, így a párhuzamos feladatok ütemezője végül egy ember lesz. A szerzők a Super-agent (szuperügynök) koncepcióját javasolják: egyetlen folytonos entitást kétszintű architektúrára építve, amelyben egy hosszú életű Router réteg kezeli a teljes emberi interakciót, egy kontextus szerint elszigetelt Worker réteg pedig párhuzamosan futtatja a feladatokat.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

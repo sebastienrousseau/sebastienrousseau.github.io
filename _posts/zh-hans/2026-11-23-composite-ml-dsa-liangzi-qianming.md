@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **这份标准轨道RFC最有力的观点是：后量子混合方案不必改动你的协议。Composite ML-DSA只呈现一个公钥和一个签名值，让现有的密码敏捷性机制来完成工作；而刻意设计的大量组合，服务的是监管机构，而非实现者。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>2026年11月发布的一份IETF标准轨道RFC定义了Composite ML-DSA：该方案将ML-DSA与一种传统签名算法配对，并将这一组合呈现为单一公钥和单一签名值。由于协议看到的只是一种算法，它们无需变得"混合感知"。冗长的组合清单主要是为了支持监管重新认证，而文档也坦率列明了它未涵盖的内容，包括向后兼容、强制实现算法以及更强的SUF-CMA属性。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Isang automated pipeline na pinapatakbo ng paparating na cyber model ang nag-validate at gumawa ng patch para sa 948 local privilege escalation vulnerability sa Linux sa iisang run, sa API cost na $1.2 milyon. Hindi ang bilang ng natuklasan ang kapansin-pansing numero. Ito ay ang paghinto ng discovery bilang pinakamahirap na bahagi.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Isang research prototype na may limang yugto ang nag-scan ng humigit-kumulang 7% ng code base ng Linux kernel, dynamic na nag-reproduce ng 1,724 vulnerability at gumawa ng 948 local privilege escalation exploit sa halagang $1,213,430 na API credits, o $1,279 bawat exploit. Sinusuri ng isang taong security researcher ang bawat resulta bago ito umabot sa mga maintainer. Iginigiit ng mga may-akda na mahalaga na ngayon ang automated patch generation, at na dapat ituring ang isang hindi na-patch na system na katumbas na ng root para sa isang attacker na may malaking resources.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

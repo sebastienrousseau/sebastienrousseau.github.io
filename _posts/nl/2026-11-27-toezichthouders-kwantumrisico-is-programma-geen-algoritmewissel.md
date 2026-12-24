@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Britse toezichthouders hebben effectieve praktijken voor kwantumgerelateerd cyberrisico gepubliceerd, met als kernboodschap dat de beheersing ervan meer vraagt dan nieuwe cryptografische algoritmen invoeren: het vergt een inventaris, een plan, verantwoordelijke eigenaren en een meerjarig perspectief.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Op 19 november 2026 publiceerden de PRA, de FCA en de Bank of England gezamenlijk effectieve praktijken voor het beheersen van kwantumgerelateerd cyberrisico. Ze maken geen deel uit van de formele verwachtingen van de toezichthouders, maar schetsen een duidelijke lijn: governance en strategie, een cryptografische inventaris en risicoanalyse, gefaseerde migratie, en daarna testen, afstemming met derde partijen en doorlopende monitoring. De publicatie noemt het werk een doorlopende activiteit, geen eenmalige migratieoefening.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

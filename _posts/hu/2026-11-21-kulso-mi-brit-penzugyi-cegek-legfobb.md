@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Az MI használata a megkérdezett brit pénzügyi cégek körében elérte a 86%-ot, de a legfontosabb számok a főcím alatt vannak: a nagy lényegességű rendszerek több mint felét ma már harmadik felek adják, és felügyeletük az az irányítási kihívás, amelyet a cégek a leggyakrabban jeleznek.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A Bank of England és az FCA 2026-os felmérésében a válaszadók 86%-a jelezte MI használatát, szemben a 2024-es 75%-kal. A nagy lényegességű MI-rendszerek 53%-a harmadik féltől származó implementáció volt (a korábbi 35% után), és a harmadik féltől származó MI-rendszerek felügyelete volt az irányítási bizonytalanság vagy megvalósítási kihívás leggyakrabban jelzett területe. Az ügynökök elterjedtek, de széles autonómiájú ügynököket a válaszadóknak csak 2%-a jelzett.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

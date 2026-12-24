@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 tratează trecerea la criptografia post-cuantică drept un program de inginerie lung și inegal, nu o comutare unică, iar felul în care abordează semnăturile digitale arată de ce: algoritmii vechi sunt toți vulnerabili la algoritmul lui Shor, cei noi vin în mai multe forme diferite, iar istoria migrărilor criptografice spune că munca durează unul sau două decenii.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Raportul intern NIST IR 8547, „Transition to Post-Quantum Cryptography Standards”, descrie cum vor trece organizațiile de la algoritmii vulnerabili cuantic la algoritmi post-cuantici de semnătură digitală și scheme de stabilire a cheilor. Istoric, drumul de la standardizare la integrarea completă poate dura între 10 și 20 de ani, iar amenințarea „colectează acum, decriptează mai târziu” este unul dintre principalele motive pentru care tranziția este urgentă. La semnături, FIPS 204 (ML-DSA) și FIPS 205 (SLH-DSA) sunt standardele rezistente cuantic, iar un FIPS derivat din FALCON este în pregătire.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

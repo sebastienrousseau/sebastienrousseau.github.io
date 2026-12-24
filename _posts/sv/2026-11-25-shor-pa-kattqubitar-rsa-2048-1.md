@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **En heltäckande resursuppskattning för att faktorisera RSA-2048 på supraledande kattqubitar landar på cirka 611 000 kattqubitar och 1,25 timmar när utrymme byts mot tid. Antagandet om inga bit-flips motsvarar en bit-flip-tid på cirka 100 år; att lätta kravet till cirka en timme med ett extra kodlager höjer den uppskattade kostnaden till cirka 45 000 kattqubitar.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En kompilerad, heltäckande uppskattning av Shors algoritm på supraledande kattqubitar ger cirka 611 000 kattqubitar och 1,25 timmar för RSA-2048. Ett mellanliggande riktmärke, FFDLP-512, kräver cirka 6 700 kattqubitar och 21 minuter. Att lätta bit-flip-kravet från cirka 100 år till cirka en timme, med en bit-flip-kod med avstånd 3 som extra konkateneringslager, beräknas höja kostnaden för RSA-2048 till cirka 45 000 kattqubitar.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

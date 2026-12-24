@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Bankalar kuantum güvenliğine kriptografik envanteri tamamlayarak ulaşmaz. Oraya sorumlu bir yönetici atayarak, tek bir ödeme akışını uçtan uca izleyerek ve bu izlemenin tedarikçiler, karşı taraflar ve ortak altyapı hakkında ortaya koyduklarını bir sonraki adıma karar vermek için kullanarak ulaşırlar.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Kısaca.</strong> Singapur ve Hong Kong'daki düzenleyiciler kuantum güvenli hazırlık konusunda beklentilerini belirliyor; Hong Kong bankacılık sektörü Quantum Preparedness Index'te (Kuantum Hazırlık Endeksi) 10 üzerinden 2,3 puan aldı. EPAA'nın yeni teknik raporu, ilerlemenin biri sorumluluğu üstlendiğinde başladığını, eksiksiz bir envanterin çalışmayı tıkayabileceğini ve tek bir ödeme akışını başlatmadan takas ve uzlaşmaya kadar haritalamanın, bir ödeme uygulamasının gizlediği bağımlılıkları açığa çıkardığını savunuyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

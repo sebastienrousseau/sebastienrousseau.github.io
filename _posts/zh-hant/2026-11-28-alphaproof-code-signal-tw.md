@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code 運用 AI 智能體團隊，為 libsignal 撰寫約 630 萬行經機器檢查的 Lean 證明，而這些證明所針對的，正是未經修改、編譯後的二進位檔。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code 是一套針對真實世界軟體進行形式化規格與驗證的多智能體框架。應用於 Signal 協定的參考實作 libsignal 後，它產出約 630 萬行 Lean 證明，其基礎是約 2.7 萬行受信任的規格與 AArch64 語意。這些證明涵蓋後量子 PQXDH 交握與 Triple Ratchet。真正值得關注的是信任模型：智能體不受信任，Lean 核心擔任裁判，而經過人工審查的規格才是關鍵所在。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

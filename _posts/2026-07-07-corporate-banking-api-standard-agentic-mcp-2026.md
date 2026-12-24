@@ -105,7 +105,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Retail banking got its API standard a decade ago. Corporate banking never did, and in 2026 that omission has stopped being a nuisance and become a fault line.** [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) gave the industry a common grammar; it never gave it a common, agent-ready surface. Now the caller has changed. It is no longer a developer with a quarter to burn on integration, but a model discovering tools at runtime and moving money inside policy bands. The ambiguity that corporate treasurers have quietly absorbed for twenty years is about to be handed to software that cannot absorb it, while the data layer beneath is being forced structured whether banks like it or not. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 gave corporate banking a common grammar; it never gave it a common, agent-ready surface. That was survivable while a human integrator absorbed the ambiguity. Now the caller is a model discovering tools at runtime and moving money inside policy bands, and it cannot absorb it. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

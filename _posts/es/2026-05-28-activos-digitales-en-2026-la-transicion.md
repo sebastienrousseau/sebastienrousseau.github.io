@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> Los activos digitales ya no son una apuesta de innovación: son una cuestión de arquitectura de liquidación, custodia y balance. El cripto es una clase de activos de ~3 billones de dólares, las stablecoins ~300 mil millones, los RWA tokenizados crecieron ~300% en 2025. La tarea de la banca en 2026 es diseñar infraestructura bajo incertidumbre estructural.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

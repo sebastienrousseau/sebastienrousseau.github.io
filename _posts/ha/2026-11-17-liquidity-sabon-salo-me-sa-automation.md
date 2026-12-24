@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ƙungiyoyin treasury sun shafe shekaru goma suna mayar da biyan kuɗi zuwa dijital, amma kashi 39% kawai ke cewa tsarinsu ya kusa ko ya cika da automation, kuma a wannan giɓi ne za a ci ko a rasa liquidity nan take, ba tare da iyaka ba, kuma mai juriya.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Kashi 87% na ƙungiyoyi suna da wani matakin automation a treasury, amma kashi 39% kawai ke cewa tsarinsu ya kusa ko ya cika da automation, kuma aikin hannu ne babbar matsalar ababen more rayuwa na biyan kuɗi a binciken J.P. Morgan da ASUG na mutane 107. Sauyi zuwa liquidity nan take, ba tare da iyaka ba, kuma mai juriya ya dogara ne kan rufe wannan giɓi, yayin da saurin hada-hada ke kawo ƙarin haɗari kuma zambar da AI ke ƙarfafawa na ƙaruwa.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

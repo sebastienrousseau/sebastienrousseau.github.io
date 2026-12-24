@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kajian DBS dan EY terhadap 422 pemimpin kewangan menunjukkan fungsi perbendaharaan yang tidak lagi boleh dijalankan dengan satu model perbankan, satu mata wang atau satu landasan pembayaran. Bukti paling kukuh ialah cara pemimpin kini memecahkan keputusan kecairan, FX dan perbankan mengikut koridor, dan berapa ramai yang sudah memegang lebih daripada satu mata wang.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Kajian yang ditauliahkan oleh DBS dan dijalankan oleh EY, merangkumi 422 pemimpin di 11 pasaran, mendapati kerumitan perbendaharaan meningkat di beberapa barisan serentak. Pemimpin kini menilai keperluan kecairan, FX dan perbankan mengikut koridor. Model operasi masa depan adalah pelbagai mata wang, pelbagai instrumen dan pelbagai mod, dan pemimpin mahu bank bertindak sebagai rakan kongsi yang menawarkan keterlihatan, ketersambungan dan nasihat.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

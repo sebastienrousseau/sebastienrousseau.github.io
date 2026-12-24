@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **天球全像主張，平直時空中的重力 S 矩陣是一個二維共形場論中的關聯函數。認真看待這項提議的最有力理由在於：早在有人寫下這個對偶之前，對稱性、軟定理與可觀測的記憶效應就已經在講述同一個故事。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 天球全像主張，重力 S 矩陣與天球上共形場論的關聯函數之間存在對偶。其動機來自漸近對稱性，而漸近對稱性與記憶效應和軟定理等價。天球振幅的變換方式與 CFT 關聯函數相同，其極點與留數攜帶物理資訊，Ward 恆等式則給出共線資料的遞迴關係。關於自旋記憶與色記憶的實驗問題仍未解決。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

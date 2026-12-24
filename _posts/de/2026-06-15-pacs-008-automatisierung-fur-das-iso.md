@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # Automatisierung von ISO 20022 pacs.008 Interbankzahlungen mit Open-Source-Python im Jahr 2026
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Gemäß SWIFT-CBPR+-Vorgaben werden mit der Strukturierten-Adressen-Klippe am 14. November 2026 unstrukturierte Postadressen in TARGET2, CHAPS, Fedwire, Lynx und SEPA außer Dienst gestellt. pacs008 ist eine Open-Source-Python-Bibliothek, die die Erzeugung und Validierung von ISO 20022 FI-to-FI-Kundenüberweisungs-Nachrichten (pacs.008) automatisiert, Zahlungen in Business Application Headern (BAH head.001) umhüllt und die Konformität strukturierter Adressen in den Datenpfad einbettet, bevor die Nachricht ein Clearing-Netz berührt.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

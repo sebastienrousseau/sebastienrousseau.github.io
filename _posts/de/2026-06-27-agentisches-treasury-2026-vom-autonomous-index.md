@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Agentisches Treasury 2026: Vom Autonomous Treasury Index zu produktionsreifen Co-Piloten
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Agentische Treasury-Co-Piloten gehen 2026 von kontrollierten Piloten in die Produktion. Das Muster ist über CIB-Treasuries hinweg konsistent: Agenten lesen ISO 20022-Cash-Daten, rufen begrenzte Werkzeuge auf und rebalancieren Liquidität innerhalb von Policy-Bändern, eingerahmt von SR 11-7, DORA und EU AI Act.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Les actifs numériques ne sont plus un pari d'innovation : c'est une question d'architecture de règlement, de conservation et de bilan. La crypto est une classe d'actifs de ~3 000 Md$, les stablecoins ~300 Md$, les RWA tokenisés ont progressé d'environ 300 % en 2025. La tâche bancaire en 2026 est de concevoir l'infrastructure sous incertitude structurelle.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

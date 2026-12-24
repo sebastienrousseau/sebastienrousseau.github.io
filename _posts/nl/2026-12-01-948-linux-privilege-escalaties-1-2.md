@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Een geautomatiseerde pipeline op basis van een aankomend cybermodel valideerde in één run 948 kwetsbaarheden voor lokale privilege-escalatie in Linux en genereerde er patches voor, tegen $1,2 miljoen aan API-kosten. Het opvallende getal is niet het aantal vondsten. Het is dat vinden niet langer het moeilijke deel is.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Een onderzoeksprototype in vijf fasen scande ongeveer 7% van de codebase van de Linux-kernel, reproduceerde dynamisch 1.724 kwetsbaarheden en leverde 948 exploits voor lokale privilege-escalatie op voor $1.213.430 aan API-tegoed, oftewel $1.279 per exploit. Een menselijke beveiligingsonderzoeker beoordeelt elk resultaat voordat het de maintainers bereikt. De auteurs stellen dat geautomatiseerde patchgeneratie nu onmisbaar is, en dat een ongepatcht systeem voor een aanvaller met ruime middelen functioneel gelijkstaat aan root.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

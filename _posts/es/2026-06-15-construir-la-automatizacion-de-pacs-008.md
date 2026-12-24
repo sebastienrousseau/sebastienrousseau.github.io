@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # Automatizar los pagos interbancarios ISO 20022 pacs.008 con Python de código abierto en 2026
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En síntesis.</strong> Bajo las directrices CBPR+ de SWIFT, el corte de dirección estructurada del 14 de noviembre de 2026 retira las direcciones postales no estructuradas en TARGET2, CHAPS, Fedwire, Lynx y SEPA. Pacs008 es una librería Python de código abierto que automatiza la generación y validación de mensajes ISO 20022 FI-to-FI de transferencia de crédito de cliente (pacs.008), envuelve los pagos en cabeceras BAH (head.001) e integra el cumplimiento de dirección estructurada en la ruta del dato antes de que el mensaje llegue a la red de compensación.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

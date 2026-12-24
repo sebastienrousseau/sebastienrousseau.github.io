@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Les paiements sont passés d'un service administratif au cœur de la stratégie technologique bancaire.** En 2026, le modèle opérationnel des paiements mondiaux se définit par trois forces convergentes, le commerce agentique, les flux invisibles intégrés et l'exécution en temps réel, et chacune redessine l'endroit où une banque de transaction porte le risque et gagne des revenus. Ce rapport synthétise les perspectives 2026 de J.P. Morgan Payments, Global Payments, HSBC et The Payments Association en une vue unique du modèle opérationnel : comment les dirigeants de G-SIB et de banques régionales, les responsables de trésorerie et les régulateurs doivent aborder le commerce initié par des modèles, la liquidité permanente sous DORA, les registres unifiés tokenisés dans le cadre de BIS Project Agorá et la bascule à date ferme des adresses structurées SWIFT de novembre 2026.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le domaine des paiements 2026 est passé des migrations de messagerie à un modèle opérationnel multidimensionnel où le risque et les revenus sont dictés par la capacité en temps réel. Quatre piliers, le commerce agentique, la trésorerie permanente, les registres unifiés tokenisés et la défense contre la fraude fondée sur des données structurées, définissent l'agenda du conseil d'administration pour 2026 à 2028 des banques de transaction mondiales.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Holografi selestial mengusulkan bahwa matriks S gravitasi di ruang datar adalah korelator dalam teori medan konformal dua dimensi, dan alasan terkuat untuk menanggapi usulan itu dengan serius adalah bahwa simetri, teorema lunak, dan efek memori yang dapat diamati sudah menceritakan kisah yang sama sebelum ada yang menuliskan dualitasnya.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Holografi selestial mengusulkan dualitas antara matriks S gravitasi dan korelator dalam teori medan konformal pada bola selestial. Motivasinya berasal dari simetri asimtotik, yang setara dengan efek memori dan teorema lunak. Amplitudo selestial bertransformasi seperti korelator CFT, kutub dan residunya membawa informasi fisis, dan identitas Ward menghasilkan relasi rekursi untuk data kolinear. Pertanyaan eksperimental tentang memori spin dan memori warna masih terbuka.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

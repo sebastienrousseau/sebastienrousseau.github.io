@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **O uso de IA entre as empresas financeiras britânicas pesquisadas chegou a 86%, mas os números que mais importam estão abaixo da manchete: terceiros já fornecem mais da metade dos sistemas de alta materialidade, e supervisioná-los é o desafio de governança que as empresas mais relatam.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Na pesquisa de 2026 do Bank of England e da FCA, 86% dos respondentes relataram usar IA, ante 75% em 2024. Implementações de terceiros responderam por 53% dos sistemas de IA de alta materialidade, ante 35%, e a supervisão de sistemas de IA de terceiros foi a área de incerteza de governança ou de desafio de implementação mais relatada. Agentes estão disseminados, mas apenas 2% dos respondentes relataram agentes com ampla autonomia.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Pembayaran wholesale sudah terotomatisasi. Yang belum tersedia adalah cara terkendali untuk mendelegasikan keputusan di sekitarnya, dan hal itulah, lebih daripada eksekusi yang lebih cepat, yang menjadi dasar bagi pembayaran agentik.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>Ringkasnya.</strong> Pembayaran agentik ditentukan oleh delegasi wewenang keputusan, bukan semata oleh eksekusi otomatis. Makalah Deutsche Bank dan Ant Digital Technologies yang menjadi dasar artikel ini mengkaji tiga kasus penggunaan wholesale, memperlakukan nilainya sebagai hipotesis yang harus diuji, dan menegaskan bahwa kontrol independen, bukan agen, yang memutuskan apakah suatu tindakan boleh dilanjutkan. Adopsi institusional masih berada pada tahap awal.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

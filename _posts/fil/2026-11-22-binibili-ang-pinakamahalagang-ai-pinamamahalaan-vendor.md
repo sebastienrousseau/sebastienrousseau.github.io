@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ipinapakita ng sarbey ng Bank of England at FCA na bumibili ang mga kompanya sa pananalapi sa UK ng lumalaking bahagi ng kanilang AI, kasama ang karamihan ng kanilang high-materiality system, at nauunawaan nila ang mga biniling sistemang ito pangunahin sa pamamagitan ng vendor assurance at kontrata, hindi sa malalim na kaalamang hawak nila sa mga sistemang sila mismo ang gumawa.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Iniuulat ng ikaapat na sarbey ng Bank of England at ng Financial Conduct Authority sa AI at machine learning sa UK financial services ang mas malawak na paggamit, paglipat patungo sa generative AI, mga agent na laganap pero karamihan ay nagpapayo lang, at lumalaking bahagi ng mga third-party system. Ang mga third-party implementation ay 53% na ngayon ng mga high-materiality AI system, mula 35% noong 2024. Para sa mga sistemang ito, pangunahing umaasa ang mga kompanya sa vendor assurance at kontrata, at ang pangangasiwa sa third-party AI ang pinakamadalas iulat na lugar ng kawalang-katiyakan sa governance o hamon sa implementasyon.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

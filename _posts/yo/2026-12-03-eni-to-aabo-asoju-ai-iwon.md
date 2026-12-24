@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol ń fi ọ̀rọ̀ tí olùkọlù ń darí ránṣẹ́ tààrà sí àwòṣe, ìwọ̀n kan tó kọjá framework 12 àti àwòṣe 18 sì fihàn pé àwòṣe, kì í ṣe framework, nìkan ló dúró lójú ọ̀nà ìkọlù náà.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>Ní ṣókí.</strong> Ìwádìí ìwọ̀n kan tí a pè ní "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" ṣe ìdánwò sẹ́ẹ̀lì 9,720 lórí framework 12, àwòṣe 18 àti ìṣẹ̀lẹ̀ ìkọlù 45. Ó rí ìwọ̀n àṣeyọrí ìkọlù lápapọ̀ tó jẹ́ 22.9%, kò rí ààbò tí a mọ̀ọ́mọ̀ ṣe nínú koodu framework kankan, àbájáde àwòṣe sì wà láàrin 0.4% sí 49.7%. Regex scanner ń ṣèrànwọ́, ṣùgbọ́n díẹ̀ ni. Wọ́n kọ gbogbo ìfihàn ìṣọ̀kan (coordinated disclosure) márààrún tí a fi ránṣẹ́ sí àwọn olùtajà.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

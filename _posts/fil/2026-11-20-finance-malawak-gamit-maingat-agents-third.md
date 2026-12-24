@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Walumpu't anim na porsiyento ng mga sinarbey na kompanya ang gumagamit na ng AI, pero nasa ilalim ng headline na iyan ang mas makahulugang mga numero: nagpapayo at hindi kumikilos ang karamihan sa mga naka-deploy na agent, lumalaki ang bahagi ng mga panlabas na supplier sa mga sistemang pinakamahalaga, at ang pangangasiwa sa mga supplier na iyon ang hamon sa governance na pinakamadalas iulat ng mga kompanya.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Sa isang sarbey noong 2026 sa 196 na kompanya, 86% ang nag-ulat na gumagamit ng AI, mula 75% noong 2024. Ang generative AI ay 56% ng mga iniulat na sistema, 80% ng mga sumagot sa buong sarbey ang nagpapatakbo ng decision-support agents, at 2% lang ang nagde-deploy ng agents na may malawak na autonomy. Ang mga third-party implementation ay 53% ng mga high-materiality system, mula 35%, samantalang mga kalahati lang ng mga kompanya ang nag-uulat ng ongoing monitoring.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

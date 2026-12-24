@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **PRA, FCA ve İngiltere Merkez Bankası'nın 19 Kasım 2026 tarihli ortak yayını, yapay zekânın tehdit aktörlerinin zafiyetleri keşfetmek ve istismar etmek için ihtiyaç duyduğu maliyeti, beceriyi ve süreyi düşürdüğünü, bu nedenle firmaların geleneksel zafiyet yönetiminden sürekli maruziyet yönetimine geçmesi ve makine hızında hareket etmeyi öğrenmesi gerektiğini savunuyor.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority ve İngiltere Merkez Bankası, siber dayanıklılığı ve yapay zekâyla ilgili riskleri yönetmeye yönelik etkili uygulamaları ortaklaşa yayımladı. Bu uygulamalar düzenleyicilerin resmî beklentilerinin parçası değil, ancak bir değişimi tarif ediyor: yapay zekâ tehdit aktörlerinin ihtiyaç duyduğu maliyeti, beceriyi ve süreyi düşürüyor; dolayısıyla firmalar için temel zorluk, işe kendi maruziyetlerini belirlemekten başlayarak tehditleri makine hızında önceliklendirmek, doğrulamak, gidermek ve bunlardan toparlanmak hâline geliyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ấn phẩm chung của PRA, FCA và Bank of England ngày 19 tháng 11 năm 2026 lập luận rằng AI đang cắt giảm chi phí, kỹ năng và thời gian mà các tác nhân đe dọa cần để phát hiện và khai thác lỗ hổng, nên doanh nghiệp cần chuyển từ quản lý lỗ hổng truyền thống sang quản lý phơi nhiễm liên tục và học cách hành động ở tốc độ máy.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority và Bank of England đã cùng công bố các thực hành hiệu quả để quản lý khả năng chống chịu an ninh mạng và các rủi ro liên quan đến trí tuệ nhân tạo. Các thực hành này không thuộc kỳ vọng chính thức của các cơ quan quản lý, nhưng chúng mô tả một sự dịch chuyển: AI làm giảm chi phí, kỹ năng và thời gian mà các tác nhân đe dọa cần, nên thách thức chính của doanh nghiệp trở thành ưu tiên, xác thực, khắc phục và phục hồi trước các mối đe dọa ở tốc độ máy, bắt đầu từ việc xác định các điểm phơi nhiễm của mình.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

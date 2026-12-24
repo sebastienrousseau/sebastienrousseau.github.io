@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Una singola attività è limitata dalla capacità del modello, ma il multitasking è limitato dall'attenzione umana, e la soluzione è un'architettura, non un modello migliore.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> Gli agenti più diffusi trattano una sessione isolata come unità di lavoro, così una persona finisce per fare da scheduler delle attività parallele. Gli autori propongono un Super-agent: un'unica entità continua costruita su un'architettura a due livelli, con un livello Router di lunga durata che gestisce tutta l'interazione umana e un livello Worker a contesti isolati che esegue le attività in modo concorrente.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

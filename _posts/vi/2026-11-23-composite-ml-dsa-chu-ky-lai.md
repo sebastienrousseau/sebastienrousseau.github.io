@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ý tưởng mạnh nhất trong RFC thuộc Standards Track này là một cơ chế lai hậu lượng tử không nhất thiết phải thay đổi giao thức của bạn: bằng cách trình bày một khóa công khai và một giá trị chữ ký, Composite ML-DSA để các cơ chế linh hoạt mật mã sẵn có làm phần việc, trong khi một danh sách tổ hợp cố ý dài phục vụ cơ quan quản lý hơn là người triển khai.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Một RFC thuộc IETF Standards Track công bố tháng 11 năm 2026 định nghĩa Composite ML-DSA, cơ chế ghép ML-DSA với một thuật toán chữ ký truyền thống và trình bày cặp này như một khóa công khai duy nhất và một giá trị chữ ký duy nhất. Vì giao thức chỉ thấy một thuật toán, chúng không cần trở nên "nhận biết cơ chế lai". Danh sách tổ hợp dài tồn tại chủ yếu để phục vụ tái chứng nhận theo yêu cầu quản lý, và tài liệu nói thẳng về những gì nó bỏ ngoài phạm vi, bao gồm tương thích ngược, thuật toán bắt buộc triển khai và thuộc tính SUF-CMA mạnh hơn.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

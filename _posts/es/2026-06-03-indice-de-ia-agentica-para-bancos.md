@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Índice de IA agéntica para bancos 2026: autonomía y auditabilidad
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Plano para medir la madurez de la IA agéntica en bancos Tier-1 a lo largo de seis dimensiones: nivel de autonomía, permisos de API, barreras de protección deterministas, cobertura humano-en-el-bucle, completitud del registro de auditoría y economía unitaria. Clasifique a los agentes por lo que tienen permitido hacer, no por lo brillante que sea el modelo subyacente. Trate a cada agente en producción como un modelo SR 11-7 / SS1/23 desde el primer día.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

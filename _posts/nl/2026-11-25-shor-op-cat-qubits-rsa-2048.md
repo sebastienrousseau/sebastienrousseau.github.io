@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Een volledige resourceschatting voor het factoriseren van RSA-2048 op supergeleidende cat-qubits komt uit op circa 611.000 cat-qubits en 1,25 uur wanneer ruimte wordt ingeruild voor tijd. De aanname van nul bit-flips komt overeen met een bit-fliptijd van circa 100 jaar; wie die met een extra codelaag versoepelt tot circa een uur, ziet de geschatte kosten stijgen naar circa 45.000 cat-qubits.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Een gecompileerde, volledige schatting van het algoritme van Shor op supergeleidende cat-qubits geeft circa 611.000 cat-qubits en 1,25 uur voor RSA-2048. Een tussentijdse benchmark, FFDLP-512, vraagt circa 6.700 cat-qubits en 21 minuten. Wie de bit-flipeis versoepelt van circa 100 jaar naar circa een uur, met een bit-flipcode met afstand 3 als extra concatenatielaag, ziet de kosten van RSA-2048 naar schatting stijgen tot circa 45.000 cat-qubits.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

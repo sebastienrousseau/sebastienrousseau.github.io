@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kashi tamanin da shida cikin ɗari na kamfanonin da aka yi wa binciken suna amfani da AI yanzu, amma alƙaluman da suka fi faɗin gaskiya suna ƙarƙashin wannan kanun labari: yawancin agents da aka tura suna ba da shawara ne maimakon aiwatarwa, masu samarwa daga waje suna samar da ƙaruwar kaso na tsarin da suka fi muhimmanci, kuma sa ido kan waɗannan masu samarwa shi ne ƙalubalen gudanarwa (governance) da kamfanoni suka fi ambata.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> A binciken 2026 na kamfanoni 196, 86% sun ce suna amfani da AI, sama da 75% a 2024. Generative AI ya kai 56% na tsarin da aka bayar da rahotonsu, 80% na waɗanda suka cika cikakken binciken suna gudanar da agents na tallafin yanke shawara (decision support), kuma 2% kaɗai ke tura agents masu cikakken 'yancin kai (broad autonomy). Aiwatarwar ɓangare na uku (third-party implementations) ta kai 53% na tsarin high-materiality, sama da 35%, yayin da kusan rabin kamfanoni kaɗai ke ba da rahoton sa ido mai ɗorewa (ongoing monitoring).</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

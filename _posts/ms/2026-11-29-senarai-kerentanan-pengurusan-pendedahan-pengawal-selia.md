@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Penerbitan bersama PRA, FCA dan Bank of England bertarikh 19 November 2026 berhujah bahawa AI mengurangkan kos, kemahiran dan masa yang diperlukan pelaku ancaman untuk menemui dan mengeksploitasi kerentanan, jadi firma perlu beralih daripada pengurusan kerentanan tradisional kepada pengurusan pendedahan berterusan dan belajar bertindak pada kelajuan mesin.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority dan Bank of England telah menerbitkan secara bersama amalan berkesan bagi mengurus daya tahan siber dan risiko berkaitan kecerdasan buatan. Amalan ini bukan sebahagian daripada jangkaan rasmi pengawal selia, tetapi ia menggambarkan satu peralihan: AI mengurangkan kos, kemahiran dan masa yang diperlukan pelaku ancaman, jadi cabaran utama firma ialah mengutamakan, mengesahkan, membaik pulih dan pulih daripada ancaman pada kelajuan mesin, bermula dengan mengenal pasti pendedahan mereka.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

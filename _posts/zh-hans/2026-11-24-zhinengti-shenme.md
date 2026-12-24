@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **单个任务受限于模型能力，多任务却受限于人的注意力；解决之道是架构，而不是更好的模型。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>主流智能体把一个相互隔离的会话当作工作单元，结果人成了并行任务的调度器。作者提出Super-agent（超级智能体）：一个基于两层架构的连续实体，由长期存在的Router层处理全部人机交互，由上下文相互隔离的Worker层并发执行任务。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

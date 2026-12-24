@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Najmocniejsza idea tego RFC ze ścieżki Standards Track jest taka, że postkwantowa hybryda nie musi zmieniać protokołu: prezentując jeden klucz publiczny i jedną wartość podpisu, Composite ML-DSA pozwala wykonać pracę istniejącym mechanizmom zwinności kryptograficznej, a celowo długa lista kombinacji służy regulatorom, a nie implementującym.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Opublikowany w listopadzie 2026 roku dokument IETF ze ścieżki Standards Track definiuje Composite ML-DSA, schemat łączący ML-DSA z tradycyjnym algorytmem podpisu i udostępniający tę parę jako jeden klucz publiczny i jedną wartość podpisu. Ponieważ protokoły widzą jeden algorytm, nie muszą stawać się „świadome hybrydy”. Długa lista kombinacji istnieje głównie po to, by wspierać ponowną certyfikację regulacyjną, a dokument otwarcie mówi, czego nie obejmuje, w tym kompatybilności wstecznej, algorytmów obowiązkowych do implementacji i silniejszej własności SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

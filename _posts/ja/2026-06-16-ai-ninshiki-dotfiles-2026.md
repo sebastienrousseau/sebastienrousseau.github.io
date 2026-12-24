@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # 2026 年の AI 認識 dotfiles:MCP・SLSA・マルチシェル互換性に対応したセキュアで再現性のある開発者ワークステーション構築
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>開発者ワークステーションはもはや単なる端末ではありません。ソフトウェアサプライチェーンの能動的な参加者であり、ローカル AI 制御プレーンへの直接的なインターフェースです。ターミナル型 AI アシスタントと <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> サーバーは、ローカルシェルコマンドを実行し、リポジトリを検査し、機微な構成ファイルを直接読み取ります。<a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau の Dotfiles</a> は、macOS、Linux、Windows Subsystem for Linux (WSL) を横断してセキュアで再現性のあるワークステーションを構築する宣言的なオープンソース・フレームワークです。<a href="https://www.chezmoi.io/">Chezmoi</a>、<a href="https://github.com/getsops/sops">SOPS、age</a>、SLSA レベル 3 ビルド来歴を統合し、メモリ安全なシークレット分離と、ローカル AI モデル向けの境界制御された実行経路を提供します。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

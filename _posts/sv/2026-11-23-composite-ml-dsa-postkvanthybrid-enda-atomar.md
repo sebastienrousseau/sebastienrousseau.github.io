@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Den starkaste idén i denna RFC på Standards Track är att en postkvanthybrid inte behöver ändra ditt protokoll: genom att presentera en publik nyckel och ett signaturvärde låter Composite ML-DSA befintliga mekanismer för kryptografisk agilitet göra jobbet, medan en medvetet stor meny av kombinationer tjänar tillsynsmyndigheterna snarare än implementerarna.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En RFC på IETF:s Standards Track, publicerad i november 2026, definierar Composite ML-DSA, ett schema som parar ML-DSA med en traditionell signaturalgoritm och exponerar paret som en enda publik nyckel och ett enda signaturvärde. Eftersom protokollen ser en algoritm behöver de inte bli "hybridmedvetna". Den långa listan av kombinationer finns främst för att stödja regulatorisk omcertifiering, och dokumentet är öppet med vad det utelämnar, däribland bakåtkompatibilitet, obligatoriska algoritmer och den starkare egenskapen SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

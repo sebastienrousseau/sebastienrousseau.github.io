@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ucelený odhad zdrojů pro faktorizaci RSA-2048 na supravodivých kočičích qubitech vychází na zhruba 611 000 kočičích qubitů a 1,25 hodiny, pokud se prostor vymění za čas. Jeho předpoklad nulových bit-flipů odpovídá době bit-flipu zhruba 100 let; uvolnění na zhruba jednu hodinu s další vrstvou kódu zvyšuje odhadované náklady na zhruba 45 000 kočičích qubitů.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Zkompilovaný, ucelený odhad Shorova algoritmu na supravodivých kočičích qubitech dává pro RSA-2048 zhruba 611 000 kočičích qubitů a 1,25 hodiny. Mezilehlý benchmark FFDLP-512 potřebuje zhruba 6 700 kočičích qubitů a 21 minut. Uvolnění požadavku na bit-flip ze zhruba 100 let na zhruba jednu hodinu pomocí bit-flipového kódu se vzdáleností 3 jako další konkatenační vrstvy podle odhadu zvyšuje náklady na RSA-2048 na zhruba 45 000 kočičích qubitů.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

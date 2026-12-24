@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **銀行不是靠完成密碼資產盤點達到量子安全的。真正的路徑是：指派一位負責的高階主管，端到端追蹤一條支付流程，再根據這次追蹤揭露的供應商、交易對手與共用基礎設施狀況，決定下一步該做什麼。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong>新加坡與香港的監理機關正在為量子安全準備度設定期望，而香港銀行業在量子準備度指數（Quantum Preparedness Index）上僅得到滿分10分中的2.3分。EPAA 最新白皮書主張：進展始於有人承擔責任；鉅細靡遺的盤點可能讓工作停滯；而將單一支付流程從發起、清算一路對應到結算，能揭露支付應用程式所隱藏的依賴關係。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Le prove crittografiche di inferenza offrono garanzie esatte, ma impongono un forte sovraccarico al dimostratore. Un protocollo basato sul campionamento cede parte della solidità in cambio di tempi di prova nell'ordine dei millisecondi, con l'obiettivo di smascherare un fornitore che serve un modello diverso da quello dichiarato.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> I clienti di modelli di IA ospitati nel cloud non hanno alcuna garanzia che le risposte siano corrette o provengano dal modello previsto. Le prove basate su SNARKs possono offrire questa garanzia, ma gli autori definiscono proibitivo il sovraccarico del dimostratore. Anchuri e i suoi coautori propongono un protocollo in cui il server si vincola alla traccia di inferenza con commitment vettoriali basati su alberi di Merkle e apre solo poche voci lungo percorsi campionati a caso. Su Llama-2-7B, il commitment sulla traccia ha richiesto 5,8 millisecondi, contro 388,3 secondi di prova per zkLLM sulla stessa macchina, con una prova più grande e una garanzia di sicurezza più debole, dichiarata in modo esplicito.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

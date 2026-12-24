@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AI dnes využívá 86 % dotázaných firem, ale výmluvnější čísla leží pod tímto titulkem: většina nasazených agentů radí, nikoli jedná, externí dodavatelé zajišťují rostoucí podíl systémů, na kterých nejvíce záleží, a dohled nad těmito dodavateli je výzvou v oblasti správy a řízení, kterou firmy uvádějí nejčastěji.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> V průzkumu z roku 2026 mezi 196 firmami uvedlo využívání AI 86 % z nich, oproti 75 % v roce 2024. Generativní AI tvořila 56 % vykázaných systémů, 80 % respondentů plného průzkumu provozuje agenty pro podporu rozhodování a jen 2 % nasazují agenty se širokou autonomií. Implementace třetích stran představují 53 % vysoce významných systémů, oproti 35 %, zatímco průběžný monitoring uvádí jen zhruba polovina firem.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

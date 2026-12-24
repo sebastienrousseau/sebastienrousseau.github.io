@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol আক্রমণকারীর নিয়ন্ত্রিত লেখা সরাসরি মডেলের হাতে তুলে দেয়, আর 12টি ফ্রেমওয়ার্ক ও 18টি মডেলের এক আন্তঃফ্রেমওয়ার্ক পরিমাপ দেখায় যে পথ আটকে দাঁড়িয়ে আছে কেবল মডেল, ফ্রেমওয়ার্ক নয়।**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="নিবন্ধের সারসংক্ষেপ">
 <p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" নামের একটি পরিমাপ গবেষণা 12টি ফ্রেমওয়ার্ক, 18টি মডেল ও 45টি আক্রমণ পরিস্থিতি জুড়ে 9,720টি পরীক্ষা-সেল চালিয়েছে। এতে সামগ্রিক আক্রমণ সাফল্যের হার 22.9%, কোনো ফ্রেমওয়ার্কের কোডে ইচ্ছাকৃত সুরক্ষা নেই, আর মডেলভেদে ফল 0.4% থেকে 49.7%। একটি regex স্ক্যানার সাহায্য করে, তবে আংশিকভাবে। ভেন্ডরদের কাছে পাঠানো পাঁচটি সমন্বিত প্রকাশই প্রত্যাখ্যাত হয়েছে।</p>
 <p class="post-lead-heading"><strong>মূল শিক্ষা</strong></p>

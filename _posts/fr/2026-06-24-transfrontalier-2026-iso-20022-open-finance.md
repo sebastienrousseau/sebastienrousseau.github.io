@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Transfrontalier 2026 : ISO 20022, open finance et dépôts tokenisés dans la trésorerie corporate
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> La trésorerie corporate transfrontalière en 2026 fonctionne en parallèle sur quatre rails (SWIFT CBPR+, A2A instantané sous PSD3/FiDA, dépôts tokenisés et rails de stablecoins) assemblés par ISO 20022 comme grammaire commune. Pour les équipes CIB et de trésorerie corporate, le travail est l'orchestration, pas le choix du rail.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

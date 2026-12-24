@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'86% delle imprese intervistate usa ormai l'AI, ma i numeri più eloquenti stanno sotto quel titolo: gran parte degli agenti in produzione consiglia invece di agire, i fornitori esterni coprono una quota crescente dei sistemi che contano di più, e la supervisione di quei fornitori è la sfida di governance che le imprese segnalano più spesso.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> In un'indagine 2026 su 196 imprese, l'86% ha dichiarato di usare l'AI, contro il 75% del 2024. L'AI generativa rappresenta il 56% dei sistemi segnalati, l'80% dei rispondenti all'indagine completa usa agenti di supporto decisionale e solo il 2% impiega agenti con ampia autonomia. Le implementazioni di terze parti coprono il 53% dei sistemi ad alta materialità, in crescita dal 35%, mentre il monitoraggio continuo è dichiarato da appena metà circa delle imprese.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

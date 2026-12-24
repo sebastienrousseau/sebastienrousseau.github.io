@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Holografia celestă propune că matricea S gravitațională în spațiu plat este un corelator într-o teorie bidimensională a câmpurilor conforme, iar cel mai puternic argument pentru a lua propunerea în serios este că simetriile, teoremele soft și efectele de memorie observabile spuneau deja aceeași poveste înainte ca cineva să scrie dualitatea.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Holografia celestă propune o dualitate între matricea S gravitațională și corelatorii unei teorii a câmpurilor conforme pe sfera celestă. Motivația vine din simetriile asimptotice, echivalente cu efectele de memorie și cu teoremele soft. Amplitudinile celeste se transformă ca niște corelatori CFT, polii și reziduurile lor poartă informație fizică, iar identitățile Ward dau relații de recurență pentru datele coliniare. Întrebările experimentale despre memoria de spin și memoria de culoare rămân deschise.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

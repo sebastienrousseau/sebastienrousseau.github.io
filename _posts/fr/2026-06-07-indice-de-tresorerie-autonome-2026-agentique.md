@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # L'Indice de trésorerie autonome 2026 : trésorerie agentique, liquidité programmable, dépôts tokenisés et contrôle en temps réel
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Un indice de trésorerie autonome 2026 : mesurant les flux de travail agentiques, la couverture en liquidité programmable, l'intégration des dépôts tokenisés, l'orchestration des paiements en temps réel et le contrôle de trésorerie automatisé comme une seule étoffe de modèle opérationnel.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

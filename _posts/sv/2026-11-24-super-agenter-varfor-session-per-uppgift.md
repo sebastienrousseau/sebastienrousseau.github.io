@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **En enskild uppgift begränsas av modellens förmåga, men flera parallella uppgifter begränsas av mänsklig uppmärksamhet, och lösningen är en arkitektur snarare än en bättre modell.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Vanliga agenter behandlar en isolerad session som arbetsenhet, så en människa blir schemaläggare för parallella uppgifter. Författarna föreslår en Super-agent: en sammanhängande entitet byggd på en arkitektur i två nivåer, med ett långlivat Router-lager som sköter all interaktion med människor och ett kontextisolerat Worker-lager som kör uppgifter samtidigt.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

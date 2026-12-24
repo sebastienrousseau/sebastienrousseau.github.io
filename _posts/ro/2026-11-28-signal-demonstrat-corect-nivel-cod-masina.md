@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code a folosit echipe de agenți AI pentru a scrie aproximativ 6,3 milioane de linii de demonstrație Lean verificată automat pentru libsignal, iar aceste demonstrații se referă la binarul compilat, nemodificat.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code este un cadru multi-agent pentru specificarea și verificarea formală a software-ului real. Aplicat pe libsignal, implementarea de referință a protocolului Signal, a produs aproximativ 6,3 milioane de linii de demonstrație Lean, sprijinite pe aproximativ 27.000 de linii de specificații de încredere și semantică AArch64. Demonstrațiile acoperă handshake-ul post-cuantic PQXDH și Triple Ratchet. Partea interesantă este modelul de încredere: agenții nu sunt de încredere, nucleul Lean este arbitrul, iar specificația validată de om este cea care contează.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

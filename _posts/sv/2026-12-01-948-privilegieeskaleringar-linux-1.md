@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **En automatiserad pipeline driven av en kommande cybermodell validerade och tog fram patchar för 948 sårbarheter för lokal privilegieeskalering i Linux i en enda körning, till en API-kostnad på $1,2 miljoner. Den anmärkningsvärda siffran är inte antalet upptäckter. Det är att upptäckten slutade vara det svåra.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En forskningsprototyp i fem steg skannade omkring 7 % av Linuxkärnans kodbas, reproducerade dynamiskt 1 724 sårbarheter och tog fram 948 exploits för lokal privilegieeskalering för $1 213 430 i API-krediter, eller $1 279 per exploit. En mänsklig säkerhetsforskare granskar varje resultat innan det når förvaltarna. Författarna hävdar att automatiserad patchgenerering nu är nödvändig, och att ett opatchat system ska behandlas som funktionellt likvärdigt med root för en angripare med stora resurser.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

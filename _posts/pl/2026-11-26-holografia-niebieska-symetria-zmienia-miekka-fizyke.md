@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Holografia niebieska zakłada, że grawitacyjna macierz S w płaskiej czasoprzestrzeni jest korelatorem dwuwymiarowej konforemnej teorii pola, a najmocniejszym argumentem za poważnym potraktowaniem tej propozycji jest to, że symetrie, twierdzenia miękkie i obserwowalne efekty pamięci opowiadały tę samą historię, zanim ktokolwiek zapisał tę dualność.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Holografia niebieska proponuje dualność między grawitacyjną macierzą S a korelatorami konforemnej teorii pola na sferze niebieskiej. Motywacja pochodzi od symetrii asymptotycznych, które są równoważne efektom pamięci i twierdzeniom miękkim. Amplitudy niebieskie transformują się jak korelatory CFT, ich bieguny i residua niosą informację fizyczną, a tożsamości Warda dają relacje rekurencyjne dla danych kolinearnych. Pytania eksperymentalne o pamięć spinową i pamięć kolorową pozostają otwarte.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

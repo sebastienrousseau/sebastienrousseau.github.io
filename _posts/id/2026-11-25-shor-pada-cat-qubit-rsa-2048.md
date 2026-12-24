@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Estimasi sumber daya menyeluruh untuk memfaktorkan RSA-2048 pada cat qubit superkonduktor menempatkan mesinnya di sekitar 611.000 cat qubit dan 1,25 jam bila ruang ditukar dengan waktu. Asumsi tanpa bit-flip setara dengan waktu bit-flip sekitar 100 tahun; melonggarkannya menjadi sekitar satu jam dengan lapisan kode tambahan menaikkan estimasi biaya menjadi sekitar 45.000 cat qubit.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Estimasi menyeluruh yang dikompilasi untuk algoritma Shor pada cat qubit superkonduktor menghasilkan sekitar 611.000 cat qubit dan 1,25 jam untuk RSA-2048. Tolok ukur antara, FFDLP-512, membutuhkan sekitar 6.700 cat qubit dan 21 menit. Melonggarkan persyaratan bit-flip dari sekitar 100 tahun menjadi sekitar satu jam, dengan kode bit-flip berjarak 3 sebagai lapisan konkatenasi tambahan, diperkirakan menaikkan biaya RSA-2048 menjadi sekitar 45.000 cat qubit.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

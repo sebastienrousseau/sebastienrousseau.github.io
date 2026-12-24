@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Índice de infraestructura bancaria 2026: medir la madurez en IA agéntica, seguridad poscuántica, resiliencia nativa en la nube y pagos mayoristas
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
   <p class="post-lead-tldr"><strong>De qué trata este artículo:</strong> un marco de evaluación al estilo del Stanford AI Index para medir la madurez de los bancos en los cuatro dominios de infraestructura que en 2026 ya se mueven al unísono (IA agéntica, criptografía poscuántica (PQC), resiliencia nativa en la nube y pagos mayoristas) junto a las cinco métricas de consejo que convierten ese marco en una capacidad operativa.</p>
   <p class="post-lead-takeaways"><strong>A quién va dirigido:</strong> CTOs bancarios, responsables de Ingeniería, Chief Risk and Resilience Officers, responsables de Pagos, responsables de Ingeniería Criptográfica, consejeros con supervisión tecnológica y los reguladores (PRA, BCE, FCA, OCC) que los supervisan.</p>

@@ -87,21 +87,18 @@ site_software: "Static Site Generator, Rust"
 
 # Von Kontoauszügen zu einheitlicher Transaktionsintelligenz: ein Open-Source-Parser für Treasury
 
-<!-- lead-start -->
-<aside class="lead" aria-label="Auf einen Blick">
-
-**Kurzfassung.** Kontoauszüge sind operative Belege, aber sie treffen in CAMT, PAIN.001, MT940, OFX/QFX, CSV, nativen PDFs und gescannten PDFs ein, jedes Format mit eigenen Eigenheiten. BankStatementParser ist das Open-Source-Python-Toolkit, das sie in ein einziges, prüfbares Transaktionsmodell überführt: deterministische ISO 20022-Parser, LLM-Fallback für unsaubere PDFs, OCR für Scans, Saldoprüfung, Kategorisierung sowie ein interaktiver Überprüfungsmodus, den Treasury tatsächlich einsetzen kann.
-
-**Kernaussagen:**
-
-- **Das einheitliche Transaktionsmodell ist das Produkt.** Parsing ist das Mittel; Abstimmung, Forecasting und Audit sind der Zweck.
-- **Deterministisch zuerst, KI danach.** Strukturierte Formate werden deterministisch geparst; nur unsaubere PDFs erreichen den LLM/OCR-Fallback.
-- **Saldoprüfung ist die Vertrauensschwelle.** Anfangssaldo + Summe(Bewegungen) = Endsaldo: andernfalls wird die Datei abgelehnt, nicht stillschweigend importiert.
-- **Kategorisierung ist ein Workflow, kein Modell.** Regeln, Vorschläge und menschliche Überprüfung schlagen undurchsichtige Ende-zu-Ende-Klassifizierung.
-- **Open Source ist die Prüfspur.** Treasury und Risk können jede Parsing-Regel, jeden Fallback und jeden Prompt inspizieren.
-
-**Weiterführende Lektüre:** [pain.001 + Open-Source-Python](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/) · [ISO 20022 pacs.008-Frist](/2026-05-12-iso-20022-pacs008-structured-address-deadline/) · [Ökonomie des Wholesale-Zahlungsverkehrs 2026](/2026-05-19-global-wholesale-payments-economics-2026/)
-
+<!-- lead-start: manual -->
+<aside class="post-lead" aria-label="Artikelzusammenfassung">
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Kontoauszüge sind operative Belege, aber sie treffen in CAMT, PAIN.001, MT940, OFX/QFX, CSV, nativen PDFs und gescannten PDFs ein, jedes Format mit eigenen Eigenheiten. BankStatementParser ist das Open-Source-Python-Toolkit, das sie in ein einziges, prüfbares Transaktionsmodell überführt: deterministische ISO 20022-Parser, LLM-Fallback für unsaubere PDFs, OCR für Scans, Saldoprüfung, Kategorisierung sowie ein interaktiver Überprüfungsmodus, den Treasury tatsächlich einsetzen kann.</p>
+<p class="post-lead-heading"><strong>Kernaussagen:</strong></p>
+<ul class="post-lead-takeaways">
+  <li><strong>Das einheitliche Transaktionsmodell ist das Produkt.</strong> Parsing ist das Mittel; Abstimmung, Forecasting und Audit sind der Zweck.</li>
+  <li><strong>Deterministisch zuerst, KI danach.</strong> Strukturierte Formate werden deterministisch geparst; nur unsaubere PDFs erreichen den LLM/OCR-Fallback.</li>
+  <li><strong>Saldoprüfung ist die Vertrauensschwelle.</strong> Anfangssaldo + Summe(Bewegungen) = Endsaldo: andernfalls wird die Datei abgelehnt, nicht stillschweigend importiert.</li>
+  <li><strong>Kategorisierung ist ein Workflow, kein Modell.</strong> Regeln, Vorschläge und menschliche Überprüfung schlagen undurchsichtige Ende-zu-Ende-Klassifizierung.</li>
+  <li><strong>Open Source ist die Prüfspur.</strong> Treasury und Risk können jede Parsing-Regel, jeden Fallback und jeden Prompt inspizieren.</li>
+</ul>
+<p class="post-lead-related"><strong>Weiterführende Lektüre:</strong> <a href="/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/">pain.001 + Open-Source-Python</a> · <a href="/2026-05-12-iso-20022-pacs008-structured-address-deadline/">ISO 20022 pacs.008-Frist</a> · <a href="/2026-05-19-global-wholesale-payments-economics-2026/">Ökonomie des Wholesale-Zahlungsverkehrs 2026</a></p>
 </aside>
 <!-- lead-end -->
 

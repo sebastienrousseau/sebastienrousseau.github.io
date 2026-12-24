@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Studie DBS a EY mezi 422 finančními lídry ukazuje, že treasury už nelze řídit přes jediný bankovní model, jedinou měnu nebo jediný platební kanál. Nejsilnějším důkazem je, jak lídři dnes rozdělují rozhodnutí o likviditě, FX a bankách podle koridorů a kolik z nich už drží více než jednu měnu.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Studie, kterou zadala DBS a provedla EY mezi 422 lídry na 11 trzích, ukazuje, že složitost treasury roste na několika frontách současně. Lídři dnes posuzují potřeby v oblasti likvidity, FX a bankovních služeb koridor po koridoru. Budoucí provozní model je víceměnový, víceinstrumentový a vícekanálový a od bank lídři čekají roli partnera, který nabízí přehled, propojení a odbornou radu.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

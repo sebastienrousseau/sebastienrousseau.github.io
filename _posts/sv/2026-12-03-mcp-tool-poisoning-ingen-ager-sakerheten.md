@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol skickar text som angriparen styr rakt in i modellen, och en jämförande mätning av 12 ramverk och 18 modeller visar att modellen, inte ramverket, är det enda som står i vägen.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>I korthet.</strong> En mätstudie med titeln "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" körde 9 720 testceller över 12 ramverk, 18 modeller och 45 attackscenarier. Den fann en total andel lyckade attacker på 22,9 %, inget avsiktligt skydd i något ramverks kod och resultat per modell från 0,4 % till 49,7 %. En regex-skanner hjälper, men bara delvis. Alla fem samordnade sårbarhetsrapporter till leverantörer avvisades.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

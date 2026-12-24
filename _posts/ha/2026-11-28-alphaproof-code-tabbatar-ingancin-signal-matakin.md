@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code ya yi amfani da ƙungiyoyin AI agents wajen rubuta kusan layuka miliyan 6.3 na Lean proof da na'ura ta duba don libsignal, kuma binary da aka haɗa ba tare da an canza shi ba shi ne abin da waɗannan proofs ke magana a kai.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code tsari ne na agents da yawa don formal specification da verification na manhajoji na zahiri. Da aka yi amfani da shi kan libsignal, reference implementation na Signal protocol, ya samar da kusan layuka miliyan 6.3 na Lean proof da suka dogara kan kusan layuka 27,000 na specifications da ake amincewa da su da AArch64 semantics. Proofs ɗin sun shafi PQXDH handshake na post-quantum da Triple Ratchet. Trust model shi ne abin lura: ba a amince da agents ba, kernel na Lean ne alƙali, kuma specification da ɗan Adam ya tantance ita ce abin da ke da muhimmanci.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

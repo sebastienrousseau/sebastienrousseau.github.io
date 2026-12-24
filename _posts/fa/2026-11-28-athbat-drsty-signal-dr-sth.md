@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code با به‌کارگیری تیم‌هایی از عامل‌های هوش مصنوعی حدود 6.3 میلیون خط اثبات Lean ماشین‌بررسی‌شده برای libsignal نوشت، و موضوع این اثبات‌ها خودِ باینری کامپایل‌شده و دست‌نخورده است.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="خلاصهٔ مقاله">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code چارچوبی چندعاملی برای مشخصه‌نویسی و درستی‌سنجی صوری نرم‌افزارهای واقعی است. این چارچوب روی libsignal، پیاده‌سازی مرجع پروتکل Signal، حدود 6.3 میلیون خط اثبات Lean تولید کرد که بر حدود 27,000 خط مشخصهٔ مورد اعتماد و معناشناسی AArch64 استوار است. اثبات‌ها handshake پساکوانتومی PQXDH و Triple Ratchet را پوشش می‌دهند. نکتهٔ جالب، مدل اعتماد است: عامل‌ها مورد اعتماد نیستند، هستهٔ Lean داور است و مشخصهٔ بازبینی‌شده به دست انسان همان چیزی است که اهمیت دارد.</p>
 <p class="post-lead-heading"><strong>نکات کلیدی</strong></p>

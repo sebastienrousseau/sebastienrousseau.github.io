@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Àwọn ilé-ìfowópamọ́ kì í di quantum-safe nípa parí cryptographic inventory. Wọ́n ń dé ibẹ̀ nípa yíyan aláṣẹ àgbà tí yóò jíhìn, títọpinpin ìṣàn ìsanwó kan láti ìbẹ̀rẹ̀ dé òpin, àti lílo ohun tí ìtọpinpin náà ṣí payá nípa àwọn olùpèsè, àwọn alábàádòwò àti amáyédẹrùn àjùmọ̀lò láti pinnu ohun tí wọn yóò ṣe tẹ̀lé e.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Àwọn olùṣàkóso ní Singapore àti Hong Kong ń gbé ìrètí kalẹ̀ fún ìmúrasílẹ̀ quantum-safe, ẹ̀ka ìfowópamọ́ Hong Kong sì gba 2.3 nínú 10 lórí Quantum Preparedness Index. Ìwé funfun tuntun EPAA jiyàn pé ìtẹ̀síwájú ń bẹ̀rẹ̀ nígbà tí ẹnìkan bá di ẹni tí yóò jíhìn, pé inventory tí ó fẹ́ ka gbogbo nǹkan lè dá iṣẹ́ náà dúró, àti pé yíya àwòrán ìṣàn ìsanwó kan ṣoṣo láti ìbẹ̀rẹ̀ títí dé clearing àti settlement ń ṣí àwọn ìgbẹ́kẹ̀lé tí ohun èlò ìsanwó kan ń fi pamọ́ payá.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

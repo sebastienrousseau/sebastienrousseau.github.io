@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Lo studio di DBS ed EY su 422 leader della finanza descrive una tesoreria che non può più funzionare con un unico modello bancario, un'unica valuta o un unico circuito di pagamento. La prova più solida è il modo in cui i leader suddividono ora le decisioni su liquidità, cambi e servizi bancari per corridoio, e quanti detengono già più di una valuta.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Uno studio commissionato da DBS e realizzato da EY su 422 leader in 11 mercati rileva che la complessità della tesoreria cresce su più fronti contemporaneamente. I leader valutano ora le esigenze di liquidità, cambi e servizi bancari corridoio per corridoio. Il modello operativo del futuro è multivaluta, multistrumento e multimodale, e i leader vogliono che le banche agiscano come partner che offrono visibilità, connettività e consulenza.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

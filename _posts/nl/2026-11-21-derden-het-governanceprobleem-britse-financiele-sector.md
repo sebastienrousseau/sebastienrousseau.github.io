@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Het AI-gebruik onder ondervraagde Britse financiële instellingen heeft 86% bereikt, maar de cijfers die er het meest toe doen liggen onder die kop: derden leveren inmiddels meer dan de helft van de systemen met hoge materialiteit, en het toezicht daarop is de governance-uitdaging die instellingen het vaakst noemen.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> In de enquête van de Bank of England en de FCA uit 2026 meldde 86% van de respondenten AI te gebruiken, tegen 75% in 2024. Implementaties van derden waren goed voor 53% van de AI-systemen met hoge materialiteit, tegen 35%, en toezicht op AI-systemen van derden was het vaakst gemelde gebied van governance-onzekerheid of implementatieproblemen. Agents zijn wijdverbreid, maar slechts 2% van de respondenten meldde agents met brede autonomie.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

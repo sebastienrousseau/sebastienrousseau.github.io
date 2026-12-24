@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # L'IA comme système d'exploitation des paiements : fraude, routage, résilience et conformité en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> En 2026, l'IA dans les paiements a quitté les tableaux de bord analytiques pour accéder au rang de système d'exploitation : pilotant le filtrage de la fraude, la réparation des paiements, le routage, la prévision de liquidité, la conformité AML et le filtrage des sanctions, ainsi que les garde-fous du commerce agentique, à la vitesse du workflow. La question stratégique pour les banques n'est plus « quel outil IA piloter » mais une discipline de conception : quels contrôles IA tournent en temps réel sur quel workflow, qui détient l'explicabilité, et comment apporter des preuves de décision aux superviseurs. Le modèle gagnant est l'orchestration assortie d'économies mesurables : non des pilotes isolés superposés à un legacy fragile.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

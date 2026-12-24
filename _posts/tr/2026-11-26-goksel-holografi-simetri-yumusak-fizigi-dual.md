@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Göksel holografi, düz uzaydaki kütleçekimsel S-matrisinin iki boyutlu bir konformal alan teorisinde bir korelatör olduğunu öne sürüyor. Bu öneriyi ciddiye almanın en güçlü gerekçesi şu: simetriler, yumuşak teoremler ve gözlemlenebilir bellek etkileri, kimse dualiteyi yazmadan önce aynı hikâyeyi zaten anlatıyordu.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Göksel holografi, kütleçekimsel S-matrisi ile gök küresi üzerindeki bir konformal alan teorisinin korelatörleri arasında bir dualite öneriyor. Motivasyon, bellek etkileri ve yumuşak teoremlerle eşdeğer olan asimptotik simetrilerden geliyor. Göksel genlikler CFT korelatörleri gibi dönüşüyor, kutupları ve rezidüleri fiziksel bilgi taşıyor, Ward özdeşlikleri de eşdoğrusal veriler için özyineleme bağıntıları veriyor. Spin belleği ve renk belleğine dair deneysel sorular açık kalıyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

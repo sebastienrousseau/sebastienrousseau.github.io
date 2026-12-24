@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **DBS 與安永針對 422 位財務領導者的研究顯示，企業資金管理職能已無法再仰賴單一銀行模式、單一貨幣或單一支付通道來運作。最有力的證據是，領導者如今依廊道拆分流動性、外匯與銀行業務決策，而且許多人已持有不只一種貨幣。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong>一項由 DBS 委託、安永（EY）執行、涵蓋 11 個市場 422 位領導者的研究發現，企業資金管理的複雜度正在多個面向同時上升。領導者如今依廊道逐一評估流動性、外匯與銀行服務需求。未來的營運模式是多幣別、多工具、多模式，領導者希望銀行成為提供可視性、連結性與專業建議的合作夥伴。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

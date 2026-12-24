@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol దాడిదారు నియంత్రించే పాఠ్యాన్ని నేరుగా మోడల్‌కు అందిస్తుంది. 12 ఫ్రేమ్‌వర్క్‌లు, 18 మోడళ్లపై జరిగిన క్రాస్-ఫ్రేమ్‌వర్క్ కొలత ప్రకారం, దాడిని అడ్డుకునేది ఫ్రేమ్‌వర్క్ కాదు, మోడల్ ఒక్కటే.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="వ్యాస సారాంశం">
 <p class="post-lead-tldr"><strong>సంక్షిప్తంగా.</strong> "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" అనే కొలత అధ్యయనం 12 ఫ్రేమ్‌వర్క్‌లు, 18 మోడళ్లు, 45 దాడి దృశ్యాలపై 9,720 పరీక్షా సెల్‌లను నడిపింది. మొత్తం దాడి విజయ రేటు 22.9% అని, ఏ ఫ్రేమ్‌వర్క్ కోడ్‌లోనూ ఉద్దేశపూర్వక రక్షణ లేదని, మోడల్ స్థాయి ఫలితాలు 0.4% నుంచి 49.7% వరకు ఉన్నాయని అది కనుగొంది. regex స్కానర్ సహాయపడుతుంది, కానీ పాక్షికంగానే. వెండర్లకు చేసిన ఐదు సమన్వయ వెల్లడులూ (coordinated disclosure) తిరస్కరణకు గురయ్యాయి.</p>
 <p class="post-lead-heading"><strong>ముఖ్యాంశాలు</strong></p>

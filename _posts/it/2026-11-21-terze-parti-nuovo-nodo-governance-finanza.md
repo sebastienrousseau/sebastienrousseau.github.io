@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'uso dell'AI tra le imprese finanziarie britanniche intervistate ha raggiunto l'86%, ma i numeri che contano di più stanno sotto il titolo: le terze parti forniscono ormai più della metà dei sistemi ad alta materialità, e supervisionarle è la sfida di governance che le imprese segnalano più spesso.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> Nell'indagine 2026 di Bank of England e FCA, l'86% dei rispondenti dichiara di usare l'AI, contro il 75% del 2024. Le implementazioni di terze parti coprono il 53% dei sistemi di AI ad alta materialità, in crescita dal 35%, e la supervisione dei sistemi di AI di terze parti è l'area di incertezza o di difficoltà attuativa nella governance segnalata più spesso. Gli agenti sono diffusi, ma solo il 2% dei rispondenti dichiara agenti con ampia autonomia.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

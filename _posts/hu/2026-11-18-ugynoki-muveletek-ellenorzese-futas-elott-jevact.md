@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A legtöbb ügynöki ciklus azonnal végrehajtja az eszközhívást, amint a modell javasolja, a JevAct eredményei pedig arra utalnak, hogy egy olcsó, valószínűség-alapú ellenőrzőpont közvetlenül a végrehajtás előtt megbízhatóbbá teheti az eszközhasználó ügynököket, bár a javulás benchmarkonként erősen eltér.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A JevAct futásidejű verifikációs keretrendszer, amely végrehajtás előtt elfogja az ügynök kijelölt műveleteit, és célzott visszajelzést ad egy korlátozott számú javításhoz. Eszközállapot feletti futtatható ellenőrzéseket kombinál egy Kev nevű, csak prefill-alapú döntési modellel. Egy azonos ügynök-LLM-et használó ReAct-keretrendszerhez képest a Telecomon tesztelt mind a nyolc ügynök javult a legalább egyszeri és a mindhárom futásban elért sikerben is, a BFCL-en mind a kilenc javult a háromfutásos sikerben, bár a legalább egyszeri eredményeik vegyesek voltak; az Airline-on a hatások kisebbek voltak, és ügynökönként eltértek.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

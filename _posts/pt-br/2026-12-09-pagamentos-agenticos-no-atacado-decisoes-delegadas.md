@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Os pagamentos de atacado já são automatizados. O que falta é uma forma controlada de delegar as decisões que os cercam, e é isso, mais do que uma execução mais rápida, que sustenta o argumento a favor dos pagamentos agênticos.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Um pagamento agêntico se define pela autoridade de decisão delegada, não apenas pela execução automatizada. O estudo do Deutsche Bank e da Ant Digital Technologies que embasa este artigo examina três casos de uso no atacado, trata o valor deles como hipóteses a testar e insiste que controles independentes, e não o agente, decidem se uma ação pode prosseguir. A adoção institucional ainda está em estágio inicial.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

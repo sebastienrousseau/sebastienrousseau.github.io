@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kryptograficzne dowody inferencji dają dokładne gwarancje, ale nakładają na dowodzącego ogromny narzut. Protokół oparty na próbkowaniu oddaje część poprawności w zamian za czas dowodzenia liczony w milisekundach, a jego celem jest przyłapanie dostawcy, który serwuje inny model niż ten, który reklamował.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Klienci modeli AI hostowanych w chmurze nie mają gwarancji, że odpowiedzi są poprawne ani że pochodzą z właściwego modelu. Dowody oparte na SNARK mogą taką gwarancję dać, ale autorzy nazywają narzut po stronie dowodzącego zaporowym. Anchuri i współautorzy proponują protokół, w którym serwer zobowiązuje się do śladu inferencji za pomocą zobowiązań wektorowych opartych na drzewie Merkle i odsłania tylko kilka wpisów wzdłuż losowo wybranych ścieżek. Na Llama-2-7B zobowiązanie do śladu zajęło 5,8 milisekundy, wobec 388,3 sekundy dowodzenia w zkLLM na tej samej maszynie, przy większym dowodzie i słabszej, jawnie określonej gwarancji bezpieczeństwa.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

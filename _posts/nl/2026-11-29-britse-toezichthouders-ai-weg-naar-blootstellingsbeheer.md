@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **De gezamenlijke publicatie van de PRA, de FCA en de Bank of England van 19 november 2026 stelt dat AI de kosten, de vaardigheden en de tijd verlaagt die dreigingsactoren nodig hebben om kwetsbaarheden te ontdekken en te misbruiken. Instellingen moeten daarom evolueren van traditioneel kwetsbaarheidsbeheer naar continu blootstellingsbeheer en leren handelen op machinesnelheid.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> De Prudential Regulation Authority, de Financial Conduct Authority en de Bank of England hebben gezamenlijk effectieve praktijken gepubliceerd voor het beheer van cyberweerbaarheid en risico's rond kunstmatige intelligentie. De praktijken maken geen deel uit van de formele verwachtingen van de toezichthouders, maar ze beschrijven een verschuiving: AI verlaagt de kosten, de vaardigheden en de tijd die dreigingsactoren nodig hebben. De kernuitdaging voor instellingen wordt daarmee het prioriteren, valideren, verhelpen en herstellen van dreigingen op machinesnelheid, te beginnen met het identificeren van hun blootstellingen.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

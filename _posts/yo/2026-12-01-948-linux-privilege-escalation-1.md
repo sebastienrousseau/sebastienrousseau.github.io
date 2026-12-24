@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Automated pipeline kan tí cyber model tó ń bọ̀ ń ṣiṣẹ́ fún fìdí rẹ̀ múlẹ̀, ó sì ṣe patch fún àìlera local privilege escalation 948 nínú Linux ní ìṣiṣẹ́ kan ṣoṣo, ní iye owó API $1.2 mílíọ̀nù. Nọ́ńbà tó yani lẹ́nu kì í ṣe iye àwárí. Òun ni pé àwárí ti dẹ́kun láti jẹ́ apá tó le jù.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Research prototype oní-ìpele márùn-ún kan ṣàyẹ̀wò nǹkan bí 7% ti code base Linux kernel, ó tún àìlera 1,724 ṣe ní dynamically, ó sì ṣe local privilege escalation exploit 948 fún $1,213,430 ní API credits, tàbí $1,279 fún exploit kọ̀ọ̀kan. Olùwádìí ààbò ènìyàn kan ń ṣàyẹ̀wò gbogbo àbájáde kí ó tó dé ọ̀dọ̀ àwọn maintainer. Àwọn òǹkọ̀wé jiyàn pé automated patch generation ti di dandan báyìí, àti pé ó yẹ kí a ka ètò tí a kò ṣe patch fún sí ohun tó dọ́gba pẹ̀lú root fún olùkọlù tó ní ohun àmúṣọrọ̀ púpọ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

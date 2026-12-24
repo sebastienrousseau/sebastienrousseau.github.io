@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Delapan puluh enam persen perusahaan yang disurvei kini memakai AI, tetapi angka yang lebih bermakna ada di bawah judul utama itu: sebagian besar agen yang diterapkan memberi saran alih-alih bertindak, pemasok luar menyediakan porsi yang terus bertambah dari sistem yang paling penting, dan pengawasan atas pemasok itu menjadi tantangan tata kelola yang paling sering dilaporkan perusahaan.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Dalam survei 2026 terhadap 196 perusahaan, 86% melaporkan memakai AI, naik dari 75% pada 2024. AI generatif mencakup 56% sistem yang dilaporkan, 80% responden survei lengkap menjalankan agen pendukung keputusan, dan hanya 2% menerapkan agen dengan otonomi luas. Implementasi pihak ketiga mencakup 53% sistem bermaterialitas tinggi, naik dari 35%, sementara pemantauan berkelanjutan hanya dilaporkan oleh sekitar separuh perusahaan.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

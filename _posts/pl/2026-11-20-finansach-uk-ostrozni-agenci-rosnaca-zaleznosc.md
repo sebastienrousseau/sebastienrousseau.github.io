@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Osiemdziesiąt sześć procent badanych firm korzysta już z AI, ale bardziej wymowne liczby kryją się pod tym nagłówkiem: większość wdrożonych agentów doradza zamiast działać, zewnętrzni dostawcy dostarczają coraz większą część najważniejszych systemów, a nadzór nad tymi dostawcami to wyzwanie w obszarze ładu, które firmy zgłaszają najczęściej.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> W badaniu z 2026 roku obejmującym 196 firm 86% zgłosiło korzystanie z AI, wobec 75% w 2024 roku. Generatywna AI stanowiła 56% zgłoszonych systemów, 80% respondentów pełnej ankiety eksploatuje agentów wspierających decyzje, a zaledwie 2% wdraża agentów o szerokiej autonomii. Wdrożenia dostawców zewnętrznych odpowiadają za 53% systemów o wysokiej istotności, wobec 35% wcześniej, natomiast stały monitoring zgłasza tylko mniej więcej połowa firm.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

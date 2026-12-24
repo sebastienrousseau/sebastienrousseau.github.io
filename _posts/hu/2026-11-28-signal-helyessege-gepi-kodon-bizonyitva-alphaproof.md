@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Az AlphaProof Code AI-ügynökök csapataival nagyjából 6,3 millió sor gépileg ellenőrzött Lean-bizonyítást íratott a libsignalhoz, és ezek a bizonyítások a módosítatlan, lefordított binárisról szólnak.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Az AlphaProof Code többügynökös keretrendszer valós szoftverek formális specifikációjára és verifikációjára. A Signal protokoll referencia-implementációján, a libsignalon nagyjából 6,3 millió sor Lean-bizonyítást hozott létre, amely nagyjából 27 000 sor megbízhatónak tekintett specifikációra és AArch64-szemantikára épül. A bizonyítások lefedik a posztkvantum PQXDH kézfogást és a Triple Ratchetet. Az igazán érdekes a bizalmi modell: az ügynökök nem megbízhatók, a döntőbíró a Lean kernel, és ami számít, az az ember által jóváhagyott specifikáció.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

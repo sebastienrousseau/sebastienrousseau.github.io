@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Một ước tính tài nguyên đầu cuối cho việc phân tích RSA-2048 trên qubit mèo siêu dẫn đặt cỗ máy ở mức khoảng 611.000 qubit mèo và 1,25 giờ khi đánh đổi không gian lấy thời gian. Giả định không lật bit của ước tính tương ứng với thời gian lật bit khoảng 100 năm; nới lỏng xuống khoảng một giờ bằng một lớp mã bổ sung nâng chi phí ước tính lên khoảng 45.000 qubit mèo.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Một ước tính đầu cuối, đã được biên dịch, của thuật toán Shor trên qubit mèo siêu dẫn cho kết quả khoảng 611.000 qubit mèo và 1,25 giờ với RSA-2048. Một phép đo chuẩn trung gian, FFDLP-512, cần khoảng 6.700 qubit mèo và 21 phút. Nới lỏng yêu cầu về lật bit từ khoảng 100 năm xuống khoảng một giờ, bằng một mã lật bit khoảng cách 3 làm lớp ghép nối (concatenation) bổ sung, được ước tính sẽ nâng chi phí RSA-2048 lên khoảng 45.000 qubit mèo.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

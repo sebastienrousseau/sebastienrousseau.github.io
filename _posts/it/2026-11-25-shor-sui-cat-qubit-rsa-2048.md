@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Una stima end-to-end delle risorse per fattorizzare RSA-2048 su cat qubit superconduttori indica una macchina da circa 611.000 cat qubit e 1,25 ore, scambiando spazio con tempo. L'ipotesi di assenza di bit-flip equivale a un tempo di bit-flip di circa 100 anni; rilassarla a circa un'ora con uno strato di codice aggiuntivo porta il costo stimato a circa 45.000 cat qubit.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> Una stima compilata ed end-to-end dell'algoritmo di Shor su cat qubit superconduttori indica circa 611.000 cat qubit e 1,25 ore per RSA-2048. Un benchmark intermedio, FFDLP-512, richiede circa 6.700 cat qubit e 21 minuti. Rilassare il requisito di bit-flip da circa 100 anni a circa un'ora, con un codice di bit-flip a distanza 3 come strato di concatenazione aggiuntivo, porterebbe secondo la stima il costo di RSA-2048 a circa 45.000 cat qubit.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

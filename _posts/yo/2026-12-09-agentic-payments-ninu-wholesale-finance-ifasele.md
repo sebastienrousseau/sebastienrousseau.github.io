@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Àwọn ìsanwó wholesale ti di aládàáṣe tẹ́lẹ̀. Ohun tí wọ́n ṣaláìní ni ọ̀nà tí a ń darí láti fa àwọn ìpinnu tí ó yí wọn ká lé lọ́wọ́, èyí sì, ju ìṣe tí ó yára lọ, ni ìdí pàtàkì fún agentic payments.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>Ní ṣókí.</strong> Ohun tí ó ń ṣàlàyé agentic payment ni àṣẹ ìpinnu tí a fà lé lọ́wọ́, kì í ṣe ìṣe aládàáṣe nìkan. Ìwé ìwádìí Deutsche Bank àti Ant Digital Technologies tí àpilẹ̀kọ yìí dá lé lórí ṣàyẹ̀wò àwọn àpẹẹrẹ ìlò wholesale mẹ́ta, ó ka àǹfààní wọn sí àwọn àbá tí a gbọ́dọ̀ dán wò, ó sì tẹnu mọ́ ọn pé àwọn ìdarí olómìnira, kì í ṣe agent náà, ni yóò pinnu bóyá ìgbésẹ̀ kan lè tẹ̀síwájú. Ìgbàwọlé láàrin àwọn ilé-iṣẹ́ ṣì wà ní ìpele ìbẹ̀rẹ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

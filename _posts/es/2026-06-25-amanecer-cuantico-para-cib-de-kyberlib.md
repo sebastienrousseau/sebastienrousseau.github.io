@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Amanecer cuántico para CIB: de KyberLib a un stack de pagos resiliente al cuántico
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> BIS Quantum Dawn y la hoja de ruta PQC de enero de 2026 del G7 Cyber Expert Group han sacado la criptografía post-cuántica del ámbito de la investigación y la han llevado al orden del día del consejo de la banca corporativa y de inversión (CIB). KyberLib ofrece a los bancos un punto de partida inspeccionable en ML-KEM y ML-DSA; el trabajo restante es un programa de transición cripto-ágil de varios años a través de pagos, financiación del comercio, custodia y divulgación.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

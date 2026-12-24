@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Den gemensamma publikationen från PRA, FCA och Bank of England den 19 november 2026 hävdar att AI sänker kostnaden, kompetensen och tiden som hotaktörer behöver för att hitta och utnyttja sårbarheter, så företag måste gå från traditionell sårbarhetshantering mot kontinuerlig exponeringshantering och lära sig agera i maskinhastighet.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority och Bank of England har gemensamt publicerat effektiva arbetssätt för att hantera cyberresiliens och risker kopplade till artificiell intelligens. Arbetssätten ingår inte i tillsynsmyndigheternas formella förväntningar, men de beskriver ett skifte: AI minskar den kostnad, kompetens och tid som hotaktörer behöver, så företagens centrala utmaningar blir att prioritera, validera, åtgärda och återhämta sig från hot i maskinhastighet, med början i att identifiera sina exponeringar.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

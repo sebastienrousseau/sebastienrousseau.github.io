@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Khảo sát của Bank of England và FCA cho thấy các doanh nghiệp tài chính Vương quốc Anh đang mua một tỷ trọng AI ngày càng lớn, bao gồm phần lớn các hệ thống có mức trọng yếu cao, và hiểu những hệ thống mua về này chủ yếu qua cam kết đảm bảo của nhà cung cấp và hợp đồng, thay vì qua hiểu biết sâu mà họ có về những gì tự xây dựng.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Khảo sát lần thứ tư của Bank of England và Financial Conduct Authority (FCA, Cơ quan Quản lý Hành vi Tài chính) về trí tuệ nhân tạo và học máy trong dịch vụ tài chính Vương quốc Anh ghi nhận mức sử dụng rộng hơn, sự dịch chuyển sang AI tạo sinh, tác nhân AI phổ biến nhưng chủ yếu mang tính tư vấn, và tỷ trọng ngày càng lớn của hệ thống do bên thứ ba cung cấp. Triển khai của bên thứ ba hiện chiếm 53% số hệ thống AI có mức trọng yếu cao, tăng từ 35% năm 2024. Với những hệ thống này, doanh nghiệp chủ yếu dựa vào cam kết đảm bảo của nhà cung cấp và hợp đồng, và giám sát AI bên thứ ba là lĩnh vực bất định hoặc thách thức triển khai về quản trị được báo cáo phổ biến nhất.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

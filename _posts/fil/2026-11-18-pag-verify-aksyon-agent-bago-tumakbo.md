@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Karamihan ng agent loop ay nagpapatakbo ng tool-call sa sandaling imungkahi ito ng model, at ipinahihiwatig ng mga resulta ng JevAct na ang isang murang checkpoint na batay sa probabilidad, na inilalagay bago mismo ang execution, ay maaaring gawing mas maaasahan ang mga agent na gumagamit ng tool, bagaman malaki ang pagkakaiba ng pakinabang depende sa benchmark.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ang JevAct ay isang runtime verification framework na humaharang sa mga piling aksyon ng agent bago ang execution at nagbabalik ng tiyak na feedback para sa limitadong rebisyon. Pinagsasama nito ang mga executable check sa tool state at ang isang prefill-only decision model na tinatawag na Kev. Laban sa isang ReAct harness na gumagamit ng parehong agent LLM, bumuti ang lahat ng walong agent na sinubok sa Telecom sa at-least-once at three-run success, at bumuti ang lahat ng siyam sa BFCL sa three-run success, bagaman halo-halo ang kanilang at-least-once na resulta; mas maliit ang epekto sa Airline at nag-iiba ayon sa agent.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Korzystanie z AI wśród badanych brytyjskich firm finansowych sięgnęło 86%, ale najważniejsze liczby kryją się pod tym nagłówkiem: dostawcy zewnętrzni dostarczają już ponad połowę systemów o wysokiej istotności, a nadzór nad nimi to wyzwanie w obszarze ładu, które firmy zgłaszają najczęściej.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> W badaniu Bank of England i FCA z 2026 roku 86% respondentów zgłosiło korzystanie z AI, wobec 75% w 2024 roku. Wdrożenia dostawców zewnętrznych odpowiadały za 53% systemów AI o wysokiej istotności, wobec 35%, a nadzór nad systemami AI dostawców zewnętrznych był najczęściej zgłaszanym obszarem niepewności lub trudności wdrożeniowych w zakresie ładu. Agenci są powszechni, ale tylko 2% respondentów zgłosiło agentów o szerokiej autonomii.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

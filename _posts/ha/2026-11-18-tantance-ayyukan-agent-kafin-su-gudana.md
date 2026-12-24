@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Yawancin zagayen agent suna gudanar da tool-call da zarar model ya gabatar da shi, kuma sakamakon JevAct na nuna cewa wurin dubawa mai arha, bisa yiwuwa, da aka sa kafin aiwatarwa na iya ƙara amincin agents masu amfani da kayan aiki, ko da yake ribar ta bambanta ƙwarai daga benchmark zuwa benchmark.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> JevAct tsarin runtime verification ne da ke tare zaɓaɓɓun ayyukan agent kafin aiwatarwa kuma yana mayar da ra'ayi na musamman don gyara mai iyaka. Yana haɗa binciken da ake iya aiwatarwa kan yanayin kayan aiki da decision model mai prefill kawai mai suna Kev. Idan aka kwatanta da ReAct harness mai amfani da LLM ɗaya na agent, dukan agents takwas da aka gwada a Telecom sun inganta a nasara aƙalla sau ɗaya da nasara a gudu uku, kuma dukan tara a BFCL sun inganta a nasara a gudu uku, ko da yake sakamakonsu na aƙalla sau ɗaya ya gauraya; tasirin Airline ya fi ƙanƙanta kuma ya bambanta daga agent zuwa agent.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

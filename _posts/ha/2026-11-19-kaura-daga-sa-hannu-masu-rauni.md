@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 ta ɗauki sauyi zuwa post-quantum cryptography a matsayin dogon shirin injiniya mara daidaito, ba sauyi na lokaci ɗaya ba, kuma yadda ta tattauna sa hannun dijital ya nuna dalili: tsofaffin algorithms duk suna da rauni ga Shor's Algorithm, sababbi sun zo da siffofi daban-daban, kuma tarihin ƙaurar cryptography ya ce aikin yana ɗaukar shekaru goma zuwa ashirin.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> Rahoton cikin gida na NIST, NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", ya bayyana yadda ƙungiyoyi za su ƙaura daga algorithms masu rauni ga quantum zuwa algorithms na sa hannun dijital na post-quantum da tsare-tsaren kafa maɓalli. A tarihi, tafiya daga daidaitawa zuwa cikakken haɗawa na iya ɗaukar shekaru 10 zuwa 20, kuma barazanar "harvest now, decrypt later" (a tattara yanzu, a warware daga baya) ɗaya ce daga cikin manyan dalilan gaggawar sauyin. Game da sa hannu, FIPS 204 (ML-DSA) da FIPS 205 (SLH-DSA) su ne ƙa'idojin da ke jure quantum, kuma ana haɓaka FIPS da aka samo daga FALCON.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

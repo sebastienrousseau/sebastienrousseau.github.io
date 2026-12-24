@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Gagasan terkuat dalam RFC Standards Track ini adalah bahwa hibrida pascakuantum tidak harus mengubah protokol Anda: dengan menyajikan satu kunci publik dan satu nilai tanda tangan, Composite ML-DSA membiarkan mekanisme kelincahan kriptografis (cryptographic agility) yang sudah ada bekerja, sementara daftar kombinasi yang sengaja dibuat panjang melayani regulator, bukan implementer.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Sebuah RFC Standards Track IETF yang terbit pada November 2026 mendefinisikan Composite ML-DSA, skema yang memasangkan ML-DSA dengan algoritma tanda tangan tradisional dan menyajikan pasangan itu sebagai satu kunci publik dan satu nilai tanda tangan. Karena protokol hanya melihat satu algoritma, protokol tidak perlu menjadi "sadar hibrida". Daftar kombinasi yang panjang terutama ada untuk mendukung sertifikasi ulang regulasi, dan dokumen ini terus terang soal apa yang tidak dicakupnya, termasuk kompatibilitas mundur, algoritma wajib implementasi, dan properti SUF-CMA yang lebih kuat.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **O singură sarcină este limitată de capabilitatea modelului, dar lucrul pe mai multe sarcini este limitat de atenția umană, iar soluția este o arhitectură, nu un model mai bun.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Agenții de larg consum tratează o sesiune izolată drept unitate de lucru, așa că omul ajunge să fie planificatorul sarcinilor paralele. Autorii propun un Super-agent: o singură entitate continuă, construită pe o arhitectură pe două niveluri, cu un strat Router de lungă durată care gestionează toată interacțiunea umană și un strat Worker cu context izolat care rulează sarcinile concurent.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

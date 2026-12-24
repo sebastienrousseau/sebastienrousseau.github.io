@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **批發支付早已自動化。真正欠缺的，是一套受控的方式，把支付周邊的決策授權出去。比起更快的執行，這才是智能體支付成立的理由。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>重點速覽。</strong> 智能體支付的定義在於授權決策權，而不只是自動化執行。本文所依據的 Deutsche Bank 與 Ant Digital Technologies 白皮書檢視了三個批發金融應用情境，將其價值視為有待檢驗的假設，並堅持由獨立的控制機制，而非智能體本身，決定一項行動能否執行。機構採用仍處於早期階段。</p>
 <p class="post-lead-heading"><strong>重點整理</strong></p>

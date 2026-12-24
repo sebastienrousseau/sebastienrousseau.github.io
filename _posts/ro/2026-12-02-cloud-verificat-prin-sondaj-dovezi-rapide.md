@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Dovezile criptografice de inferență oferă garanții exacte, dar impun un cost mare demonstratorului. Un protocol bazat pe eșantionare cedează din soliditate în schimbul unor timpi de demonstrare de ordinul milisecundelor, cu scopul de a prinde un furnizor care servește alt model decât cel anunțat.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Clienții modelelor AI găzduite în cloud nu au nicio garanție că răspunsurile sunt corecte sau că provin de la modelul promis. Dovezile bazate pe SNARK pot oferi această garanție, dar autorii numesc prohibitiv costul suportat de demonstrator. Anchuri și coautorii propun un protocol în care serverul se angajează criptografic asupra urmei de inferență prin angajamente vectoriale bazate pe arbori Merkle și deschide doar câteva intrări de-a lungul unor căi eșantionate aleator. Pe Llama-2-7B, angajamentul asupra urmei a durat 5,8 milisecunde, față de 388,3 secunde de demonstrare pentru zkLLM pe aceeași mașină, cu o dovadă mai mare și o garanție de securitate mai slabă, declarată explicit.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Echipele de trezorerie au petrecut un deceniu digitalizând plățile, însă doar 39% își descriu sistemele ca fiind în mare parte sau complet automatizate, iar în acest decalaj se va câștiga sau pierde lichiditatea în timp real, fără frontiere și rezilientă.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> 87% dintre organizații raportează un anumit grad de automatizare a trezoreriei, dar doar 39% își consideră sistemele în mare parte sau complet automatizate, iar procesarea manuală este cea mai mare problemă a plăților într-un sondaj J.P. Morgan și ASUG cu 107 respondenți. Trecerea la lichiditate în timp real, fără frontiere și rezilientă depinde de închiderea acestui decalaj, în timp ce tranzacțiile mai rapide aduc un risc mai mare, iar frauda alimentată de IA este în creștere.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

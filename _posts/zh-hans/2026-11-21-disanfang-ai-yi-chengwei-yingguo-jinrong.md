@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **受访英国金融机构的AI使用率已达86%，但最关键的数字藏在这一标题之下：第三方如今提供了一半以上的高重要性系统，而对它们的监督是机构最常提及的治理难题。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>在英格兰银行与FCA 2026年调查中，86%的受访机构表示正在使用AI，高于2024年的75%。第三方实施占高重要性AI系统的53%，高于此前的35%，而对第三方AI系统的监督是最常被报告的治理不确定性或实施难题。智能体已广泛部署，但仅2%的受访机构表示部署了具有广泛自主权的智能体。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

@@ -87,7 +87,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> El 25 de mayo de 2026, el Papa León XIV publicó <em>Magnifica Humanitas</em>, la primera encíclica papal sobre IA. Leída desde la industria tecnológica como marco ético, no como doctrina, recoge todas las inquietudes morales que acompañaron al tren, al automóvil, a la energía nuclear y a internet, y aterriza, con honestidad, en la esperanza.</p>
 <p class="post-lead-heading"><strong>Ideas clave</strong></p>

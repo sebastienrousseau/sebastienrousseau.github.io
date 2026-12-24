@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Optzeci și șase la sută dintre firmele chestionate folosesc acum AI, dar cifrele relevante stau sub acest titlu: majoritatea agenților implementați recomandă în loc să acționeze, furnizorii externi asigură o parte tot mai mare din sistemele care contează cel mai mult, iar supravegherea acestor furnizori este provocarea de guvernanță pe care firmele o raportează cel mai des.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Într-un sondaj din 2026 la care au răspuns 196 de firme, 86% au raportat că folosesc AI, față de 75% în 2024. AI generativ reprezintă 56% din sistemele raportate, 80% dintre respondenții la sondajul complet operează agenți de sprijin decizional și doar 2% implementează agenți cu autonomie largă. Implementările terților reprezintă 53% din sistemele cu materialitate ridicată, față de 35%, în timp ce monitorizarea continuă este raportată de doar circa jumătate dintre firme.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

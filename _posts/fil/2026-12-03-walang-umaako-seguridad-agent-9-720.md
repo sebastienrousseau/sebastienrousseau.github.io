@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Direktang iniaabot ng Model Context Protocol sa model ang tekstong kontrolado ng attacker, at ipinapakita ng pagsukat sa 12 framework at 18 model na ang model, hindi ang framework, ang tanging humaharang.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Isang pag-aaral na pinamagatang "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" ang nagpatakbo ng 9,720 test cell sa 12 framework, 18 model at 45 senaryo ng atake. Natuklasan nito ang kabuuang attack success rate na 22.9%, walang sadyang depensa sa code ng alinmang framework, at mga resulta sa antas ng model mula 0.4% hanggang 49.7%. Nakatutulong ang isang regex scanner, pero bahagya lamang. Tinanggihan ang lahat ng limang coordinated disclosure sa mga vendor.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Cea mai solidă idee din acest RFC de tip Standards Track este că un hibrid post-cuantic nu trebuie să vă schimbe protocolul: prezentând o singură cheie publică și o singură valoare de semnătură, Composite ML-DSA lasă mecanismele existente de agilitate criptografică să facă munca, în timp ce un meniu deliberat larg de combinații servește autoritățile de reglementare, nu implementatorii.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Un RFC IETF de tip Standards Track publicat în noiembrie 2026 definește Composite ML-DSA, o schemă care asociază ML-DSA cu un algoritm de semnătură tradițional și expune perechea ca o singură cheie publică și o singură valoare de semnătură. Deoarece protocoalele văd un singur algoritm, nu trebuie să devină „conștiente de hibrid". Lista lungă de combinații există în principal pentru a susține recertificarea de reglementare, iar documentul spune deschis ce lasă deoparte, inclusiv compatibilitatea retroactivă, algoritmii obligatoriu de implementat și proprietatea mai puternică SUF-CMA.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

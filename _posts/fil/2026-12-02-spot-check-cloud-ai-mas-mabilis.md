@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Nagbibigay ng eksaktong garantiya ang cryptographic proofs of inference, pero mabigat ang gastos sa prover. Ipinagpapalit ng isang sampling-based protocol ang kaunting soundness para sa proving time na ilang millisecond, para mahuli ang provider na nagpapatakbo ng ibang model kaysa sa ipinangako nito.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Walang garantiya ang mga client ng mga AI model na naka-host sa cloud na tama ang mga sagot o galing ang mga ito sa nilalayong model. Kayang ibigay ng mga SNARK-based proof ang garantiyang iyon, pero tinatawag ng mga awtor na hindi kayang pasanin ang prover overhead nito. Nagmumungkahi sina Anchuri at mga kasamang awtor ng protocol kung saan nagko-commit ang server sa inference trace gamit ang Merkle-tree-based vector commitments at ilang entry lang ang binubuksan nito sa mga path na random na pinili. Sa Llama-2-7B, 5.8 millisecond ang pag-commit sa trace, laban sa 388.3 segundong proving ng zkLLM sa parehong makina, na may mas malaking proof at mas mahina, tahasang nakasaad na security guarantee.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Binciken DBS da EY kan shugabannin kuɗi 422 ya nuna aikin treasury da ba za a iya gudanar da shi daga tsarin banki ɗaya, kuɗi ɗaya ko hanyar biyan kuɗi ɗaya ba kuma. Babbar shaida ita ce yadda shugabanni yanzu ke raba shawarwarin liquidity, FX da banki bisa corridor, da yawan waɗanda suka riga suka riƙe fiye da kuɗi ɗaya.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Wani bincike da DBS ta ɗauki nauyi kuma EY ta gudanar, wanda ya shafi shugabanni 422 a kasuwanni 11, ya gano cewa sarƙaƙiyar treasury na ƙaruwa a fannoni da dama a lokaci ɗaya. Shugabanni yanzu na auna bukatun liquidity, FX da banki corridor ɗaya bayan ɗaya. Tsarin aiki na gaba zai kasance mai kuɗaɗe da yawa, kayan aiki da yawa da hanyoyin biya da yawa, kuma shugabanni na son bankuna su zama abokan aiki masu ba da hangen nesa, haɗin kai da shawara.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

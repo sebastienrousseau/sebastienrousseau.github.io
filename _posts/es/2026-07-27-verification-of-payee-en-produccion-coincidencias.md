@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **La verificación del beneficiario dejó de ser un producto el día en que pasó a ser una obligación.** Desde el 9 de octubre de 2025, todo proveedor de servicios de pago de un Estado miembro de la zona euro debe ofrecer Verification of Payee sobre las transferencias, de forma gratuita, conforme al Regulation (EU) 2024/886. La comprobación en sí no es difícil: comparar un nombre con el que consta en la cuenta y responder. Lo difícil ha resultado ser todo lo que la rodea: un presupuesto de respuesta de cinco segundos, una respuesta intermedia que no es ni sí ni no, ficheros de empresa que hay que desmontar antes de poder comprobarlos y una frontera de responsabilidad que ni el reglamento ni el rulebook del esquema se atreven a trazar.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> El Reglamento de Pagos Inmediatos convirtió la verificación del beneficiario en un servicio que todo PSP de la zona euro debe prestar sin coste, tanto en transferencias inmediatas como ordinarias. Nueve meses después, el coste de ingeniería no ha recaído en el algoritmo de comparación. Ha recaído en la respuesta de «coincidencia aproximada», en desmontar los ficheros de pagos corporativos en peticiones línea a línea dentro de una ventana de cinco segundos, y en el hecho de que una advertencia emitida e ignorada reasigna la pérdida de una forma que nadie ha tarificado.</p>
 <p class="post-lead-heading"><strong>Ideas clave</strong></p>

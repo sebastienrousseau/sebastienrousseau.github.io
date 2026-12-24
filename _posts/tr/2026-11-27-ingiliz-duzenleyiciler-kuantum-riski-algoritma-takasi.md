@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Birleşik Krallık düzenleyicileri kuantumla ilişkili siber risk için etkin uygulamaları ortaya koydu. Ana mesajları açık: bu riski yönetmek yeni kriptografik algoritmaları benimsemekten fazlasını gerektiriyor. Bir envanter, bir plan, hesap verebilir sorumlular ve çok yıllı bir bakış şart.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 19 Kasım 2026'da PRA, FCA ve İngiltere Merkez Bankası (Bank of England), kuantumla ilişkili siber riskin yönetimine dair etkin uygulamaları ortak olarak yayımladı. Bu uygulamalar düzenleyicilerin resmi beklentilerinin parçası değil, ancak net bir yol çiziyor: yönetişim ve strateji, kriptografik envanter ve risk analizi, aşamalı geçiş, ardından test, üçüncü taraflarla koordinasyon ve sürekli izleme. Yayın bu işi tek seferlik bir geçiş çalışması olarak değil, süregiden bir faaliyet olarak tanımlıyor.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

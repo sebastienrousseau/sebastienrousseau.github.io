@@ -87,7 +87,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要約。</strong> 2026年5月25日、教皇レオ14世はAIに特化した史上初の回勅『<em>Magnifica Humanitas</em>』を公布しました。テクノロジー業界の内側から、教義ではなく倫理的枠組みとして読むと、汽車・自動車・原子力・インターネットに伴ったあらゆる道徳的不安と重なります。そして率直に、希望へとたどり着きます。</p>
 <p class="post-lead-heading"><strong>主要ポイント</strong></p>

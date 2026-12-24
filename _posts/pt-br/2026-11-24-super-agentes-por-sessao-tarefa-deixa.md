@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Uma tarefa isolada é limitada pela capacidade do modelo, mas o multitarefa é limitado pela atenção humana, e a solução é uma arquitetura, não um modelo melhor.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
 <p class="post-lead-tldr"><strong>Em resumo.</strong> Os agentes mais comuns tratam uma sessão isolada como unidade de trabalho, então uma pessoa acaba virando o escalonador das tarefas paralelas. Os autores propõem um Super-agent: uma entidade contínua construída sobre uma arquitetura de dois níveis, com uma camada Router de longa duração cuidando de toda a interação humana e uma camada Worker com contexto isolado executando tarefas de forma concorrente.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>

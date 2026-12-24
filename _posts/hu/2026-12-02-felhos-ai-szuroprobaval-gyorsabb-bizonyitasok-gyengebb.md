@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A kriptográfiai következtetési bizonyítások pontos garanciát adnak, de súlyos terhet rónak a bizonyítóra. Egy mintavételes protokoll a megbízhatóság egy részét ezredmásodperces bizonyítási időre cseréli, és azt a szolgáltatót akarja tetten érni, amely más modellt szolgál ki, mint amit hirdetett.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A felhőben futó AI-modellek ügyfelei semmilyen garanciát nem kapnak arra, hogy a válaszok helyesek, vagy hogy a megígért modelltől származnak. A SNARK-alapú bizonyítások megadhatják ezt a garanciát, a szerzők azonban megfizethetetlennek nevezik a bizonyító oldali többletterhet. Anchuri és szerzőtársai olyan protokollt javasolnak, amelyben a szerver Merkle-fa alapú vektoros elköteleződésekkel elköteleződik a következtetési nyomra, és csak néhány bejegyzést nyit meg véletlenszerűen mintavételezett utak mentén. A Llama-2-7B modellen a nyomra való elköteleződés 5,8 ezredmásodpercig tartott, szemben a zkLLM 388,3 másodperces bizonyításával ugyanazon a gépen, cserébe nagyobb a bizonyítás, a biztonsági garancia pedig gyengébb, és ezt kifejezetten ki is mondják.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

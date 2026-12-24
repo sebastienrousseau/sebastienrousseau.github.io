@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Jednu úlohu omezují schopnosti modelu, souběžnou práci na více úlohách však omezuje lidská pozornost, a řešením je architektura, nikoli lepší model.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Běžní agenti berou jako jednotku práce jednu izolovanou relaci, takže člověk se nakonec stává plánovačem paralelních úloh. Autoři navrhují Super-agenta: jednu kontinuální entitu postavenou na dvouúrovňové architektuře, v níž dlouhodobě běžící vrstva Router obsluhuje veškerou interakci s lidmi a kontextově izolovaná vrstva Worker spouští úlohy souběžně.</p>
 <p class="post-lead-heading"><strong>Hlavní poznatky</strong></p>

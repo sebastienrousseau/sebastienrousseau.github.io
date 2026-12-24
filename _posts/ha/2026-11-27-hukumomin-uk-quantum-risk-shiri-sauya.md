@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Hukumomin sa ido na UK sun fitar da effective practices kan haɗarin cyber da ke da alaƙa da quantum, kuma babban saƙonsu shi ne sarrafa shi ya wuce ɗaukar sababbin cryptographic algorithms: yana buƙatar inventory, shiri, masu alhaki da hangen shekaru da dama.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A ranar 19 ga Nuwamba 2026, PRA, FCA da Bank of England sun fitar da effective practices tare don sarrafa haɗarin cyber da ke da alaƙa da quantum. Ba sa cikin formal expectations na hukumomin, amma suna zayyana tsari a fili: governance da dabaru, cryptographic inventory da nazarin haɗari, migration a matakai, sannan gwaji, haɗin kai da ɓangare na uku da sa ido mai ɗorewa. Takardar ta kira aikin aiki mai ci gaba, ba migration na lokaci ɗaya ba.</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

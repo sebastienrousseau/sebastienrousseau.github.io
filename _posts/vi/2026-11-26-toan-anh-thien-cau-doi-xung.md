@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Toàn ảnh thiên cầu đề xuất rằng ma trận S hấp dẫn trong không gian phẳng là một hàm tương quan trong lý thuyết trường bảo giác hai chiều, và lý do mạnh nhất để xem xét nghiêm túc đề xuất đó là đối xứng, định lý mềm và các hiệu ứng ký ức quan sát được đã kể cùng một câu chuyện trước khi có ai viết ra sự đối ngẫu.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Toàn ảnh thiên cầu đề xuất một sự đối ngẫu giữa ma trận S hấp dẫn và các hàm tương quan trong lý thuyết trường bảo giác trên thiên cầu. Động lực đến từ các đối xứng tiệm cận, vốn tương đương với hiệu ứng ký ức và định lý mềm. Biên độ thiên cầu biến đổi như hàm tương quan CFT, các cực và thặng dư của chúng mang thông tin vật lý, và đồng nhất thức Ward cho ra các hệ thức truy hồi cho dữ liệu cộng tuyến. Các câu hỏi thực nghiệm về ký ức spin và ký ức màu vẫn còn bỏ ngỏ.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

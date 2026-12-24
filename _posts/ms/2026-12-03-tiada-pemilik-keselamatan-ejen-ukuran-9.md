@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol menyerahkan teks kawalan penyerang terus kepada model, dan ukuran merentas 12 rangka kerja dan 18 model menunjukkan bahawa model, bukan rangka kerja, satu-satunya penghalang.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Sebuah kajian pengukuran bertajuk "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" menjalankan 9,720 sel ujian merentas 12 rangka kerja, 18 model dan 45 senario serangan. Ia mendapati kadar kejayaan serangan keseluruhan sebanyak 22.9%, tiada pertahanan yang disengajakan dalam kod mana-mana rangka kerja, dan keputusan peringkat model antara 0.4% hingga 49.7%. Pengimbas regex membantu, tetapi hanya sebahagian. Kesemua lima pendedahan terselaras kepada vendor ditolak.</p>
 <p class="post-lead-heading"><strong>Intipati utama</strong></p>

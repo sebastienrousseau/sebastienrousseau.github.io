@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Superconducting cat qubit-களில் RSA-2048-ஐக் காரணிப்படுத்துவதற்கான முழுமையான வள மதிப்பீடு, இடத்தை நேரத்துக்குப் பரிமாறும்போது இயந்திரத்தைச் சுமார் 611,000 cat qubit-கள், 1.25 மணி நேரம் என நிர்ணயிக்கிறது. Bit-flip இல்லை என்ற அதன் அனுமானம் சுமார் 100 ஆண்டு bit-flip நேரத்துக்குச் சமம்; கூடுதல் குறியீட்டு அடுக்குடன் அதைச் சுமார் ஒரு மணி நேரமாகத் தளர்த்தினால், மதிப்பிடப்பட்ட செலவு சுமார் 45,000 cat qubit-களாக உயர்கிறது.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="கட்டுரைச் சுருக்கம்">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Superconducting cat qubit-களில் Shor வழிமுறைக்கான தொகுக்கப்பட்ட, முழுமையான மதிப்பீடு RSA-2048-க்குச் சுமார் 611,000 cat qubit-களையும் 1.25 மணி நேரத்தையும் தருகிறது. இடைநிலை அளவுகோலான FFDLP-512-க்குச் சுமார் 6,700 cat qubit-களும் 21 நிமிடங்களும் தேவை. Distance-3 bit-flip குறியீட்டைக் கூடுதல் concatenation அடுக்காகப் பயன்படுத்தி, bit-flip தேவையைச் சுமார் 100 ஆண்டுகளிலிருந்து சுமார் ஒரு மணி நேரமாகத் தளர்த்தினால், RSA-2048-இன் செலவு சுமார் 45,000 cat qubit-களாக உயரும் என மதிப்பிடப்படுகிறது.</p>
 <p class="post-lead-heading"><strong>முக்கியக் குறிப்புகள்</strong></p>

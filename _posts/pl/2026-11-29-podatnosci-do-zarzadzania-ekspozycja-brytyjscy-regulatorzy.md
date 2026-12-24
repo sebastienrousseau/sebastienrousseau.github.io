@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wspólna publikacja PRA, FCA i Banku Anglii z 19 listopada 2026 r. dowodzi, że AI obniża koszt, umiejętności i czas, jakich atakujący potrzebują do wykrycia i wykorzystania podatności, więc firmy muszą przejść od tradycyjnego zarządzania podatnościami do ciągłego zarządzania ekspozycją i nauczyć się działać w tempie maszyn.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority i Bank Anglii wspólnie opublikowały skuteczne praktyki zarządzania cyberodpornością i ryzykami związanymi ze sztuczną inteligencją. Praktyki te nie należą do formalnych oczekiwań regulatorów, ale opisują zmianę: AI obniża koszt, umiejętności i czas potrzebne atakującym, więc kluczowym wyzwaniem dla firm staje się priorytetyzacja, walidacja, usuwanie skutków i odtwarzanie po zagrożeniach w tempie maszyn, począwszy od identyfikacji własnych ekspozycji.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

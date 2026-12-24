@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **DBS- och EY-studien av 422 finansledare pekar på en treasuryfunktion som inte längre kan drivas från en enda bankmodell, valuta eller betalningsräls. Det starkaste beviset är hur ledare nu delar upp beslut om likviditet, valuta och bankrelationer per korridor, och hur många som redan håller mer än en valuta.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En studie som DBS beställt och EY genomfört, med 422 ledare på 11 marknader, visar att komplexiteten i treasury ökar på flera fronter samtidigt. Ledare bedömer nu likviditet, valuta och bankbehov korridor för korridor. Den framtida operativa modellen bygger på flera valutor, flera instrument och flera betalningssätt, och ledare vill att bankerna agerar som partner som erbjuder överblick, uppkoppling och rådgivning.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

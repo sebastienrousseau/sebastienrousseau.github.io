@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # L'indice de résilience bancaire post-quantique en 2026 : EO 14409, échéances mondiales et agilité cryptographique fiduciaire
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> La migration vers la cryptographie post-quantique (PQC) a franchi son point de non-retour. Avec l'Executive Order 14409 américain signé le 22 juin 2026 et l'ANSSI française fixant une échéance ferme à 2030, l'arrêt de la certification des produits non-PQC dès 2027, l'agilité cryptographique n'est plus une ambition technique. C'est un mandat réglementaire. Cet indice transforme ce mandat en un scorecard 0–5 destiné au conseil, réparti sur cinq couches auditables.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

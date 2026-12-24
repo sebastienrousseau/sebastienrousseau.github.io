@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Survei Bank of England dan FCA menunjukkan perusahaan keuangan Inggris membeli porsi AI yang terus membesar, termasuk sebagian besar sistem bermaterialitas tinggi mereka, dan memahami sistem yang dibeli itu terutama lewat jaminan vendor dan kontrak, bukan lewat pemahaman mendalam yang mereka miliki atas apa yang mereka bangun sendiri.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Survei keempat Bank of England dan Financial Conduct Authority tentang AI dan machine learning di jasa keuangan Inggris melaporkan penggunaan yang lebih luas, pergeseran ke AI generatif, agen yang tersebar luas tetapi sebagian besar bersifat memberi saran, dan porsi sistem pihak ketiga yang terus naik. Implementasi pihak ketiga kini mencakup 53% sistem AI bermaterialitas tinggi, naik dari 35% pada 2024. Untuk sistem tersebut, perusahaan terutama mengandalkan jaminan vendor dan kontrak, dan pengawasan AI pihak ketiga adalah area ketidakpastian tata kelola atau tantangan implementasi yang paling sering dilaporkan.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **התשלומים הסיטונאיים כבר ממוכנים. מה שחסר להם הוא דרך מבוקרת להאציל את ההחלטות שסביבם, ובכך, יותר מאשר בביצוע מהיר יותר, טמון הטיעון בעד תשלומים סוכניים.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
 <p class="post-lead-tldr"><strong>בקצרה.</strong> תשלום סוכני מוגדר על ידי סמכות החלטה מואצלת, לא על ידי ביצוע אוטומטי בלבד. הנייר של Deutsche Bank ו-Ant Digital Technologies שעליו מבוסס מאמר זה בוחן שלושה תרחישי שימוש סיטונאיים, מתייחס לערכם כהשערות שיש לבחון, ומתעקש שבקרות בלתי תלויות, ולא הסוכן, יכריעו אם פעולה רשאית להתקדם. האימוץ המוסדי עדיין נמצא בשלב מוקדם.</p>
 <p class="post-lead-heading"><strong>עיקרי הדברים</strong></p>

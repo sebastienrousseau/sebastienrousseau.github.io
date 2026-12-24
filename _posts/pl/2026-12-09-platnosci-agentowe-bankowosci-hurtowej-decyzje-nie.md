@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Płatności hurtowe są już zautomatyzowane. Brakuje im kontrolowanego sposobu delegowania decyzji, które je otaczają, i to właśnie, bardziej niż szybsza realizacja, przemawia za płatnościami agentowymi.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Płatność agentową definiuje delegowane uprawnienie decyzyjne, a nie sama zautomatyzowana realizacja. Raport Deutsche Bank i Ant Digital Technologies, na którym opiera się ten artykuł, analizuje trzy zastosowania w bankowości hurtowej, traktuje ich wartość jako hipotezy do sprawdzenia i podkreśla, że to niezależne mechanizmy kontrolne, a nie agent, rozstrzygają, czy dane działanie może zostać wykonane. Wdrożenia instytucjonalne są wciąż na wczesnym etapie.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

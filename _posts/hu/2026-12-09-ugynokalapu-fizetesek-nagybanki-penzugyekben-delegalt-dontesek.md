@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A nagybanki fizetések már ma is automatizáltak. Ami hiányzik, az a körülöttük meghozott döntések ellenőrzött delegálásának módja, és ez, nem a gyorsabb végrehajtás, az ügynökalapú fizetések valódi érve.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Az ügynökalapú fizetést a delegált döntési jogkör határozza meg, nem pusztán az automatizált végrehajtás. A Deutsche Bank és az Ant Digital Technologies cikk alapjául szolgáló tanulmánya három nagybanki felhasználási esetet vizsgál, azok értékét tesztelendő hipotézisként kezeli, és ragaszkodik ahhoz, hogy független kontrollok, nem pedig az ügynök döntsék el, hogy egy művelet végrehajtható-e. Az intézményi bevezetés még korai szakaszban jár.</p>
 <p class="post-lead-heading"><strong>A legfontosabb tanulságok</strong></p>

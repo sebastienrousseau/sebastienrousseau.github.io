@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Các bộ phận ngân quỹ đã mất một thập kỷ số hóa thanh toán, nhưng chỉ 39% mô tả hệ thống của mình là tự động hóa phần lớn hoặc hoàn toàn, và chính khoảng trống đó sẽ quyết định ai thắng, ai thua trong cuộc đua thanh khoản thời gian thực, xuyên biên giới và bền vững.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> 87% tổ chức cho biết đã tự động hóa ngân quỹ ở một mức độ nào đó, nhưng chỉ 39% coi hệ thống của mình là tự động hóa phần lớn hoặc hoàn toàn, và xử lý thủ công là điểm nghẽn lớn nhất trong thanh toán theo khảo sát 107 người trả lời của J.P. Morgan và ASUG. Bước chuyển sang thanh khoản thời gian thực, xuyên biên giới và bền vững phụ thuộc vào việc lấp khoảng trống đó, trong khi giao dịch nhanh hơn đồng nghĩa với rủi ro lớn hơn và gian lận dựa trên AI đang gia tăng.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

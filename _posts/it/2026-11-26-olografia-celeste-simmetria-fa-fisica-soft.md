@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'olografia celeste propone che la matrice S gravitazionale in spazio piatto sia un correlatore di una teoria di campo conforme bidimensionale, e l'argomento più forte per prendere sul serio questa proposta è che simmetrie, teoremi soft ed effetti memoria osservabili raccontavano già la stessa storia prima che qualcuno scrivesse la dualità.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
 <p class="post-lead-tldr"><strong>In breve.</strong> L'olografia celeste propone una dualità tra la matrice S gravitazionale e i correlatori di una teoria di campo conforme sulla sfera celeste. La motivazione viene dalle simmetrie asintotiche, equivalenti agli effetti memoria e ai teoremi soft. Le ampiezze celesti si trasformano come correlatori di una CFT, i loro poli e residui portano informazione fisica, e le identità di Ward forniscono relazioni di ricorrenza per i dati collineari. Le questioni sperimentali sulla memoria di spin e sulla memoria di colore restano aperte.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>

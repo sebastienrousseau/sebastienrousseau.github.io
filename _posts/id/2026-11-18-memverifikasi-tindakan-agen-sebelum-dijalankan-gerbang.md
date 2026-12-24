@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Sebagian besar loop agen menjalankan panggilan alat begitu model mengusulkannya. Hasil JevAct menunjukkan bahwa titik pemeriksaan berbasis probabilitas yang murah, ditempatkan tepat sebelum eksekusi, dapat membuat agen pengguna alat lebih andal, meski besarnya peningkatan sangat bervariasi antar-benchmark.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct adalah kerangka verifikasi runtime yang mencegat tindakan agen tertentu sebelum eksekusi dan mengembalikan umpan balik terarah untuk revisi yang dibatasi. Kerangka ini menggabungkan pemeriksaan yang dapat dieksekusi atas status alat dengan model keputusan prefill-only bernama Kev. Dibandingkan dengan harness ReAct yang memakai LLM agen yang sama, kedelapan agen yang diuji di Telecom meningkat pada keberhasilan setidaknya-sekali maupun keberhasilan tiga kali jalan, dan kesembilan agen di BFCL meningkat pada keberhasilan tiga kali jalan, meski hasil setidaknya-sekali mereka bervariasi; efek di Airline lebih kecil dan berbeda-beda per agen.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

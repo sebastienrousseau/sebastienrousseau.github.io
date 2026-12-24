@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Treasuryteams digitaliseren al tien jaar hun betalingsverkeer, maar slechts 39% omschrijft zijn systemen als grotendeels of volledig geautomatiseerd, en juist in die kloof wordt realtime, grenzeloze en veerkrachtige liquiditeit gewonnen of verloren.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% van de organisaties meldt enige automatisering in treasury, maar slechts 39% noemt zijn systemen grotendeels of volledig geautomatiseerd, en handmatige verwerking is het grootste knelpunt in betalingsverkeer volgens een enquête van J.P. Morgan en ASUG onder 107 respondenten. De verschuiving naar realtime, grenzeloze en veerkrachtige liquiditeit hangt af van het dichten van die kloof, terwijl snellere transacties meer risico meebrengen en AI-gedreven fraude toeneemt.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

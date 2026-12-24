@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **A Model Context Protocol a támadó által irányított szöveget egyenesen a modellnek adja át, és egy 12 keretrendszert és 18 modellt átfogó, keretrendszereken átívelő mérés azt mutatja, hogy egyedül a modell áll az útjában, nem a keretrendszer.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> Egy "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" című mérési tanulmány 9720 tesztcellát futtatott le 12 keretrendszeren, 18 modellen és 45 támadási forgatókönyvön. Összesen 22,9%-os támadási sikerarányt talált, egyik keretrendszer kódjában sem volt szándékos védelem, a modellenkénti eredmények pedig 0,4% és 49,7% között szóródtak. Egy regex-alapú szkenner segít, de csak részben. A gyártóknak küldött mind az öt koordinált sebezhetőség-bejelentést elutasították.</p>
 <p class="post-lead-heading"><strong>A legfontosabb tanulságok</strong></p>

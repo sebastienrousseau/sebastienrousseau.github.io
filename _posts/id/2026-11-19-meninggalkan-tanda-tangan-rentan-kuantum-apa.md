@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 memperlakukan peralihan ke kriptografi pascakuantum sebagai program rekayasa yang panjang dan tidak merata, bukan satu kali peralihan, dan pembahasannya tentang tanda tangan digital menunjukkan alasannya: algoritma lama semuanya rentan terhadap Shor's Algorithm, algoritma baru hadir dalam beberapa bentuk berbeda, dan sejarah migrasi kriptografi menunjukkan pekerjaan ini memakan waktu satu hingga dua dekade.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Laporan Internal NIST, NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", menjabarkan bagaimana organisasi akan beralih dari algoritma rentan-kuantum ke algoritma tanda tangan digital dan skema pembentukan kunci pascakuantum. Secara historis, perjalanan dari standardisasi hingga integrasi penuh dapat memakan waktu 10 hingga 20 tahun, dan ancaman "harvest now, decrypt later" (kumpulkan sekarang, dekripsi nanti) adalah salah satu alasan utama transisi ini mendesak. Untuk tanda tangan, FIPS 204 (ML-DSA) dan FIPS 205 (SLH-DSA) adalah standar yang tahan kuantum, dengan FIPS turunan FALCON sedang dikembangkan.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>

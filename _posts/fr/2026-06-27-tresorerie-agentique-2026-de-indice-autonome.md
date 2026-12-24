@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Trésorerie agentique 2026 : de l'Indice de trésorerie autonome aux copilotes de qualité production
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> Les copilotes agentiques de trésorerie passent de pilotes contrôlés à la production en 2026. Le schéma se répète dans les trésoreries CIB : les agents lisent des données de trésorerie ISO 20022, appellent des outils délimités et rééquilibrent la liquidité à l'intérieur de bandes de politique, entourés des contrôles SR 11-7, DORA et EU AI Act.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

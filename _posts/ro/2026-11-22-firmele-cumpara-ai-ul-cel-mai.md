@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Sondajul Bank of England și FCA arată că firmele financiare din UK cumpără o parte tot mai mare din AI-ul lor, inclusiv majoritatea sistemelor cu materialitate ridicată, și înțeleg aceste sisteme cumpărate mai ales prin asigurările furnizorului și prin contracte, nu prin cunoașterea aprofundată pe care o au asupra a ceea ce construiesc singure.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
 <p class="post-lead-tldr"><strong>Pe scurt.</strong> Al patrulea sondaj al Bank of England și al Financial Conduct Authority privind AI și învățarea automată în serviciile financiare din UK raportează o utilizare mai largă, o deplasare spre AI generativ, agenți răspândiți, dar mai ales consultativi, și o pondere în creștere a sistemelor de la terți. Implementările terților reprezintă acum 53% din sistemele AI cu materialitate ridicată, față de 35% în 2024. Pentru aceste sisteme, firmele se bazează în principal pe asigurările furnizorului și pe contracte, iar supravegherea AI de la terți a fost zona cel mai des raportată de incertitudine în guvernanță sau de dificultate de implementare.</p>
 <p class="post-lead-heading"><strong>Idei principale</strong></p>

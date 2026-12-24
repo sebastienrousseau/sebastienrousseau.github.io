@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Một tác vụ đơn lẻ bị giới hạn bởi năng lực mô hình, nhưng đa nhiệm bị giới hạn bởi sự chú ý của con người, và lời giải là một kiến trúc chứ không phải một mô hình tốt hơn.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Các tác nhân phổ biến hiện nay coi một phiên biệt lập là đơn vị công việc, nên con người rốt cuộc trở thành bộ lập lịch cho các tác vụ song song. Các tác giả đề xuất Super-agent: một thực thể liên tục duy nhất xây trên kiến trúc hai tầng, với tầng Router tồn tại lâu dài xử lý mọi tương tác với con người và tầng Worker cách ly ngữ cảnh chạy các tác vụ đồng thời.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

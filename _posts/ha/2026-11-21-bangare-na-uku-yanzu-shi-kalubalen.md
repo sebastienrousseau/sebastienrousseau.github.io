@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Amfani da AI a tsakanin kamfanonin kuɗi na UK da aka yi wa binciken ya kai 86%, amma alƙaluman da suka fi muhimmanci suna ƙarƙashin kanun labarin: ɓangare na uku (third parties) yanzu suna samar da fiye da rabin tsarin high-materiality, kuma sa ido a kansu shi ne ƙalubalen gudanarwa (governance) da kamfanoni suka fi ambata.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
 <p class="post-lead-tldr"><strong>A taƙaice.</strong> A binciken Bank of England da FCA na 2026, 86% na waɗanda suka amsa sun ce suna amfani da AI, sama da 75% a 2024. Aiwatarwar ɓangare na uku (third-party implementations) ta kai 53% na tsarin AI na high-materiality, sama da 35%, kuma sa ido kan tsarin AI na ɓangare na uku shi ne fannin rashin tabbas na gudanarwa ko ƙalubalen aiwatarwa da aka fi ambata. Agents sun yaɗu, amma 2% kaɗai na waɗanda suka amsa sun ce suna da agents masu cikakken 'yancin kai (broad autonomy).</p>
 <p class="post-lead-heading"><strong>Muhimman darussa</strong></p>

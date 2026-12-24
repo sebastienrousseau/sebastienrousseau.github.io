@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **대부분의 에이전트 루프는 모델이 도구 호출을 제안하는 즉시 실행합니다. JevAct의 결과는 실행 직전에 두는 저비용의 확률 기반 검문 지점이 도구를 쓰는 에이전트의 신뢰성을 높일 수 있음을 시사하지만, 그 효과는 벤치마크에 따라 크게 다릅니다.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> JevAct는 선택된 에이전트 행동을 실행 전에 가로채고, 제한된 횟수의 수정을 위한 표적 피드백을 돌려주는 런타임 검증 프레임워크입니다. 도구 상태에 대한 실행 가능한 검사와 Kev라는 prefill 전용 결정 모델을 결합합니다. 동일한 에이전트 LLM을 쓰는 ReAct 하네스와 비교했을 때, Telecom에서 시험한 에이전트 8개 모두가 최소 1회 성공률과 3회 연속 성공률에서 개선되었고, BFCL에서는 9개 모두가 3회 연속 성공률에서 개선되었지만 최소 1회 성공률은 엇갈렸습니다. Airline에서는 효과가 더 작고 에이전트마다 달랐습니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

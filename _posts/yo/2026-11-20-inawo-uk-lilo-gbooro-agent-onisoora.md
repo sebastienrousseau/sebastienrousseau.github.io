@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ìdá mẹ́rìndínlàádọ́rùn-ún nínú ọgọ́rùn-ún (86%) àwọn ilé-iṣẹ́ tí a ṣe ìwádìí wọn ló ń lo AI báyìí, ṣùgbọ́n àwọn nọ́mbà tí ó sọ̀rọ̀ jù wà nísàlẹ̀ àkọlé yẹn: ọ̀pọ̀ jùlọ agent tí a ti gbé kalẹ̀ ń gbani nímọ̀ràn dípò kí wọ́n ṣe ìgbésẹ̀, àwọn olùpèsè láti òde ń pèsè ìpín tí ń pọ̀ sí i nínú àwọn ètò tí ó ṣe pàtàkì jùlọ, àbójútó àwọn olùpèsè wọ̀nyí sì ni ìpèníjà governance tí àwọn ilé-iṣẹ́ ń ròyìn jùlọ.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Nínú ìwádìí 2026 tí ó kan ilé-iṣẹ́ 196, 86% ròyìn pé àwọn ń lo AI, láti 75% ní 2024. Generative AI jẹ́ 56% àwọn ètò tí a ròyìn, 80% àwọn olùdáhùn ìwádìí kíkún ń lo agent fún ìrànlọ́wọ́ ìpinnu, 2% péré ló sì ń lo agent tí ó ní òmìnira gbòòrò. Ìmúṣẹ third-party jẹ́ 53% àwọn ètò high-materiality, láti 35%, nígbà tí ìdajì àwọn ilé-iṣẹ́ péré ló ròyìn ìmójútó tí ń lọ lọ́wọ́.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wholesale-betalningar är redan automatiserade. Det som saknas är ett kontrollerat sätt att delegera besluten runt dem, och det, mer än snabbare exekvering, är argumentet för agentiska betalningar.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En agentisk betalning definieras av delegerad beslutsbefogenhet, inte bara av automatiserad exekvering. Rapporten från Deutsche Bank och Ant Digital Technologies som ligger bakom den här artikeln granskar tre användningsfall inom wholesale, behandlar värdet i dem som hypoteser att pröva och slår fast att oberoende kontroller, inte agenten, avgör om en åtgärd får genomföras. Den institutionella användningen befinner sig fortfarande i ett tidigt skede.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Nghiên cứu của DBS và EY với 422 lãnh đạo tài chính cho thấy chức năng ngân quỹ không còn vận hành được bằng một mô hình ngân hàng, một đồng tiền hay một đường ray thanh toán duy nhất. Bằng chứng rõ nhất là cách các lãnh đạo nay tách quyết định về thanh khoản, FX và ngân hàng theo từng hành lang, và số lượng doanh nghiệp đã nắm giữ nhiều hơn một đồng tiền.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Một nghiên cứu do DBS đặt hàng và EY thực hiện, bao quát 422 lãnh đạo tại 11 thị trường, cho thấy độ phức tạp của ngân quỹ đang tăng trên nhiều mặt trận cùng lúc. Các lãnh đạo nay đánh giá nhu cầu thanh khoản, FX và ngân hàng theo từng hành lang. Mô hình vận hành tương lai là đa tiền tệ, đa công cụ và đa phương thức, và các lãnh đạo muốn ngân hàng đóng vai trò đối tác mang lại khả năng quan sát, kết nối và tư vấn.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

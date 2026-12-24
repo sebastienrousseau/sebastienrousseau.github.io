@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Britští regulátoři popsali efektivní postupy pro kybernetické riziko spojené s kvantovým počítáním a jejich hlavní sdělení zní: řízení tohoto rizika vyžaduje víc než přechod na nové kryptografické algoritmy. Vyžaduje inventář, plán, odpovědné vlastníky a víceletý horizont.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> PRA, FCA a Bank of England 19. listopadu 2026 společně zveřejnily efektivní postupy pro řízení kybernetického rizika spojeného s kvantovým počítáním. Nejsou součástí formálních očekávání regulátorů, ale popisují jasný oblouk: řízení a strategie, kryptografický inventář a analýza rizik, etapová migrace, poté testování, koordinace se třetími stranami a průběžný monitoring. Publikace tuto práci označuje za trvalou činnost, nikoli jednorázové migrační cvičení.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Celestial holography dábàá pé gravitational S-matrix ní flat space jẹ́ correlator nínú conformal field theory oníwọ̀n méjì. Ẹ̀rí tó lágbára jùlọ fún gbígba àbá yìí ní pàtàkì ni pé symmetries, soft theorems àti memory effects tí a lè rí ti ń sọ ìtàn kan náà kí ẹnikẹ́ni tó kọ duality náà sílẹ̀.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Celestial holography dábàá duality láàárín gravitational S-matrix àti àwọn correlator nínú conformal field theory lórí celestial sphere. Ìwúrí rẹ̀ wá láti asymptotic symmetries, tí wọ́n bá memory effects àti soft theorems dọ́gba. Celestial amplitudes ń yí padà bí CFT correlators, àwọn pole àti residue wọn gbé ìsọfúnni físíìsì, Ward identities sì ń fúnni ní recursion relations fún collinear data. Àwọn ìbéèrè àdánwò nípa spin memory àti colour memory ṣì wà ní ṣíṣí.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>

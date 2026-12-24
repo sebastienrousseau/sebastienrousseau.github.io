@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Ayon sa isang end-to-end na pagtatantiya ng resources para i-factor ang RSA-2048 sa superconducting cat qubits, mga 611,000 cat qubit at 1.25 oras ang kailangan kapag ipinagpalit ang espasyo sa oras. Katumbas ng mga 100 taon na bit-flip time ang palagay nitong walang bit-flip; kapag niluwagan ito sa mga isang oras gamit ang dagdag na code layer, tumataas ang tinantiyang gastos sa mga 45,000 cat qubit.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ayon sa isang compiled at end-to-end na pagtatantiya ng Shor's algorithm sa superconducting cat qubits, mga 611,000 cat qubit at 1.25 oras ang kailangan para sa RSA-2048. Ang isang intermediate benchmark, ang FFDLP-512, ay nangangailangan ng mga 6,700 cat qubit at 21 minuto. Kapag niluwagan ang bit-flip requirement mula sa mga 100 taon patungo sa mga isang oras, gamit ang distance-3 bit-flip code bilang dagdag na concatenation layer, tinatantiyang tataas ang gastos ng RSA-2048 sa mga 45,000 cat qubit.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

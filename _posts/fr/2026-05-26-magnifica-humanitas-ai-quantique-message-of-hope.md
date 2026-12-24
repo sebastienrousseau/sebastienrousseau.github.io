@@ -87,7 +87,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> Le 25 mai 2026, le Pape Léon XIV publie <em>Magnifica Humanitas</em>, la première encyclique pontificale consacrée à l'IA. Lue depuis l'industrie technologique comme cadre éthique plutôt que comme doctrine, elle prolonge chaque inquiétude morale qui a accompagné le train, l'automobile, le nucléaire et l'internet, et aboutit, honnêtement, à l'espérance.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

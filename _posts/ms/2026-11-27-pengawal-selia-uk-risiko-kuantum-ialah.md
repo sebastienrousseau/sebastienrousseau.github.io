@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Pengawal selia UK telah menggariskan amalan berkesan bagi risiko siber berkaitan kuantum, dan mesej terasnya jelas: mengurus risiko ini menuntut lebih daripada menerima pakai algoritma kriptografi baharu. Ia memerlukan inventori, pelan, pemilik yang bertanggungjawab dan pandangan berbilang tahun.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Pada 19 November 2026, PRA, FCA dan Bank of England menerbitkan secara bersama amalan berkesan untuk mengurus risiko siber berkaitan kuantum. Amalan ini bukan sebahagian daripada jangkaan formal pengawal selia, tetapi ia menggariskan lengkok yang jelas: tadbir urus dan strategi, inventori kriptografi dan analisis risiko, migrasi berperingkat, kemudian pengujian, penyelarasan pihak ketiga dan pemantauan berterusan. Penerbitan itu menyifatkan kerja ini sebagai aktiviti berterusan, bukan latihan migrasi sekali sahaja.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

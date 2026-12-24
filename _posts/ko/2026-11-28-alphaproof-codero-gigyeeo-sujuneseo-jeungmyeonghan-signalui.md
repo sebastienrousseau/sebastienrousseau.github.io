@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof Code는 AI 에이전트 팀을 활용해 libsignal에 대해 기계로 검사된 Lean 증명 약 630만 줄을 작성했으며, 이 증명들이 다루는 대상은 수정하지 않은 컴파일된 바이너리 그 자체입니다.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Code는 실제 소프트웨어의 형식 명세와 검증을 위한 멀티 에이전트 프레임워크입니다. Signal 프로토콜의 참조 구현인 libsignal에 적용한 결과, 신뢰되는 명세와 AArch64 의미론 약 2만 7,000줄을 토대로 약 630만 줄의 Lean 증명이 만들어졌습니다. 증명은 양자내성 PQXDH 핸드셰이크와 Triple Ratchet을 다룹니다. 주목할 부분은 신뢰 모델입니다. 에이전트는 신뢰받지 않고, Lean 커널이 심판을 맡으며, 사람이 검토한 명세가 핵심입니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

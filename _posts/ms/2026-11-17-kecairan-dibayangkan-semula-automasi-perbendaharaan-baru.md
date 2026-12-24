@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Pasukan perbendaharaan telah menghabiskan sedekad mendigitalkan pembayaran, namun hanya 39% menyifatkan sistem mereka sebagai sebahagian besarnya atau sepenuhnya automatik, dan jurang itulah tempat kecairan masa nyata, tanpa sempadan dan berdaya tahan akan dimenangi atau hilang.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 87% organisasi melaporkan sedikit sebanyak automasi perbendaharaan, tetapi hanya 39% menyifatkan sistem mereka sebagai sebahagian besarnya atau sepenuhnya automatik, dan pemprosesan manual ialah titik kesakitan pembayaran terbesar dalam tinjauan J.P. Morgan dan ASUG terhadap 107 responden. Peralihan ke arah kecairan masa nyata, tanpa sempadan dan berdaya tahan bergantung pada penutupan jurang itu, sementara transaksi yang lebih pantas membawa risiko yang lebih besar dan penipuan dipacu AI semakin meningkat.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

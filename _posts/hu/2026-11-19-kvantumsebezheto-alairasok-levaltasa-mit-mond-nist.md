@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **A NIST IR 8547 a posztkvantum-kriptográfiára való átállást hosszú, egyenetlen mérnöki programként kezeli, nem egyetlen átkapcsolásként, és a digitális aláírások tárgyalása megmutatja, miért: a régi algoritmusok mind sebezhetők a Shor-algoritmussal szemben, az újak többféle formában érkeznek, a kriptográfiai migrációk története szerint pedig a munka egy-két évtizedig tart.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
 <p class="post-lead-tldr"><strong>Röviden.</strong> A NIST IR 8547 jelű belső jelentés (NIST Internal Report), a „Transition to Post-Quantum Cryptography Standards”, leírja, hogyan állnak át a szervezetek a kvantumsebezhető algoritmusokról a posztkvantum digitális aláíró algoritmusokra és kulcsmegállapodási sémákra. A szabványosítástól a teljes integrációig vezető út a múltban 10–20 évig is eltarthatott, és a „harvest now, decrypt later” (gyűjtsd most, fejtsd vissza később) fenyegetés az egyik fő oka annak, hogy az átállás sürgős. Az aláírásoknál a FIPS 204 (ML-DSA) és a FIPS 205 (SLH-DSA) a kvantumálló szabványok, egy FALCON-alapú FIPS pedig fejlesztés alatt áll.</p>
 <p class="post-lead-heading"><strong>Főbb tanulságok</strong></p>

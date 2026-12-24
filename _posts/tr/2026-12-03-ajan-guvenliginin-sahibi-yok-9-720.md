@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Model Context Protocol, saldırganın kontrol ettiği metni doğrudan modele iletiyor; 12 çatı ve 18 modeli kapsayan çapraz bir ölçüm, önünde duran tek engelin çatı değil model olduğunu gösteriyor.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
 <p class="post-lead-tldr"><strong>Özetle.</strong> "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study" başlıklı bir ölçüm çalışması, 12 çatı, 18 model ve 45 saldırı senaryosunda 9.720 test hücresi çalıştırdı. Genel saldırı başarı oranı %22,9 çıktı; hiçbir çatının kodunda bilinçli bir savunma bulunmadı ve model düzeyindeki sonuçlar %0,4 ile %49,7 arasında değişti. Bir regex tarayıcı yardımcı oluyor, ama yalnızca kısmen. Üreticilere yapılan beş koordineli ifşanın beşi de reddedildi.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>

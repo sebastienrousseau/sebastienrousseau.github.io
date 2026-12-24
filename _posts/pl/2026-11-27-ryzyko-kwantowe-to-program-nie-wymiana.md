@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Brytyjscy regulatorzy opisali dobre praktyki zarządzania ryzykiem cybernetycznym związanym z obliczeniami kwantowymi, a ich główne przesłanie brzmi: to coś więcej niż wdrożenie nowych algorytmów kryptograficznych. Potrzebny jest inwentarz, plan, odpowiedzialni właściciele i horyzont wieloletni.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 19 listopada 2026 r. PRA, FCA i Bank Anglii wspólnie opublikowały dobre praktyki zarządzania ryzykiem cybernetycznym związanym z obliczeniami kwantowymi. Nie należą one do formalnych oczekiwań regulatorów, ale wyznaczają czytelną ścieżkę: ład korporacyjny i strategia, inwentarz kryptograficzny i analiza ryzyka, etapowa migracja, a na końcu testy, koordynacja ze stronami trzecimi i stały monitoring. Publikacja nazywa tę pracę działaniem ciągłym, a nie jednorazowym projektem migracyjnym.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

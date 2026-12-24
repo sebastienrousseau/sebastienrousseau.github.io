@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Společná publikace PRA, FCA a Bank of England z 19. listopadu 2026 tvrdí, že AI snižuje náklady, dovednosti a čas, které útočníci potřebují k odhalení a zneužití zranitelností, a firmy se proto musí posunout od tradičního řízení zranitelností k průběžnému řízení expozice a naučit se jednat rychlostí strojů.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Prudential Regulation Authority, Financial Conduct Authority a Bank of England společně zveřejnily osvědčené postupy pro řízení kybernetické odolnosti a rizik souvisejících s umělou inteligencí. Tyto postupy nejsou součástí formálních očekávání regulátorů, popisují však posun: AI snižuje náklady, dovednosti a čas, které útočníci potřebují, takže klíčovou výzvou pro firmy se stává prioritizace, validace, náprava a obnova po hrozbách rychlostí strojů, počínaje identifikací vlastních expozic.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>

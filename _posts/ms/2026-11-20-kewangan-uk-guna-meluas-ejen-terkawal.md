@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Lapan puluh enam peratus firma yang ditinjau kini menggunakan AI, tetapi angka yang lebih bermakna terletak di bawah tajuk utama itu: kebanyakan ejen yang digunakan memberi nasihat, bukan bertindak, pembekal luar membekalkan bahagian yang semakin besar daripada sistem yang paling penting, dan pengawasan terhadap pembekal tersebut ialah cabaran tadbir urus yang paling kerap dilaporkan firma.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Dalam tinjauan 2026 terhadap 196 firma, 86% melaporkan penggunaan AI, naik daripada 75% pada 2024. AI generatif membentuk 56% daripada sistem yang dilaporkan, 80% responden tinjauan penuh menjalankan ejen sokongan keputusan, dan hanya 2% menggunakan ejen berautonomi luas. Pelaksanaan pihak ketiga merangkumi 53% sistem materialiti tinggi, naik daripada 35%, manakala pemantauan berterusan dilaporkan oleh hanya kira-kira separuh firma.</p>
 <p class="post-lead-heading"><strong>Perkara utama</strong></p>

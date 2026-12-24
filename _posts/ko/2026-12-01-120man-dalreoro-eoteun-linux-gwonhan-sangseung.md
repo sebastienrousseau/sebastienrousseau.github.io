@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **차세대 사이버 모델을 기반으로 한 자동화 파이프라인이 단 한 번의 실행으로 Linux 로컬 권한 상승 취약점 948건을 검증하고 패치를 생성했습니다. API 비용은 120만 달러입니다. 눈에 띄는 숫자는 발견 건수가 아닙니다. 발견이 더 이상 어려운 단계가 아니게 되었다는 점입니다.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
 <p class="post-lead-tldr"><strong>요약.</strong> 5단계로 구성된 연구 프로토타입이 Linux 커널 코드베이스의 약 7%를 스캔하고, 취약점 1,724건을 동적으로 재현했으며, 로컬 권한 상승 익스플로잇 948건을 만들어 냈습니다. 비용은 API 크레딧 1,213,430달러, 익스플로잇 1건당 1,279달러입니다. 모든 결과는 메인테이너에게 전달되기 전에 인간 보안 연구자가 검토합니다. 저자들은 이제 패치 자동 생성이 필수적이며, 패치되지 않은 시스템은 자원이 풍부한 공격자에게 기능적으로 root와 동등하다고 보아야 한다고 주장합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>

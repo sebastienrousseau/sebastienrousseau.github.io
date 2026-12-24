@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Paiements agentiques en banque : consentement, responsabilité et nouvelle UX en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Les paiements agentiques ne relèvent plus du concept en 2026 : Mastercard et Rabobank ont exécuté aux Pays-Bas une transaction réelle dans laquelle un agent IA a initié le paiement via Mastercard Agent Pay sans jamais accéder aux données carte. Les mandats cryptographiques de type AP2, ainsi que x402, A2A, MCP et MPP, s'imposent comme la couche protocolaire, tandis que l'EFTA, la Regulation E et le droit britannique des services de paiement n'ont pas encore été mis à jour pour les transactions par agent autonome. Les banques ont désormais besoin d'une architecture consentement + identité + responsabilité qui produise une preuve pré-règlement, et non une défense rétrospective en contestation.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

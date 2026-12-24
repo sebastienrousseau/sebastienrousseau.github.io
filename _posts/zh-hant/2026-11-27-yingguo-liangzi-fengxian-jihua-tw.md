@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **英國監理機關已就量子相關網路風險提出有效實務，核心訊息是：管理這項風險不只是採用新的密碼演算法，還需要一份清冊、一套計畫、負有當責的負責人，以及跨越多年的視野。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 2026 年 11 月 19 日，PRA、FCA 與英格蘭銀行聯合發布管理量子相關網路風險的有效實務。這些實務不屬於監理機關的正式期望，但描繪出一條清楚的路徑：治理與策略、密碼清冊與風險分析、分階段遷移，接著是測試、第三方協調與持續監控。該文件把這項工作定位為一項持續性活動，而不是一次性的遷移作業。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Het onderzoek van DBS en EY onder 422 financieel leiders laat een treasuryfunctie zien die niet meer vanuit één bankmodel, één valuta of één betaalinfrastructuur te sturen is. Het sterkste bewijs: leiders splitsen beslissingen over liquiditeit, FX en bankieren nu per corridor op, en velen houden al meer dan één valuta aan.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Een onderzoek in opdracht van DBS en uitgevoerd door EY, onder 422 leiders in 11 markten, stelt vast dat de complexiteit van treasury op meerdere fronten tegelijk toeneemt. Leiders beoordelen liquiditeit, FX en bankbehoeften nu corridor per corridor. Het toekomstige operating model is multi-valuta, multi-instrument en multimodaal, en leiders willen dat banken optreden als partners die zicht, connectiviteit en advies bieden.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

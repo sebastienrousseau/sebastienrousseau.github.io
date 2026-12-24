@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Kakayahan ng modelo ang hangganan ng iisang task, pero atensiyon ng tao ang hangganan ng multi-tasking, at arkitektura ang lunas, hindi mas mahusay na modelo.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Itinuturing ng mga mainstream na agent ang iisang hiwalay na session bilang yunit ng trabaho, kaya ang tao ang nauuwing scheduler ng mga parallel na task. Nagmumungkahi ang mga may-akda ng Super-agent: iisang tuloy-tuloy na entity na nakatayo sa two-level architecture, na may pangmatagalang Router layer na humahawak sa lahat ng interaksiyon ng tao at context-isolated na Worker layer na sabay-sabay na nagpapatakbo ng mga task.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing aral</strong></p>

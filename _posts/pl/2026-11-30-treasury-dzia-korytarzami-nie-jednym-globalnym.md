@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Badanie DBS i EY wśród 422 liderów finansów wskazuje, że treasury nie da się już prowadzić w oparciu o jeden model bankowy, jedną walutę ani jeden kanał płatności. Najmocniejszym dowodem jest to, jak liderzy dzielą dziś decyzje o płynności, FX i bankach według korytarzy oraz ilu z nich już utrzymuje więcej niż jedną walutę.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Badanie zlecone przez DBS i przeprowadzone przez EY wśród 422 liderów z 11 rynków pokazuje, że złożoność treasury rośnie jednocześnie na kilku frontach. Liderzy oceniają dziś potrzeby w zakresie płynności, FX i usług bankowych korytarz po korytarzu. Przyszły model operacyjny jest wielowalutowy, wieloinstrumentowy i wielokanałowy, a od banków liderzy oczekują roli partnera, który zapewnia przejrzystość, łączność i doradztwo.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

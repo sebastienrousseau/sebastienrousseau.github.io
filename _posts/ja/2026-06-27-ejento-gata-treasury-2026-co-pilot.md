@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # エージェント型トレジャリー 2026:自律型トレジャリー指数から本番グレードのコ・パイロットへ
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> エージェント型トレジャリー・コ・パイロットは、2026 年に統制されたパイロットから本番へと移行しています。CIB トレジャリー全体でパターンは一貫しています（エージェントは ISO 20022 のキャッシュデータを読み、境界付けされたツールを呼び出し、ポリシー帯域内で流動性をリバランスします）その周囲には SR 11-7、DORA、EU AI Act の統制が巻かれています。</p>
 <p class="post-lead-heading"><strong>主要な要点</strong></p>

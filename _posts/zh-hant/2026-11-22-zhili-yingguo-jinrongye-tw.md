@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **英格蘭銀行與 FCA 的調查顯示，英國金融機構外購的 AI 占比持續上升，其中包括多數高重大性系統；而機構理解這些外購系統，主要依靠供應商保證與合約，而非對自建系統所掌握的深入知識。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 英格蘭銀行與英國金融行為監理總署（FCA）針對英國金融服務業 AI 與機器學習的第四次調查顯示：使用更廣泛、重心轉向生成式 AI、智能體普及但多屬輔助性質，而第三方系統的占比持續上升。第三方實作如今占高重大性 AI 系統的 53%，高於 2024 年的 35%。對這些系統，機構主要依賴供應商保證與合約；而對第三方 AI 的監督，是最常被回報的治理不確定性或執行挑戰領域。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>

@@ -101,7 +101,7 @@ site_software: "Static Site Generator, Rust"
 
 # http-handle : Ingress Edge Haute Performance sans Dépendances pour la Banque en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> http-handle est un binaire Rust open source lié statiquement qui remplace Nginx et Envoy à la frontière bancaire. Il délivre 180 000 requêtes par seconde sur des nœuds ARM64 via des transferts zero-copy Linux <code>sendfile(2)</code>, applique la vérification mTLS et JWT au niveau du socket réseau avant l'exécution de tout code applicatif, négocie automatiquement HTTP/2 et HTTP/3 via ALPN, et émet des métriques OpenTelemetry nativement : le tout sans dépendances d'exécution au-delà de <code>libc</code>.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **決済は事務的なユーティリティから、銀行のテクノロジー戦略の中核へと移行しました。** 2026年のグローバル決済オペレーティングモデルは、収束する三つの力、すなわちエージェント型コマース、不可視の組込み型フロー、リアルタイム実行によって定義され、そのそれぞれが、取引銀行がどこでリスクを負い、どこで収益を得るかを再構成します。本レポートは、J.P. Morgan Payments、Global Payments、HSBC、The Payments Associationによる2026年の各展望を単一のオペレーティングモデル視点へと統合します。すなわち、G-SIBおよび地域金融機関の経営陣、財務責任者、規制当局が、モデル起点のコマース、DORA下の常時稼働流動性、BIS Project Agorá下のトークン化統合台帳、そして期日確定の2026年11月SWIFT構造化アドレス移行をどう乗り切るべきかを示します。
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点</strong> 2026年の決済ランドスケープは、メッセージング移行から、リスクと収益がリアルタイム能力によって決定される多次元オペレーティングモデルへと移行しました。四つの柱、すなわちエージェント型コマース、常時稼働財務、トークン化統合台帳、構造化データによる不正防御が、グローバル取引銀行にとっての2026年から2028年にかけての取締役会アジェンダを定義します。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

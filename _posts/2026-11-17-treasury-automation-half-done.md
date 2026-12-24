@@ -111,17 +111,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 # Liquidity Reimagined: Why Treasury Automation Is Still Only Half Done
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Only 39% of organisations call their treasury systems mostly or fully automated, says J.P. Morgan, and that gap now shapes real-time and resilient liquidity.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> 87% of organisations report some treasury automation, but only 39% call their systems mostly or fully automated, and manual processing is the biggest payments pain point in a J.P. Morgan and ASUG survey of 107 respondents. The shift towards real-time, borderless and resilient liquidity depends on closing that gap, while faster transactions bring greater risk and AI-driven fraud is rising.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>A decade of digitisation, and a number that should bother you.</strong> Payments and the wider treasury function have gone through a major period of digital transformation over the past decade.</li>
-  <li><strong>The backdrop: resilient growth, with friction.</strong> J.P.</li>
-  <li><strong>Three kinds of liquidity.</strong> Finance leaders are increasingly focusing on real-time liquidity, borderless liquidity and resilient liquidity, as well as dynamic working capital solutions.</li>
-  <li><strong>Always-on treasury, and what speed costs.</strong> Always-on treasury is a concept where funds can be moved around an organisation 24/7, based on programmable automation and solutions such as blockchain-based smart contracts.</li>
+  <li><strong>The automation gap is the story.</strong> 87% have some automation; 48% describe theirs as only partial; 39% say mostly or fully automated.</li>
+  <li><strong>Liquidity has three strands.</strong> Real-time, borderless and resilient liquidity each rest on specific tools, from API connectivity to notional pooling.</li>
+  <li><strong>Speed cuts both ways.</strong> With increased transaction speed comes greater risk, and cybercriminals are using AI to power up their fraud attempts.</li>
+  <li><strong>Real-time payment schemes are widening.</strong> UPI processes more than 640 million transactions a day, and SEPA covers 41 countries.</li>
 </ul>
-<p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-07-27-verification-of-payee-production-vop-ipr-banks-2026">Verification of Payee in Production: Nine Months of Close Matches, Bulk Files, and Unpriced Liability</a>, <a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a>, <a href="https://sebastienrousseau.com/2026-11-16-quantum-safe-readiness-epaa">From Awareness to Action: What Quantum-Safe Readiness Requires Now</a>.</p>
 </aside>
 <!-- lead-end -->
 

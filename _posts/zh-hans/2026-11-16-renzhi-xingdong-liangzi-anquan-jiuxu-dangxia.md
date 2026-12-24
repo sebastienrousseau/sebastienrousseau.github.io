@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **银行实现量子安全，靠的不是完成一份密码资产清单。路径是：任命一名问责高管，端到端追踪一条支付流程，再根据这次追踪所揭示的供应商、交易对手和共享基础设施情况，决定下一步做什么。**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
 <p class="post-lead-tldr"><strong>要点速览。</strong>新加坡和香港的监管机构正在为量子安全就绪设定期望，香港银行业在量子准备指数中仅得10分中的2.3分。EPAA新发布的白皮书认为：进展始于有人承担问责；追求详尽无遗的清单可能令工作停滞；而从发起、清算到结算完整梳理一条支付流程，能够暴露支付应用本身所掩盖的依赖关系。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Celestiale holografie stelt dat de gravitationele S-matrix in vlakke ruimtetijd een correlator is in een tweedimensionale conforme veldentheorie, en het sterkste argument om dat voorstel serieus te nemen is dat symmetrieën, zachte theorema's en waarneembare geheugeneffecten al hetzelfde verhaal vertelden voordat iemand de dualiteit opschreef.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Celestiale holografie stelt een dualiteit voor tussen de gravitationele S-matrix en correlatoren in een conforme veldentheorie op de hemelbol. De motivatie komt van asymptotische symmetrieën, die equivalent zijn aan geheugeneffecten en zachte theorema's. Celestiale amplitudes transformeren als CFT-correlatoren, hun polen en residuen dragen fysische informatie, en Ward-identiteiten leveren recursierelaties voor collineaire data. Experimentele vragen over spingeheugen en kleurgeheugen blijven open.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>

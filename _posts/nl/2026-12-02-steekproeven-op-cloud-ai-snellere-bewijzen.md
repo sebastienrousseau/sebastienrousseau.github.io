@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Cryptografische bewijzen van inferentie geven exacte garanties, maar leggen een zware last op de prover. Een protocol op basis van steekproeven ruilt wat soundness in voor bewijstijden in milliseconden, en richt zich op een aanbieder die een ander model levert dan het model dat hij adverteerde.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Klanten van AI-modellen in de cloud hebben geen garantie dat antwoorden kloppen of van het beoogde model komen. Bewijzen op basis van SNARKs kunnen die garantie geven, maar de auteurs noemen de last voor de prover onoverkomelijk. Anchuri en coauteurs stellen een protocol voor waarin de server zich met vectorcommitments op basis van Merkle-bomen vastlegt op het inferentiespoor en slechts enkele waarden opent langs willekeurig gekozen paden. Op Llama-2-7B kostte het vastleggen van het spoor 5,8 milliseconden, tegenover 388,3 seconden bewijzen voor zkLLM op dezelfde machine, met een groter bewijs en een zwakkere, expliciet benoemde veiligheidsgarantie.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>

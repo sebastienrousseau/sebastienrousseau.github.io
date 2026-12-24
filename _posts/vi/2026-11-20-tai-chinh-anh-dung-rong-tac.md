@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Tám mươi sáu phần trăm doanh nghiệp được khảo sát hiện đã dùng AI, nhưng những con số đáng nói hơn nằm bên dưới tiêu đề đó: phần lớn tác nhân được triển khai chỉ tư vấn chứ không hành động, nhà cung cấp bên ngoài đảm nhận tỷ trọng ngày càng lớn trong các hệ thống quan trọng nhất, và việc giám sát các nhà cung cấp này là thách thức quản trị mà doanh nghiệp nêu ra thường xuyên nhất.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Trong một cuộc khảo sát năm 2026 với 196 doanh nghiệp, 86% cho biết đang dùng AI, tăng từ 75% năm 2024. AI tạo sinh chiếm 56% số hệ thống được báo cáo, 80% doanh nghiệp trả lời khảo sát đầy đủ vận hành tác nhân hỗ trợ ra quyết định, và chỉ 2% triển khai tác nhân có quyền tự chủ rộng. Triển khai của bên thứ ba chiếm 53% hệ thống có mức trọng yếu cao, tăng từ 35%, trong khi chỉ khoảng một nửa doanh nghiệp báo cáo có giám sát liên tục.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>

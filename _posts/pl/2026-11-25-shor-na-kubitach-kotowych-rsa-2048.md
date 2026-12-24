@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Kompletne szacowanie zasobów potrzebnych do faktoryzacji RSA-2048 na nadprzewodzących kubitach kotowych wskazuje maszynę o około 611 000 kubitów kotowych i czasie 1,25 godziny, gdy przestrzeń wymienia się na czas. Założenie braku odwróceń bitu odpowiada czasowi odwrócenia bitu rzędu 100 lat; złagodzenie go do około jednej godziny dzięki dodatkowej warstwie kodu podnosi szacowany koszt do około 45 000 kubitów kotowych.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Skompilowane, kompletne szacowanie algorytmu Shora na nadprzewodzących kubitach kotowych daje dla RSA-2048 około 611 000 kubitów kotowych i 1,25 godziny. Pośredni benchmark, FFDLP-512, wymaga około 6 700 kubitów kotowych i 21 minut. Złagodzenie wymogu dotyczącego odwróceń bitu z około 100 lat do około jednej godziny, przy użyciu kodu korygującego odwrócenia bitu o odległości 3 jako dodatkowej warstwy konkatenacji, podnosi według szacunków koszt RSA-2048 do około 45 000 kubitów kotowych.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Thanh toán bán buôn đã được tự động hóa. Điều còn thiếu là một cách có kiểm soát để ủy quyền các quyết định xoay quanh chúng, và chính điều đó, hơn là tốc độ thực thi, mới là lý do để theo đuổi thanh toán tác nhân.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
 <p class="post-lead-tldr"><strong>Tóm lược.</strong> Một khoản thanh toán tác nhân được xác định bởi quyền quyết định được ủy quyền, không chỉ bởi việc thực thi tự động. Sách trắng của Deutsche Bank và Ant Digital Technologies làm nền cho bài viết này xem xét ba trường hợp sử dụng trong lĩnh vực bán buôn, coi giá trị của chúng là các giả thuyết cần kiểm chứng, và khẳng định rằng chính các cơ chế kiểm soát độc lập, chứ không phải tác nhân, quyết định một hành động có được phép tiến hành hay không. Việc áp dụng ở cấp tổ chức vẫn đang ở giai đoạn đầu.</p>
 <p class="post-lead-heading"><strong>Những điểm chính</strong></p>

@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Velkoobchodní platby jsou už dnes automatizované. Chybí jim kontrolovaný způsob, jak delegovat rozhodnutí, která je obklopují. Právě v tom, víc než v rychlejším provádění, spočívá argument pro agentní platby.**
 
-<!-- lead-start: manual -->
+<!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
 <p class="post-lead-tldr"><strong>Ve zkratce.</strong> Agentní platbu nedefinuje samotné automatizované provádění, ale delegovaná rozhodovací pravomoc. Studie Deutsche Bank a Ant Digital Technologies, z níž tento článek vychází, rozebírá tři velkoobchodní případy užití, jejich přínos pojímá jako hypotézy k ověření a trvá na tom, že o tom, zda akce smí proběhnout, rozhodují nezávislé kontroly, nikoli agent. Institucionální adopce je stále v rané fázi.</p>
 <p class="post-lead-heading"><strong>Hlavní závěry</strong></p>
