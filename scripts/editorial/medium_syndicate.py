@@ -223,10 +223,10 @@ def record_medium_story(
 
     resolved_pub = publication
     if not resolved_pub:
-        fm, _ = (
-            parse_frontmatter(post_path.read_text(encoding="utf-8"))
+        fm: dict[str, str] = (
+            parse_frontmatter(post_path.read_text(encoding="utf-8"))[0]
             if post_path.is_file()
-            else ({}, "")
+            else {}
         )
         resolved_pub = classify_publication(f"{fm.get('tags', '')} {fm.get('title', '')}")
 
