@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # De pain.001 à la liquidité programmable : ISO 20022 comme système nerveux autonome de la trésorerie en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> ISO 20022 n'est plus un projet de migration. En 2026, c'est le substrat de données sous la liquidité programmable, la trésorerie agentique et la bascule SWIFT MT/MX de novembre 2026 que près de la moitié des banques risquent encore de manquer.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

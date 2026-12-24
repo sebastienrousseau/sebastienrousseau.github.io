@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'holographie céleste propose que la matrice S gravitationnelle en espace plat soit un corrélateur d'une théorie conforme des champs à deux dimensions, et le meilleur argument pour prendre cette proposition au sérieux tient à ceci : symétries, théorèmes mous et effets mémoire observables racontaient déjà la même histoire avant que quiconque n'écrive la dualité.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> L'holographie céleste propose une dualité entre la matrice S gravitationnelle et les corrélateurs d'une théorie conforme des champs sur la sphère céleste. La motivation vient des symétries asymptotiques, équivalentes aux effets mémoire et aux théorèmes mous. Les amplitudes célestes se transforment comme des corrélateurs de CFT, leurs pôles et résidus portent une information physique, et les identités de Ward fournissent des relations de récurrence pour les données colinéaires. Les questions expérimentales sur la mémoire de spin et la mémoire de couleur restent ouvertes.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

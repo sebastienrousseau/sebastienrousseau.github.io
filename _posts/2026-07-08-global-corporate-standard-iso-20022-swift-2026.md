@@ -104,7 +104,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **The industry finally has a global language for payments. It still does not have a global map for corporates to act on it.** [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) and Swift’s CBPR+ programme have given cross-border payments rich, structured, harmonised data, reinforced by the CPMI’s end-2027 data requirements under the G20 roadmap. What they have not done is tell a corporate treasurer, or the systems that act for them, how that data should be exposed, secured, versioned and behaved upon in the real world. The consequence is a strange inversion: the messages are converging worldwide, but the way banks let corporates use them remains fractured bank-by-bank. This is how banks and financial institutions can move from harmonised messages to a global corporate standard: using the rails they already have.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 and Swift's CBPR+ have given cross-border payments a harmonised, structured, global language: reinforced by the CPMI's end-2027 data requirements. What they have not given corporates is a global map for how that data is exposed, secured and behaved upon. The messages converge worldwide; the interfaces stay fractured bank-by-bank. This is how to extend harmonisation from "what a payment says" to "how a corporate uses it": on the rails that already exist.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

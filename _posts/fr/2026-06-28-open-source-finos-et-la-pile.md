@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Open source, FINOS et la pile CIB cloud-native
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Morgan Stanley, JPMorgan et Citi accélèrent sur FINOS et la Linux Foundation. La pile CIB cloud-native en 2026 est ouverte par défaut : bibliothèques MIT, Apache 2.0 et BSD-3-Clause, runtime CNCF, SBOM, provenance SLSA et artefacts signés par sigstore, et des bibliothèques Rust comme noyalib, http-handle, hsh et KyberLib montrent à quoi ressemble cette pile dans le code.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

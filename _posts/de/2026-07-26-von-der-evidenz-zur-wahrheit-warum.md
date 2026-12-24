@@ -88,7 +88,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Unveränderlich ist nicht dasselbe wie vertrauenswürdig.** Während das Firmenkundengeschäft zu Echtzeitabwicklung und probabilistischer KI übergeht, ist das Hauptbuch, das über die Wahrheit entscheidet, zur einen Schicht geworden, die Banken noch immer nicht zertifizieren können. Sie zertifizieren das Institut nach Basel III, die Cloud nach ISO 27001 und ihre KI nach ISO 42001, doch das verteilte Hauptbuch – dessen Governance, Konsens, Kryptografie und Smart Contracts – bleibt anbieterspezifischer Annahme überlassen. Dieser Bericht argumentiert, dass das Schließen dieser Treuhandlücke den Übergang von Leitlinien nach ISO/IEC TC 307 zu präskriptiver Prüfsicherheit erfordert: die Bewertung des Hauptbuchs anhand eines 5-stufigen Certified Blockchain Index, der Engineering-Kennzahlen in board-prüfbare, DORA-belastbare Wahrheit überführt.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Banken zertifizieren das Institut, die Cloud und ihre KI, doch nicht das Hauptbuch, das zunehmend darüber bestimmt, was wahr ist. ISO/IEC TC 307 liefert Leitlinien, keine Prüfsicherheit. Ein 5-stufiger Certified Blockchain Index bewertet Hauptbuch-Governance, Konsensintegrität, Identität und Kryptografie, Smart-Contract-Prüfsicherheit sowie Observability anhand eines Reifegradmodells und schließt so die Treuhandlücke, indem er der probabilistischen KI ein deterministisches Audit-Rückgrat gibt.</p>
 <p class="post-lead-heading"><strong>Zentrale Erkenntnisse</strong></p>

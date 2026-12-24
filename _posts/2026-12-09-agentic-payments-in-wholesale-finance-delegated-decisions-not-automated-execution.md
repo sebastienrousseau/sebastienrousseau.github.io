@@ -108,7 +108,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wholesale payments are already automated. What they lack is a controlled way to delegate the decisions around them, and that, more than faster execution, is the case for agentic payments.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> An agentic payment is defined by delegated decision authority, not by automated execution alone. The Deutsche Bank and Ant Digital Technologies paper behind this article examines three wholesale use cases, treats their value as hypotheses to be tested, and insists that independent controls, not the agent, decide whether an action may proceed. Institutional adoption remains at an early stage.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

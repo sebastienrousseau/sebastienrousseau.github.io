@@ -88,15 +88,15 @@ site_software: "Static Site Generator, Rust"
 
 <p class="deck">2026年の世界決済サイクルは、3つの収斂する力（エージェント型コマース、不可視の組み込み型決済、リアルタイム実行）によって定義されます。これらはProject Agorá下のトークン化された統一台帳の上に成り立ち、2026年11月のSWIFT構造化アドレス・カットオーバーという確定期限に直面しています。</p>
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年の決済領域は、メッセージング移行から、リアルタイム実行がリスクと収益を規定する多次元のオペレーティング・モデルへと移行しました。本稿はJ.P. Morgan、Global Payments、HSBC、Payments Associationの2026年展望を統合し、モデル起点のエージェント型コマース、常時稼働の財務API、BIS Project Agorá下のトークン化統一台帳、2026年11月14日／15日のSWIFTおよびSEPA構造化アドレス期限を網羅する、4つの柱からなるG-SIBオペレーティング・プランを提示します（Swift CBPR+は2026年11月14日から非構造化`<AdrLine>`ブロックを削除します。EPC SEPAルールブックは2026年11月15日まで非構造化アドレスを許容します）。</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年の決済領域は、メッセージング移行から、リアルタイム実行がリスクと収益を規定する多次元のオペレーティング・モデルへと移行しました。本稿はJ.P. Morgan、Global Payments、HSBC、Payments Associationの2026年展望を統合し、モデル起点のエージェント型コマース、常時稼働の財務API、BIS Project Agorá下のトークン化統一台帳、2026年11月14日／15日のSWIFTおよびSEPA構造化アドレス期限を網羅する、4つの柱からなるG-SIBオペレーティング・プランを提示します（Swift CBPR+は2026年11月14日から非構造化<code>&lt;AdrLine&gt;</code>ブロックを削除します。EPC SEPAルールブックは2026年11月15日まで非構造化アドレスを許容します）。</p>
 <p class="post-lead-heading"><strong>主な要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>エージェント型コマースは委任責任の新たな領域を切り開きます。</strong>自律型AIエージェントは2030年までに年間3〜5兆ドルの商取引を媒介すると予測されています。銀行はMCPによるゲートキーピング、PSD3/PSR下のSCA委任、そしてマルチエージェント決済チェーン内でのKYC/AMLの帰属を定義する必要があります。</li>
   <li><strong>常時稼働の流動性は、運用および規制上のベースラインとなりました。</strong>24/7の財務APIと仮想口座が滞留資金を最小化し、レジリエンスの基準を引き上げます。システム的に重要なリアルタイム・トレジャリーAPIにとって、ファイブ・ナイン（99.999 %）の可用性は、銀行が監督当局にDORA水準のレジリエンスを示すために自ら設定する内部エンジニアリング目標になりつつあります。DORA自体は普遍的なファイブ・ナイン要件を定めていません。ICTリスク管理、インシデント報告、レジリエンステスト、第三者リスク、重要ICTプロバイダーの監督を対象としています。</li>
   <li><strong>トークン化は規制下の統一台帳へと進化しました。</strong>Project Agoráはトークン化された商業銀行預金と中央銀行準備金に関する最大規模の官民協働フレームワークです。銀行は明示的なプルーデンシャル取扱いを伴う、5段階のトークン化ジャーニーを必要とします。</li>
-  <li><strong>2026年11月14日／15日の構造化アドレス・カットオーバーは確定期限です。</strong>Swift CBPR+は2026年11月14日から非構造化`<AdrLine>`ブロックを削除します。EPC SEPAルールブックは2026年11月15日まで非構造化アドレスを許容します。いずれもカットオーバー後は拒絶を引き起こします。プロダクト、テクノロジー、コンプライアンスの各チームにまたがる、整然としたデータ・ガバナンスが求められます。</li>
+  <li><strong>2026年11月14日／15日の構造化アドレス・カットオーバーは確定期限です。</strong>Swift CBPR+は2026年11月14日から非構造化<code>&lt;AdrLine&gt;</code>ブロックを削除します。EPC SEPAルールブックは2026年11月15日まで非構造化アドレスを許容します。いずれもカットオーバー後は拒絶を引き起こします。プロダクト、テクノロジー、コンプライアンスの各チームにまたがる、整然としたデータ・ガバナンスが求められます。</li>
 </ul>
 <p class="post-lead-related"><strong>関連記事:</strong> <a href="https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026">Pain.001からプログラマブル流動性へ:2026年の財務における自律神経系としてのISO 20022</a>、<a href="https://sebastienrousseau.com/2026-06-24-cross-border-iso-20022-open-finance-tokenised-deposits-treasury-2026">クロスボーダー2026:法人財務におけるISO 20022、オープン・ファイナンス、トークン化預金</a>、<a href="https://sebastienrousseau.com/2026-06-25-quantum-dawn-cib-kyberlib-quantum-resilient-payments-stack-2026">CIBの量子の夜明け:KyberLibから量子耐性決済スタックへ</a>。</p>
 </aside>

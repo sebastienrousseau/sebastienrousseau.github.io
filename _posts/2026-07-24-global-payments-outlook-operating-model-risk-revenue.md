@@ -104,7 +104,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Payments have moved from an administrative utility to the core of bank technology strategy.** In 2026 the global payments operating model is defined by three converging forces, agentic commerce, invisible embedded flows and real-time execution, and each reshapes where a transaction bank carries risk and earns revenue. This report synthesises the 2026 outlooks of J.P. Morgan Payments, Global Payments, HSBC and The Payments Association into a single operating-model view: how G-SIB and regional executives, treasury heads and regulators must navigate model-initiated commerce, always-on liquidity under DORA, tokenised unified ledgers under BIS Project Agorá, and the hard-dated November 2026 SWIFT structured-address cut-over.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> The 2026 payments landscape has moved from messaging migrations to a multi-dimensional operating model where risk and revenue are dictated by real-time capability. Four pillars, agentic commerce, always-on treasury, tokenised unified ledgers and structured-data fraud defence, define the 2026 to 2028 boardroom agenda for global transaction banks.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

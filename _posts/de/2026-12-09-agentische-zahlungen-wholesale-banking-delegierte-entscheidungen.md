@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Wholesale-Zahlungen sind bereits automatisiert. Was ihnen fehlt, ist ein kontrollierter Weg, die Entscheidungen rund um sie zu delegieren. Darin, mehr als in schnellerer Ausführung, liegt das Argument für agentische Zahlungen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Eine agentische Zahlung definiert sich über delegierte Entscheidungsbefugnis, nicht allein über automatisierte Ausführung. Das Papier von Deutsche Bank und Ant Digital Technologies, auf dem dieser Artikel beruht, untersucht drei Wholesale-Anwendungsfälle, behandelt ihren Nutzen als zu prüfende Hypothesen und besteht darauf, dass unabhängige Kontrollen, nicht der Agent, darüber entscheiden, ob eine Aktion ausgeführt werden darf. Die institutionelle Einführung steht noch am Anfang.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

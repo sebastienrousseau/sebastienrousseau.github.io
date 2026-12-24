@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # Dotfiles con conciencia de IA en 2026: estación de trabajo segura y reproducible para MCP, SLSA y paridad multi-shell
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> La estación de trabajo del desarrollador ya no es un endpoint. Es un participante activo en la cadena de suministro de software y una interfaz directa con el plano de control local de la IA. Los asistentes de IA en terminal y los servidores del <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> ejecutan comandos de shell locales, inspeccionan repositorios y leen ficheros de configuración sensibles. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> es un framework declarativo de código abierto que construye estaciones de trabajo seguras y reproducibles en macOS, Linux y Windows Subsystem for Linux (WSL): integra <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> y procedencia de build SLSA Nivel 3 para aislar secretos con seguridad de memoria y acotar las rutas de ejecución de los modelos de IA locales.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

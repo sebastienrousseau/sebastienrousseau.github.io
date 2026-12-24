@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Pain.001 からプログラマブル流動性へ:2026 年のトレジャリーの自律神経系としての ISO 20022
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要約。</strong>ISO 20022 はもはや移行プロジェクトではありません。2026 年において、それはプログラマブル流動性、エージェント型トレジャリー、そして銀行のほぼ半数が依然として間に合っていない 2026 年 11 月の SWIFT MT/MX 切替えの下に横たわるデータ基盤です。</p>
 <p class="post-lead-heading"><strong>主要な要点</strong></p>

@@ -108,14 +108,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Quantum computers threaten the public-key signatures that digital money relies on, but the three sources here disagree sharply about where the weak point sits: in a central bank currency that can't be switched off for an upgrade, in a ledger protocol that must be rebuilt on lattice mathematics, or in the custody arrangements of the firms that hold crypto assets.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Three studies examine post-quantum risk across digital money from distinct operational angles: Hupel et al. (`arXiv:2308.15787v2`) show why a production CBDC cannot pause for an algorithm flag day and requires a rolling upgrade; `PQ-TaDL` (`arXiv:2603.05005`) constructs a lattice-based multi-asset ledger with asset anonymity while flagging zero-knowledge audit trade-offs; and a Brazil/US virtual asset service provider study (`arXiv:2612.02245v1`) finds residual custody exposure concentrated in native public-chain assets bound to protocol upgrade schedules.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Three studies examine post-quantum risk across digital money from distinct operational angles: Hupel et al. (<code>arXiv:2308.15787v2</code>) show why a production CBDC cannot pause for an algorithm flag day and requires a rolling upgrade; <code>PQ-TaDL</code> (<code>arXiv:2603.05005</code>) constructs a lattice-based multi-asset ledger with asset anonymity while flagging zero-knowledge audit trade-offs; and a Brazil/US virtual asset service provider study (<code>arXiv:2612.02245v1</code>) finds residual custody exposure concentrated in native public-chain assets bound to protocol upgrade schedules.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>No maintenance window for national money.</strong> Production CBDC ecosystems require continuous uptime and user-transparent rolling cryptographic upgrades.</li>
   <li><strong>No single signature winner.</strong> Falcon leads on signing speed while Dilithium leads on keypair generation; SPHINCS+ is unsuitable for PKI certificates due to signature size.</li>
-  <li><strong>Privacy pulls against institutional audit.</strong> In `PQ-TaDL`, stealth addresses and customizable audit keys still require exposing full transaction history for completeness proofs.</li>
+  <li><strong>Privacy pulls against institutional audit.</strong> In <code>PQ-TaDL</code>, stealth addresses and customizable audit keys still require exposing full transaction history for completeness proofs.</li>
   <li><strong>Custodians can act faster than protocols.</strong> Regulated VASPs can migrate internal infrastructure centrally, but native assets in custody remain tied to public protocol governance and unscheduled drafts such as BIP-361.</li>
 </ul>
 </aside>

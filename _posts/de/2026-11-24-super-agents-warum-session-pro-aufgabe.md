@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Eine einzelne Aufgabe ist durch die Fähigkeiten des Modells begrenzt, Multitasking aber durch menschliche Aufmerksamkeit, und die Lösung ist eine Architektur, kein besseres Modell.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Gängige Agents behandeln eine isolierte Session als Arbeitseinheit, sodass ein Mensch zum Scheduler paralleler Aufgaben wird. Die Autoren schlagen einen Super-Agent vor: eine durchgängige Instanz auf einer zweistufigen Architektur, mit einer langlebigen Router-Schicht für die gesamte Interaktion mit Menschen und einer kontextisolierten Worker-Schicht, die Aufgaben nebenläufig ausführt.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

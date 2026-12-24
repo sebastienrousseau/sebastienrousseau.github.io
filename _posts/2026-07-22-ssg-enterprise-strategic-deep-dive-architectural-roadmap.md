@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **For a regulated publisher, a [static site generator](/2023-10-09-the-fastest-rust-based-static-site-generator/index.html) is no longer a design tool; it is part of the operational risk perimeter.** The open-source Rust [static-site-generator](https://github.com/sebastienrousseau/static-site-generator) is built on that premise, moving security, accessibility, internationalisation and AI content pipelines to compile-time so that a failed check halts the build rather than reaching production. This analysis separates what version 0.0.41 genuinely ships from what its documentation still only promises, sets out five enterprise capabilities it does not yet have, and proposes a phased path to a 1.0 release aligned with DORA, the European Accessibility Act and modern supply-chain standards.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> The Rust <code>static-site-generator</code> treats web publishing as an auditable, secure-by-default software pipeline: workspace-wide <code>forbid(unsafe_code)</code>, SHA-384 Subresource Integrity, Content Security Policy extraction, a compile-time WCAG 2.2 AA gate and a local-first LLM pipeline. A code inspection of v0.0.41 shows several documented features are still aspirational, native minification, incremental rebuilds and AVIF among them. This is the honest gap analysis and a phased roadmap to an enterprise-grade 1.0.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # 英国アシッド・ジャズの刷新：2026年のアーティスト、コンサート、アルバムとグルーヴ主導のライヴ・カルチャーの帰還
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>2026年の英国アシッド・ジャズ復興はノスタルジーではない。Acid Jazz Records、第一世代のアクト、ジャズ・ファンク・フェスティバル、そして若いグルーヴ志向のミュージシャンが同時に動くライヴ・エコシステムである。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

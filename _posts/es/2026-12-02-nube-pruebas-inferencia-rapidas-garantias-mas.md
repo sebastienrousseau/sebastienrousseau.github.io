@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Las pruebas criptográficas de inferencia ofrecen garantías exactas, pero imponen una fuerte sobrecarga al probador. Un protocolo basado en muestreo cede parte de la solidez a cambio de tiempos de prueba de milisegundos, con el objetivo de detectar a un proveedor que sirve un modelo distinto del que anunció.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Los clientes de modelos de IA alojados en la nube no tienen ninguna garantía de que las respuestas sean correctas ni de que procedan del modelo previsto. Las pruebas basadas en SNARKs pueden dar esa garantía, pero los autores califican de prohibitiva la sobrecarga del probador. Anchuri y sus coautores proponen un protocolo en el que el servidor se compromete con la traza de inferencia mediante compromisos vectoriales basados en árboles de Merkle y abre solo unas pocas entradas a lo largo de caminos muestreados al azar. Con Llama-2-7B, comprometerse con la traza llevó 5,8 milisegundos, frente a 388,3 segundos de prueba de zkLLM en la misma máquina, con una prueba más grande y una garantía de seguridad más débil, enunciada de forma explícita.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

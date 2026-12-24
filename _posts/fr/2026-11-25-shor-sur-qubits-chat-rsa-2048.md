@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Une estimation de bout en bout des ressources nécessaires pour factoriser RSA-2048 sur des qubits de chat supraconducteurs chiffre la machine à environ 611 000 qubits de chat et 1,25 heure lorsque l'on échange de l'espace contre du temps. Son hypothèse d'absence de bit-flip correspond à un temps de bit-flip d'environ 100 ans ; ramener cette exigence à environ une heure grâce à une couche de code supplémentaire porterait le coût estimé à environ 45 000 qubits de chat.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Une estimation compilée, de bout en bout, de l'algorithme de Shor sur des qubits de chat supraconducteurs aboutit à environ 611 000 qubits de chat et 1,25 heure pour RSA-2048. Un banc d'essai intermédiaire, FFDLP-512, exige environ 6 700 qubits de chat et 21 minutes. Assouplir l'exigence de bit-flip, d'environ 100 ans à environ une heure, au moyen d'un code bit-flip de distance 3 ajouté comme couche de concaténation, porterait selon l'estimation le coût de RSA-2048 à environ 45 000 qubits de chat.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

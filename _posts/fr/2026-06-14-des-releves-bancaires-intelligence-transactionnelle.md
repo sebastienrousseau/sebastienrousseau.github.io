@@ -86,21 +86,18 @@ site_software: "Static Site Generator, Rust"
 
 # Des relevés bancaires à l'intelligence transactionnelle : un analyseur open source pour la trésorerie
 
-<!-- lead-start -->
-<aside class="lead" aria-label="En bref">
-
-**En bref.** Les relevés bancaires sont une preuve opérationnelle, mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.
-
-**Points clés à retenir :**
-
-- **Le modèle de transaction unifié est le produit.** L'analyse est le moyen ; le rapprochement, la prévision et l'audit sont les finalités.
-- **Le déterministe d'abord, l'IA ensuite.** Les formats structurés s'analysent de manière déterministe ; seuls les PDF désordonnés atteignent le repli LLM/OCR.
-- **La vérification du solde est le verrou de confiance.** Solde d'ouverture + somme(mouvements) = solde de clôture : sinon le fichier est rejeté, pas importé silencieusement.
-- **La catégorisation est un flux de travail, pas un modèle.** Règles, suggestions et révision humaine surpassent une classification end-to-end opaque.
-- **L'open source, c'est la piste d'audit.** La trésorerie et le risque peuvent inspecter chaque règle d'analyse, chaque repli, chaque prompt.
-
-**Lectures associées :** [pain.001 + Python open source](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/) · [Échéance ISO 20022 pacs.008](/2026-05-12-iso-20022-pacs008-structured-address-deadline/) · [Économie des paiements de gros 2026](/2026-05-19-global-wholesale-payments-economics-2026/)
-
+<!-- lead-start: manual -->
+<aside class="post-lead" aria-label="Résumé de l'article">
+<p class="post-lead-tldr"><strong>En bref.</strong> Les relevés bancaires sont une preuve opérationnelle, mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.</p>
+<p class="post-lead-heading"><strong>Points clés à retenir :</strong></p>
+<ul class="post-lead-takeaways">
+  <li><strong>Le modèle de transaction unifié est le produit.</strong> L'analyse est le moyen ; le rapprochement, la prévision et l'audit sont les finalités.</li>
+  <li><strong>Le déterministe d'abord, l'IA ensuite.</strong> Les formats structurés s'analysent de manière déterministe ; seuls les PDF désordonnés atteignent le repli LLM/OCR.</li>
+  <li><strong>La vérification du solde est le verrou de confiance.</strong> Solde d'ouverture + somme(mouvements) = solde de clôture : sinon le fichier est rejeté, pas importé silencieusement.</li>
+  <li><strong>La catégorisation est un flux de travail, pas un modèle.</strong> Règles, suggestions et révision humaine surpassent une classification end-to-end opaque.</li>
+  <li><strong>L'open source, c'est la piste d'audit.</strong> La trésorerie et le risque peuvent inspecter chaque règle d'analyse, chaque repli, chaque prompt.</li>
+</ul>
+<p class="post-lead-related"><strong>Lectures associées :</strong> <a href="/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/">pain.001 + Python open source</a> · <a href="/2026-05-12-iso-20022-pacs008-structured-address-deadline/">Échéance ISO 20022 pacs.008</a> · <a href="/2026-05-19-global-wholesale-payments-economics-2026/">Économie des paiements de gros 2026</a></p>
 </aside>
 <!-- lead-end -->
 

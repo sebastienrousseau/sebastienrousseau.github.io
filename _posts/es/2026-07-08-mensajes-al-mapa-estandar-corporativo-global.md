@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **El sector ya tiene por fin un lenguaje global para los pagos. Todavía no tiene un mapa global para que las empresas actúen sobre él.** ISO 20022 y el programa CBPR+ de Swift han dotado a los pagos transfronterizos de datos ricos, estructurados y armonizados, reforzados por los requisitos de datos del CPMI para finales de 2027 en el marco de la hoja de ruta del G20. Lo que no han hecho es indicar a un tesorero corporativo, o a los sistemas que actúan en su nombre, cómo deben exponerse, protegerse, versionarse y comportarse esos datos en el mundo real. La consecuencia es una inversión curiosa: los mensajes convergen en todo el mundo, pero la forma en que los bancos permiten a las empresas usarlos sigue fragmentada banco por banco. Así es como los bancos y las entidades financieras pueden pasar de mensajes armonizados a un estándar corporativo global, usando las vías que ya tienen.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> ISO 20022 y el CBPR+ de Swift han dotado a los pagos transfronterizos de un lenguaje global armonizado y estructurado, reforzado por los requisitos de datos del CPMI para finales de 2027. Lo que no han dado a las empresas es un mapa global de cómo se expone, protege y comporta esa información. Los mensajes convergen en todo el mundo; las interfaces siguen fragmentadas banco por banco. Así se extiende la armonización de «lo que dice un pago» a «cómo lo usa una empresa», sobre las vías que ya existen.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Stablecoins vs depósitos tokenizados en 2026: qué debe defender realmente la banca
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Stablecoins y depósitos tokenizados ofrecen liquidación programable en 2026, pero se asientan sobre balances distintos, claims legales distintos, perfiles de liquidez distintos y modelos de confianza distintos. La banca atraviesa un punto de inflexión: la franquicia de depósitos, el rol de liquidación y la marca regulada quedan simultáneamente bajo presión de emisores privados y de alternativas bendecidas por el regulador. La posición defendible no es «construir una e ignorar la otra», sino disciplina de diseño: una arquitectura clara de modelos de dinero que determine qué tipo de token soporta qué flujo de cliente, qué controles se ejecutan a velocidad de flujo y qué evidencia se produce antes de que el regulador la pida.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

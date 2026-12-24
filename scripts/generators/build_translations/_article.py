@@ -66,6 +66,9 @@ _LEAD_ASIDE_RE = re.compile(
     r'<(?:aside|section)\s+class="post-lead"[\s\S]*?</(?:aside|section)>',
     re.IGNORECASE,
 )
+# The marker post_enrich.py honours on English posts: this lead is written by
+# hand, so publish it instead of rebuilding one from the description and H2s.
+_MANUAL_LEAD_RE = re.compile(r"<!-- lead-start: manual -->\s*<(?:aside|section)\b")
 _RELATED_POSTS_ASIDE_RE = re.compile(
     r'<aside\s+class="related-posts"[\s\S]*?</aside>',
     re.IGNORECASE,
@@ -337,6 +340,21 @@ def _strip_postbuild_furniture(shell: str) -> str:
     return out
 
 
+def _choose_lead(body_html: str, description: str, lead_aside: str, body_md: str) -> str:
+    """The lead for a translated page: the hand-written one when the source
+    marks it manual, else one derived from the translated body's H2
+    sentences, else the English shell's, whose takeaways stay English even
+    after label localisation."""
+    if _MANUAL_LEAD_RE.search(body_md):
+        written = _LEAD_ASIDE_RE.search(body_html)
+        if written:
+            return written.group(0)
+    takeaways = _derive_fr_takeaways(body_md) if body_md else []
+    if takeaways:
+        return _build_fr_lead(description, takeaways)
+    return lead_aside or _french_lead_fallback(description)
+
+
 def _french_body(
     body_html: str,
     description: str,
@@ -345,14 +363,7 @@ def _french_body(
     body_md: str = "",
 ) -> str:
     today = _date_today()
-    # Prefer a freshly-derived FR lead (using the FR body's H2 sentences)
-    # over the extracted-from-EN-shell lead aside, since the EN takeaways
-    # are still English even after label localisation.
-    fr_takeaways = _derive_fr_takeaways(body_md) if body_md else []
-    if fr_takeaways:
-        lead = _build_fr_lead(description, fr_takeaways)
-    else:
-        lead = lead_aside or _french_lead_fallback(description)
+    lead = _choose_lead(body_html, description, lead_aside, body_md)
     _strings = _lang_registry.load_strings(st.LANG_CODE)
     review_label = _strings.get("article.lastReviewedLabel", "Last reviewed ")
     review = f'<p class="post-reviewed">{review_label}<time datetime="{today}">{today}</time>.</p>'

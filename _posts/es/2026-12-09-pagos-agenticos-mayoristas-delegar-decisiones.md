@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Los pagos mayoristas ya están automatizados. Lo que les falta es una forma controlada de delegar las decisiones que los rodean, y ese es, más que una ejecución más rápida, el verdadero argumento a favor de los pagos agénticos.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> Lo que define un pago agéntico es la autoridad de decisión delegada, no solo la ejecución automatizada. El informe de Deutsche Bank y Ant Digital Technologies en el que se basa este artículo examina tres casos de uso mayoristas, trata su valor como hipótesis que deben contrastarse e insiste en que son controles independientes, y no el agente, los que deciden si una acción puede seguir adelante. La adopción institucional sigue en una fase temprana.</p>
 <p class="post-lead-heading"><strong>Claves</strong></p>

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ingénieur systèmes travaillant devant deux écrans de télémétrie dans un laboratoire d'exploitation assombri"
+banner_alt: "Personne souriante aux longs cheveux roux, debout près d'un tableau blanc couvert de notes manuscrites"
 banner_height: "1597"
 banner_width: "2394"
 banner: "https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp"
@@ -91,14 +91,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Faire passer une banque à la cryptographie post-quantique tient moins au choix d'un algorithme qu'à l'intégration de nouvelles primitives dans des réseaux en production, des modules matériels de sécurité et du code applicatif. Trois sources récentes, un banc d'essai QKD et post-quantique à cinq nœuds, une simulation australienne des paiements et une étude de banque centrale sur l'agilité, éprouvent chacune une couche distincte de ce problème, sans qu'aucune prétende le trancher.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> Trois études empiriques menées dans le secteur bancaire évaluent des couches distinctes de la migration post-quantique : un banc d'essai IPsec à cinq nœuds entre l'Espagne et le Mexique (`arXiv:2604.12985`) fournit des clés hybrides QKD et ML-KEM à des routeurs DMVPN sans perturber les flux d'exploitation ; une simulation de la plateforme australienne New Payments Platform (`arXiv:2605.02276`) constate que ML-DSA et Falcon respectent 100 % des engagements de niveau de service (SLA) en temps réel avec au plus `1,57 ms` de surcoût de signature au p99, tandis que SPHINCS+ sature à `279 ms` ; et une étude de banque centrale (`DOI: 10.1145/3839338.3857247`) montre que la faisabilité dépend de toute la chaîne d'exécution, moteurs d'exécution, magasins de certificats et HSM compris, bien plus que du seul choix d'algorithme.</p>
+<p class="post-lead-tldr"><strong>En bref.</strong> Trois études empiriques menées dans le secteur bancaire évaluent des couches distinctes de la migration post-quantique : un banc d'essai IPsec à cinq nœuds entre l'Espagne et le Mexique (<code>arXiv:2604.12985</code>) fournit des clés hybrides QKD et ML-KEM à des routeurs DMVPN sans perturber les flux d'exploitation ; une simulation de la plateforme australienne New Payments Platform (<code>arXiv:2605.02276</code>) constate que ML-DSA et Falcon respectent 100 % des engagements de niveau de service (SLA) en temps réel avec au plus <code>1,57 ms</code> de surcoût de signature au p99, tandis que SPHINCS+ sature à <code>279 ms</code> ; et une étude de banque centrale (<code>DOI: 10.1145/3839338.3857247</code>) montre que la faisabilité dépend de toute la chaîne d'exécution, moteurs d'exécution, magasins de certificats et HSM compris, bien plus que du seul choix d'algorithme.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La couche transport fonctionne sous forme hybride.</strong> Des tampons LKMS orchestrés par SDN et un provisionnement SKIP/ML-KEM alimentent des routeurs IPsec IKEv2 entre Madrid, le nord de l'Espagne et le Mexique sans perturber les flux opérationnels.</li>
-  <li><strong>Les signatures sur réseaux euclidiens respectent les SLA de paiement instantané.</strong> Sur 10 000 transactions quotidiennes NPP simulées, ML-DSA-87 ajoute au plus `1,57 ms` de surcoût au p99 (`< 0,08 %` du budget de 2 s), alors que la géographie fait varier la latence de 10 à 56 fois davantage.</li>
-  <li><strong>SPHINCS+ échoue sous la charge de pointe en temps réel.</strong> À environ `279 ms` par signature et `7 856` octets, SPHINCS+ a saturé pendant 16 heures sur 24 lors du trafic de pointe du jour de Noël.</li>
+  <li><strong>Les signatures sur réseaux euclidiens respectent les SLA de paiement instantané.</strong> Sur 10 000 transactions quotidiennes NPP simulées, ML-DSA-87 ajoute au plus <code>1,57 ms</code> de surcoût au p99 (<code>&lt; 0,08 %</code> du budget de 2 s), alors que la géographie fait varier la latence de 10 à 56 fois davantage.</li>
+  <li><strong>SPHINCS+ échoue sous la charge de pointe en temps réel.</strong> À environ <code>279 ms</code> par signature et <code>7 856</code> octets, SPHINCS+ a saturé pendant 16 heures sur 24 lors du trafic de pointe du jour de Noël.</li>
   <li><strong>La tuyauterie constitue la véritable contrainte.</strong> Les expériences menées en banque centrale montrent que des applications modulaires n'adoptent proprement ML-DSA que lorsque moteurs d'exécution, intergiciels, magasins de certificats, tailles de jetons et bibliothèques HSM s'alignent de bout en bout.</li>
 </ul>
 </aside>

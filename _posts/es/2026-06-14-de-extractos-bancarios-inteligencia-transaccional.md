@@ -87,21 +87,18 @@ site_software: "Static Site Generator, Rust"
 
 # De extractos bancarios a inteligencia transaccional: un parser de código abierto para tesorería
 
-<!-- lead-start -->
-<aside class="lead" aria-label="Resumen del artículo">
-
-**En resumen.** Los extractos bancarios son evidencia operativa, pero llegan en CAMT, pain.001, MT940, OFX/QFX, CSV, PDF nativo y PDF escaneado, cada uno con sus propias particularidades. BankStatementParser es el kit Python de código abierto que los colapsa en un único modelo de transacciones auditable: parsers deterministas ISO 20022, respaldo LLM para PDF irregulares, OCR para escaneos, verificación de saldo, categorización y un modo de revisión interactiva que tesorería puede usar de verdad.
-
-**Conclusiones clave:**
-
-- **El modelo unificado de transacciones es el producto.** El análisis es el medio; la conciliación, la previsión y la auditoría son el fin.
-- **Primero determinista, después IA.** Los formatos estructurados se analizan de forma determinista; solo los PDF irregulares llegan al respaldo LLM/OCR.
-- **La verificación de saldo es la puerta de confianza.** Saldo inicial + suma(movimientos) = saldo final, o el archivo se rechaza, no se importa en silencio.
-- **La categorización es un workflow, no un modelo.** Reglas, sugerencias y revisión humana ganan a la clasificación opaca de extremo a extremo.
-- **El código abierto es la pista de auditoría.** Tesorería y riesgo pueden inspeccionar cada regla de análisis, cada respaldo y cada prompt.
-
-**Lecturas relacionadas:** [pain.001 + Python de código abierto](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/) · [Fecha límite ISO 20022 pacs.008](/2026-05-12-iso-20022-pacs008-structured-address-deadline/) · [Economía de los pagos mayoristas en 2026](/2026-05-19-global-wholesale-payments-economics-2026/)
-
+<!-- lead-start: manual -->
+<aside class="post-lead" aria-label="Resumen del artículo">
+<p class="post-lead-tldr"><strong>En resumen.</strong> Los extractos bancarios son evidencia operativa, pero llegan en CAMT, pain.001, MT940, OFX/QFX, CSV, PDF nativo y PDF escaneado, cada uno con sus propias particularidades. BankStatementParser es el kit Python de código abierto que los colapsa en un único modelo de transacciones auditable: parsers deterministas ISO 20022, respaldo LLM para PDF irregulares, OCR para escaneos, verificación de saldo, categorización y un modo de revisión interactiva que tesorería puede usar de verdad.</p>
+<p class="post-lead-heading"><strong>Conclusiones clave:</strong></p>
+<ul class="post-lead-takeaways">
+  <li><strong>El modelo unificado de transacciones es el producto.</strong> El análisis es el medio; la conciliación, la previsión y la auditoría son el fin.</li>
+  <li><strong>Primero determinista, después IA.</strong> Los formatos estructurados se analizan de forma determinista; solo los PDF irregulares llegan al respaldo LLM/OCR.</li>
+  <li><strong>La verificación de saldo es la puerta de confianza.</strong> Saldo inicial + suma(movimientos) = saldo final, o el archivo se rechaza, no se importa en silencio.</li>
+  <li><strong>La categorización es un workflow, no un modelo.</strong> Reglas, sugerencias y revisión humana ganan a la clasificación opaca de extremo a extremo.</li>
+  <li><strong>El código abierto es la pista de auditoría.</strong> Tesorería y riesgo pueden inspeccionar cada regla de análisis, cada respaldo y cada prompt.</li>
+</ul>
+<p class="post-lead-related"><strong>Lecturas relacionadas:</strong> <a href="/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/">pain.001 + Python de código abierto</a> · <a href="/2026-05-12-iso-20022-pacs008-structured-address-deadline/">Fecha límite ISO 20022 pacs.008</a> · <a href="/2026-05-19-global-wholesale-payments-economics-2026/">Economía de los pagos mayoristas en 2026</a></p>
 </aside>
 <!-- lead-end -->
 

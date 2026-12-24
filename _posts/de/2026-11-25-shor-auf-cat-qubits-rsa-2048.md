@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Eine durchgängige Ressourcenschätzung für die Faktorisierung von RSA-2048 auf supraleitenden Cat-Qubits kommt auf rund 611.000 Cat-Qubits und 1,25 Stunden, wenn Platz gegen Zeit getauscht wird. Die Annahme, dass keine Bit-Flips auftreten, entspricht einer Bit-Flip-Zeit von rund 100 Jahren; lockert man sie mit einer zusätzlichen Code-Schicht auf rund eine Stunde, steigen die geschätzten Kosten auf rund 45.000 Cat-Qubits.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Eine kompilierte, durchgängige Schätzung von Shors Algorithmus auf supraleitenden Cat-Qubits ergibt für RSA-2048 rund 611.000 Cat-Qubits und 1,25 Stunden. Ein Zwischen-Benchmark, FFDLP-512, braucht rund 6.700 Cat-Qubits und 21 Minuten. Lockert man die Bit-Flip-Anforderung von rund 100 Jahren auf rund eine Stunde, mit einem Bit-Flip-Code der Distanz 3 als zusätzlicher Verkettungsschicht, steigen die Kosten für RSA-2048 nach Schätzung auf rund 45.000 Cat-Qubits.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

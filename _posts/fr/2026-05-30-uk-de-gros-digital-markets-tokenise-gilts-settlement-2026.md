@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Marchés de gros au UK : gilts tokenisés, DSS et règlement atomique
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le Royaume-Uni a nommé un Champion des marchés numériques de gros. Le poste n'a rien de cérémoniel. C'est la couche de coordination sans concession entre HM Treasury, la FCA et la Bank of England (BoE) : le rôle conçu pour imposer l'interopérabilité du secteur privé à l'intérieur du Digital Securities Sandbox (DSS). Les gilts tokenisés tranchent la question en premier : actif liquide de haute qualité (HQLA) sur DLT, règlement-livraison atomique (DvP) contre cash tokenisé, avec le repo intrajournalier en gain immédiat.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

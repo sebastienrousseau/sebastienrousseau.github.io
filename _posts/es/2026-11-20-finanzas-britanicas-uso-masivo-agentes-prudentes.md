@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **El 86 % de las entidades encuestadas ya usa IA, pero las cifras reveladoras están debajo de ese titular: la mayoría de los agentes desplegados asesora en lugar de actuar, los proveedores externos aportan una parte creciente de los sistemas que más importan y la supervisión de esos proveedores es el reto de gobernanza que las entidades citan con más frecuencia.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En una encuesta de 2026 a 196 entidades, el 86 % declaró usar IA, frente al 75 % de 2024. La IA generativa representó el 56 % de los sistemas declarados, el 80 % de quienes respondieron a la encuesta completa opera agentes de apoyo a la decisión y solo el 2 % despliega agentes con autonomía amplia. Las implantaciones de terceros suponen el 53 % de los sistemas de alta materialidad, frente al 35 %, mientras que solo alrededor de la mitad de las entidades declara un seguimiento continuo.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

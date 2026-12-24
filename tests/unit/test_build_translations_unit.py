@@ -1086,3 +1086,68 @@ def test_french_body_drops_a_legacy_lead_aside():
     assert "Ancien résumé" not in out
     assert "<p>Corps.</p>" in out
     assert out.count('class="post-lead"') == 1
+
+
+# ---------------------------------------------------------------------------
+# _article: hand-written leads
+# ---------------------------------------------------------------------------
+
+_WRITTEN_LEAD = (
+    '<aside class="post-lead" aria-label="Résumé">\n'
+    '<p class="post-lead-tldr"><strong>En bref.</strong> Résumé écrit à la main.</p>\n'
+    "</aside>"
+)
+
+
+@pytest.mark.parametrize(
+    ("marker", "kept"), [("<!-- lead-start: manual -->", True), ("<!-- lead-start -->", False)]
+)
+def test_french_body_keeps_only_a_marked_lead(marker, kept):
+    """A lead marked manual is published as written; an unmarked one is rebuilt."""
+    body_md = (
+        f"# Titre\n\n{marker}\n{_WRITTEN_LEAD}\n<!-- lead-end -->\n\n## Contexte\n\nUne phrase.\n"
+    )
+    out = _article._french_body(
+        _article.render_markdown(body_md), "La description.", "", "", body_md=body_md
+    )
+    assert out.count('class="post-lead"') == 1
+    assert ("Résumé écrit à la main." in out) is kept
+    assert ("La description." in out) is not kept
+
+
+def test_french_body_rebuilds_the_lead_when_a_marker_has_no_aside():
+    body_md = "<!-- lead-start: manual -->\n\n## Contexte\n\nUne phrase.\n"
+    out = _article._french_body(
+        _article.render_markdown(body_md), "La description.", "", "", body_md=body_md
+    )
+    assert "La description." in out
+
+
+def test_every_marked_translation_publishes_its_written_lead():
+    """Corpus guard: each marked lead reaches the page, with links in its own language."""
+    checked = 0
+    for code in ("fr", "de", "es", "ja"):
+        st.bind_lang(code)
+        for post in sorted((ROOT / "_posts" / code).glob("20*.md")):
+            _fm, body_md = _article_source(post)
+            if not _article._MANUAL_LEAD_RE.search(body_md):
+                continue
+            out = _article._french_body(
+                _maps.rewrite_en_urls(_article.render_markdown(body_md)), "D", "", "", body_md
+            )
+            lead = _article._LEAD_ASIDE_RE.findall(out)
+            assert len(lead) == 1, post
+            assert _words(lead[0]) == _words(_article._LEAD_ASIDE_RE.search(body_md)[0]), post
+            assert not re.search(r'href="(?:https://sebastienrousseau\.com)?/20\d\d-', lead[0]), (
+                post
+            )
+            checked += 1
+    assert checked >= 200
+
+
+def _article_source(post: Path) -> tuple[dict[str, str], str]:
+    return _maps.parse_frontmatter(post.read_text(encoding="utf-8"))
+
+
+def _words(fragment: str) -> str:
+    return re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", fragment))

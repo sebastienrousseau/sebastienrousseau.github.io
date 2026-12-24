@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # KI-bewusste dotfiles 2026: Eine sichere, reproduzierbare Entwickler-Workstation für MCP, SLSA und Multi-Shell-Parität bauen
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Die Entwickler-Workstation ist kein Endpunkt mehr; sie ist ein aktiver Teilnehmer in der Software-Lieferkette und eine direkte Schnittstelle zur lokalen KI-Steuerungsebene. Terminal-basierte KI-Assistenten und <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-Server führen lokale Shell-Befehle aus, inspizieren Repositories und lesen sensible Konfigurationsdateien direkt. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseaus dotfiles</a> sind ein deklaratives Open-Source-Framework, das sichere, reproduzierbare Workstations über macOS, Linux und Windows Subsystem for Linux (WSL) hinweg aufbaut, mit Integration von <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> und SLSA-Level-3-Build-Provenienz für speichersichere Secret-Isolation und abgegrenzte Ausführungspfade für lokale KI-Modelle.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Wholesale Digital Markets UK: Tokenisierte Gilts, Abwicklung und die neue Champion-Rolle
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Großbritannien hat einen Wholesale Digital Markets Champion ernannt. Die Rolle ist nicht zeremoniell. Sie ist die hart geführte Koordinierungsschicht zwischen HM Treasury, FCA und Bank of England: geschaffen, um Interoperabilität im Privatsektor innerhalb der Digital Securities Sandbox (DSS) zu erzwingen. Tokenisierte Gilts beantworten diese Frage zuerst: HQLA auf DLT, atomar gegen tokenisiertes Geld, mit dem Intraday Repo als unmittelbarem Gewinn.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 
 # Quantum Dawn for CIB: From KyberLib to a Quantum-Resilient Payments Stack
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> BIS Quantum Dawn and the G7 Cyber Expert Group's January 2026 PQC roadmap have moved post-quantum cryptography out of research and into the corporate and investment banking (CIB) board agenda. KyberLib gives banks an inspectable ML-KEM and ML-DSA starting point; the remaining work is a multi-year, crypto-agile transition programme across payments, trade finance, custody, and disclosure.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

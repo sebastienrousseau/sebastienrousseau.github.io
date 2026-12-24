@@ -39,6 +39,7 @@ Pin every build toolchain to an exact version, bump deliberately:
 | `ruff` | exact `0.15.9` |
 | `mypy` | exact `2.1.0` (+ `types-PyYAML==6.0.12.20260518`) |
 | `wasm-pack` | `cargo install wasm-pack --version 0.15.0 --locked` (no per-release `init.sh` exists) |
+| `rustc` (CI) | exact `1.101.0` (`RUST_TOOLCHAIN` in `.github/workflows/ci.yml`, passed via `dtolnay/rust-toolchain` `toolchain:`) |
 | Node | `22` across `mise.toml` and all workflows |
 
 Each pin equals the version CI already resolved at the time of this ADR, so
@@ -69,3 +70,11 @@ adopting them is behaviour-neutral: it only locks the floor.
   archive. The residual `structured_data: title` and `news_sitemap: day`
   messages are non-fatal warnings (present on 0.0.44 too) and do not block the
   build. Bumped across all five workflows + `Makefile` + `mise.toml` + `README`.
+- **2026-12-24: `rustc` pinned to `1.101.0` (`RUST_TOOLCHAIN`) across CI workflows.**
+  On `main` run `51598627896`, floating `dtolnay/rust-toolchain` (`stable`) left
+  the `Build` job on runner-cached `rustc 1.100.1` while `Reproducible build`
+  updated to `rustc 1.101.0` twelve minutes later, producing a single-file WASM
+  binary diff in `public/labs/hsh-demo/hsh_demo_bg.wasm`. Declaring
+  `RUST_TOOLCHAIN: "1.101.0"` in `ci.yml`, propagating it across all workflows
+  invoking `dtolnay/rust-toolchain`, and guarding single-source agreement in
+  `tests/unit/test_ssg_pin_single_source.py` keeps WASM codegen deterministic.

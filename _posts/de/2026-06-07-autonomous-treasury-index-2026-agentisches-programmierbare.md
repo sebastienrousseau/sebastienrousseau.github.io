@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Autonomous Treasury Index 2026: Agentisches Treasury, programmierbare Liquidität, tokenisierte Einlagen und Echtzeit-Cash-Steuerung
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Ein Index 2026 für autonomes Treasury: gemessen werden agentische Workflows, die Abdeckung programmierbarer Liquidität, die Integration tokenisierter Einlagen, die Echtzeit-Zahlungsorchestrierung und die automatisierte Echtzeit-Cash-Steuerung als ein gemeinsames Betriebsmodell.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'enquête de la Banque d'Angleterre et de la FCA montre des établissements financiers britanniques qui achètent une part croissante de leur IA, dont la plupart de leurs systèmes à forte matérialité, et qui comprennent ces systèmes achetés surtout par les assurances du fournisseur et les contrats, plutôt que par la connaissance approfondie qu'ils ont de ce qu'ils construisent.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> La quatrième enquête de la Banque d'Angleterre et de la Financial Conduct Authority sur l'IA et l'apprentissage automatique dans les services financiers britanniques fait état d'un usage plus large, d'un glissement vers l'IA générative, d'agents répandus mais surtout consultatifs, et d'une part croissante de systèmes tiers. Les implémentations tierces représentent désormais 53 % des systèmes d'IA à forte matérialité, contre 35 % en 2024. Pour ces systèmes, les établissements s'appuient surtout sur les assurances du fournisseur et les contrats, et la supervision de l'IA tierce est le domaine d'incertitude ou de difficulté de mise en œuvre en matière de gouvernance le plus souvent cité.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

@@ -89,7 +89,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Für einen regulierten Publisher ist ein Static-Site-Generator kein Design-Werkzeug mehr, sondern Teil des operativen Risikoperimeters.** Der quelloffene Rust-[static-site-generator](https://github.com/sebastienrousseau/static-site-generator) baut auf dieser Prämisse auf und verlagert Sicherheit, Barrierefreiheit, Internationalisierung und KI-Content-Pipelines in die Compile-Zeit, sodass eine fehlgeschlagene Prüfung den Build stoppt, statt in die Produktion zu gelangen. Diese Analyse trennt das, was Version 0.0.41 tatsächlich liefert, von dem, was die Dokumentation bislang nur verspricht, benennt fünf Enterprise-Funktionen, die noch fehlen, und schlägt einen stufenweisen Weg zu einem 1.0-Release vor, der an DORA (Digital Operational Resilience Act), den European Accessibility Act und moderne Lieferketten-Standards ausgerichtet ist.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Der Rust-<code>static-site-generator</code> behandelt Web-Publishing als auditierbare, standardmäßig sichere Software-Pipeline: workspace-weites <code>forbid(unsafe_code)</code>, SHA-384-Subresource-Integrity, Content-Security-Policy-Extraktion, ein WCAG-2.2-AA-Gate zur Compile-Zeit und eine lokale LLM-Pipeline. Eine Code-Inspektion von v0.0.41 zeigt, dass mehrere dokumentierte Funktionen noch Absicht sind, darunter native Minifizierung, inkrementelle Rebuilds und AVIF. Dies ist die ehrliche Lückenanalyse und eine stufenweise Roadmap zu einer Enterprise-tauglichen 1.0.</p>
 <p class="post-lead-heading"><strong>Wichtigste Erkenntnisse</strong></p>

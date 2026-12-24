@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **La publication conjointe de la PRA, de la FCA et de la Banque d'Angleterre du 19 novembre 2026 soutient que l'IA réduit le coût, les compétences et le temps dont les acteurs malveillants ont besoin pour découvrir et exploiter des vulnérabilités. Les entreprises doivent donc passer de la gestion traditionnelle des vulnérabilités à une gestion continue de l'exposition, et apprendre à agir à la vitesse de la machine.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> La Prudential Regulation Authority, la Financial Conduct Authority et la Banque d'Angleterre ont publié conjointement des pratiques efficaces de gestion de la cyberrésilience et des risques liés à l'intelligence artificielle. Ces pratiques ne font pas partie des attentes formelles des régulateurs, mais elles décrivent un basculement : l'IA réduit le coût, les compétences et le temps nécessaires aux acteurs malveillants. Le défi central des entreprises devient donc de hiérarchiser, valider, corriger et se rétablir face aux menaces à la vitesse de la machine, en commençant par identifier leurs expositions.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

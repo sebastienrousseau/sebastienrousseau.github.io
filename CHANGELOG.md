@@ -12,6 +12,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.88] - 2026-12-24
+
+### Added
+
+- **The three 24 December articles on Medium**: *ISO 20022 Is Only the Start: Blockchain Emulation vs Failure Detection* in Banking On AI (story `175bbf630026`), and *Digital Money's Quantum Weak Point: Three Studies, Three Answers* (`a01f435dd078`) and *Quantum-Safe Banking Is a Plumbing Problem, Not an Algorithm Choice* (`66306daf8594`) in Banking On Quantum. Each canonical link points to the article here, and all three are recorded in `_data/medium/publications.json`.
+- **The 3 December article recorded as on Medium**: published in Banking On AI as *Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement* (story `64d3d2f9af67`).
+
+### Fixed
+
+- **Translations keep their hand-written summary** (`scripts/generators/build_translations/_article.py`): the generator discarded every translated lead and rebuilt one from the description and the first H2s, whatever the source said. It now publishes a lead marked `<!-- lead-start: manual -->` as written, with its article links in the page's own language, as `post_enrich.py` already does in English. Unmarked leads are still generated.
+- **Hand-written summaries restored on the May to December 2026 articles**: the ones written by hand now carry that marker in English, French, German, Spanish and Japanese. Leads made of the article's own headings stay generated. Code terms in them use `<code>`, because Markdown backticks are not rendered inside an HTML block, and four June leads move to the `post-lead` markup.
+- **Three English summaries recovered**: the treasury automation, JevAct and NIST IR 8547 articles (17 to 19 November) get back the hand-written leads that were overwritten before publication.
+- **Medium export keeps diagrams and summaries readable** (`scripts/editorial/medium_syndicate.py`): node labels holding brackets, line breaks or entities now resolve instead of leaking node IDs such as `ISO -> CBPR`, edge text and sequence diagrams are exported, the lead becomes a TL;DR paragraph with a Key takeaways list instead of one block, and the subtitle is no longer printed twice.
+- **Banner alt text on the quantum-safe banking article**: it described an engineer at two monitors, but the photo shows a person beside a whiteboard. Corrected in all 5 locales and on the homepage and articles cards.
+- **Deterministic CI `rustc` `1.101.0` pin for byte-identical WASM rebuilds (`ADR-0002`)**: `.github/workflows/ci.yml`, `link-audit.yml`, `pr-translation-summary.yml`, and `release.yml` now pin `RUST_TOOLCHAIN: "1.101.0"` explicitly on `dtolnay/rust-toolchain` (and key Cargo caches on `rust-${RUST_TOOLCHAIN}`), eliminating mid-run `rustc` version skew (`1.100.1` vs `1.101.0`) between `Build` and `Reproducible build` when compiling `labs/hsh-demo/hsh_demo_bg.wasm`, guarded by `tests/unit/test_ssg_pin_single_source.py`.
+- **Race-free `Release drift` workflow sequencing**: `.github/workflows/release-drift.yml` now runs via `workflow_run` after `Release / Site artefacts` completes instead of firing simultaneously on `release: [published, edited]` (where `GITHUB_TOKEN` checksum edits never re-triggered the check after the 6 release assets finished uploading).
+
 ## [0.0.87] - 2026-12-24
 
 ### Added

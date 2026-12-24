@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Open Source, FINOS und der Cloud-native CIB-Stack
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Morgan Stanley, JPMorgan und Citi setzen verstärkt auf FINOS und die Linux Foundation. Der Cloud-native CIB-Stack ist 2026 standardmäßig offen: Bibliotheken unter MIT, Apache 2.0 und BSD-3-Clause, CNCF-Laufzeitumgebung, SBOMs, SLSA-Provenienz und sigstore-signierte Artefakte, und Rust-Bibliotheken wie noyalib, http-handle, hsh und KyberLib zeigen, wie dieser Stack im Code aussieht.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

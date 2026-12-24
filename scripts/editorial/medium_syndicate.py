@@ -25,6 +25,7 @@ _sys.path[:0] = [
 ]
 
 import argparse
+import html
 import json
 import re
 import subprocess
@@ -103,11 +104,29 @@ _LEAD_BLOCK_RE = re.compile(
     re.IGNORECASE,
 )
 _HTML_TAG_RE = re.compile(r"<[^>]+>")
-_NODE_LABEL_RE = re.compile(r"([A-Za-z0-9_]+)\s*(?:\[\"|\[|\(\")([^\"\]\)]+)(?:\"\]|\]|\"\))")
-_EDGE_RE = re.compile(
-    r"([A-Za-z0-9_]+)(?:\s*(?:\[\"[^\"\]]*\"\]|\[[^\]]*\]|\(\"[^\")]*\"\)|\([^\)]*\)))?\s*"
-    r"[-=.]+>+\s*(?:\|[^|]*\|\s*)?([A-Za-z0-9_]+)"
+_LEAD_TLDR_RE = re.compile(r'<p class="post-lead-tldr">([\s\S]*?)</p>')
+_LEAD_HEADING_RE = re.compile(r'<p class="post-lead-heading">([\s\S]*?)</p>')
+_LEAD_ITEM_RE = re.compile(r"<li>([\s\S]*?)</li>")
+_BR_RE = re.compile(r"<br\s*/?>", re.IGNORECASE)
+# A flowchart node: an ID with its shape, `A["x"]`, `A[x]`, `A(x)`, `A{x}`,
+# `A((x))`, `A[(x)]`. A quoted label runs to its closing quote, so it may hold
+# the brackets that would otherwise end the shape.
+_NODE_RE = re.compile(
+    r"\b(\w+)(?:"
+    r'[\[({]+"([^"]*)"[\])}]+'
+    r"|\[\(([^\n]*?)\)\]|\(\(([^\n]*?)\)\)"
+    r"|\[([^\]\n]*)\]|\(([^)\n]*)\)|\{([^}\n]*)\})"
 )
+# An arrow and its optional text: `-->`, `-.->`, `==>`, `-->|text|`, `-- text -->`.
+_ARROW_RE = re.compile(
+    r"\s*(?:--\s+(?P<mid>[^\n]*?)\s+-->|(?:-{2,}|-\.+-|={2,})>)\s*(?:\|(?P<pipe>[^|]*)\|\s*)?"
+)
+_PARTICIPANT_RE = re.compile(r"^\s*(?:participant|actor)\s+(\w+)\s+as\s+(.+?)\s*$", re.MULTILINE)
+_MESSAGE_RE = re.compile(
+    r"^\s*(\w+)\s*-{1,2}(?:>>|>|x|\))[+-]?\s*(\w+)\s*:\s*(.+?)\s*$", re.MULTILINE
+)
+
+Edge = tuple[str, str, str]
 
 
 class MediumPackage(NamedTuple):
@@ -132,13 +151,60 @@ def classify_publication(tags_or_title: str) -> str:
     return "ai"
 
 
+def _plain_label(raw: str) -> str:
+    """A Mermaid label as one line of plain text."""
+    text = html.unescape(_BR_RE.sub(" ", raw)).strip().strip('"')
+    return " ".join(text.split())
+
+
+def _line_edges(line: str) -> list[Edge]:
+    """Edges on one flowchart line, chains (`A --> B --> C`) and groups (`A & B`) included."""
+    arrows = list(_ARROW_RE.finditer(line))
+    stops = [0, *(m.end() for m in arrows)]
+    ends = [*(m.start() for m in arrows), len(line)]
+    groups = [
+        [part.strip(" ;") for part in line[start:end].split("&")]
+        for start, end in zip(stops, ends, strict=True)
+    ]
+    return [
+        (lhs, rhs, _plain_label(arrow["pipe"] or arrow["mid"] or ""))
+        for arrow, left, right in zip(arrows, groups, groups[1:], strict=False)
+        for lhs in left
+        for rhs in right
+    ]
+
+
+def _flow_edges(mermaid_src: str) -> tuple[list[Edge], dict[str, str]]:
+    """Every flowchart edge as (from ID, to ID, text), and the label of each node ID."""
+    labels: dict[str, str] = {}
+
+    def keep_id(match: re.Match[str]) -> str:
+        label = next((g for g in match.groups()[1:] if g is not None), "")
+        labels[match[1]] = _plain_label(label)
+        return match[1]
+
+    edges: list[Edge] = []
+    for line in mermaid_src.splitlines():
+        if not line.strip().startswith("%%"):
+            edges += _line_edges(_NODE_RE.sub(keep_id, line))
+    return edges, labels
+
+
+def _mermaid_steps(mermaid_src: str) -> list[str]:
+    """One readable `from -> to (text)` line per edge or message of a diagram."""
+    if mermaid_src.lstrip().startswith("sequenceDiagram"):
+        labels = {key: _plain_label(label) for key, label in _PARTICIPANT_RE.findall(mermaid_src)}
+        edges = [(a, b, _plain_label(text)) for a, b, text in _MESSAGE_RE.findall(mermaid_src)]
+    else:
+        edges, labels = _flow_edges(mermaid_src)
+    return [
+        f"{labels.get(lhs, lhs)} -> {labels.get(rhs, rhs)}" + (f" ({text})" if text else "")
+        for lhs, rhs, text in edges
+    ]
+
+
 def _mermaid_to_callout(mermaid_src: str, canonical_url: str) -> str:
-    labels = {m.group(1): m.group(2).strip() for m in _NODE_LABEL_RE.finditer(mermaid_src)}
-    steps: list[str] = []
-    for edge in _EDGE_RE.finditer(mermaid_src):
-        lhs = labels.get(edge.group(1), edge.group(1))
-        rhs = labels.get(edge.group(2), edge.group(2))
-        steps.append(f"- **{lhs} -> {rhs}**")
+    steps = [f"- **{step}**" for step in _mermaid_steps(mermaid_src)]
     if not steps:
         steps = [
             f"- {line.strip()}"
@@ -147,14 +213,32 @@ def _mermaid_to_callout(mermaid_src: str, canonical_url: str) -> str:
         ][:6]
     flow_block = "\n".join(steps)
     return (
-        f"> **Architecture Flow Summary** *(interactive diagram at [{canonical_url}]({canonical_url}))*\n"
+        f"> **Architecture Flow Summary** *(interactive diagram at [{canonical_url}]({canonical_url}))*\n\n"
         f"{flow_block}"
     )
 
 
+def _inline_markdown(fragment: str) -> str:
+    """Inline HTML from a lead block as Markdown: bold and code kept, other tags dropped."""
+    text = re.sub(r"</?strong>", "**", fragment)
+    text = re.sub(r"</?code>", "`", text)
+    return " ".join(html.unescape(_HTML_TAG_RE.sub("", text)).split())
+
+
 def _clean_lead_block(match: re.Match[str]) -> str:
-    inner = " ".join(_HTML_TAG_RE.sub(" ", match.group(1)).split())
-    return f"> **Key Takeaway:** {inner}" if inner else ""
+    """The lead as a TL;DR paragraph, a heading and a list, the layout Medium stories use."""
+    lead = match.group(1)
+    tldr = _LEAD_TLDR_RE.search(lead)
+    if tldr is None:
+        inner = " ".join(_HTML_TAG_RE.sub(" ", lead).split())
+        return f"> **Key Takeaway:** {inner}" if inner else ""
+    parts = [_inline_markdown(tldr[1])]
+    items = [f"- {_inline_markdown(item)}" for item in _LEAD_ITEM_RE.findall(lead)]
+    if items:
+        heading = _LEAD_HEADING_RE.search(lead)
+        title = _inline_markdown(heading[1]).strip("*") if heading else "Key takeaways"
+        parts += [f"## {title}", "\n".join(items)]
+    return "\n\n".join(parts)
 
 
 def _headline_options(fm: dict[str, str], slug: str) -> tuple[str, ...]:
@@ -196,6 +280,8 @@ def export_medium_package(en_path: Path, *, base_url: str = BASE_URL) -> MediumP
     ]
     if subtitle:
         parts.append(f"## {subtitle}")
+        # The article opens with its subtitle in bold; the export already shows it.
+        cleaned = cleaned.lstrip().removeprefix(f"**{subtitle}**")
     if banner:
         parts.append(f"![{banner_alt}]({banner})")
     parts.append(f"*Originally published at [{canonical_url}]({canonical_url}).*")

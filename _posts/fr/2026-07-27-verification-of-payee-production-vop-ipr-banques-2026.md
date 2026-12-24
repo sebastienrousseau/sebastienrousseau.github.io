@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **La vérification du bénéficiaire a cessé d'être un produit le jour où elle est devenue une obligation.** Depuis le 9 octobre 2025, tout prestataire de services de paiement établi dans un État membre de la zone euro doit proposer la Verification of Payee sur les virements, à titre gratuit, en vertu du Regulation (EU) 2024/886. Le contrôle lui-même n'a rien de difficile : comparer un nom au nom détenu sur un compte, puis répondre. Ce qui s'est révélé difficile, c'est tout ce qui l'entoure : un budget de réponse de cinq secondes, une réponse intermédiaire qui n'est ni oui ni non, des fichiers d'entreprise qu'il faut démonter avant de pouvoir les contrôler, et une frontière de responsabilité que ni le règlement ni le rulebook du scheme ne se résolvent à tracer.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> L'Instant Payments Regulation a fait passer la vérification du bénéficiaire du statut d'élément différenciant à celui de service que tout PSP de la zone euro doit fournir gratuitement, sur les virements standards comme sur les virements instantanés. Neuf mois plus tard, le coût d'ingénierie n'est pas tombé sur l'algorithme de rapprochement. Il est tombé sur la réponse « correspondance approchante », sur le dégroupage des fichiers de paiement d'entreprise en requêtes ligne à ligne dans une enveloppe de cinq secondes, et sur le fait qu'un avertissement affiché puis outrepassé redistribue la perte d'une manière que personne n'a tarifée.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

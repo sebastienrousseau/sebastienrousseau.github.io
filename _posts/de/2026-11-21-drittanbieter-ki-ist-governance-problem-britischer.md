@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Der KI-Einsatz unter befragten britischen Finanzfirmen hat 86 % erreicht, doch die entscheidenden Zahlen liegen unter der Schlagzeile: Drittanbieter liefern inzwischen mehr als die Hälfte der Systeme mit hoher Wesentlichkeit, und ihre Aufsicht ist die Governance-Herausforderung, die Firmen am häufigsten nennen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> In der Umfrage 2026 von Bank of England und FCA meldeten 86 % der Befragten KI-Einsatz, gegenüber 75 % im Jahr 2024. Drittanbieter-Implementierungen stellten 53 % der KI-Systeme mit hoher Wesentlichkeit, nach 35 %, und die Aufsicht über Drittanbieter-KI-Systeme war der am häufigsten gemeldete Bereich von Governance-Unsicherheit oder Umsetzungsproblemen. Agents sind weit verbreitet, doch nur 2 % der Befragten meldeten Agents mit weitgehender Autonomie.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Die gemeinsame Veröffentlichung von PRA, FCA und Bank of England vom 19. November 2026 argumentiert, dass KI die Kosten, die Fähigkeiten und die Zeit senkt, die Bedrohungsakteure zum Entdecken und Ausnutzen von Schwachstellen brauchen. Unternehmen müssen sich deshalb vom klassischen Schwachstellenmanagement hin zu kontinuierlichem Expositionsmanagement entwickeln und lernen, mit Maschinengeschwindigkeit zu handeln.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Die Prudential Regulation Authority, die Financial Conduct Authority und die Bank of England haben gemeinsam wirksame Praktiken für das Management von Cyber-Resilienz und KI-bezogenen Risiken veröffentlicht. Die Praktiken gehören nicht zu den formalen Erwartungen der Aufsicht, beschreiben aber eine Verschiebung: KI senkt die Kosten, die Fähigkeiten und die Zeit, die Bedrohungsakteure brauchen. Die zentrale Herausforderung für Unternehmen wird damit, Bedrohungen mit Maschinengeschwindigkeit zu priorisieren, zu validieren, zu beheben und sich von ihnen zu erholen, beginnend mit der Identifikation ihrer Expositionen.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

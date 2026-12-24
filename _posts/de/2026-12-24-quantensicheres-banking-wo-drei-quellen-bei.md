@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Systemingenieur an zwei Telemetriemonitoren in einem abgedunkelten Betriebslabor"
+banner_alt: "Lächelnde Person mit langen roten Haaren neben einem Whiteboard voller handschriftlicher Notizen"
 banner_height: "1597"
 banner_width: "2394"
 banner: "https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp"
@@ -91,14 +91,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Die Umstellung einer Bank auf quantensichere Kryptografie ist weniger eine Frage der Algorithmenwahl als der Einbettung neuer Primitive in produktive Netzwerke, Hardware-Sicherheitsmodule und Anwendungscode. Drei aktuelle Quellen, ein Fünf-Knoten-Testfeld für QKD und Post-Quanten-Kryptografie, eine australische Zahlungssimulation und eine Zentralbankstudie zur Krypto-Agilität, prüfen jeweils eine andere Ebene dieses Problems, und keine von ihnen erhebt den Anspruch, es abschließend zu lösen.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Drei empirische Studien aus dem Bankwesen untersuchen unterschiedliche Ebenen der Post-Quanten-Migration: Ein Fünf-Knoten-IPsec-Testfeld in Spanien und Mexiko (`arXiv:2604.12985`) liefert hybride QKD- und ML-KEM-Schlüssel an DMVPN-Router, ohne Arbeitsabläufe zu stören; eine Simulation der australischen New Payments Platform (`arXiv:2605.02276`) zeigt, dass ML-DSA und Falcon 100 % der Echtzeit-SLAs mit höchstens `1,57 ms` p99-Signatur-Overhead einhalten, während SPHINCS+ bei `279 ms` sättigt; und eine Zentralbankstudie (`DOI: 10.1145/3839338.3857247`) belegt, dass die Machbarkeit an der gesamten Ausführungskette aus Laufzeitumgebung, Zertifikatsspeicher und HSM hängt und nicht allein an der Wahl des Algorithmus.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Drei empirische Studien aus dem Bankwesen untersuchen unterschiedliche Ebenen der Post-Quanten-Migration: Ein Fünf-Knoten-IPsec-Testfeld in Spanien und Mexiko (<code>arXiv:2604.12985</code>) liefert hybride QKD- und ML-KEM-Schlüssel an DMVPN-Router, ohne Arbeitsabläufe zu stören; eine Simulation der australischen New Payments Platform (<code>arXiv:2605.02276</code>) zeigt, dass ML-DSA und Falcon 100 % der Echtzeit-SLAs mit höchstens <code>1,57 ms</code> p99-Signatur-Overhead einhalten, während SPHINCS+ bei <code>279 ms</code> sättigt; und eine Zentralbankstudie (<code>DOI: 10.1145/3839338.3857247</code>) belegt, dass die Machbarkeit an der gesamten Ausführungskette aus Laufzeitumgebung, Zertifikatsspeicher und HSM hängt und nicht allein an der Wahl des Algorithmus.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Die Transportschicht funktioniert im Hybridbetrieb.</strong> SDN-orchestrierte LKMS-Puffer und eine Bereitstellung über SKIP/ML-KEM versorgen IKEv2-IPsec-Router zwischen Madrid, Nordspanien und Mexiko ohne Unterbrechung der Arbeitsabläufe.</li>
-  <li><strong>Gittersignaturen halten Echtzeitzahlungs-SLAs ein.</strong> Über 10.000 simulierte tägliche NPP-Transaktionen hinweg verursacht ML-DSA-87 höchstens `1,57 ms` p99-Overhead (`< 0,08 %` des 2-s-Budgets), während geografische Distanzen die Latenz 10- bis 56-mal stärker verschieben.</li>
-  <li><strong>SPHINCS+ scheitert unter Echtzeit-Spitzenlast.</strong> Mit rund `279 ms` pro Signatur und `7.856` Byte war SPHINCS+ unter dem Spitzenaufkommen am ersten Weihnachtstag in 16 von 24 Stunden ausgelastet.</li>
+  <li><strong>Gittersignaturen halten Echtzeitzahlungs-SLAs ein.</strong> Über 10.000 simulierte tägliche NPP-Transaktionen hinweg verursacht ML-DSA-87 höchstens <code>1,57 ms</code> p99-Overhead (<code>&lt; 0,08 %</code> des 2-s-Budgets), während geografische Distanzen die Latenz 10- bis 56-mal stärker verschieben.</li>
+  <li><strong>SPHINCS+ scheitert unter Echtzeit-Spitzenlast.</strong> Mit rund <code>279 ms</code> pro Signatur und <code>7.856</code> Byte war SPHINCS+ unter dem Spitzenaufkommen am ersten Weihnachtstag in 16 von 24 Stunden ausgelastet.</li>
   <li><strong>Die Systeminfrastruktur ist der eigentliche Engpass.</strong> Experimente einer Zentralbank zeigen, dass modulare Anwendungen ML-DSA nur dann sauber übernehmen, wenn Laufzeitumgebungen, Middleware, Zertifikatsspeicher, Tokengrößen und HSM-Bibliotheken durchgängig zusammenspielen.</li>
 </ul>
 </aside>

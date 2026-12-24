@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Le renouveau de l'acid jazz au Royaume-Uni : artistes et albums 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le renouveau de l'acid jazz au Royaume-Uni en 2026 n'est pas une démarche nostalgique : c'est un écosystème vivant où Acid Jazz Records, les formations de la première vague, les festivals de jazz funk et de jeunes musiciens orientés groove sont tous actifs simultanément.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

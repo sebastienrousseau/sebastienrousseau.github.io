@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **英国の規制当局は、量子関連のサイバーリスクに関する効果的な実務を示しました。中心にあるメッセージは、このリスクの管理には新しい暗号アルゴリズムの採用以上のものが必要だという点です。インベントリ、計画、責任ある担当者、そして複数年にわたる視点が求められます。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> 2026年11月19日、PRA、FCA、イングランド銀行は、量子関連のサイバーリスク管理に関する効果的な実務を共同で公表しました。これは規制当局の正式な期待事項には含まれませんが、明確な流れを描いています。ガバナンスと戦略、暗号インベントリとリスク分析、段階的な移行、そしてテスト、第三者との連携、継続的なモニタリングです。公表文書は、この取り組みを一度限りの移行作業ではなく、継続的な活動と位置づけています。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>
