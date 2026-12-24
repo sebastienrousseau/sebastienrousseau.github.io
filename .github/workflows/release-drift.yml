@@ -2,15 +2,18 @@ name: Release drift
 
 # Every version merged to main must be a release in the dotfiles format,
 # with its deployment artefacts (scripts/release/check_releases.py). Runs
-# daily and after each release, not on push: the maintainer tags and
-# releases after the merge, and the check should not turn main red in
-# that window. A version still unreleased a day after its merge fails here.
+# daily and immediately after `Release / Site artefacts` finishes uploading
+# the release assets and Checksums section (never directly on `release:`,
+# which raced `release.yml` while assets were still building and did not
+# re-fire on `GITHUB_TOKEN` edits). A version still unreleased a day after
+# its merge fails here.
 
 on:
   schedule:
     - cron: "17 6 * * *"
-  release:
-    types: [published, edited]
+  workflow_run:
+    workflows: ["Release / Site artefacts"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:

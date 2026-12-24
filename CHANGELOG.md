@@ -12,6 +12,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.88] - 2026-12-24
+
+### Fixed
+
+- **Deterministic CI `rustc` `1.101.0` pin for byte-identical WASM rebuilds (`ADR-0002`)**: `.github/workflows/ci.yml`, `link-audit.yml`, `pr-translation-summary.yml`, and `release.yml` now pin `RUST_TOOLCHAIN: "1.101.0"` explicitly on `dtolnay/rust-toolchain` (and key Cargo caches on `rust-${RUST_TOOLCHAIN}`), eliminating mid-run `rustc` version skew (`1.100.1` vs `1.101.0`) between `Build` and `Reproducible build` when compiling `labs/hsh-demo/hsh_demo_bg.wasm`, guarded by `tests/unit/test_ssg_pin_single_source.py`.
+- **Race-free `Release drift` workflow sequencing**: `.github/workflows/release-drift.yml` now runs via `workflow_run` after `Release / Site artefacts` completes instead of firing simultaneously on `release: [published, edited]` (where `GITHUB_TOKEN` checksum edits never re-triggered the check after the 6 release assets finished uploading).
+
 ## [0.0.87] - 2026-12-24
 
 ### Added
