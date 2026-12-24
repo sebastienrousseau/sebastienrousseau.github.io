@@ -174,6 +174,9 @@
     "2026-12-01-ai-linux-privilege-escalation-pipeline-cost": "2026-12-01-linux-948-120",
     "2026-12-02-spot-checking-cloud-ai-inference": "2026-12-02-ai",
     "2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security": "2026-12-03-agent-9-720-mcp",
-    "2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution": "2026-12-09-kinyu-agent-wa-naku-ishi-kettei"
+    "2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution": "2026-12-09-kinyu-agent-wa-naku-ishi-kettei",
+    "2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared": "2026-12-24-iso-20022",
+    "2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand": "2026-12-24-ryoshi-risk-3",
+    "2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility": "2026-12-24-ryoshi-iko-ni-3"
   }
 }

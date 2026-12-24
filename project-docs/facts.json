@@ -10,14 +10,14 @@
   "adrs": 17,
   "build_scripts": 48,
   "built_pages": 1676,
-  "english_posts": 139,
+  "english_posts": 142,
   "indexed_locale_codes": [
     "en",
     "fr"
   ],
   "indexed_locales": 2,
   "layouts": 12,
-  "translated_posts": 556,
+  "translated_posts": 568,
   "validation_gates": 45,
-  "version": "0.0.86"
+  "version": "0.0.87"
 }
