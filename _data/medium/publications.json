@@ -389,9 +389,25 @@
       "publication": "ai",
       "id": "3e6edcffefc5"
     },
+    "2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security": {
+      "id": "64d3d2f9af67",
+      "publication": "ai"
+    },
     "2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution": {
       "publication": "ai",
       "id": "d26a8918e322"
+    },
+    "2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared": {
+      "id": "175bbf630026",
+      "publication": "ai"
+    },
+    "2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand": {
+      "id": "a01f435dd078",
+      "publication": "quantum"
+    },
+    "2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility": {
+      "id": "66306daf8594",
+      "publication": "quantum"
     }
   }
 }

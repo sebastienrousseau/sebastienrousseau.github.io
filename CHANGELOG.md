@@ -14,8 +14,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.0.88] - 2026-12-24
 
+### Added
+
+- **The three 24 December articles on Medium**: *ISO 20022 Is Only the Start: Blockchain Emulation vs Failure Detection* in Banking On AI (story `175bbf630026`), and *Digital Money's Quantum Weak Point: Three Studies, Three Answers* (`a01f435dd078`) and *Quantum-Safe Banking Is a Plumbing Problem, Not an Algorithm Choice* (`66306daf8594`) in Banking On Quantum. Each canonical link points to the article here, and all three are recorded in `_data/medium/publications.json`.
+- **The 3 December article recorded as on Medium**: published in Banking On AI as *Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement* (story `64d3d2f9af67`).
+
 ### Fixed
 
+- **Hand-written summaries restored on the three 24 December articles**: their leads lacked the `<!-- lead-start: manual -->` marker, so `post_enrich.py` replaced the TL;DR and key takeaways with generated ones in all 5 locales. The leads now carry the marker, and their code terms use `<code>` because Markdown backticks are not rendered inside an HTML block.
+- **Banner alt text on the quantum-safe banking article**: it described an engineer at two monitors, but the photo shows a person beside a whiteboard. Corrected in all 5 locales and on the homepage and articles cards.
 - **Deterministic CI `rustc` `1.101.0` pin for byte-identical WASM rebuilds (`ADR-0002`)**: `.github/workflows/ci.yml`, `link-audit.yml`, `pr-translation-summary.yml`, and `release.yml` now pin `RUST_TOOLCHAIN: "1.101.0"` explicitly on `dtolnay/rust-toolchain` (and key Cargo caches on `rust-${RUST_TOOLCHAIN}`), eliminating mid-run `rustc` version skew (`1.100.1` vs `1.101.0`) between `Build` and `Reproducible build` when compiling `labs/hsh-demo/hsh_demo_bg.wasm`, guarded by `tests/unit/test_ssg_pin_single_source.py`.
 - **Race-free `Release drift` workflow sequencing**: `.github/workflows/release-drift.yml` now runs via `workflow_run` after `Release / Site artefacts` completes instead of firing simultaneously on `release: [published, edited]` (where `GITHUB_TOKEN` checksum edits never re-triggered the check after the 6 release assets finished uploading).
 
