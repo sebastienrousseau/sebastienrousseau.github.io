@@ -48,6 +48,29 @@ DESC_MAX = 160
 READER_MIN_WORDS = 300
 DIAGRAM_ADOPTED = "2026-12-17"
 CADENCE_CUTOFF = "2026-12-21"
+VALID_TOPIC_CLUSTERS: frozenset[str] = frozenset(
+    {
+        "agentic-ai-banking",
+        "ai-governance-regulation",
+        "applied-ai-banking",
+        "blockchain-digital-assets",
+        "cloud-native-banking",
+        "culture-society",
+        "cybersecurity-secure-engineering",
+        "generative-ai-llms",
+        "iso-20022-payments",
+        "open-finance-digital-identity",
+        "operational-resilience-dora",
+        "physical-ai-robotics",
+        "post-quantum-cryptography",
+        "quantum-computing-science",
+        "rust-open-source",
+        "stablecoins-tokenisation",
+        "treasury-automation",
+        "voice-speech-ai",
+        "wholesale-payments-rails",
+    }
+)
 DATED_RE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})-(.+)$")
 STUB_RE = re.compile(r"<!--\s*translation-stub", re.IGNORECASE)
 SPATIAL_RE = re.compile(
@@ -305,6 +328,17 @@ def _evaluate_homepage_promotion(
     return slot, slugs, defects
 
 
+def _check_topic_clusters(en_fm: dict[str, str], label: str) -> list[str]:
+    raw = (en_fm.get("topic_clusters") or "").strip()
+    clusters = [c.strip() for c in raw.split(",") if c.strip()]
+    if not clusters:
+        return [f"{label}: missing `topic_clusters` frontmatter key (required by build_topics)"]
+    unknown = sorted(c for c in clusters if c not in VALID_TOPIC_CLUSTERS)
+    if unknown:
+        return [f"{label}: unknown `topic_clusters` value(s): {', '.join(unknown)}"]
+    return []
+
+
 def run_preflight(
     en_path: Path,
     *,
@@ -333,6 +367,7 @@ def run_preflight(
     )
 
     en_fm, en_body = parse_frontmatter(en_path.read_text(encoding="utf-8"))
+    defects.extend(_check_topic_clusters(en_fm, en_path.name))
     defects.extend(_check_snippet_bounds_and_uniqueness(en_path, en_fm, posts_dir, en_path.name))
     defects.extend(_check_reader_view_markdown(en_body, en_path.name, require_words=True))
 

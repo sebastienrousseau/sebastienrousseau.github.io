@@ -308,7 +308,7 @@ jobs:
 
       - name: Editorial unit gates (content-only PR fast path)
         if: steps.scope.outputs.content-only == 'true'
-        run: pytest tests/unit/test_no_em_dashes.py tests/unit/test_article_diagrams.py -ra
+        run: pytest tests/unit/test_no_em_dashes.py tests/unit/test_article_diagrams.py tests/unit/test_build_topics.py -ra
 
       - name: Unit tests + post-build smoke tests (one run, coverage of scripts/)
         if: steps.scope.outputs.content-only != 'true'

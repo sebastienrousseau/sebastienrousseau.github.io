@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import build_topics as bt
 import preflight_article as pa
 
 _MERMAID_EN = '```mermaid\nflowchart LR\n    A["Payment Input"] --> B["PQC Signer"]\n    B --> C["RTGS Ledger"]\n```\n'
@@ -30,6 +31,7 @@ def _build_en_md(
     seo_title: str = "Post-Quantum ISO 20022 Treasury Controls (2027)",
     description: str = "Practical post-quantum cryptography and ISO 20022 treasury controls for wholesale banks preparing for 2027 regulatory inventory milestones.",
     tags: str = "payments, iso-20022, post-quantum-cryptography",
+    topic_clusters: str = "iso-20022-payments, post-quantum-cryptography",
     banner: str = "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp",
     canonical_line: str = "canonical: true",
     extra_body: str = "",
@@ -54,6 +56,7 @@ permalink: "/2026-12-24-pqc-iso20022-treasury-controls/"
 seo_title: "{seo_title}"
 subtitle: "Board-grade cryptographic agility across high-value payment rails"
 tags: "{tags}"
+topic_clusters: "{topic_clusters}"
 title: "{title}"
 twitter_creator: "@wwdseb"
 twitter_description: "{description}"
@@ -246,6 +249,7 @@ def test_detects_missing_locale_stub_mermaid_purity_and_homepage_issues(tmp_path
         _build_en_md(
             seo_title="A" * 75,
             tags="music, jazz",
+            topic_clusters="not-a-real-cluster",
             extra_body="Please see the chart on the right for details.",
         ),
         encoding="utf-8",
@@ -276,6 +280,9 @@ def test_detects_missing_locale_stub_mermaid_purity_and_homepage_issues(tmp_path
     assert "translation-stub" in joined or "stub" in joined
     assert "mermaid" in joined.lower() or "diagram" in joined.lower()
     assert "English" in joined or "purity" in joined.lower()
+    assert "topic_clusters" in joined
+    assert frozenset(bt.TOPICS) == pa.VALID_TOPIC_CLUSTERS
+    assert "missing `topic_clusters`" in "\n".join(pa._check_topic_clusters({}, "x.md"))
 
 
 def test_detects_duplicate_titles_and_cli_main_exit_codes(tmp_path: Path) -> None:
