@@ -37,8 +37,11 @@ Decisions are made in the open:
 | **Release manager** | Sebastien Rousseau | Tagging releases and maintaining [`CHANGELOG.md`](CHANGELOG.md). |
 | **Contributor** | anyone | Opening issues and pull requests under [`CONTRIBUTING.md`](CONTRIBUTING.md). |
 
-All four maintainer-side roles are currently held by one person. See
-**Bus factor** below for what that means and what mitigates it.
+All four maintainer-side roles are currently held by one person. Active
+maintainers and code-ownership rules are recorded in
+[`MAINTAINERS.md`](MAINTAINERS.md) and
+[`.github/CODEOWNERS`](.github/CODEOWNERS). See **Bus factor** below for what
+that means and what mitigates it.
 
 ## How to become a maintainer
 
@@ -97,8 +100,9 @@ second maintainer is the fix, and it is an open invitation (above).
   workflow definitions are in the repository; only the account credentials are
   external.
 - **Credentials**: deployment secrets live in GitHub Actions secrets, not in the
-  repository. A Cloudflare KV write audit runs in CI to catch accidental
-  exposure.
+  repository. `lang-router` moved off Cloudflare KV per
+  [`ADR-0001`](docs/adr/0001-kv-free-tier-policy.md), and a Cloudflare KV write
+  audit runs in CI (`scripts/dev/check-kv-writes.sh`) to prevent regressions.
 - **Domain**: `sebastienrousseau.com` is registered to the maintainer. A fork
   can publish under a different domain without any change to the build.
 

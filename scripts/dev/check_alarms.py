@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 import sys
 from pathlib import Path
 from typing import NamedTuple
@@ -113,6 +114,64 @@ def simulate_alarm(spec: AlarmSpec, detail: str) -> dict[str, str]:
     }
 
 
+def emit_alarm_issue(spec: AlarmSpec, detail: str, repo: str | None = None) -> int:
+    """Open or update one labelled ``alarm:<name>`` GitHub issue via ``gh``."""
+    payload = simulate_alarm(spec, detail)
+    repo_flags = ["--repo", repo] if repo else []
+    ensure_cmd = [
+        "gh",
+        "label",
+        "create",
+        spec.label,
+        "--color",
+        "d93f0b",
+        "--description",
+        f"Operational alarm: {spec.key}",
+        "--force",
+        *repo_flags,
+    ]
+    subprocess.run(ensure_cmd, capture_output=True, text=True, check=False)
+    list_cmd = [
+        "gh",
+        "issue",
+        "list",
+        "--state",
+        "open",
+        "--label",
+        spec.label,
+        "--json",
+        "number",
+        *repo_flags,
+    ]
+    listed = subprocess.run(list_cmd, capture_output=True, text=True, check=True)
+    open_issues = json.loads(listed.stdout or "[]")
+    if open_issues:
+        num = str(open_issues[0]["number"])
+        subprocess.run(
+            ["gh", "issue", "comment", num, "--body", payload["body"], *repo_flags],
+            check=True,
+        )
+        print(f"check_alarms: updated open issue #{num} ({spec.label})")
+        return 0
+    subprocess.run(
+        [
+            "gh",
+            "issue",
+            "create",
+            "--title",
+            payload["title"],
+            "--body",
+            payload["body"],
+            "--label",
+            spec.label,
+            *repo_flags,
+        ],
+        check=True,
+    )
+    print(f"check_alarms: opened new issue ({spec.label})")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--verify-docs", action="store_true", help="check docs/operations/README.md")
@@ -120,6 +179,12 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument(
         "--dry-run", action="store_true", help="simulate opening or updating alarm issue"
     )
+    ap.add_argument(
+        "--emit-issue",
+        action="store_true",
+        help="open or comment on the GitHub issue for --alarm",
+    )
+    ap.add_argument("--repo", default=None, help="optional OWNER/REPO override for gh")
     ap.add_argument("--alarm", default="all", help="alarm key or 'all'")
     ap.add_argument("--detail", default="", help="optional diagnostic detail")
     return ap
@@ -142,6 +207,10 @@ def main(argv: list[str] | None = None) -> int:
     if not targets:
         print(f"check_alarms: unknown alarm {args.alarm!r}", file=sys.stderr)
         return 1
+    if args.emit_issue:
+        for spec in targets:
+            emit_alarm_issue(spec, args.detail, repo=args.repo)
+        return 0
     payload = {
         "dry_run": bool(args.dry_run),
         "simulated": [simulate_alarm(s, args.detail) for s in targets],

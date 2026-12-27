@@ -3,7 +3,7 @@
 # sebastienrousseau.com Website Runbook
 
 Domain: sebastienrousseau.com · Repository: sebastienrousseau/sebastienrousseau.github.io · Worker: sebastienrousseau-lang-router (with `SITE` service binding to `sebastienrousseau-site`)
-Last verified: 2026-12-24
+Last verified: 2026-12-27
 
 ## 1. Hosting and deploy
 - [x] wrangler config: preview and env.production, route sebastienrousseau.com/* (`workers/wrangler.toml`, `workers/site/wrangler.jsonc`, verified 2026-12-21)
@@ -68,6 +68,12 @@ Last verified: 2026-12-24
 ## 7. Verification (live domain, after deploy)
 - [x] Every check in WEBSITE-STANDARD.md section 7 passes (`verify_deploy.py --expect-commit 14a53663771de173953eab34f19736fcc4ecc195 --attestation` passed against live `https://sebastienrousseau.com` on 2026-12-23)
 
+## 8. Accessibility and usability (quarterly human checks)
+- [x] Automated WCAG 2.2 AAA sweep via Pa11y + axe-core (7 shards light and dark) and measured manual criteria (`tests/validation/test_wcag_manual_criteria.py`: 2.5.7 Dragging Movements and 3.2.6 Consistent Help)
+- [ ] Quarterly NVDA + Firefox and VoiceOver + Safari traversal across navigation menus, ISO 20022 simulator, Tool Schema Explorer, QSBS scorecard, and forms recorded in `docs/audits/screen-reader-YYYY-MM-DD.md` (gated at `< 90` days freshness by `test_wcag_manual_criteria.py`; legal floor is WCAG 2.1 AA under EN 301 549, with AAA held as an engineering differentiator)
+- [ ] Five-reader first-click navigation tree test recorded in `docs/audits/nav-tree-test-YYYY-MM.md` (`>= 80%` accuracy per top-level label)
+
 ## Log
 - 2026-12-21: Initialized `docs/WEBSITE-RUNBOOK.md` on `feat/v0.0.86` from `WEBSITE-STANDARD.md` Part 2, recording verified repository gates (`ssg 0.0.77`, Skeletonic Core `v0.0.17`, strict CSP `ADR-0017`, Worker CI deploy `ADR-0016`, `build-manifest.json`, generated PNG OG cards, Markdown twins, and `search-weekly.yml`).
 - 2026-12-24: Recorded live `v0.0.86` post-release verification (`14a5366377`), Cloudflare header/WAF/Bot settings, GSC/Bing/Ahrefs console actions, and `v0.0.87` zero-local-compile article publishing pipeline.
+- 2026-12-27: Added Section 8 quarterly screen-reader and navigation usability verification checklist and wired 90-day freshness gating in `test_wcag_manual_criteria.py`.

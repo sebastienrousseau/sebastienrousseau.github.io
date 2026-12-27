@@ -117,6 +117,28 @@ def inject_table_labels(html: str) -> str:
     return _TABLE_BLOCK_RE.sub(lambda m: _card_label_table(m.group(0)), html)
 
 
+_MAIN_BLOCK_RE = re.compile(r"<main\b[^>]*>[\s\S]*?</main>", re.IGNORECASE)
+_FOOTER_BLOCK_RE = re.compile(r"<footer\b[^>]*>[\s\S]*?</footer>", re.IGNORECASE)
+_EMAIL_INPUT_RE = re.compile(r"""<input\b[^>]*\btype\s*=\s*["']?email\b""", re.IGNORECASE)
+_FOOTER_NEWSLETTER_RE = re.compile(
+    r'\s*<form\b[^>]*\bclass="[^"]*\bap-newsletter\b[^"]*"[^>]*>[\s\S]*?</form>',
+    re.IGNORECASE,
+)
+
+
+def strip_duplicate_footer_newsletter(html: str) -> str:
+    """Remove the footer newsletter form when ``<main>`` already renders an
+    email form, keeping at most one email form and avoiding duplicate
+    ``id="ap-newsletter-email"`` attributes per page (C12 / WCAG 4.1.1)."""
+    main_m = _MAIN_BLOCK_RE.search(html)
+    if not main_m or not _EMAIL_INPUT_RE.search(main_m.group(0)):
+        return html
+    return _FOOTER_BLOCK_RE.sub(
+        lambda m: _FOOTER_NEWSLETTER_RE.sub("", m.group(0)),
+        html,
+    )
+
+
 def strip_duplicate_body_h1(html: str) -> str:
     """Remove the first H1 inside <main>: the hero H1 the layout emits in
     ``<section class="ap-hero">`` is the page's only H1.

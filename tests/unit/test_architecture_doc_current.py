@@ -68,3 +68,7 @@ def test_architecture_doc_has_no_stale_literal_counts() -> None:
     assert facts_path.is_file(), (
         "project-docs/facts.json missing; run scripts/dev/render_docs_facts.py"
     )
+    assert rdf.main(["--root", str(ROOT), "--check"]) == 0, (
+        "project-docs/facts.json drifted from repository sources; "
+        "run python3 scripts/dev/render_docs_facts.py"
+    )

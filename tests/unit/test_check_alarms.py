@@ -54,3 +54,44 @@ def test_dry_run_all_and_single_alarm(capsys: pytest.CaptureFixture[str]) -> Non
 
 def test_unknown_alarm_returns_error() -> None:
     assert ca.main(["--dry-run", "--alarm", "no-such-alarm"]) == 1
+
+
+def test_emit_issue_creates_and_updates_via_gh(monkeypatch: pytest.MonkeyPatch) -> None:
+    import subprocess
+
+    calls: list[list[str]] = []
+
+    def fake_create(cmd, capture_output=False, text=False, check=False):
+        calls.append(list(cmd))
+        if cmd[:3] == ["gh", "issue", "list"]:
+            return subprocess.CompletedProcess(cmd, 0, stdout="[]", stderr="")
+        return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+    monkeypatch.setattr(ca.subprocess, "run", fake_create)
+    assert (
+        ca.main(
+            [
+                "--emit-issue",
+                "--alarm",
+                "deploy-drift",
+                "--repo",
+                "o/r",
+                "--detail",
+                "drift",
+            ]
+        )
+        == 0
+    )
+    assert any(c[:3] == ["gh", "issue", "create"] for c in calls)
+
+    calls.clear()
+
+    def fake_update(cmd, capture_output=False, text=False, check=False):
+        calls.append(list(cmd))
+        if cmd[:3] == ["gh", "issue", "list"]:
+            return subprocess.CompletedProcess(cmd, 0, stdout='[{"number": 42}]', stderr="")
+        return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+    monkeypatch.setattr(ca.subprocess, "run", fake_update)
+    assert ca.main(["--emit-issue", "--alarm", "cert-expiry", "--detail", "12d left"]) == 0
+    assert any(c[:4] == ["gh", "issue", "comment", "42"] for c in calls)

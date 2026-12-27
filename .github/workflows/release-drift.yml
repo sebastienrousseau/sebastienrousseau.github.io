@@ -24,6 +24,9 @@ jobs:
     name: Every merged version is released
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -40,3 +43,14 @@ jobs:
       # 0.0.40, 0.0.33 and a missing v0.0.44.md for a week unnoticed.
       - name: Version references agree with the newest CHANGELOG release
         run: scripts/security/verify-release-versions.sh --max-untagged-hours 24
+
+      - name: Emit alarm:release-drift issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/dev/check_alarms.py \
+            --emit-issue \
+            --alarm release-drift \
+            --repo "${{ github.repository }}" \
+            --detail "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

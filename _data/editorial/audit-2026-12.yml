@@ -573,7 +573,7 @@ entries:
   slug: 2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.1087
+  overlap_score: 0.1316
   recommendation: keep
   decision: keep
   survivor: null
@@ -701,7 +701,7 @@ entries:
   slug: 2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.102
+  overlap_score: 0.1395
   recommendation: keep
   decision: keep
   survivor: null
@@ -741,7 +741,7 @@ entries:
   slug: 2026-07-08-global-corporate-standard-iso-20022-swift-2026
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.0625
+  overlap_score: 0.102
   recommendation: keep
   decision: keep
   survivor: null
@@ -965,7 +965,7 @@ entries:
   slug: 2026-11-16-quantum-safe-readiness-epaa
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.0732
+  overlap_score: 0.1429
   recommendation: keep
   decision: keep
   survivor: null
@@ -1021,7 +1021,7 @@ entries:
   slug: 2026-11-23-composite-ml-dsa-rfc-10073
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.0732
+  overlap_score: 0.0952
   recommendation: keep
   decision: keep
   survivor: null
@@ -1085,7 +1085,7 @@ entries:
   slug: 2026-12-01-ai-linux-privilege-escalation-pipeline-cost
   impressions_before: null
   impressions_now: null
-  overlap_score: 0.0
+  overlap_score: 0.0227
   recommendation: keep
   decision: keep
   survivor: null
@@ -1107,6 +1107,38 @@ entries:
   survivor: null
 - url: https://sebastienrousseau.com/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/
   slug: 2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution
+  impressions_before: null
+  impressions_now: null
+  overlap_score: 0.0625
+  recommendation: keep
+  decision: keep
+  survivor: null
+- url: https://sebastienrousseau.com/2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared/
+  slug: 2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared
+  impressions_before: null
+  impressions_now: null
+  overlap_score: 0.0286
+  recommendation: keep
+  decision: keep
+  survivor: null
+- url: https://sebastienrousseau.com/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/
+  slug: 2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand
+  impressions_before: null
+  impressions_now: null
+  overlap_score: 0.2632
+  recommendation: keep
+  decision: keep
+  survivor: null
+- url: https://sebastienrousseau.com/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/
+  slug: 2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility
+  impressions_before: null
+  impressions_now: null
+  overlap_score: 0.0556
+  recommendation: keep
+  decision: keep
+  survivor: null
+- url: https://sebastienrousseau.com/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/
+  slug: 2026-12-27-payment-consent-can-go-stale-before-a-payment-commits
   impressions_before: null
   impressions_now: null
   overlap_score: 0.0

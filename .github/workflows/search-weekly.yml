@@ -57,10 +57,32 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/seo_and_audit/search_weekly.py --out-dir search-report --file-issue
 
+      - name: Weekly conversion and field vitals report (Analytics Engine)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "${CLOUDFLARE_API_TOKEN}" ] && [ -n "${CLOUDFLARE_ACCOUNT_ID}" ]; then
+            python3 scripts/seo_and_audit/events_report.py --days 28 --out search-report/events-28d.json
+          else
+            echo "events_report: CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID unset; skipping"
+          fi
+
       - name: Upload the CSV
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: search-weekly
-          path: search-report/search-weekly.csv
+          path: search-report/
           if-no-files-found: ignore
           retention-days: 90
+
+      - name: Emit alarm:search-drop issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/dev/check_alarms.py \
+            --emit-issue \
+            --alarm search-drop \
+            --repo "${{ github.repository }}" \
+            --detail "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

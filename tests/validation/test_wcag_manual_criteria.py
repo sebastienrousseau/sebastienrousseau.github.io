@@ -29,13 +29,17 @@ import json
 import random
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 I18N = ROOT / "_data" / "i18n"
+AUDITS_DIR = ROOT / "docs" / "audits"
+MAX_MANUAL_AUDIT_DAYS = 90
 SAMPLE = 400
 SEED = 3
+_AUDIT_DATE_RE = re.compile(r"^screen-reader-(\d{4}-\d{2}-\d{2})\.md$")
 
 # 2.5.7 applies only where a drag interaction exists. These are every way a
 # drag can be initiated in HTML or JS; if none is present, the criterion has
@@ -102,6 +106,35 @@ def check_3_2_6_consistent_help(pages: list[Path], slugs: dict[str, str]) -> lis
     return missing
 
 
+def check_manual_audit_freshness(
+    audits_dir: Path = AUDITS_DIR,
+    ref_date: date | None = None,
+    max_days: int = MAX_MANUAL_AUDIT_DAYS,
+) -> list[str]:
+    """Verify any committed screen-reader audit record is younger than ``max_days``."""
+    if not audits_dir.is_dir():
+        return []
+    dates: list[date] = []
+    for path in sorted(audits_dir.iterdir()):
+        m = _AUDIT_DATE_RE.match(path.name)
+        if not m:
+            continue
+        try:
+            dates.append(date.fromisoformat(m.group(1)))
+        except ValueError:
+            return [f"invalid date in screen-reader audit filename: {path.name}"]
+    if not dates:
+        return []
+    today = ref_date or date.today()
+    age = (today - max(dates)).days
+    if age > max_days:
+        return [
+            f"latest screen-reader audit ({max(dates).isoformat()}) is {age} days old "
+            f"(max {max_days} days)"
+        ]
+    return []
+
+
 def main() -> int:
     pages = _pages()
     if not pages:
@@ -133,6 +166,8 @@ def main() -> int:
         print(
             f"  3.2.6 Consistent Help      pass: footer help link on {min(len(pages), SAMPLE)}/{min(len(pages), SAMPLE)} sampled pages across {len(slugs)} locales"
         )
+
+    problems.extend(check_manual_audit_freshness())
 
     if problems:
         for p in problems:

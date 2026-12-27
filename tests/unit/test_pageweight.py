@@ -69,6 +69,19 @@ def test_measure_article_over_budget_or_multiple_jsonld_fails(tmp_path: Path) ->
         == 1
     )
     assert pw.main(["--public-dir", str(pub), "--max-article-gzip-kb", "0.1"]) == 1
+    assert pw.main(["--public-dir", str(pub), "--p95-article-gzip-kb", "0.1"]) == 1
+
+
+def test_redirect_stubs_skipped_and_p95_checked(tmp_path: Path) -> None:
+    pub = _make_site(tmp_path, css_kb=1, jsonld_blocks=1)
+    stub = pub / "2026-12-03-redirect-stub"
+    stub.mkdir()
+    (stub / "index.html").write_text(
+        '<html><head><meta http-equiv="refresh" content="0;url=/"></head></html>',
+        encoding="utf-8",
+    )
+    assert len(pw._article_paths(pub, 0)) == 1
+    assert pw.main(["--public-dir", str(pub), "--sample", "0", "--p95-article-gzip-kb", "45"]) == 0
 
 
 def test_missing_or_empty_public_dir(tmp_path: Path) -> None:

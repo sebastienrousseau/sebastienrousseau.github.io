@@ -108,7 +108,7 @@ test: ## Run Python unit test suite
 	@python3 -m pytest tests/unit/ -ra
 
 # Static analysis (ruff, configured in pyproject.toml).
-lint: ## Run ruff, naming conventions, and complexity gates
+lint: ## Run ruff, naming conventions, facts, locks, and complexity gates
 	@ruff check scripts/ tests/
 # CI's Static analysis job gates formatting separately from linting, so a
 # ruff-check-clean branch could still fail there - which is what happened to
@@ -117,7 +117,11 @@ lint: ## Run ruff, naming conventions, and complexity gates
 	@python3 scripts/dev/check_naming_conventions.py
 	@python3 scripts/dev/check_plan.py
 	@python3 scripts/dev/check_alarms.py --verify-docs
+	@python3 scripts/dev/render_docs_facts.py --check
 	@python3 scripts/editorial/check_cadence.py
+	@python3 scripts/editorial/medium_canonicals.py
+	@bash scripts/dev/check-kv-writes.sh
+	@scripts/security/audit-locks.sh
 	@bash scripts/dev/check-complexity.sh
 
 # Strict mypy over the strict-clean module tier (ratchets outward).
@@ -174,23 +178,25 @@ verify-versions: ## Verify consistency across release version references
 
 # Full repo-integrity regression suite. Runs every gate the way CI does,
 # fail-fast. Cheap source checks (lint, types, versions) run first; then `build`,
-# which itself runs the 37 in-build gates (CSP, SRI, i18n parity/hreflang,
-# search-index, ...). The pytest suite runs AFTER build because part of it
-# (test_build_output) walks the freshly-built public/ tree. Finally the
-# post-build gates that need public/ (JSON-LD, internal links, SBOM).
+# which itself runs the in-build gates (CSP, SRI, i18n parity/hreflang,
+# search-index, ...; count derived in project-docs/facts.json). The pytest suite
+# runs AFTER build because part of it (test_build_output) walks the freshly-built
+# public/ tree. Finally the post-build gates that need public/ (redirect map,
+# JSON-LD, internal links, SBOM).
 # Green here == the same green CI enforces before deploy.
 #
 # Requires a bootstrapped toolchain (make bootstrap) - notably the pinned
 # ssg (ADR-0002); ssg 0.0.45 emits a known lang-leakage false positive.
 verify: ## Full repo-integrity regression gate (mirrors CI)
-	@echo "==> [1/8] version consistency";        $(MAKE) --no-print-directory verify-versions
-	@echo "==> [2/8] lint (ruff + naming)";         $(MAKE) --no-print-directory lint
-	@echo "==> [3/8] typecheck (mypy strict tier)"; $(MAKE) --no-print-directory typecheck
-	@echo "==> [4/8] build + in-build gates";        $(MAKE) --no-print-directory build
-	@echo "==> [5/8] unit tests (pytest, post-build)"; $(MAKE) --no-print-directory test
-	@echo "==> [6/8] JSON-LD schema validation";    $(MAKE) --no-print-directory validate
-	@echo "==> [7/8] internal link audit (strict)"; $(MAKE) --no-print-directory audit
-	@echo "==> [8/8] SBOM generate + validate";     $(MAKE) --no-print-directory sbom
+	@echo "==> [1/9] version consistency";        $(MAKE) --no-print-directory verify-versions
+	@echo "==> [2/9] lint (ruff + naming + locks)"; $(MAKE) --no-print-directory lint
+	@echo "==> [3/9] typecheck (mypy strict tier)"; $(MAKE) --no-print-directory typecheck
+	@echo "==> [4/9] build + in-build gates";        $(MAKE) --no-print-directory build
+	@echo "==> [5/9] worker redirect map check";     python3 scripts/seo_and_audit/check_redirect_map.py
+	@echo "==> [6/9] unit tests (pytest, post-build)"; $(MAKE) --no-print-directory test
+	@echo "==> [7/9] JSON-LD schema validation";    $(MAKE) --no-print-directory validate
+	@echo "==> [8/9] internal link audit (strict)"; $(MAKE) --no-print-directory audit
+	@echo "==> [9/9] SBOM generate + validate";     $(MAKE) --no-print-directory sbom
 	@echo "✓ verify: full repo integrity green"
 
 # Wipe build output and temporary caches.

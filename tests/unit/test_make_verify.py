@@ -15,10 +15,38 @@ import re
 from pathlib import Path
 
 MAKEFILE = Path(__file__).resolve().parents[2] / "Makefile"
+CI_YML = Path(__file__).resolve().parents[2] / ".github" / "workflows" / "ci.yml"
 
 # The gate layers `make verify` must chain, in intent (order not asserted, but
 # presence is). Keep in sync with the verify recipe + its rationale comment.
-EXPECTED_STAGES = ["lint", "typecheck", "test", "build", "validate", "audit", "sbom"]
+EXPECTED_STAGES = [
+    "verify-versions",
+    "lint",
+    "typecheck",
+    "test",
+    "build",
+    "validate",
+    "audit",
+    "sbom",
+]
+
+# Core static and post-build gate scripts invoked in ci.yml that `make verify`
+# (via its sub-targets) must also run so local verification mirrors CI (C3).
+CI_MIRRORED_GATES = (
+    "ruff check scripts/ tests/",
+    "ruff format --check scripts/ tests/",
+    "scripts/typecheck.sh",
+    "scripts/dev/check_naming_conventions.py",
+    "scripts/dev/check_plan.py",
+    "scripts/dev/check_alarms.py --verify-docs",
+    "scripts/dev/render_docs_facts.py --check",
+    "scripts/editorial/check_cadence.py",
+    "scripts/editorial/medium_canonicals.py",
+    "scripts/dev/check-kv-writes.sh",
+    "scripts/security/audit-locks.sh",
+    "scripts/dev/check-complexity.sh",
+    "scripts/seo_and_audit/check_redirect_map.py",
+)
 
 
 def _makefile_text() -> str:
@@ -57,3 +85,11 @@ def test_all_verify_stages_are_real_targets() -> None:
     targets = _target_names(_makefile_text())
     for stage in EXPECTED_STAGES:
         assert stage in targets, f"verify references `{stage}` but no such Makefile target exists"
+
+
+def test_makefile_mirrors_ci_static_and_build_gates() -> None:
+    mk = _makefile_text()
+    ci = CI_YML.read_text(encoding="utf-8")
+    for gate in CI_MIRRORED_GATES:
+        assert gate in ci, f"ci.yml no longer invokes `{gate}`"
+        assert gate in mk, f"Makefile is missing CI gate `{gate}`"

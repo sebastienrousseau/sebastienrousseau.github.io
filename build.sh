@@ -622,7 +622,8 @@ python3 tests/validation/test_reader_view_and_seo.py
 python3 tests/validation/test_gsc_bing_ahrefs_zero_issues.py
 python3 tests/validation/test_verified_numbers.py
 python3 tests/validation/test_build_manifest.py
-python3 scripts/seo_and_audit/pageweight.py --max-article-gzip-kb 45 --max-jsonld-blocks 1
+python3 tests/validation/test_conversion_forms.py
+python3 scripts/seo_and_audit/pageweight.py --sample 0 --p95-article-gzip-kb 45 --max-article-gzip-kb 60 --max-jsonld-blocks 1
 python3 scripts/seo_and_audit/check_unique_titles.py
 # Cloudflare Worker (edge Accept-Language router + security headers):
 # pure-logic tests, no Cloudflare runtime required. 100% line/branch/

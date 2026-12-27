@@ -76,16 +76,29 @@ def test_check_flag_detects_drift_and_stale_literals(tmp_path: Path) -> None:
     assert rdf.main(["--root", str(repo), "--out", str(out)]) == 0
     assert rdf.main(["--root", str(repo), "--out", str(out), "--check"]) == 0
 
-    # Stale literal in docs/architecture.md fails check_stale_literals
+    # Stale literal in docs/architecture.md, README.md, or ROADMAP.md fails check
     arch = repo / "docs" / "architecture.md"
     arch.write_text("Output: 1,850 pages and 28-lang truth.\n", encoding="utf-8")
     assert rdf.check_doc_literals(repo) != []
     assert rdf.main(["--root", str(repo), "--out", str(out), "--check"]) == 1
 
+    arch.write_text("Clean architecture doc using project-docs/facts.json.\n", encoding="utf-8")
+    (repo / "README.md").write_text("A 28-language pipeline.\n", encoding="utf-8")
+    assert any("README.md" in p for p in rdf.check_doc_literals(repo))
+    (repo / "README.md").write_text("A five-language pipeline.\n", encoding="utf-8")
+    (repo / "ROADMAP.md").write_text("Published in 35 languages.\n", encoding="utf-8")
+    assert any("ROADMAP.md" in p for p in rdf.check_doc_literals(repo))
+    (repo / "ROADMAP.md").write_text("Published in five active languages.\n", encoding="utf-8")
+
     # Drift in facts.json fails --check
     out.write_text(json.dumps({"version": "0.0.1"}), encoding="utf-8")
-    arch.write_text("Clean architecture doc using project-docs/facts.json.\n", encoding="utf-8")
     assert rdf.main(["--root", str(repo), "--out", str(out), "--check"]) == 1
+
+
+def test_default_active_locales_match_lang_registry() -> None:
+    import _lang_registry as reg
+
+    assert tuple(lang.code for lang in reg.active()) == rdf.DEFAULT_ACTIVE_LOCALES
 
 
 def test_render_tokens_replaces_placeholders(tmp_path: Path) -> None:

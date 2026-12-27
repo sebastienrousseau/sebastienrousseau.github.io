@@ -44,7 +44,14 @@ def _check_single_metric_source(key: str, src: dict[str, Any] | None) -> list[st
     return defects
 
 
-def check_metrics_sources(metrics_path: Path, sources_path: Path) -> list[str]:
+_DATED_EN_POST_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-.+\.md$")
+
+
+def check_metrics_sources(
+    metrics_path: Path,
+    sources_path: Path,
+    posts_dir: Path | None = None,
+) -> list[str]:
     if not metrics_path.is_file() or not sources_path.is_file():
         return ["missing metrics.json or metrics-sources.json"]
     metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
@@ -55,6 +62,19 @@ def check_metrics_sources(metrics_path: Path, sources_path: Path) -> list[str]:
     by_key = {entry.get("key"): entry for entry in sources.get("metrics", [])}
     for stat in metrics.get("stats", []):
         defects.extend(_check_single_metric_source(stat["key"], by_key.get(stat["key"])))
+    if posts_dir is not None and posts_dir.is_dir():
+        expected = sum(
+            1 for p in posts_dir.iterdir() if p.is_file() and _DATED_EN_POST_RE.match(p.name)
+        )
+        stat_val = next(
+            (s.get("value") for s in metrics.get("stats", []) if s.get("key") == "articles_signed"),
+            None,
+        )
+        src_val = (by_key.get("articles_signed") or {}).get("value")
+        if stat_val != expected or src_val != expected:
+            defects.append(
+                f"articles_signed drift: metrics={stat_val}, sources={src_val}, _posts={expected}"
+            )
     return defects
 
 
@@ -149,8 +169,13 @@ def check_dataset_snapshots(datasets_path: Path, snapshots_dir: Path) -> list[st
 
 def main(public: Path = PUBLIC, data_dir: Path = DATA_DIR) -> int:
     proof = data_dir / "proof"
-    defects = check_metrics_sources(proof / "metrics.json", proof / "metrics-sources.json")
-    defects += check_ai_panel(proof / "ai-panel.csv")
+    posts_dir = data_dir.parent / "_posts"
+    defects = check_metrics_sources(
+        proof / "metrics.json",
+        proof / "metrics-sources.json",
+        posts_dir=posts_dir if posts_dir.is_dir() else None,
+    )
+    defects += check_ai_panel(proof / "ai-panel.csv", ref_date=date.today())
     profile = yaml.safe_load((data_dir / "profile.yml").read_text(encoding="utf-8")) or {}
     defects += check_speaking_programme_urls(profile.get("talks", []))
     defects += check_dataset_snapshots(data_dir / "datasets.json", proof / "snapshots")
