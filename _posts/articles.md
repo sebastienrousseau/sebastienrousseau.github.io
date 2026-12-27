@@ -122,12 +122,12 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonai.co/" title="Banking On AI on Medium" aria-label="Banking On AI on Medium" rel="noopener">
-<img alt="Architectural concrete and glass colonnade in geometric daylight, evoking structured payment rails and telemetry paths" src="https://cloudcdn.pro/stocks/images/parrish-freeman-7cWE5Mwg65Q-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Two dark server racks side by side in a data centre, with bundles of yellow and blue cables and rows of green status lights" src="https://cloudcdn.pro/stocks/images/taylor-vick-M5tzZtFCOfs-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 47 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 48 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>

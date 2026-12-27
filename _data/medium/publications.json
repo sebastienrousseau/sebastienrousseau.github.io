@@ -408,6 +408,10 @@
     "2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility": {
       "id": "66306daf8594",
       "publication": "quantum"
+    },
+    "2026-12-27-payment-consent-can-go-stale-before-a-payment-commits": {
+      "id": "295344df3940",
+      "publication": "ai"
     }
   }
 }
