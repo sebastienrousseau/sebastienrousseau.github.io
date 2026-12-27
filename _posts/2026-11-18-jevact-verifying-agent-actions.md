@@ -111,17 +111,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 # Verifying Agent Actions Before They Run: JevAct's Decision-Model Gate
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct checks selected LLM agent actions before they run. Against same-model ReAct baselines, gains were consistent on Telecom and BFCL but mixed on Airline.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> JevAct is a runtime verification framework that intercepts selected agent actions before execution and returns targeted feedback for bounded revision. It combines executable checks over tool state with a prefill-only decision model called Kev. Against a ReAct harness using the same agent LLM, all eight agents tested on Telecom improved on both at-least-once and three-run success, and all nine on BFCL improved in three-run success, though their at-least-once results were mixed; Airline effects were smaller and varied by agent.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>The problem: execution follows proposal.</strong> An agent that books a flight, cancels an order or changes an account setting is doing something that can't be quietly undone.</li>
-  <li><strong>What JevAct is.</strong> JevAct is a harness that checks selected proposals before execution.</li>
-  <li><strong>Two kinds of evidence, one gate.</strong> The design rests on a split between what can be verified deterministically and what can't.</li>
-  <li><strong>Why a decision model instead of an LLM judge.</strong> The obvious alternative is an LLM judge reading the proposal and writing a verdict.</li>
+  <li><strong>The gap is real.</strong> Proposed actions are often executed without independent verification of policy compliance or task completion.</li>
+  <li><strong>Two kinds of check.</strong> Deterministic code verifies tool-state facts; a decision model assesses conversational context probabilistically.</li>
+  <li><strong>Nothing about the agent changes.</strong> The agent's LLM, base prompt and tools stay as they were.</li>
+  <li><strong>Results are uneven.</strong> Telecom gains are uniform across agents, BFCL at-least-once results are mixed, and Airline varies by agent.</li>
+  <li><strong>The evidence covers the whole harness.</strong> The comparisons evaluate the full system, not the judge in isolation.</li>
 </ul>
-<p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a>.</p>
 </aside>
 <!-- lead-end -->
 

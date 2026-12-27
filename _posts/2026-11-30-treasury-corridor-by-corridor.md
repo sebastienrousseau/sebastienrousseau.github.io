@@ -112,7 +112,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **The DBS and EY study of 422 finance leaders points to a treasury function that can't be run from a single banking model, currency or payment rail any more. The strongest evidence is how leaders now split liquidity, FX and banking decisions by corridor, and how many already hold more than one currency.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A study commissioned by DBS and undertaken by EY, covering 422 leaders in 11 markets, finds that treasury complexity is rising on several fronts at once. Leaders now evaluate liquidity, FX and banking needs corridor by corridor. The future operating model is multi-currency, multi-instrument and multi-modal, and leaders want banks to act as partners offering visibility, connectivity and counsel.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

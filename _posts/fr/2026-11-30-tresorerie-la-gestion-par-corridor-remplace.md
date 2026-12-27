@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **L'étude de DBS et EY menée auprès de 422 dirigeants financiers décrit une trésorerie qui ne peut plus fonctionner sur un seul modèle bancaire, une seule devise ou un seul rail de paiement. La preuve la plus solide : les dirigeants répartissent désormais leurs décisions de liquidité, de change et de banque par corridor, et beaucoup détiennent déjà plusieurs devises.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Une étude commandée par DBS et réalisée par EY auprès de 422 dirigeants dans 11 marchés montre que la complexité de la trésorerie augmente sur plusieurs fronts à la fois. Les dirigeants évaluent désormais leurs besoins de liquidité, de change et de services bancaires corridor par corridor. Le modèle opérationnel de demain est multidevises, multi-instruments et multimodal, et les dirigeants attendent des banques qu'elles agissent en partenaires apportant visibilité, connectivité et conseil.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

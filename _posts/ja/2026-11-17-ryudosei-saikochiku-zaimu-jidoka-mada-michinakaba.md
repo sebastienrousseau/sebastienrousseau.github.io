@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **財務部門は10年をかけて決済のデジタル化を進めてきましたが、システムが「ほぼ」または「完全に」自動化されていると答えるのは39%にすぎません。リアルタイム、ボーダーレス、レジリエントな流動性の成否は、この差で決まります。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>J.P. MorganとASUGが107人の回答者を対象に行った調査では、何らかの財務自動化を導入している組織は87%に上る一方、システムが「ほぼ」または「完全に」自動化されていると答えたのは39%にとどまり、手作業処理が決済における最大の課題とされています。リアルタイム、ボーダーレス、レジリエントな流動性への移行は、この差を埋められるかどうかにかかっています。一方で、取引の高速化はリスクの増大を伴い、AIを使った不正も増えています。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

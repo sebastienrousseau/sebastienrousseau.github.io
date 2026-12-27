@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # La IA como sistema operativo de los pagos: fraude, enrutamiento, resiliencia y cumplimiento en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> La IA en pagos ha pasado en 2026 del cuadro de mando analítico a la condición de sistema operativo: ejecuta cribado de fraude, reparación de pagos, enrutamiento, previsión de liquidez, cumplimiento AML y de sanciones, y controles de comercio agéntico a velocidad de flujo. La pregunta estratégica para los bancos ya no es "qué herramienta de IA pilotar", sino disciplina de diseño: qué controles de IA se ejecutan en tiempo real sobre cada flujo, quién es titular de la explicabilidad y cómo evidenciar las decisiones ante los supervisores. El modelo ganador es la orquestación con economía medible, no pilotos aislados superpuestos a un legacy frágil.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

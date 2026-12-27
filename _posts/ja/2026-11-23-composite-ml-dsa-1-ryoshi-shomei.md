@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **この標準化トラックRFCの最も強い発想は、耐量子ハイブリッドがプロトコルを変える必要はないという点です。Composite ML-DSAは1つの公開鍵と1つの署名値を提示することで既存の暗号アジリティの仕組みに処理を委ね、意図的に用意された多数の組み合わせは、実装者ではなく規制対応のために存在します。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>2026年11月に公開されたIETFの標準化トラックRFCは、Composite ML-DSAを定義しています。ML-DSAを従来型の署名アルゴリズムと組み合わせ、その組を単一の公開鍵と単一の署名値として提示する方式です。プロトコルからは1つのアルゴリズムに見えるため、プロトコルを「ハイブリッド対応」にする必要はありません。組み合わせの長いリストは主に規制上の再認証を支えるために存在し、文書は、後方互換性、実装必須アルゴリズム、より強いSUF-CMA特性など、対象外とするものについて率直です。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

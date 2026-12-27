@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Stablecoins vs. tokenisierte Einlagen 2026: Was Banken wirklich verteidigen müssen
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Stablecoins und tokenisierte Einlagen liefern beide 2026 programmierbare Abwicklung: sie sitzen jedoch auf unterschiedlichen Bilanzen, beruhen auf unterschiedlichen Rechtsansprüchen, weisen unterschiedliche Liquiditätsprofile auf und folgen unterschiedlichen Vertrauensmodellen. Banken stehen an einem Wendepunkt, an dem Einlagengeschäft, Abwicklungsrolle und reguliertes Markenversprechen gleichzeitig unter Druck privater Emittenten und aufseherseitig gebilligter Alternativen geraten. Die verteidigungsfähige Position lautet nicht „eines bauen und das andere ignorieren", sondern Design-Disziplin: eine klare Geldmodell-Architektur, die festlegt, welcher Token-Typ welchen Kundenprozess trägt, welche Kontrollen mit Workflow-Geschwindigkeit laufen und welcher Nachweis erzeugt wird, bevor Aufseher danach fragen.</p>
 <p class="post-lead-heading"><strong>Kernpunkte</strong></p>

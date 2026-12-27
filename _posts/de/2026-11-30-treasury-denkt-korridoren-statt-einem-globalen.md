@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Die Studie von DBS und EY unter 422 Finanzentscheidern zeigt ein Treasury, das sich nicht mehr mit einem einzigen Bankmodell, einer einzigen Währung oder einer einzigen Zahlungsschiene führen lässt. Der stärkste Beleg: Entscheider treffen Liquiditäts-, FX- und Bankentscheidungen heute nach Korridor, und viele halten bereits mehr als eine Währung.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Eine von DBS beauftragte und von EY durchgeführte Studie unter 422 Entscheidern in 11 Märkten zeigt, dass die Komplexität im Treasury an mehreren Fronten gleichzeitig steigt. Entscheider bewerten ihren Bedarf an Liquidität, FX und Bankdienstleistungen inzwischen Korridor für Korridor. Das künftige Betriebsmodell ist mehrwährungsfähig, instrumentenübergreifend und multimodal, und die Entscheider wollen Banken als Partner, die Transparenz, Konnektivität und Beratung bieten.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # KI als Betriebssystem des Zahlungsverkehrs: Betrug, Routing, Resilienz und Compliance 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> KI im Zahlungsverkehr hat 2026 den Sprung vom Analytik-Dashboard zum Betriebssystem vollzogen: sie steuert Betrugsprüfung, Zahlungsreparatur, Routing, Liquiditätsprognose, Sanktions- und Geldwäschebekämpfung sowie Kontrollen für agentischen Handel (agentic commerce) in Workflow-Geschwindigkeit. Die strategische Frage für Banken lautet nicht mehr „welches KI-Werkzeug pilotieren wir", sondern ist eine Frage der Designdisziplin: welche KI-Kontrollen in welchem Workflow in Echtzeit laufen, wer die Erklärbarkeit verantwortet und wie Entscheidungen gegenüber Aufsichtsbehörden belegt werden. Das Erfolgsmodell ist Orchestrierung mit messbarer Ökonomie: keine Insel-Piloten auf brüchiger Altsystem-Landschaft.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

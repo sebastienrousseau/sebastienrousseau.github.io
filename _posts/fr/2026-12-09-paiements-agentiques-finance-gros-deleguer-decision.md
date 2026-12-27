@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Les paiements de gros montant sont déjà automatisés. Il leur manque un moyen maîtrisé de déléguer les décisions qui les entourent, et c'est là, bien plus que dans une exécution plus rapide, que se joue l'intérêt des paiements agentiques.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Un paiement agentique se définit par une autorité de décision déléguée, non par la seule exécution automatisée. Le livre blanc de Deutsche Bank et d'Ant Digital Technologies sur lequel s'appuie cet article examine trois cas d'usage en finance de gros, traite leur valeur comme des hypothèses à éprouver et pose que ce sont des contrôles indépendants, et non l'agent, qui décident si une action peut être engagée. L'adoption par les institutions en est encore à un stade précoce.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

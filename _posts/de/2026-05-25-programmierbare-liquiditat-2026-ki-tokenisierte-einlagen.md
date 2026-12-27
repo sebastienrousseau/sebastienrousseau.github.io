@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Programmierbare Liquidität 2026: KI, tokenisierte Einlagen und Echtzeit-Treasury-Orchestrierung
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Programmierbare Liquidität verbindet 2026 KI-Prognose, tokenisierte Einlagen, Echtzeit-Zahlungs-Rails, virtuelle Konten, Stablecoins und Treasury Management Systems zu einer Orchestrierungsschicht für das Betriebskapital von Unternehmen. Die strategische Frage für Banken hat sich von „welches Produkt einführen" zu „welche Architektur orchestrieren" verlagert: Policy, Produkt, Daten, Rail-Auswahl, Risikokontrollen und Nachweis werden zu einem Betriebsmodell verbunden, das Aufseher prüfen und CFOs nutzen können. Das Institut, das jeden Treasury-Workflow routen, steuern, bepreisen, belegen und erklären kann, übertrifft das Haus, das lediglich ein weiteres Werkzeug einführt.</p>
 <p class="post-lead-heading"><strong>Kernpunkte</strong></p>

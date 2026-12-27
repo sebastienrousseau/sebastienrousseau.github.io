@@ -87,21 +87,18 @@ site_software: "Static Site Generator, Rust"
 
 # 銀行明細から統一トランザクションインテリジェンスへ:トレジャリー向けオープンソース・パーサーの構築
 
-<!-- lead-start -->
-<aside class="lead" aria-label="記事の要約">
-
-**要点。**銀行明細は業務上のエビデンスです。しかし実際には CAMT、PAIN.001、MT940、OFX/QFX、CSV、ネイティブ PDF、スキャン PDF など、それぞれ固有の癖をもつ形式で届きます。BankStatementParser は、これらを 1 つの監査可能なトランザクションモデルへ収斂させるオープンソースの Python ツールキットです。決定論的な ISO 20022 パーサー、雑多な PDF 向けの LLMフォールバック、スキャン向けの OCR、残高検証、分類、そしてトレジャリーが実務で使える対話型レビューモードを備えます。
-
-**主要なポイント:**
-
-- **統一トランザクションモデルこそが製品です。**パースは手段であり、目的は照合、予測、監査です。
-- **まず決定論、次に AI です。**構造化形式は決定論的にパースされ、LLM/OCR フォールバックに到達するのは雑多な PDF だけです。
-- **残高検証は信頼のゲートです。**期首残高 + 動きの合計 = 期末残高、これが成立しなければファイルは静かに取り込まれるのではなく拒否されます。
-- **分類はモデルではなくワークフローです。**ルール、提案、人手レビューの組み合わせは、不透明なエンドツーエンド分類を上回ります。
-- **オープンソースは監査証跡です。**トレジャリーとリスクは、すべてのパースルール、すべてのフォールバック、すべてのプロンプトを検証できます。
-
-**関連記事:**[pain.001 とオープンソース Python](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/) · [ISO 20022 pacs.008 期限](/2026-05-12-iso-20022-pacs008-structured-address-deadline/) · [2026 年ホールセール決済の経済学](/2026-05-19-global-wholesale-payments-economics-2026/)
-
+<!-- lead-start: manual -->
+<aside class="post-lead" aria-label="記事の要約">
+<p class="post-lead-tldr"><strong>要点。</strong>銀行明細は業務上のエビデンスです。しかし実際には CAMT、PAIN.001、MT940、OFX/QFX、CSV、ネイティブ PDF、スキャン PDF など、それぞれ固有の癖をもつ形式で届きます。BankStatementParser は、これらを 1 つの監査可能なトランザクションモデルへ収斂させるオープンソースの Python ツールキットです。決定論的な ISO 20022 パーサー、雑多な PDF 向けの LLMフォールバック、スキャン向けの OCR、残高検証、分類、そしてトレジャリーが実務で使える対話型レビューモードを備えます。</p>
+<p class="post-lead-heading"><strong>主要なポイント:</strong></p>
+<ul class="post-lead-takeaways">
+  <li><strong>統一トランザクションモデルこそが製品です。</strong>パースは手段であり、目的は照合、予測、監査です。</li>
+  <li><strong>まず決定論、次に AI です。</strong>構造化形式は決定論的にパースされ、LLM/OCR フォールバックに到達するのは雑多な PDF だけです。</li>
+  <li><strong>残高検証は信頼のゲートです。</strong>期首残高 + 動きの合計 = 期末残高、これが成立しなければファイルは静かに取り込まれるのではなく拒否されます。</li>
+  <li><strong>分類はモデルではなくワークフローです。</strong>ルール、提案、人手レビューの組み合わせは、不透明なエンドツーエンド分類を上回ります。</li>
+  <li><strong>オープンソースは監査証跡です。</strong>トレジャリーとリスクは、すべてのパースルール、すべてのフォールバック、すべてのプロンプトを検証できます。</li>
+</ul>
+<p class="post-lead-related"><strong>関連記事:</strong><a href="/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/">pain.001 とオープンソース Python</a> · <a href="/2026-05-12-iso-20022-pacs008-structured-address-deadline/">ISO 20022 pacs.008 期限</a> · <a href="/2026-05-19-global-wholesale-payments-economics-2026/">2026 年ホールセール決済の経済学</a></p>
 </aside>
 <!-- lead-end -->
 

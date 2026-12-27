@@ -87,7 +87,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Am 25. Mai 2026 veröffentlichte Papst Leo XIV. <em>Magnifica Humanitas</em>, die erste päpstliche Enzyklika zur KI. Aus Sicht der Technologiebranche als Ethikrahmen statt als Lehrtext gelesen, greift sie jede moralische Sorge auf, die Eisenbahn, Automobil, Kernkraft und Internet begleitete, und endet, nüchtern, auf Hoffnung.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -112,7 +112,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **UK regulators have set out effective practices for quantum-related cyber risk, and their central message is that managing it involves more than adopting new cryptographic algorithms: it takes an inventory, a plan, accountable owners and a multi-year view.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> On 19 November 2026 the PRA, the FCA and the Bank of England jointly published effective practices for managing quantum-related cyber risk. They are not part of the regulators' formal expectations, but they describe a clear arc: governance and strategy, a cryptographic inventory and risk analysis, phased migration, then testing, third-party co-ordination and ongoing monitoring. The publication calls the work an ongoing activity rather than a one-off migration exercise.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

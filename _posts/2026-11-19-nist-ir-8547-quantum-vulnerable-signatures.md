@@ -111,17 +111,17 @@ topic_clusters: "post-quantum-cryptography"
 # Moving Off Quantum-Vulnerable Signatures: What NIST IR 8547 Says
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> NIST IR 8547 (2026) names the quantum-vulnerable signature algorithms in FIPS 186, the post-quantum standards replacing them, and why migration is urgent.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> NIST Internal Report NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", describes how organisations will move from quantum-vulnerable algorithms to post-quantum digital signature algorithms and key-establishment schemes. Historically, going from standardisation to full integration can take 10 to 20 years, and the "harvest now, decrypt later" threat is one of the main reasons the transition is urgent. On signatures, FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) are the quantum-resistant standards, with a FALCON-derived FIPS in development.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>What the report is, and who it's for.</strong> NIST IR 8547, "Transition to Post-Quantum Cryptography Standards", is a NIST Internal Report published in October 2026 by Dustin Moody, Ray Perlner, Andrew Regenscheid, Angela Robinson and David Cooper of NIST's…</li>
-  <li><strong>The operative status of the document.</strong> A transition report that told everyone to wait would be useless, so it's worth being precise about how the report positions itself.</li>
-  <li><strong>Why the clock matters.</strong> The threat the report is guarding against is stated with appropriate care.</li>
-  <li><strong>A transition with precedent, and without one.</strong> Cryptographic updates aren't new.</li>
+  <li><strong>Long timelines are the norm.</strong> The journey from algorithm standardisation to full integration into information systems can take 10 to 20 years.</li>
+  <li><strong>Collection happens before decryption.</strong> Adversaries can collect encrypted data now with the goal of decrypting it once quantum technology matures.</li>
+  <li><strong>Deployed signatures are exposed.</strong> ECDSA, RSA and EdDSA, as covered by FIPS 186, are vulnerable to Shor's Algorithm on a cryptanalytically relevant quantum computer.</li>
+  <li><strong>Replacements exist and more are coming.</strong> FIPS 204 and 205 are published; a FALCON-derived FIPS is under development.</li>
+  <li><strong>Agility matters.</strong> The report says a smooth transition requires long-term cryptographic agility built into organisational infrastructure.</li>
 </ul>
-<p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer</a>, <a href="https://sebastienrousseau.com/2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026">The Post-Quantum Banking Resilience Index in 2026: EO 14409, Global Deadlines, and Fiduciary Cryptographic Agility</a>, <a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026">Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails</a>.</p>
 </aside>
 <!-- lead-end -->
 

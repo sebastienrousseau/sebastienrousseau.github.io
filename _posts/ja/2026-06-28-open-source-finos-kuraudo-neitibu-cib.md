@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # オープンソース、FINOS、クラウドネイティブな CIB スタック
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>Morgan Stanley、JPMorgan、Citi は FINOS と Linux Foundation への取り組みを倍加させています。2026 年のクラウドネイティブな CIB スタックは既定でオープンです：MIT、Apache 2.0、BSD-3-Clause ライブラリ、CNCF ランタイム、SBOM、SLSA プロビナンス、sigstore で署名された成果物：そして noyalib、http-handle、hsh、KyberLib といった Rust ライブラリが、そのスタックがコード上でどのように見えるかを示します。</p>
 <p class="post-lead-heading"><strong>主要な要点</strong></p>

@@ -105,7 +105,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Immutable is not the same as trusted.** As wholesale banking moves to real-time settlement and probabilistic AI, the ledger that decides what is true has become the one layer banks still cannot certify. They certify the entity under Basel III, the cloud under ISO 27001 and their AI under ISO 42001, but the distributed ledger, its governance, consensus, cryptography and smart contracts, is left to vendor-specific assumption. This report argues that closing that fiduciary gap requires moving from ISO/IEC TC 307 guidance to prescriptive assurance: scoring the ledger against a 5-level Certified Blockchain Index that turns engineering metrics into board-auditable, DORA-defensible truth.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Banks certify the entity, the cloud and their AI, but not the ledger that increasingly determines what is true. ISO/IEC TC 307 gives guidance, not assurance. A 5-level Certified Blockchain Index scores ledger governance, consensus integrity, identity and cryptography, smart-contract assurance and observability against a Capability Maturity Model, closing the fiduciary gap and giving probabilistic AI a deterministic audit spine.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

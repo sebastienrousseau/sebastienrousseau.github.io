@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要約。</strong> デジタル資産はもはやイノベーションへの賭けではありません：決済、カストディ、バランスシートのアーキテクチャに関する問いです。暗号資産は約3兆ドルの資産クラス、ステーブルコインは約3,000億ドル、トークン化された RWA は2025年に約300%成長しました。2026年の銀行に課されるのは、構造的不確実性下でのインフラ設計です。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

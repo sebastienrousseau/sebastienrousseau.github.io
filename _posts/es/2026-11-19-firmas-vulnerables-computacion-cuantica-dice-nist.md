@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547 trata la transición a la criptografía poscuántica como un programa de ingeniería largo y desigual, no como un cambio de una sola vez, y su análisis de las firmas digitales muestra por qué: los algoritmos antiguos son todos vulnerables al algoritmo de Shor, los nuevos adoptan formas muy distintas y la historia de las migraciones criptográficas indica que el trabajo lleva una o dos décadas.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> El informe interno del NIST NIST IR 8547, «Transition to Post-Quantum Cryptography Standards», describe cómo pasarán las organizaciones de los algoritmos vulnerables a la computación cuántica a los algoritmos poscuánticos de firma digital y a los esquemas poscuánticos de establecimiento de claves. Históricamente, pasar de la estandarización a la integración completa puede llevar de 10 a 20 años, y la amenaza «harvest now, decrypt later» (recopilar ahora, descifrar después) es una de las principales razones de la urgencia de la transición. En materia de firmas, FIPS 204 (ML-DSA) y FIPS 205 (SLH-DSA) son los estándares resistentes a la computación cuántica, y hay en desarrollo un FIPS derivado de FALCON.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

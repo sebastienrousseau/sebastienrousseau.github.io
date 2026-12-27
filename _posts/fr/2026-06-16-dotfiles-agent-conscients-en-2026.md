@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # Dotfiles agent-conscients en 2026 : un poste de développeur sécurisé et reproductible pour MCP, SLSA et la parité multi-shell
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le poste de développeur n'est plus un simple terminal ; c'est un participant actif de la chaîne d'approvisionnement logicielle et une interface directe avec le plan de contrôle IA local. Les assistants IA en terminal et les serveurs <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> exécutent des commandes shell locales, inspectent des dépôts et lisent directement des fichiers de configuration sensibles. <a href="https://github.com/sebastienrousseau/dotfiles">Les Dotfiles de Sebastien Rousseau</a> sont un cadre déclaratif open source qui bâtit des postes sécurisés et reproductibles sur macOS, Linux et Windows Subsystem for Linux (WSL) : intégrant <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> et la provenance de build SLSA niveau 3 pour isoler les secrets en mémoire et borner les chemins d'exécution des modèles IA locaux.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

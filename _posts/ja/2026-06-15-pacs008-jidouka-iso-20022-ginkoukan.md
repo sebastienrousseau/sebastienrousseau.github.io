@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # 2026 年にオープンソース Python で ISO 20022 pacs.008 銀行間決済を自動化する
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong> SWIFT CBPR+ ガイドラインのもと、2026 年 11 月 14 日の「構造化アドレス・クリフ」によって、TARGET2、CHAPS、Fedwire、Lynx、SEPA 全域で非構造化の郵便アドレスは廃止されます。pacs008 はオープンソースの Python ライブラリであり、ISO 20022 FI-to-FI 顧客送金(pacs.008)メッセージの生成と検証を自動化し、Business Application Header(BAH head.001)で決済を包み込み、メッセージが清算ネットワークに渡る前のデータ経路上で構造化アドレス遵守を組み込みます。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

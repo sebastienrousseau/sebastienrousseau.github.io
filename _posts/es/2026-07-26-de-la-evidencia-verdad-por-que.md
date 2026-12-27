@@ -88,7 +88,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Inmutable no es lo mismo que fiable.** A medida que la banca mayorista avanza hacia la liquidación en tiempo real y la IA probabilística, el libro mayor que decide qué es verdad se ha convertido en la única capa que los bancos todavía no pueden certificar. Certifican la entidad conforme a Basel III, la nube conforme a ISO 27001 y su IA conforme a ISO 42001, pero el libro mayor distribuido, su gobernanza, consenso, criptografía y contratos inteligentes, queda a merced de suposiciones específicas de cada proveedor. Este informe sostiene que cerrar esa brecha fiduciaria exige pasar de la orientación de ISO/IEC TC 307 a un aseguramiento prescriptivo: puntuar el libro mayor frente a un Índice de Cadena de Bloques Certificada de 5 niveles que convierte las métricas de ingeniería en una verdad auditable por el consejo y defendible ante DORA.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> Los bancos certifican la entidad, la nube y su IA, pero no el libro mayor que cada vez más determina qué es verdad. ISO/IEC TC 307 aporta orientación, no aseguramiento. Un Índice de Cadena de Bloques Certificada de 5 niveles puntúa la gobernanza del libro mayor, la integridad del consenso, la identidad y la criptografía, el aseguramiento de contratos inteligentes y la observabilidad frente a un modelo de madurez de capacidades, cerrando la brecha fiduciaria y dotando a la IA probabilística de una columna vertebral de auditoría determinista.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

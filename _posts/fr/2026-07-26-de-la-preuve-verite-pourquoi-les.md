@@ -88,7 +88,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Immuable ne signifie pas digne de confiance.** À mesure que la banque de gros passe au règlement en temps réel et à l'IA probabiliste, le registre qui décide de ce qui est vrai est devenu la seule couche que les banques ne parviennent toujours pas à certifier. Elles certifient l'entité au titre de Basel III, le cloud au titre d'ISO 27001 et leur IA au titre d'ISO 42001, mais le registre distribué, sa gouvernance, son consensus, sa cryptographie et ses contrats intelligents, restent livrés à des hypothèses propres à chaque fournisseur. Ce rapport soutient que combler cet écart fiduciaire suppose de passer des orientations ISO/IEC TC 307 à une assurance prescriptive : noter le registre selon un Index de blockchain certifiée à 5 niveaux qui transforme les métriques d'ingénierie en une vérité auditable par le conseil et défendable au titre de DORA.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Les banques certifient l'entité, le cloud et leur IA, mais pas le registre qui détermine de plus en plus ce qui est vrai. ISO/IEC TC 307 fournit des orientations, pas de l'assurance. Un Index de blockchain certifiée à 5 niveaux note la gouvernance du registre, l'intégrité du consensus, l'identité et la cryptographie, l'assurance des contrats intelligents et l'observabilité selon un modèle de maturité des capacités, comblant l'écart fiduciaire et donnant à l'IA probabiliste une colonne vertébrale d'audit déterministe.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

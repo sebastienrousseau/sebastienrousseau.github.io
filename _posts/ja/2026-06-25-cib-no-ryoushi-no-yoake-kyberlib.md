@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # CIB の量子の夜明け:KyberLib から量子耐性ペイメントスタックへ
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> BIS *Quantum Dawn* と G7 サイバー専門家グループの 2026 年 1 月 PQC ロードマップは、ポスト量子暗号を研究領域からコーポレート・投資銀行 (CIB) の取締役会議題へ押し上げました。KyberLib は、検査可能な ML-KEM および ML-DSA の出発点を銀行へ提供します。残る作業は、ペイメント、貿易金融、カストディ、開示を横断する複数年の、暗号アジリティを備えた移行プログラムです。</p>
 <p class="post-lead-heading"><strong>主要な要点</strong></p>

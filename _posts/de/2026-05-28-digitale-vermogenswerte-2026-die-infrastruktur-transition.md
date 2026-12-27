@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurz gefasst.</strong> Digitale Vermögenswerte sind keine Innovationswette mehr: sie sind eine Architekturfrage zu Abwicklung, Verwahrung und Bilanz. Krypto ist eine Anlageklasse von rund 3 Billionen US-Dollar, Stablecoins rund 300 Milliarden US-Dollar, tokenisierte RWA sind 2025 um etwa 300 % gewachsen. Die Aufgabe der Banken 2026 ist Infrastrukturdesign unter struktureller Unsicherheit.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

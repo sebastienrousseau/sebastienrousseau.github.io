@@ -89,7 +89,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **規制対象の発行者にとって、静的サイトジェネレーターはもはやデザインツールではありません。それは運用リスクの境界線（オペレーショナルリスク・ペリメーター）の一部です。** オープンソースのRust製 [static-site-generator](https://github.com/sebastienrousseau/static-site-generator) はこの前提の上に構築されており、セキュリティ、アクセシビリティ、国際化、AIコンテンツパイプラインをコンパイル時へと移すことで、チェックに失敗すればビルドが停止し、本番環境に到達しないようにしています。本稿では、バージョン0.0.41が実際に提供している機能と、ドキュメントがいまだ約束にとどめている機能とを切り分け、同ジェネレーターがまだ備えていない5つのエンタープライズ機能を提示し、DORA、欧州アクセシビリティ法、そして現代のサプライチェーン標準に準拠した1.0リリースへの段階的な道筋を提案します。
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong> Rust製 <code>static-site-generator</code> は、Web公開を監査可能でセキュア・バイ・デフォルトのソフトウェアパイプラインとして扱います。すなわち、ワークスペース全体での <code>forbid(unsafe_code)</code>、SHA-384のSubresource Integrity、Content Security Policyの抽出、コンパイル時のWCAG 2.2 AAゲート、そしてローカルファーストのLLMパイプラインです。v0.0.41のコード検査からは、ドキュメント化された複数の機能がいまだ構想段階にあることが分かります。ネイティブ圧縮、インクリメンタル再ビルド、AVIFがその例です。本稿はその率直なギャップ分析であり、エンタープライズグレードの1.0に向けた段階的ロードマップです。</p>
 <p class="post-lead-heading"><strong>主な要点</strong></p>

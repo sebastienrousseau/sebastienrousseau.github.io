@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # UK Payments Forward Plan 2026 : stablecoins, open banking, dépôts tokenisés, paiements agentiques
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> Le UK Payments Forward Plan et le paquet réglementaire d'avril 2026 instaurent un périmètre réglementaire unique pour paiements traditionnels, stablecoins, dépôts tokenisés, open banking et paiements agentiques. Pour les banques britanniques, la question stratégique n'est plus « quel produit lancer » mais « quelle architecture orchestrer » : connecter politique, produit, données, choix de rail, contrôles de risque et preuves au sein d'un seul modèle opérationnel que les régulateurs peuvent superviser et que les clients peuvent utiliser. Les institutions qui s'imposent sont celles qui traitent les décisions de fraude, de liquidité, de conformité, de règlement et de risque opérationnel en temps réel comme un problème de conception unique.</p>
 <p class="post-lead-heading"><strong>À retenir</strong></p>

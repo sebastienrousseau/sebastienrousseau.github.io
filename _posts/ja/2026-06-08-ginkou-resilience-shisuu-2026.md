@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>2026 年の銀行レジリエンス指数：AI リスク、クラウド集中、量子安全移行、決済の継続性、重要なサードパーティ依存性を、5 つの独立したコンプライアンスのサイロとしてではなく、まとめて測定します。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

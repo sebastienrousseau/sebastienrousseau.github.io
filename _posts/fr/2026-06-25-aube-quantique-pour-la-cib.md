@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Aube quantique pour la CIB : de KyberLib à une pile de paiements quantum-résiliente
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> BIS Quantum Dawn et la feuille de route PQC du G7 Cyber Expert Group de janvier 2026 ont sorti la cryptographie post-quantique du domaine de la recherche pour l'inscrire à l'agenda du conseil d'administration de la banque de financement et d'investissement (CIB). KyberLib donne aux banques un point de départ inspectable en ML-KEM et ML-DSA ; le reste est un programme de transition pluriannuel et crypto-agile sur les paiements, le financement du commerce, la conservation et la transparence réglementaire.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

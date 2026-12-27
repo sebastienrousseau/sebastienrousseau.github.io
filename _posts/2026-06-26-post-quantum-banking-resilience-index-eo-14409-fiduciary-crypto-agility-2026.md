@@ -105,7 +105,7 @@ site_software: "Static Site Generator, Rust"
 
 # The Post-Quantum Banking Resilience Index in 2026: EO 14409, Global Deadlines, and Fiduciary Cryptographic Agility
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> The post-quantum cryptography (PQC) migration has crossed its point of no return. With US Executive Order 14409 signed on 22 June 2026 and France's ANSSI setting a hard 2030 deadline, certification of non-PQC products halting in 2027, cryptographic agility is no longer a technical aspiration. It is a regulatory mandate. This index turns that mandate into a board-ready 0–5 scorecard across five auditable layers.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

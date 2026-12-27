@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # 2026 年の自律トレジャリー指数:エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイムキャッシュ管理
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>2026 年の自律トレジャリー指数：エージェント型ワークフロー、プログラマブル流動性のカバレッジ、トークン化預金の統合、リアルタイム決済のオーケストレーション、自動キャッシュ管理を、ひとつのオペレーティングモデルとして測定します。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

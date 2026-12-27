@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Systems engineer working across dual telemetry monitors in a darkened operations laboratory"
+banner_alt: "Smiling person with long red hair standing beside a whiteboard covered in handwritten notes"
 banner_height: "1597"
 banner_width: "2394"
 banner: "https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp"
@@ -108,14 +108,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Moving a bank to quantum-safe cryptography is less a question of picking an algorithm than of fitting new primitives into live networks, hardware security modules and application code. Three recent sources, a five-node QKD and post-quantum testbed, an Australian payments simulation, and a central-bank agility study, each test a different layer of that problem, and none of them claims to settle it.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Three empirical banking studies test distinct layers of post-quantum migration: a five-node Spain and Mexico IPsec testbed (`arXiv:2604.12985`) delivers hybrid QKD and ML-KEM keys to DMVPN routers without disrupting workflows; an Australian New Payments Platform simulation (`arXiv:2605.02276`) finds ML-DSA and Falcon clear 100% of real-time SLAs with at most `1.57 ms` p99 signing overhead while SPHINCS+ saturates at `279 ms`; and a central-bank study (`DOI: 10.1145/3839338.3857247`) shows feasibility hinges on the full runtime, certificate store, and HSM execution chain rather than algorithm choice alone.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Three empirical banking studies test distinct layers of post-quantum migration: a five-node Spain and Mexico IPsec testbed (<code>arXiv:2604.12985</code>) delivers hybrid QKD and ML-KEM keys to DMVPN routers without disrupting workflows; an Australian New Payments Platform simulation (<code>arXiv:2605.02276</code>) finds ML-DSA and Falcon clear 100% of real-time SLAs with at most <code>1.57 ms</code> p99 signing overhead while SPHINCS+ saturates at <code>279 ms</code>; and a central-bank study (<code>DOI: 10.1145/3839338.3857247</code>) shows feasibility hinges on the full runtime, certificate store, and HSM execution chain rather than algorithm choice alone.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Transport layer works in hybrid form.</strong> SDN-orchestrated LKMS buffers and SKIP/ML-KEM provisioning feed IKEv2 IPsec routers across Madrid, northern Spain, and Mexico without workflow disruption.</li>
-  <li><strong>Lattice signatures clear instant-payment SLAs.</strong> Across 10,000 simulated daily NPP transactions, ML-DSA-87 adds at most `1.57 ms` p99 overhead (`< 0.08%` of the 2 s budget), whereas geography shifts latency 10 to 56 times more.</li>
-  <li><strong>SPHINCS+ fails real-time peak load.</strong> At roughly `279 ms` per signature and `7,856` bytes, SPHINCS+ saturated for 16 of 24 hours under Christmas Day peak traffic.</li>
+  <li><strong>Lattice signatures clear instant-payment SLAs.</strong> Across 10,000 simulated daily NPP transactions, ML-DSA-87 adds at most <code>1.57 ms</code> p99 overhead (<code>&lt; 0.08%</code> of the 2 s budget), whereas geography shifts latency 10 to 56 times more.</li>
+  <li><strong>SPHINCS+ fails real-time peak load.</strong> At roughly <code>279 ms</code> per signature and <code>7,856</code> bytes, SPHINCS+ saturated for 16 of 24 hours under Christmas Day peak traffic.</li>
   <li><strong>Plumbing is the real constraint.</strong> Central-bank experiments show modular apps adopt ML-DSA cleanly only when runtimes, middleware, certificate stores, token sizes, and HSM libraries align end to end.</li>
 </ul>
 </aside>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Die Umfrage von Bank of England und FCA zeigt: Britische Finanzfirmen kaufen einen wachsenden Teil ihrer KI zu, darunter die meisten Systeme mit hoher Wesentlichkeit, und verstehen diese zugekauften Systeme vor allem über Anbieterzusicherungen und Verträge statt über das tiefe Wissen, das sie über ihre Eigenentwicklungen haben.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Die vierte Umfrage von Bank of England und Financial Conduct Authority zu KI und Machine Learning in britischen Finanzdienstleistungen zeigt breiteren Einsatz, eine Verschiebung hin zu generativer KI, weit verbreitete, aber überwiegend beratende Agents und einen wachsenden Anteil von Drittanbietersystemen. Drittanbieter-Implementierungen stellen inzwischen 53 % der KI-Systeme mit hoher Wesentlichkeit, nach 35 % im Jahr 2024. Bei diesen Systemen stützen sich Firmen vor allem auf Anbieterzusicherungen und Verträge, und die Aufsicht über Drittanbieter-KI war der am häufigsten gemeldete Bereich von Governance-Unsicherheit oder Umsetzungsproblemen.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

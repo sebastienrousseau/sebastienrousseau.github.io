@@ -95,7 +95,7 @@ topic_clusters: "generative-ai-llms"
 
 **Une tâche isolée est limitée par les capacités du modèle, mais le multitâche est limité par l'attention humaine, et la solution tient à une architecture plutôt qu'à un meilleur modèle.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Les agents dominants font d'une session isolée l'unité de travail, si bien qu'une personne finit par jouer l'ordonnanceur des tâches parallèles. Les auteurs proposent un Super-agent : une entité continue unique, bâtie sur une architecture à deux niveaux, avec une couche Router durable qui gère toute l'interaction humaine et une couche Worker à contextes isolés qui exécute les tâches en parallèle.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

@@ -101,3 +101,62 @@ def test_docs_agree_with_the_ci_pin(relpath: str) -> None:
     text = (ROOT / relpath).read_text(encoding="utf-8")
     drift = _binding_versions(text) - {pin}
     assert not drift, f"{relpath} states ssg {sorted(drift)} as the pin; ci.yml pins {pin}"
+
+
+_RUST_WORKFLOW_PIN = re.compile(r'^\s*RUST_TOOLCHAIN:\s*"([^"]+)"', re.MULTILINE)
+_RUST_ACTION_BLOCK = re.compile(r"uses:\s*dtolnay/rust-toolchain@[^\n]+\n((?:[ \t]+[^\n]+\n)*)")
+
+
+def _ci_rust_pin() -> str:
+    text = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
+    m = _RUST_WORKFLOW_PIN.search(text)
+    assert m, "ci.yml must declare RUST_TOOLCHAIN (ADR-0002) so WASM builds are reproducible"
+    return m.group(1)
+
+
+def test_ci_pins_an_exact_rust_toolchain() -> None:
+    """Run 51598627896 failed Reproducible build because floating `stable`
+    compiled hsh_demo_bg.wasm with rustc 1.100.1 in Build and 1.101.0 in
+    Reproducible build 12 minutes later."""
+    pin = _ci_rust_pin()
+    assert re.fullmatch(r"\d+\.\d+\.\d+", pin), f"ci.yml RUST_TOOLCHAIN must be X.Y.Z, got {pin!r}"
+
+
+def test_every_rust_toolchain_action_uses_the_ci_pin() -> None:
+    """Every workflow calling dtolnay/rust-toolchain must pass an explicit
+    `toolchain:` input bound to ci.yml's RUST_TOOLCHAIN."""
+    ci_pin = _ci_rust_pin()
+    checked = 0
+    for wf in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+        text = wf.read_text(encoding="utf-8")
+        if "dtolnay/rust-toolchain@" not in text:
+            continue
+        checked += 1
+        blocks = _RUST_ACTION_BLOCK.findall(text)
+        assert blocks, f"{wf.name} uses dtolnay/rust-toolchain without inputs"
+        for block in blocks:
+            assert "toolchain:" in block, (
+                f"{wf.name} invokes dtolnay/rust-toolchain without an explicit `toolchain:` pin"
+            )
+        if wf.name == "release.yml":
+            assert "RUST_TOOLCHAIN" in text, "release.yml must derive RUST_TOOLCHAIN from ci.yml"
+        else:
+            m = _RUST_WORKFLOW_PIN.search(text)
+            assert m, f"{wf.name} must declare RUST_TOOLCHAIN"
+            assert m.group(1) == ci_pin, (
+                f"{wf.name} pins RUST_TOOLCHAIN={m.group(1)!r}, expected {ci_pin!r}"
+            )
+    assert checked >= 4, f"expected >= 4 workflows using dtolnay/rust-toolchain, found {checked}"
+
+
+def test_release_drift_waits_for_release_artefacts_workflow() -> None:
+    """Run 51598675767 failed because `on: release: [published, edited]` raced
+    `release.yml` before the 6 assets were uploaded, and GITHUB_TOKEN edits do
+    not re-trigger `on: release`."""
+    text = (ROOT / ".github" / "workflows" / "release-drift.yml").read_text(encoding="utf-8")
+    assert not re.search(r"^\s*release:\s*$", text, re.MULTILINE), (
+        "release-drift.yml must not trigger directly on `release:` (races release.yml)"
+    )
+    assert "workflow_run:" in text and '"Release / Site artefacts"' in text, (
+        "release-drift.yml must trigger via workflow_run after 'Release / Site artefacts' completes"
+    )

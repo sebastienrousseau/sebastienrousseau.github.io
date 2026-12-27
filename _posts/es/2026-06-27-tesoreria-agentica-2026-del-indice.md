@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Tesorería Agéntica 2026: del Índice de Tesorería Autónoma a copilotos de grado producción
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Los copilotos de tesorería agénticos pasan de pilotos controlados a producción en 2026. El patrón es coherente entre las tesorerías CIB: los agentes leen datos de caja ISO 20022, llaman a herramientas acotadas y rebalancean liquidez dentro de bandas de política, con controles SR 11-7, DORA y EU AI Act envolviéndolos.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

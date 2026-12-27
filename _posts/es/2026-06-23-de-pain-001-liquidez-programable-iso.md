@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # De Pain.001 a liquidez programable: ISO 20022 como sistema nervioso autónomo de la tesorería en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 ya no es un proyecto de migración. En 2026 es el sustrato de datos sobre el que se asientan la liquidez programable, la tesorería agéntica y el corte SWIFT MT/MX de noviembre de 2026 al que casi la mitad de los bancos todavía no llegan a tiempo.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Les équipes de trésorerie numérisent leurs paiements depuis une décennie, mais seules 39 % d'entre elles jugent leurs systèmes largement ou totalement automatisés, et c'est dans cet écart que se gagnera ou se perdra la liquidité en temps réel, sans frontières et résiliente.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> 87 % des organisations déclarent un certain degré d'automatisation de leur trésorerie, mais seules 39 % qualifient leurs systèmes de largement ou totalement automatisés, et le traitement manuel est le premier point de friction des infrastructures de paiement selon une enquête de J.P. Morgan et de l'ASUG menée auprès de 107 répondants. Le passage à une liquidité en temps réel, sans frontières et résiliente dépend de la réduction de cet écart, alors que des transactions plus rapides accroissent le risque et que la fraude alimentée par l'IA progresse.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

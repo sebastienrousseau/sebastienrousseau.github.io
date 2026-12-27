@@ -91,14 +91,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Dos trabajos recientes abordan los pagos ISO 20022 desde extremos opuestos: uno construye un marco en blockchain que emula las transferencias transfronterizas, el otro diseña variables para detectar fallos en sistemas de pago instantáneo en producción, y ambos demuestran que un formato estándar de mensajería es solo el comienzo de un sistema de pagos operativo.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-<p class="post-lead-tldr"><strong>En resumen.</strong> Dos artículos de investigación parten de ISO 20022 desde ángulos opuestos: arXiv:2407.19283 emula flujos de pagos transfronterizos CBPR+ (`pacs.008` y `pacs.004`) sobre una red de contratos inteligentes compatible con EVM, mientras que arXiv:2510.21710 extrae variables de tiempo de procesamiento a partir de intercambios de transferencias inmediatas SEPA (SCT Inst) para localizar fallos dentro de un mecanismo de compensación y liquidación. Ninguno de los dos artículos se evalúa frente al otro, y ambos fijan límites operativos claros en torno a la firmeza, el cumplimiento normativo y las caídas súbitas sin señales previas.</p>
+<p class="post-lead-tldr"><strong>En resumen.</strong> Dos artículos de investigación parten de ISO 20022 desde ángulos opuestos: arXiv:2407.19283 emula flujos de pagos transfronterizos CBPR+ (<code>pacs.008</code> y <code>pacs.004</code>) sobre una red de contratos inteligentes compatible con EVM, mientras que arXiv:2510.21710 extrae variables de tiempo de procesamiento a partir de intercambios de transferencias inmediatas SEPA (SCT Inst) para localizar fallos dentro de un mecanismo de compensación y liquidación. Ninguno de los dos artículos se evalúa frente al otro, y ambos fijan límites operativos claros en torno a la firmeza, el cumplimiento normativo y las caídas súbitas sin señales previas.</p>
 <p class="post-lead-heading"><strong>Claves</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Un mismo estándar, dos funciones.</strong> El estudio sobre CBPR+ trata ISO 20022 como un contrato de mensajería que replicar en cadena; el estudio sobre SCT Inst trata las trazas ISO 20022 como telemetría para localizar anomalías.</li>
-  <li><strong>La lógica del contrato depende del escenario.</strong> Replicar `pacs.008` y `pacs.004` mediante eventos `PassISOMessageAlong` mantiene abiertas la firmeza de la liquidación, la interoperabilidad entre cadenas y la conformidad regulatoria.</li>
-  <li><strong>Los tiempos de procesamiento localizan la degradación.</strong> Indexar en Elasticsearch tres variables temporales de pagos liquidados revela la degradación interna de componentes (`Escenario 4`) dentro del margen de muestreo en tiempo real (`epsilon < eta`).</li>
+  <li><strong>La lógica del contrato depende del escenario.</strong> Replicar <code>pacs.008</code> y <code>pacs.004</code> mediante eventos <code>PassISOMessageAlong</code> mantiene abiertas la firmeza de la liquidación, la interoperabilidad entre cadenas y la conformidad regulatoria.</li>
+  <li><strong>Los tiempos de procesamiento localizan la degradación.</strong> Indexar en Elasticsearch tres variables temporales de pagos liquidados revela la degradación interna de componentes (<code>Escenario 4</code>) dentro del margen de muestreo en tiempo real (<code>epsilon &lt; eta</code>).</li>
   <li><strong>Las interrupciones bruscas quedan fuera de alcance.</strong> Las puntuaciones de anomalía sobre tiempos de procesamiento acotan el análisis de causa raíz cuando existen indicios previos, pero no anticipan desconexiones instantáneas de red.</li>
 </ul>
 </aside>

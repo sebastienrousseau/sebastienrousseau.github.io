@@ -111,7 +111,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Cryptographic proofs of inference give exact guarantees but carry heavy prover overhead. A sampling-based protocol trades some soundness for proving times in milliseconds, aimed at catching a provider that serves a different model from the one it advertised.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Clients of cloud-hosted AI models have no guarantee that responses are correct or came from the intended model. SNARK-based proofs can provide that guarantee, but the authors call their prover overhead prohibitive. Anchuri and co-authors propose a protocol in which the server commits to the inference trace with Merkle-tree-based vector commitments and opens only a few entries along randomly sampled paths. On Llama-2-7B, committing to the trace took 5.8 milliseconds, against 388.3 seconds of proving for zkLLM on the same machine, with a larger proof and a weaker, explicitly stated security guarantee.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

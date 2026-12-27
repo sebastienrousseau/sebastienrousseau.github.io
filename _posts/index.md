@@ -252,7 +252,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility" aria-label="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">
-<img alt="Systems engineer working across dual telemetry monitors in a darkened operations laboratory" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Quantum Safe · Banking · Post Quantum Cryptography</span>
@@ -343,24 +343,24 @@ site_software: "Static Site Generator, Rust"
 <!-- medium-publications:start -->
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonai.co/" title="Banking On AI on Medium" aria-label="Banking On AI on Medium" rel="noopener">
-<img alt="Glass office towers in a financial district, seen from street level against a clear blue sky" src="https://cloudcdn.pro/stocks/images/getty-images-f9bcOaV5zbU.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Architectural concrete and glass colonnade in geometric daylight, evoking structured payment rails and telemetry paths" src="https://cloudcdn.pro/stocks/images/parrish-freeman-7cWE5Mwg65Q-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 45 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 47 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 31 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 33 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>

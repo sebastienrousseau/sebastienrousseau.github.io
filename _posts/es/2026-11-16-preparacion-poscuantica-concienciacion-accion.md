@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Los bancos no alcanzan la seguridad frente a la computación cuántica completando un inventario criptográfico. Lo logran nombrando a un ejecutivo responsable, trazando un flujo de pago de extremo a extremo y utilizando lo que ese recorrido revela sobre proveedores, contrapartes e infraestructura compartida para decidir el siguiente paso.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> Los reguladores de Singapur y Hong Kong están fijando expectativas en materia de preparación para la seguridad cuántica, y el sector bancario de Hong Kong obtuvo un 2,3 sobre 10 en el Quantum Preparedness Index. El nuevo informe técnico de EPAA sostiene que el avance empieza cuando alguien asume la responsabilidad, que un inventario exhaustivo puede paralizar el trabajo y que cartografiar un único flujo de pago, desde su inicio hasta la compensación y la liquidación, pone de manifiesto las dependencias que una aplicación de pagos oculta.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

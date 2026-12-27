@@ -114,12 +114,17 @@ jobs:
           git cat-file tag "$RELEASE_TAG" | grep -qE 'BEGIN (PGP|SSH) SIGNATURE' || {
             echo "::error::$RELEASE_TAG is not signed; recreate it with git tag -s"; exit 1; }
           ssg="${SSG_INPUT:-$(sed -n 's/^  SSG_VERSION: "\([^"]*\)".*/\1/p' .github/workflows/ci.yml | head -1)}"
+          rust="$(sed -n 's/^  RUST_TOOLCHAIN: "\([^"]*\)".*/\1/p' .github/workflows/ci.yml | head -1)"
+          rust="${rust:-stable}"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "ssg=$ssg" >> "$GITHUB_OUTPUT"
-          echo "::notice::${NAME} ${version} from $(git rev-parse --short HEAD), ssg ${ssg}"
+          echo "rust=$rust" >> "$GITHUB_OUTPUT"
+          echo "::notice::${NAME} ${version} from $(git rev-parse --short HEAD), ssg ${ssg}, rustc ${rust}"
 
-      - name: Install Rust toolchain
+      - name: Install Rust toolchain (pinned)
         uses: dtolnay/rust-toolchain@4be7066ada62dd38de10e7b70166bc74ed198c30 # stable
+        with:
+          toolchain: ${{ steps.ver.outputs.rust }}
 
       - name: Add cargo bin to PATH
         run: echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"

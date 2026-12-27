@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # 銀行のエージェント型決済:同意・責任・2026 年の新しい決済 UX
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要旨。</strong> 2026 年のエージェント型決済(agentic payments)はもはや構想ではありません。Mastercard と Rabobank はオランダで実取引を完了し、AI エージェントがカードデータに一切触れることなく Mastercard Agent Pay 経由で決済を起動しました。AP2 型の暗号学的マンデート、x402、A2A、MCP、MPP がプロトコル層として立ち上がる一方、EFTA(米国電子資金移動法)、Regulation E、英国の決済サービス法は自律エージェント取引に対応していません。銀行は事後の異議申立(dispute)防衛ではなく、決済前エビデンスを生成する同意 + 本人確認 + 責任のアーキテクチャを整備する必要があります。</p>
 <p class="post-lead-heading"><strong>要点</strong></p>

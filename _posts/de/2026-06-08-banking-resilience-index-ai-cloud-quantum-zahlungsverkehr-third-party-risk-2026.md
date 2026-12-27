@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Ein Banking Resilience Index 2026: KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko gemeinsam gemessen, nicht in fünf getrennten Compliance-Silos.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Le NIST IR 8547 traite le passage à la cryptographie post-quantique comme un long programme d'ingénierie, inégal, plutôt que comme une bascule unique, et son traitement des signatures numériques montre pourquoi : les anciens algorithmes sont tous vulnérables à l'algorithme de Shor, les nouveaux prennent des formes très différentes, et l'histoire des migrations cryptographiques indique que le chantier prend une à deux décennies.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le rapport interne du NIST, NIST IR 8547, « Transition to Post-Quantum Cryptography Standards », décrit comment les organisations passeront des algorithmes vulnérables au quantique aux algorithmes de signature numérique et aux schémas d'établissement de clés post-quantiques. Historiquement, le passage de la normalisation à l'intégration complète peut prendre de 10 à 20 ans, et la menace « harvest now, decrypt later » (collecter maintenant, déchiffrer plus tard) est l'une des principales raisons de l'urgence de cette transition. Côté signatures, FIPS 204 (ML-DSA) et FIPS 205 (SLH-DSA) sont les normes résistantes au quantique, et une FIPS dérivée de FALCON est en cours d'élaboration.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Los reguladores británicos han publicado prácticas eficaces para gestionar el ciberriesgo asociado a la computación cuántica, y su mensaje central es que gestionarlo exige algo más que adoptar nuevos algoritmos criptográficos: requiere un inventario, un plan, responsables con rendición de cuentas y una visión plurianual.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> El 19 de noviembre de 2026, la PRA, la FCA y el Banco de Inglaterra publicaron conjuntamente prácticas eficaces para gestionar el ciberriesgo asociado a la computación cuántica. No forman parte de las expectativas formales de los reguladores, pero trazan un recorrido claro: gobierno y estrategia, inventario criptográfico y análisis de riesgos, migración por fases y, después, pruebas, coordinación con terceros y supervisión continua. La publicación define este trabajo como una actividad continua, no como un ejercicio de migración puntual.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

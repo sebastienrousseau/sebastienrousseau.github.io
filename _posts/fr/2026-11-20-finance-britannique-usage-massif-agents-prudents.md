@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **86 % des établissements interrogés utilisent désormais l'IA, mais les chiffres les plus parlants se trouvent sous ce titre : la plupart des agents déployés conseillent plutôt qu'ils n'agissent, les fournisseurs externes livrent une part croissante des systèmes les plus critiques, et la supervision de ces fournisseurs est le défi de gouvernance que les établissements citent le plus souvent.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Dans une enquête 2026 menée auprès de 196 établissements, 86 % déclarent utiliser l'IA, contre 75 % en 2024. L'IA générative représente 56 % des systèmes déclarés, 80 % des répondants au questionnaire complet exploitent des agents d'aide à la décision, et seuls 2 % déploient des agents dotés d'une large autonomie. Les implémentations tierces représentent 53 % des systèmes à forte matérialité, contre 35 %, alors qu'environ la moitié seulement des établissements déclarent une surveillance continue.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

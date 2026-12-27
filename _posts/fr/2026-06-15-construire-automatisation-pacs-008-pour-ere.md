@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 # Automatiser les paiements interbancaires ISO 20022 pacs.008 avec Python open source en 2026
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Sous les lignes directrices SWIFT CBPR+, l'échéance dite « Structured Address Cliff » du 14 novembre 2026 met hors service les adresses postales non structurées sur TARGET2, CHAPS, Fedwire, Lynx et SEPA. pacs008 est une bibliothèque Python open source qui automatise la génération et la validation des messages ISO 20022 de virement client FI-to-FI (pacs.008), encapsule les paiements dans des Business Application Headers (BAH head.001) et intègre la conformité d'adresse structurée dans le chemin de données avant que le message n'atteigne un réseau de compensation.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

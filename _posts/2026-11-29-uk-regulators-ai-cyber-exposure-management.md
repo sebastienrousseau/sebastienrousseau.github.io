@@ -111,7 +111,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **The joint PRA, FCA and Bank of England publication of 19 November 2026 argues that AI is cutting the cost, skills and time threat actors need to discover and exploit vulnerabilities, so firms need to evolve from traditional vulnerability management towards continuous exposure management and learn to act at machine speed.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> The Prudential Regulation Authority, the Financial Conduct Authority and the Bank of England have jointly published effective practices for managing cyber resilience and risks relating to artificial intelligence. The practices are not part of the regulators' formal expectations, but they describe a shift: AI reduces the cost, skills and time threat actors need, so the key challenges for firms become prioritising, validating, remediating and recovering from threats at machine speed, starting with identifying their exposures.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # 2026 年のポスト量子バンキング・レジリエンス指数: EO 14409、世界的期限、そして受託者としての暗号アジリティ
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong> ポスト量子暗号（PQC）への移行は、もはや後戻りのできない地点を越えました。米国の Executive Order 14409 が 2026 年 6 月 22 日に署名され、フランスの ANSSI が確固たる 2030 年期限を設定し、非 PQC 製品の認証は 2027 年に停止します。暗号アジリティ（暗号アジリティ）はもはや技術的な願望ではなく、規制上の義務です。本指数は、その義務を 5 つの監査可能なレイヤーにわたる取締役会向けの 0〜5 スコアカードへと変えます。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>

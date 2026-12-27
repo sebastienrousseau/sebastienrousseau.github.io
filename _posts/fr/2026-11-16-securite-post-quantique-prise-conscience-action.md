@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Les banques ne deviennent pas quantum-safe en achevant un inventaire cryptographique. Elles y parviennent en nommant un dirigeant responsable, en traçant un flux de paiement de bout en bout, puis en s'appuyant sur ce que ce traçage révèle des fournisseurs, des contreparties et des infrastructures partagées pour décider de la suite.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Les régulateurs de Singapour et de Hong Kong fixent leurs attentes en matière de préparation post-quantique, et le secteur bancaire hongkongais n'obtient que 2,3 sur 10 au Quantum Preparedness Index (indice de préparation quantique). Le nouveau livre blanc de l'EPAA soutient que les progrès commencent lorsque quelqu'un en devient responsable, qu'un inventaire exhaustif peut enliser le travail, et que la cartographie d'un seul flux de paiement, de l'initiation jusqu'à la compensation et au règlement, met au jour les dépendances qu'une application de paiement dissimule.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

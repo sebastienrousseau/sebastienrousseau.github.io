@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "薄暗いオペレーションラボで2台のテレメトリモニターに向かい作業するシステムエンジニア"
+banner_alt: "手書きのメモで埋まったホワイトボードの横に立つ、赤い長髪の笑顔の人物"
 banner_height: "1597"
 banner_width: "2394"
 banner: "https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp"
@@ -92,14 +92,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **銀行を量子耐性暗号へ移行させる課題の本質は、アルゴリズムの選定そのものよりも、稼働中のネットワーク、ハードウェアセキュリティモジュール（HSM）、アプリケーションコードに新しい暗号プリミティブをどう組み込むかにあります。5ノードのQKDおよびポスト量子テストベッド、オーストラリアの決済シミュレーション、中央銀行の暗号アジリティ研究という最近の3つの文献は、その問題のそれぞれ異なるレイヤーを検証していますが、いずれも単独で決着をつけたとは主張していません。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> 銀行分野の3つの実証研究が、ポスト量子暗号（PQC）移行の異なるレイヤーをそれぞれ検証しています。スペインとメキシコを結ぶ5ノードのIPsecテストベッド（`arXiv:2604.12985`）は、業務ワークフローを妨げることなくQKDとML-KEMのハイブリッド鍵をDMVPNルーターへ配信しました。オーストラリアのNew Payments Platform（NPP）を対象としたシミュレーション（`arXiv:2605.02276`）では、ML-DSAとFalconがp99署名オーバーヘッド最大`1.57 ms`で即時決済SLAを100%達成した一方、SPHINCS+は`279 ms`で飽和しました。さらに中央銀行の研究（`DOI: 10.1145/3839338.3857247`）は、移行の実現可能性がアルゴリズム単体ではなく、ランタイム、証明書ストア、HSM実行チェーン全体に左右されることを示しています。</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> 銀行分野の3つの実証研究が、ポスト量子暗号（PQC）移行の異なるレイヤーをそれぞれ検証しています。スペインとメキシコを結ぶ5ノードのIPsecテストベッド（<code>arXiv:2604.12985</code>）は、業務ワークフローを妨げることなくQKDとML-KEMのハイブリッド鍵をDMVPNルーターへ配信しました。オーストラリアのNew Payments Platform（NPP）を対象としたシミュレーション（<code>arXiv:2605.02276</code>）では、ML-DSAとFalconがp99署名オーバーヘッド最大<code>1.57 ms</code>で即時決済SLAを100%達成した一方、SPHINCS+は<code>279 ms</code>で飽和しました。さらに中央銀行の研究（<code>DOI: 10.1145/3839338.3857247</code>）は、移行の実現可能性がアルゴリズム単体ではなく、ランタイム、証明書ストア、HSM実行チェーン全体に左右されることを示しています。</p>
 <p class="post-lead-heading"><strong>要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>トランスポート層はハイブリッド構成で機能します。</strong>SDNでオーケストレーションされたLKMSバッファとSKIP/ML-KEMプロビジョニングにより、マドリード、スペイン北部、メキシコにまたがるIKEv2 IPsecルーターへ、業務ワークフローを中断せず鍵を供給できました。</li>
-  <li><strong>格子ベース署名は即時決済SLAをクリアします。</strong>1日10,000件のNPP取引シミュレーションにおいて、ML-DSA-87が加えるp99オーバーヘッドは最大でも`1.57 ms`（2秒の予算の`0.08%`未満）にとどまり、地理的距離によるレイテンシ変動の方が10倍から56倍も大きく影響しました。</li>
-  <li><strong>SPHINCS+はリアルタイム決済のピーク負荷に耐えられません。</strong>1署名あたり約`279 ms`、`7,856`バイトを要するSPHINCS+は、クリスマス当日のピークトラフィック下で24時間のうち16時間にわたり飽和状態となりました。</li>
+  <li><strong>格子ベース署名は即時決済SLAをクリアします。</strong>1日10,000件のNPP取引シミュレーションにおいて、ML-DSA-87が加えるp99オーバーヘッドは最大でも<code>1.57 ms</code>（2秒の予算の<code>0.08%</code>未満）にとどまり、地理的距離によるレイテンシ変動の方が10倍から56倍も大きく影響しました。</li>
+  <li><strong>SPHINCS+はリアルタイム決済のピーク負荷に耐えられません。</strong>1署名あたり約<code>279 ms</code>、<code>7,856</code>バイトを要するSPHINCS+は、クリスマス当日のピークトラフィック下で24時間のうち16時間にわたり飽和状態となりました。</li>
   <li><strong>真の制約は周辺の基盤（プラミング）にあります。</strong>中央銀行の実験は、ランタイム、ミドルウェア、証明書ストア、トークンサイズ、HSMライブラリがエンドツーエンドで整合して初めて、モジュラー型アプリケーションがML-DSAを円滑に採用できることを示しています。</li>
 </ul>
 </aside>

@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **Banken werden nicht quantensicher, indem sie ein kryptografisches Inventar abschließen. Sie kommen dorthin, indem sie eine verantwortliche Führungskraft benennen, einen Zahlungsfluss durchgängig nachverfolgen und anhand dessen, was diese Nachverfolgung über Anbieter, Gegenparteien und gemeinsam genutzte Infrastruktur offenlegt, über die nächsten Schritte entscheiden.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>Kurz gefasst.</strong> Die Aufsichtsbehörden in Singapur und Hongkong formulieren Erwartungen an die Bereitschaft für Quantensicherheit, und der Bankensektor Hongkongs erreichte im Quantum Preparedness Index 2,3 von 10 Punkten. Das neue Whitepaper der EPAA argumentiert, dass Fortschritt beginnt, sobald jemand die Verantwortung trägt, dass ein erschöpfendes Inventar die Arbeit zum Stillstand bringen kann und dass die Abbildung eines einzelnen Zahlungsflusses von der Auslösung über Clearing bis zur Abwicklung die Abhängigkeiten offenlegt, die eine Zahlungsanwendung verbirgt.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

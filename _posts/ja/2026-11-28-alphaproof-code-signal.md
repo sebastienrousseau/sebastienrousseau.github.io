@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **AlphaProof CodeはAIエージェントのチームを使い、libsignalについて機械検査済みのLean証明を約630万行書き上げました。それらの証明が対象とするのは、手を加えていないコンパイル済みバイナリそのものです。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> AlphaProof Codeは、実世界のソフトウェアを形式的に仕様化し検証するためのマルチエージェント・フレームワークです。Signalプロトコルのリファレンス実装であるlibsignalに適用したところ、約630万行のLean証明が生まれました。その土台は、信頼される仕様とAArch64セマンティクスを合わせた約2万7,000行です。証明は耐量子のPQXDHハンドシェイクとTriple Ratchetを対象としています。注目すべきは信頼モデルです。エージェントは信頼されず、Leanのカーネルが審判を務め、人間が精査した仕様こそが肝心な部分です。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

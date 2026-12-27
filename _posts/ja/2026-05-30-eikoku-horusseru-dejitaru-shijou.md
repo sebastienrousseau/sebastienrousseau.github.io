@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # 英国のホールセール・デジタル市場:トークン化ギルト、決済、新チャンピオン職
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>英国は Wholesale Digital Markets Champion を任命した。これは儀礼的な役職ではない。HM Treasury、FCA、イングランド銀行(BoE)を結ぶハードな調整レイヤーであり、Digital Securities Sandbox(DSS)の内側で民間部門の相互運用性を強制するために設計された職である。トークン化ギルトはこの問いに最初に答えを出す：DLT 上の高品質流動資産(HQLA)を、トークン化現金と原子的(アトミック)に決済し、日中レポを即座に果実として獲得する。</p>
 <p class="post-lead-heading"><strong>主な要点</strong></p>

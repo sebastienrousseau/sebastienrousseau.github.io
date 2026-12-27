@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # El Índice de Resiliencia Bancaria Post-Cuántica en 2026: EO 14409, fechas límite globales y agilidad criptográfica fiduciaria
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> La migración a la criptografía post-cuántica (PQC) ha cruzado su punto de no retorno. Con la Executive Order 14409 estadounidense firmada el 22 de junio de 2026 y la ANSSI francesa fijando una fecha límite firme en 2030, el cese de la certificación de productos no PQC en 2027, la agilidad criptográfica ya no es una aspiración técnica. Es un mandato regulatorio. Este índice traduce ese mandato en un baremo 0–5 listo para el consejo, repartido en cinco capas auditables.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Liquidez programable 2026: IA, depósitos tokenizados y orquestación de tesorería en tiempo real
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> La liquidez programable en 2026 cose previsión con IA, depósitos tokenizados, rails de pago en tiempo real, cuentas virtuales, stablecoins y sistemas de gestión de tesorería en una capa de orquestación del capital circulante corporativo. La pregunta estratégica para la banca ha pasado de "qué producto lanzar" a "qué arquitectura orquestar": conectando política, producto, datos, elección de rail, controles de riesgo y evidencia en un único modelo operativo auditable por el supervisor y utilizable por el CFO. El banco capaz de enrutar, gobernar, tarificar, evidenciar y explicar cada flujo de tesorería supera al banco que se limita a incorporar otra herramienta.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

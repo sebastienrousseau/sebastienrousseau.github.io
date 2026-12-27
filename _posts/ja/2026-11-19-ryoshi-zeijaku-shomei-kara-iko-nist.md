@@ -95,7 +95,7 @@ topic_clusters: "post-quantum-cryptography"
 
 **NIST IR 8547は、耐量子計算機暗号への移行を一度きりの切り替えではなく、長く不均一なエンジニアリング・プログラムとして扱っています。デジタル署名の扱いがその理由を示しています。従来のアルゴリズムはすべてショアのアルゴリズムに対して脆弱であり、新しいアルゴリズムはいくつかの異なる形をとり、暗号移行の歴史はこの作業に10年から20年かかることを示しています。**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要点。</strong>NIST内部報告書NIST IR 8547「Transition to Post-Quantum Cryptography Standards」は、組織が量子脆弱なアルゴリズムから、耐量子計算機暗号のデジタル署名アルゴリズムと鍵確立方式へどのように移行するかを説明しています。歴史的に、標準化から完全な統合までには10年から20年かかることがあり、「今収集し、後で解読する（harvest now, decrypt later）」脅威が、移行を急ぐ主な理由の1つです。署名については、FIPS 204（ML-DSA）とFIPS 205（SLH-DSA）が耐量子の標準であり、FALCONに由来するFIPSが策定中です。</p>
 <p class="post-lead-heading"><strong>主なポイント</strong></p>

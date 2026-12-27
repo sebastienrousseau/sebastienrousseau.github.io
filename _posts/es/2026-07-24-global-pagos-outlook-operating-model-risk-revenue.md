@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Los pagos han pasado de ser una utilidad administrativa al núcleo de la estrategia tecnológica bancaria.** En 2026 el modelo operativo de pagos globales lo definen tres fuerzas convergentes, el comercio agéntico, los flujos incrustados invisibles y la ejecución en tiempo real, y cada una redefine dónde asume el riesgo y genera ingresos un banco transaccional. Este informe sintetiza las perspectivas de 2026 de J.P. Morgan Payments, Global Payments, HSBC y The Payments Association en una única visión de modelo operativo: cómo los directivos de las G-SIB y regionales, los responsables de tesorería y los reguladores deben afrontar el comercio iniciado por modelos, la liquidez siempre activa bajo DORA, los libros mayores unificados tokenizados bajo el Project Agorá del BIS y el cambio a direcciones estructuradas de SWIFT con fecha fija en noviembre de 2026.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> El entorno de pagos de 2026 ha pasado de las migraciones de mensajería a un modelo operativo multidimensional en el que el riesgo y los ingresos vienen dictados por la capacidad en tiempo real. Cuatro pilares, el comercio agéntico, la tesorería siempre activa, los libros mayores unificados tokenizados y la defensa contra el fraude basada en datos estructurados, definen la agenda de consejo de 2026 a 2028 para los bancos transaccionales globales.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

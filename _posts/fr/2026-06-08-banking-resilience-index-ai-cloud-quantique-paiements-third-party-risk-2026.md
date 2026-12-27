@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Un indice de résilience bancaire 2026 : risque IA, concentration cloud, migration post-quantique, continuité des paiements et dépendance aux tiers critiques mesurés ensemble, et non comme cinq silos de conformité distincts.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

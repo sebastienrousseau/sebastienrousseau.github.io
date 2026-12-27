@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # CIB always-on : reprise cyber, rails de repli et trésorerie quantum-safe
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> En 2026, la banque de financement et d'investissement se juge à son comportement always-on pendant un événement cyber. Coffres de reprise cyber, rails de repli ISO 20022 sur RTGS, instantanés et tokenisés, et contrôles de trésorerie quantum-safe figurent désormais sur un seul schéma opérationnel, et le conseil le signe.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>

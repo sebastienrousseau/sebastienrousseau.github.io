@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # CIB siempre operativa: recuperación cibernética, vías de respaldo y tesorería cuántico-segura
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> En 2026, a la banca corporativa y de inversión se la juzga por su comportamiento siempre operativo durante un incidente cibernético. Las bóvedas de recuperación cibernética, las vías de respaldo ISO 20022 sobre RTGS, redes instantáneas y tokenizadas, y los controles de tesorería cuántico-segura conviven ya en un único diagrama operativo, y lo firma el consejo.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

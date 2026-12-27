@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # 常時稼働 CIB:サイバーリカバリ、フォールバックレールと量子安全トレジャリー
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
 <p class="post-lead-tldr"><strong>要約。</strong>2026 年のコーポレート・インベストメントバンキングは、サイバーイベント中の常時稼働の挙動で評価されます。サイバーリカバリ・ボールト、RTGS・インスタント・トークン化ネットワークを横断する ISO 20022 フォールバックレール、量子安全なトレジャリーコントロールは、いまや一つのオペレーティング図に乗っており：取締役会がそれに署名します。</p>
 <p class="post-lead-heading"><strong>主要な要点</strong></p>

@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Les preuves cryptographiques d'inférence offrent des garanties exactes, mais imposent un lourd surcoût au prouveur. Un protocole par échantillonnage sacrifie une part de validité pour des temps de preuve de l'ordre de la milliseconde, afin de démasquer un fournisseur qui sert un autre modèle que celui annoncé.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Les clients de modèles d'IA hébergés dans le cloud n'ont aucune garantie que les réponses sont correctes ni qu'elles proviennent du modèle prévu. Les preuves fondées sur les SNARKs peuvent apporter cette garantie, mais les auteurs jugent le surcoût du prouveur prohibitif. Anchuri et ses coauteurs proposent un protocole dans lequel le serveur s'engage sur la trace d'inférence au moyen d'engagements vectoriels fondés sur des arbres de Merkle, puis n'ouvre que quelques entrées le long de chemins tirés au hasard. Sur Llama-2-7B, l'engagement sur la trace a pris 5,8 millisecondes, contre 388,3 secondes de preuve pour zkLLM sur la même machine, avec une preuve plus volumineuse et une garantie de sécurité plus faible, explicitement énoncée.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

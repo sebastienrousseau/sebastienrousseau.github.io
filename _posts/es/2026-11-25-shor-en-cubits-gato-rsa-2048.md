@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Una estimación de recursos de extremo a extremo para factorizar RSA-2048 con cúbits de gato superconductores sitúa la máquina en unos 611.000 cúbits de gato y 1,25 horas cuando se cambia espacio por tiempo. Su hipótesis de ausencia de bit-flips equivale a un tiempo de bit-flip de unos 100 años; relajarlo a aproximadamente una hora con una capa de código adicional eleva el coste estimado a unos 45.000 cúbits de gato.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Una estimación compilada de extremo a extremo del algoritmo de Shor sobre cúbits de gato superconductores arroja unos 611.000 cúbits de gato y 1,25 horas para RSA-2048. Un banco de pruebas intermedio, FFDLP-512, necesita unos 6.700 cúbits de gato y 21 minutos. Relajar el requisito de bit-flip de unos 100 años a aproximadamente una hora, con un código de bit-flip de distancia 3 como capa de concatenación adicional, elevaría el coste de RSA-2048 a unos 45.000 cúbits de gato, según la estimación.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

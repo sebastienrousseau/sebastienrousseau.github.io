@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Les régulateurs britanniques ont publié des pratiques efficaces face au risque cyber lié à l'informatique quantique, et leur message central est clair : gérer ce risque exige bien plus que l'adoption de nouveaux algorithmes cryptographiques. Il faut un inventaire, un plan, des responsables identifiés et une vision pluriannuelle.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> Le 19 novembre 2026, la PRA, la FCA et la Banque d'Angleterre ont publié conjointement des pratiques efficaces pour gérer le risque cyber lié à l'informatique quantique. Elles ne font pas partie des attentes formelles des régulateurs, mais elles tracent un parcours net : gouvernance et stratégie, inventaire cryptographique et analyse des risques, migration par phases, puis tests, coordination avec les tiers et surveillance continue. La publication qualifie ce travail d'activité continue, et non d'exercice de migration ponctuel.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

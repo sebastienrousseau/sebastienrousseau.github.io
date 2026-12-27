@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Índice de Tesorería Autónoma 2026: agéntica, liquidez programable y depósitos tokenizados
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>En resumen.</strong> Un índice 2026 de tesorería autónoma: mide workflows agénticos, cobertura de liquidez programable, integración de depósitos tokenizados, orquestación de pagos en tiempo real y control de caja automatizado como un único modelo operativo.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

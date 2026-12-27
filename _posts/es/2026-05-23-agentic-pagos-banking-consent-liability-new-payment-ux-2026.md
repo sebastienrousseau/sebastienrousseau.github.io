@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Pagos agénticos en banca: consentimiento, responsabilidad y nueva UX en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Los pagos agénticos (agentic payments) en 2026 dejan de ser un concepto: Mastercard y Rabobank ejecutaron en Países Bajos una transacción real en la que un agente de IA inició el pago mediante Mastercard Agent Pay sin acceder en ningún momento a los datos de tarjeta. Los mandatos criptográficos estilo AP2, junto con x402, A2A, MCP y MPP, están emergiendo como capa de protocolo, mientras que EFTA, Regulation E y la normativa británica de servicios de pago aún no se han actualizado para transacciones de agentes autónomos. Los bancos necesitan ahora una arquitectura de consentimiento + identidad + responsabilidad que genere evidencia pre-liquidación, no defensa retrospectiva ante controversias.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>

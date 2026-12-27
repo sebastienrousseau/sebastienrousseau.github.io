@@ -171,3 +171,63 @@ def test_stdout_export_edgeless_mermaid_and_refresh_listings(
     )
     ms.record_medium_story(plain.stem, "112233445566", root=root, refresh_listings=True)
     assert len(calls) == 1
+
+
+def test_mermaid_callout_resolves_every_label_and_edge() -> None:
+    """Labels holding parentheses, line breaks and entities resolve; no node ID leaks."""
+    src = (
+        "flowchart LR\n"
+        '    ISO["ISO 20022 Messages (pacs.008 / SCT Inst)"]\n'
+        '    ISO --> CBPR["CBPR+ Client &amp; Contract (arXiv:2407.19283)"]\n'
+        "    CBPR -->|Data Complete| D{Address<br/>check} --> E((Done))\n"
+        "    D -- Invalid token --> X[403 Forbidden: rejected]\n"
+        "    %% ISO --> GHOST[comment]\n"
+        "    X & E -.-> Z[(Audit log)]\n"
+    )
+    assert ms._mermaid_steps(src) == [
+        "ISO 20022 Messages (pacs.008 / SCT Inst) -> CBPR+ Client & Contract (arXiv:2407.19283)",
+        "CBPR+ Client & Contract (arXiv:2407.19283) -> Address check (Data Complete)",
+        "Address check -> Done",
+        "Address check -> 403 Forbidden: rejected (Invalid token)",
+        "403 Forbidden: rejected -> Audit log",
+        "Done -> Audit log",
+    ]
+
+
+def test_mermaid_callout_reads_sequence_diagrams() -> None:
+    src = (
+        "sequenceDiagram\n    participant A as Payments Agent\n    participant MCP\n"
+        "    A->>MCP: Call tool\n    MCP-->>A: Access Denied (403)\n"
+    )
+    assert ms._mermaid_steps(src) == [
+        "Payments Agent -> MCP (Call tool)",
+        "MCP -> Payments Agent (Access Denied (403))",
+    ]
+
+
+def test_every_article_flowchart_exports_without_bare_node_ids() -> None:
+    """Differential guard over the real corpus: a labelled node never exports as its ID."""
+    checked = 0
+    for post in sorted((ms.ROOT / "_posts").glob("2026-12-*.md")):
+        for block in ms._MERMAID_RE.findall(post.read_text(encoding="utf-8")):
+            _edges, labels = ms._flow_edges(block)
+            ends = {end for step in ms._mermaid_steps(block) for end in step.split(" -> ")}
+            assert ends
+            assert not ends & {key for key, label in labels.items() if key != label}, post.name
+            checked += 1
+    assert checked >= 3
+
+
+def test_lead_block_keeps_tldr_takeaways_and_code() -> None:
+    lead = (
+        "<!-- lead-start: manual -->\n"
+        '<aside class="post-lead"><p class="post-lead-tldr"><strong>TL;DR.</strong> Uses '
+        "<code>epsilon &lt; eta</code> &amp; more.</p>\n"
+        '<p class="post-lead-heading"><strong>Key takeaways</strong></p>\n'
+        '<ul class="post-lead-takeaways">\n  <li><strong>One.</strong> First.</li>\n'
+        "  <li><strong>Two.</strong> Second.</li>\n</ul></aside>\n<!-- lead-end -->"
+    )
+    assert ms._LEAD_BLOCK_RE.sub(ms._clean_lead_block, lead) == (
+        "**TL;DR.** Uses `epsilon < eta` & more.\n\n"
+        "## Key takeaways\n\n- **One.** First.\n- **Two.** Second."
+    )

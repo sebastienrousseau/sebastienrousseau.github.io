@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Stablecoins vs dépôts tokenisés en 2026 : ce que les banques doivent défendre
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> Stablecoins et dépôts tokenisés délivrent tous deux un règlement programmable en 2026, mais ils reposent sur des bilans différents, des créances juridiques différentes, des profils de liquidité différents et des modèles de confiance différents. Les banques se trouvent à un point d'inflexion où la franchise de dépôts, le rôle de règlement et la marque régulée subissent simultanément la pression des émetteurs privés et celle d'alternatives bénies par le régulateur. La position défendable n'est pas « en construire un et ignorer l'autre » mais la discipline de conception : une architecture monétaire claire qui précise quel type de jeton porte quel workflow client, quels contrôles s'exécutent à la vitesse du workflow, et quelles preuves sont produites avant que le régulateur ne les demande.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

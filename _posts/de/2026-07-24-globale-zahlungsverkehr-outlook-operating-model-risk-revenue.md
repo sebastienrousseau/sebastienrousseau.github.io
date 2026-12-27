@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Zahlungsverkehr hat sich von einem administrativen Hilfsmittel zum Kern der Bank-Technologiestrategie entwickelt.** Im Jahr 2026 wird das globale Zahlungsverkehr-Betriebsmodell von drei zusammenlaufenden Kräften bestimmt, agentischem Handel, unsichtbaren eingebetteten Strömen und Echtzeit-Ausführung, und jede verändert, wo eine Transaktionsbank Risiko trägt und Ertrag erzielt. Dieser Bericht führt die Ausblicke 2026 von J.P. Morgan Payments, Global Payments, HSBC und The Payments Association zu einer einzigen Betriebsmodellsicht zusammen: wie Führungskräfte von G-SIBs und Regionalbanken, Treasury-Verantwortliche und Regulierer modellinitiierten Handel, durchgängig verfügbare Liquidität unter DORA, tokenisierte einheitliche Ledger unter Project Agorá der BIZ und die fest terminierte SWIFT-Umstellung auf strukturierte Adressen im November 2026 steuern müssen.
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Das Zahlungsverkehr-Umfeld 2026 hat sich von Nachrichtenmigrationen zu einem mehrdimensionalen Betriebsmodell verschoben, in dem Risiko und Ertrag von der Echtzeitfähigkeit bestimmt werden. Vier Säulen, agentischer Handel, durchgängig verfügbares Treasury, tokenisierte einheitliche Ledger und Betrugsabwehr auf Basis strukturierter Daten, definieren die Vorstandsagenda 2026 bis 2028 für globale Transaktionsbanken.</p>
 <p class="post-lead-heading"><strong>Wichtigste Erkenntnisse</strong></p>

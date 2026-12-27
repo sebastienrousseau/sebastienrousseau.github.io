@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 # Liquidité programmable en 2026 : IA, dépôts tokenisés et orchestration de trésorerie en temps réel
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref.</strong> La liquidité programmable en 2026 assemble prévision IA, dépôts tokenisés, rails de paiement temps réel, comptes virtuels, stablecoins et systèmes de gestion de trésorerie (TMS) en une seule couche d'orchestration au service du fonds de roulement des entreprises. La question stratégique pour les banques s'est déplacée de « quel produit lancer » vers « quelle architecture orchestrer » : relier politique, produit, données, choix du rail, contrôles des risques et preuves dans un modèle opérationnel unique, auditable par les superviseurs et exploitable par les directions financières. La banque capable de router, gouverner, tarifer, prouver et expliquer chaque workflow de trésorerie surclasse celle qui se contente d'adopter un outil de plus.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>

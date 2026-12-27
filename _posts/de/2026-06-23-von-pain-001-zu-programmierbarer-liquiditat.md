@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Von pain.001 zu programmierbarer Liquidität: ISO 20022 als autonomes Nervensystem der Treasury 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 ist kein Migrationsprojekt mehr. 2026 ist es das Datensubstrat unter programmierbarer Liquidität, agentischer Treasury und dem SWIFT MT/MX-Cut-over im November 2026, den fast die Hälfte der Banken noch nicht zu erreichen droht.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

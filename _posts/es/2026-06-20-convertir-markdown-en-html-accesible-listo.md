@@ -101,7 +101,7 @@ site_software: "Static Site Generator, Rust"
 
 # Convertir Markdown en HTML Accesible, Listo para SEO y Estructurado con Rust en 2026
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator es un compilador Markdown a HTML en Rust puro que aplica WCAG 2.1 AA en tiempo de compilación, inyecta JSON-LD conforme a esquemas, renderiza MathML y SVG de Mermaid de forma nativa, y aísla el análisis dentro de un sandbox WebAssembly: convirtiendo la publicación en un plano de control controlado por compilador para accesibilidad, SEO y seguridad TIC.</p>
 <p class="post-lead-heading"><strong>Puntos clave</strong></p>

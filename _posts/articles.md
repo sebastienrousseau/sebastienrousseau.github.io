@@ -104,15 +104,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">
-<img alt="Systems engineer working across dual telemetry monitors in a darkened operations laboratory" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
+<a class="newsroom-featured-media" href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html" title="Payment Consent Can Go Stale Before a Payment Commits">
+<img alt="Two dark server racks side by side in a data centre, with bundles of yellow and blue cables and rows of green status lights" src="https://cloudcdn.pro/stocks/images/taylor-vick-M5tzZtFCOfs-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
-<span class="newsroom-eyebrow">Quantum-Safe · Banking · Post-Quantum Cryptography</span>
-<h3><a href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility</a></h3>
-<p class="newsroom-meta"><time datetime="2026-12-24">December 24, 2026</time> · Sebastien Rousseau</p>
-<p>Moving a bank to quantum-safe cryptography is less a question of picking an algorithm than of fitting new primitives into live networks, hardware security modules and application code.</p>
-<p><a class="pill ghost" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">Read the full story</a></p>
+<span class="newsroom-eyebrow">Open Banking · Payments · Agentic Payments</span>
+<h3><a href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html" title="Payment Consent Can Go Stale Before a Payment Commits">Payment Consent Can Go Stale Before a Payment Commits</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-27">December 27, 2026</time> · Sebastien Rousseau</p>
+<p>A payment can pass its consent check and still be unauthorised by the time it is written to the ledger.</p>
+<p><a class="pill ghost" href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html" title="Payment Consent Can Go Stale Before a Payment Commits">Read the full story</a></p>
 </div>
 </article>
 
@@ -122,24 +122,24 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonai.co/" title="Banking On AI on Medium" aria-label="Banking On AI on Medium" rel="noopener">
-<img alt="Glass office towers in a financial district, seen from street level against a clear blue sky" src="https://cloudcdn.pro/stocks/images/getty-images-f9bcOaV5zbU.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Architectural concrete and glass colonnade in geometric daylight, evoking structured payment rails and telemetry paths" src="https://cloudcdn.pro/stocks/images/parrish-freeman-7cWE5Mwg65Q-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 45 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 47 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 31 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 33 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>
@@ -161,6 +161,18 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">ARCHIVE</p><h2>All news stories and articles</h2></header>
 
 <div class="newsroom-grid">
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility" aria-label="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">
+<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Quantum-Safe · Banking · Post-Quantum Cryptography</span>
+<h3><a href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-24">December 24, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">Moving a bank to quantum-safe cryptography is less a question of picking an algorithm than of fitting new primitives into live networks, hardware security modules and application code.</p>
+</div>
+</article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/index.html" title="Post-Quantum Exposure in Digital Money: Where Three Sources Stand" aria-label="Post-Quantum Exposure in Digital Money: Where Three Sources Stand">

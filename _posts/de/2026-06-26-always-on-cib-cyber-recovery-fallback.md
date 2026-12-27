@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Always-on-CIB: Cyber Recovery, Fallback-Rails und quantensichere Treasury
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Corporate- und Investment-Banking 2026 wird am Always-on-Verhalten während eines Cyber-Vorfalls gemessen. Cyber-Recovery-Vaults, ISO-20022-Fallback-Rails über RTGS, Instant- und tokenisierte Netze sowie quantensichere Treasury-Kontrollen sitzen jetzt auf einem einzigen Betriebsdiagramm, und der Vorstand unterzeichnet es.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>

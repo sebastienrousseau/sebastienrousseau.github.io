@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Celestial Holography schlägt vor, dass die gravitative S-Matrix im flachen Raum ein Korrelator einer zweidimensionalen konformen Feldtheorie ist, und das stärkste Argument, diesen Vorschlag ernst zu nehmen, lautet: Symmetrien, Soft-Theoreme und beobachtbare Gedächtniseffekte erzählten bereits dieselbe Geschichte, bevor irgendjemand die Dualität aufschrieb.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Celestial Holography (zelestiale Holographie) schlägt eine Dualität zwischen der gravitativen S-Matrix und Korrelatoren einer konformen Feldtheorie auf der Himmelssphäre vor. Die Motivation stammt aus asymptotischen Symmetrien, die zu Gedächtniseffekten und Soft-Theoremen äquivalent sind. Zelestiale Amplituden transformieren wie CFT-Korrelatoren, ihre Pole und Residuen tragen physikalische Information, und Ward-Identitäten liefern Rekursionsrelationen für kollineare Daten. Experimentelle Fragen zum Spin-Gedächtnis und zum Farb-Gedächtnis bleiben offen.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Punkte</strong></p>

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ingeniero de sistemas trabajando ante dos monitores de telemetría en un laboratorio de operaciones en penumbra"
+banner_alt: "Persona sonriente de pelo largo y pelirrojo junto a una pizarra blanca llena de notas manuscritas"
 banner_height: "1597"
 banner_width: "2394"
 banner: "https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp"
@@ -91,14 +91,14 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 **Llevar un banco a la criptografía segura frente a ataques cuánticos consiste menos en elegir un algoritmo que en encajar nuevas primitivas en redes en producción, módulos hardware de seguridad y código de aplicación. Tres fuentes recientes, un banco de pruebas de cinco nodos con QKD y criptografía poscuántica, una simulación australiana de pagos y un estudio de agilidad de un banco central, ponen a prueba cada una una capa distinta de ese problema, y ninguna pretende dejarlo zanjado.**
 
-<!-- lead-start -->
+<!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-<p class="post-lead-tldr"><strong>En resumen.</strong> Tres estudios empíricos del ámbito bancario ponen a prueba capas distintas de la migración poscuántica: un banco de pruebas IPsec de cinco nodos entre España y México (`arXiv:2604.12985`) suministra claves híbridas de QKD y ML-KEM a encaminadores DMVPN sin alterar los flujos de trabajo; una simulación de la New Payments Platform australiana (`arXiv:2605.02276`) concluye que ML-DSA y Falcon cumplen el 100 % de los acuerdos de nivel de servicio (SLA) en tiempo real con un sobrecoste de firma p99 de a lo sumo `1,57 ms`, mientras que SPHINCS+ se satura con `279 ms`; y un estudio de un banco central (`DOI: 10.1145/3839338.3857247`) muestra que la viabilidad depende de toda la cadena de ejecución, desde el entorno de ejecución y el almacén de certificados hasta los HSM, y no solo de la elección del algoritmo.</p>
+<p class="post-lead-tldr"><strong>En resumen.</strong> Tres estudios empíricos del ámbito bancario ponen a prueba capas distintas de la migración poscuántica: un banco de pruebas IPsec de cinco nodos entre España y México (<code>arXiv:2604.12985</code>) suministra claves híbridas de QKD y ML-KEM a encaminadores DMVPN sin alterar los flujos de trabajo; una simulación de la New Payments Platform australiana (<code>arXiv:2605.02276</code>) concluye que ML-DSA y Falcon cumplen el 100 % de los acuerdos de nivel de servicio (SLA) en tiempo real con un sobrecoste de firma p99 de a lo sumo <code>1,57 ms</code>, mientras que SPHINCS+ se satura con <code>279 ms</code>; y un estudio de un banco central (<code>DOI: 10.1145/3839338.3857247</code>) muestra que la viabilidad depende de toda la cadena de ejecución, desde el entorno de ejecución y el almacén de certificados hasta los HSM, y no solo de la elección del algoritmo.</p>
 <p class="post-lead-heading"><strong>Claves</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La capa de transporte funciona en modo híbrido.</strong> Los búferes LKMS orquestados por SDN y el aprovisionamiento mediante SKIP y ML-KEM alimentan encaminadores IPsec IKEv2 entre Madrid, el norte de España y México sin interrumpir los flujos de trabajo.</li>
-  <li><strong>Las firmas basadas en retículos cumplen los SLA de pagos instantáneos.</strong> En 10.000 transacciones diarias simuladas en la NPP, ML-DSA-87 añade como máximo `1,57 ms` de sobrecoste p99 (`< 0,08 %` del presupuesto de 2 s), mientras que la distancia geográfica desplaza la latencia entre 10 y 56 veces más.</li>
-  <li><strong>SPHINCS+ falla bajo picos de carga en tiempo real.</strong> Con cerca de `279 ms` por firma y `7.856` bytes, SPHINCS+ quedó saturado durante 16 de las 24 horas bajo el tráfico pico del día de Navidad.</li>
+  <li><strong>Las firmas basadas en retículos cumplen los SLA de pagos instantáneos.</strong> En 10.000 transacciones diarias simuladas en la NPP, ML-DSA-87 añade como máximo <code>1,57 ms</code> de sobrecoste p99 (<code>&lt; 0,08 %</code> del presupuesto de 2 s), mientras que la distancia geográfica desplaza la latencia entre 10 y 56 veces más.</li>
+  <li><strong>SPHINCS+ falla bajo picos de carga en tiempo real.</strong> Con cerca de <code>279 ms</code> por firma y <code>7.856</code> bytes, SPHINCS+ quedó saturado durante 16 de las 24 horas bajo el tráfico pico del día de Navidad.</li>
   <li><strong>La fontanería técnica es la verdadera restricción.</strong> Los experimentos del banco central muestran que las aplicaciones modulares adoptan ML-DSA con limpieza solo cuando entornos de ejecución, middleware, almacenes de certificados, tamaños de token y bibliotecas HSM se alinean de extremo a extremo.</li>
 </ul>
 </aside>
