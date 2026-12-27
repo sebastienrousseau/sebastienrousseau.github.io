@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **A new article in all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: *Payment Consent Can Go Stale Before a Payment Commits*, on the FRESCO study (`arXiv:2612.35541`) of four ways to recheck evidence before a payment is written.
 - **The three 24 December articles on Medium**: *ISO 20022 Is Only the Start: Blockchain Emulation vs Failure Detection* in Banking On AI (story `175bbf630026`), and *Digital Money's Quantum Weak Point: Three Studies, Three Answers* (`a01f435dd078`) and *Quantum-Safe Banking Is a Plumbing Problem, Not an Algorithm Choice* (`66306daf8594`) in Banking On Quantum. Each canonical link points to the article here, and all three are recorded in `_data/medium/publications.json`.
 - **The 3 December article recorded as on Medium**: published in Banking On AI as *Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement* (story `64d3d2f9af67`).
 
