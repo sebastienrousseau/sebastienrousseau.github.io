@@ -32,6 +32,13 @@ DEFAULT_BASE = "https://sebastienrousseau.com"
 TIMEOUT = 30
 RETRIES = 5
 RETRY_DELAY = 20
+# The site refuses a client that asks too fast. A pause between pages keeps
+# the probe under that limit; a refusal is waited out, within a budget that
+# ends well inside the job's 10-minute timeout.
+PAGE_PAUSE = 0.25
+RATE_LIMIT_WAIT = 15
+RATE_LIMIT_WAIT_MAX = 30
+RATE_LIMIT_BUDGET = 120
 _UA = "sebastienrousseau.com-deploy-verifier/1.0"
 CRUX_ENDPOINT = "https://chromeuxreport.googleapis.com/v1/records:queryRecord?key="
 CRUX_LCP_MAX_MS = 2500
@@ -67,6 +74,27 @@ class Failure(Exception):
     """A deployed-site assertion that did not hold."""
 
 
+class _Patience:
+    """Seconds one run may still spend waiting out HTTP 429 replies."""
+
+    def __init__(self, seconds: float) -> None:
+        self.left = seconds
+
+    def wait(self, retry_after: str) -> bool:
+        """Sleep as long as the server asks; False once the budget is spent."""
+        asked = int(retry_after) if retry_after.isdecimal() else RATE_LIMIT_WAIT
+        seconds = min(max(asked, 1), RATE_LIMIT_WAIT_MAX)
+        if seconds > self.left:
+            return False
+        self.left -= seconds
+        print(f"verify_deploy: HTTP 429; waiting {seconds}s", file=sys.stderr)
+        time.sleep(seconds)
+        return True
+
+
+_patience = _Patience(RATE_LIMIT_BUDGET)
+
+
 def dataset_paths() -> set[str]:
     """The JSON and CSV distribution path of every declared dataset."""
     if not DATASETS_MANIFEST.is_file():
@@ -80,6 +108,14 @@ def dataset_paths() -> set[str]:
 
 
 def fetch(url: str) -> tuple[int, str, dict[str, str]]:
+    """GET url, asking again after a pause while the site answers 429."""
+    while True:
+        status, body, headers = _fetch_once(url)
+        if status != 429 or not _patience.wait(headers.get("retry-after", "")):
+            return status, body, headers
+
+
+def _fetch_once(url: str) -> tuple[int, str, dict[str, str]]:
     req = urllib.request.Request(url, headers={"User-Agent": _UA})
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
@@ -114,6 +150,7 @@ def advertised_paths(base: str) -> set[str]:
 def check_paths(base: str, paths: set[str]) -> list[str]:
     problems = []
     for url in sorted(paths):
+        time.sleep(PAGE_PAUSE)
         status, _, _ = fetch(url)
         if status != 200:
             problems.append(f"{url} -> HTTP {status}")
@@ -298,6 +335,7 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
     base = args.base.rstrip("/")
+    _patience.left = RATE_LIMIT_BUDGET
     attempts = max(1, args.retries)
     problems: list[str] = []
     paths: set[str] = set()

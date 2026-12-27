@@ -23,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **The live check no longer trips the site's own rate limit** (`scripts/seo_and_audit/verify_deploy.py`): it pauses 0.25 seconds between pages, and on HTTP 429 waits as long as `Retry-After` asks (at most 30 seconds a time, 120 in all) and asks for the refused page again. A page that stays refused still fails the job. The `workers` job had failed on HTTP 429 alone after two merges on 27 December.
 - **Translations keep their hand-written summary** (`scripts/generators/build_translations/_article.py`): the generator discarded every translated lead and rebuilt one from the description and the first H2s, whatever the source said. It now publishes a lead marked `<!-- lead-start: manual -->` as written, with its article links in the page's own language, as `post_enrich.py` already does in English. Unmarked leads are still generated.
 - **Hand-written summaries restored on the May to December 2026 articles**: the ones written by hand now carry that marker in English, French, German, Spanish and Japanese. Leads made of the article's own headings stay generated. Code terms in them use `<code>`, because Markdown backticks are not rendered inside an HTML block, and four June leads move to the `post-lead` markup.
 - **Three English summaries recovered**: the treasury automation, JevAct and NIST IR 8547 articles (17 to 19 November) get back the hand-written leads that were overwritten before publication.
