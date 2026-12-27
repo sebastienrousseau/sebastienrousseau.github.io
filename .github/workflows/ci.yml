@@ -117,6 +117,7 @@ jobs:
           python3 scripts/dev/check_alarms.py --verify-docs
           python3 scripts/dev/render_docs_facts.py --check
           python3 scripts/editorial/check_cadence.py
+          python3 scripts/editorial/medium_canonicals.py
 
       - name: URL freeze (ADR-0015)
         # Fails when the PR deletes or renames a published _posts page or
@@ -1164,9 +1165,12 @@ jobs:
           command: deploy -c workers/site/wrangler.jsonc
 
       - name: Verify the deployed origin
+        env:
+          CRUX_API_KEY: ${{ secrets.CRUX_API_KEY }}
         run: |
           python3 scripts/seo_and_audit/verify_deploy.py \
             --base "${{ needs.finalise.outputs.page-url || 'https://sebastienrousseau.com' }}" \
             --expect-commit "${GITHUB_SHA}" \
             --attestation \
+            --crux \
             --skip-csp

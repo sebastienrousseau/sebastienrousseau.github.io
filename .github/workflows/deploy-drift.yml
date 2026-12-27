@@ -22,8 +22,6 @@ on:
 
 permissions:
   contents: read
-  deployments: read
-  actions: read   # tell a rollback.yml deploy from a build-audit one
 
 concurrency:
   group: deploy-drift
@@ -34,6 +32,11 @@ jobs:
     name: main HEAD vs deployed commit, and no shadowed paths
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: read
+      deployments: read
+      actions: read
+      issues: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -80,8 +83,10 @@ jobs:
           # item is listed on / and /articles/.
           python3 scripts/seo_and_audit/check_live_content.py
           # The lang-router Worker answers a sample of 20 renamed URLs with
-          # one 301 to the mapped target (the Worker deploys outside CI).
+          # one 301 to the mapped target.
           python3 scripts/seo_and_audit/check_live_redirects.py
+          # Verify POST /mcp initialize and pref-lang=fr redirect on the live edge.
+          python3 scripts/seo_and_audit/check_edge_probes.py
 
       - name: Compare deployed commit with main
         env:
@@ -159,3 +164,31 @@ jobs:
           echo "Re-run the full main workflow (a partial re-run cannot work once"
           echo "the build-output artifact has expired) to redeploy."
           exit 1
+
+      - name: Check default-branch CI duration budget (< 25m)
+        id: ci_duration
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/seo_and_audit/check_ci_duration.py --repo "${{ github.repository }}"
+
+      - name: Emit alarm:ci-duration issue on failure
+        if: failure() && steps.ci_duration.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/dev/check_alarms.py \
+            --emit-issue \
+            --alarm ci-duration \
+            --repo "${{ github.repository }}" \
+            --detail "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Emit alarm:deploy-drift issue on failure
+        if: failure() && steps.ci_duration.outcome != 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/dev/check_alarms.py \
+            --emit-issue \
+            --alarm deploy-drift \
+            --repo "${{ github.repository }}" \
+            --detail "Run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

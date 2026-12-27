@@ -1,6 +1,6 @@
 # Architecture
 
-> Last Updated: December 21, 2026 (counts derived in `project-docs/facts.json` and `public/build-manifest.json`)
+> Last Updated: December 27, 2026 (counts derived in `project-docs/facts.json` and `public/build-manifest.json`)
 
 This guide shows the build steps of the Static Site Generator site builder for the Sebastien Rousseau web site.
 
@@ -122,7 +122,7 @@ The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the E
 14. **`scripts/generators/build_agent_api.py`**: JSON endpoints exposing articles/topics for AI and search clients.
 15. **`scripts/generators/build_lead_magnets.py`**: compiles source files into PDF resources (checklists, etc.).
 16. **`scripts/generators/build_datasets.py`**: publishes the index and scorecard articles as machine-readable data. Each declares its index table in front-matter (`dataset_table`) rather than the table being inferred; the generator writes `public/data/<slug>.json` and `.csv` plus the `_data/datasets.json` manifest that the postbuild `Dataset` JSON-LD pass reads. Runs before `postbuild.py`.
-16. **`scripts/generators/build_news_sitemap.py`**: the Google News sitemap.
+17. **`scripts/generators/build_news_sitemap.py`**: the Google News sitemap.
 
 ### Phase D: postbuild + finalisation
 
@@ -131,7 +131,7 @@ The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the E
 17. **`scripts/postbuild/postbuild.py`**: the per-page optimisation pass: real SRI hashes, per-page CSP JSON-LD hashes, structured data, og/twitter tags, image width/height stamping, asset fingerprinting, breadcrumbs, and the rest of the page furniture.
 - **`scripts/postbuild/sync_lab_chrome.py`** - copies the rendered site header, footer, shared stylesheets and fingerprinted scripts from the built homepage into the standalone labs, so their navigation cannot drift from the site. Each lab keeps its own restrictive CSP and script. Runs right after `postbuild.py`, which fingerprints the assets it copies; idempotent, and it fails the build if a lab output or a chrome region is missing.
 18. **`scripts/seo_and_audit/build_rag_corpus.py`**: the RAG/LLM corpus (`feed.jsonl`, per-tag JSONL, MCP resources).
-19. **`scripts/postbuild/prune_duplicate_sitemaps.py`**: deletes the per-directory `sitemap.xml` / `news-sitemap.xml` copies ssg writes into every output directory (~7,400 files, 17 MB, full of malformed double-slash URLs). They are crawlable: `/fr/news-sitemap.xml` was served in production as one of these stale copies. Keeps the root sitemap, the root news sitemap, and the per-locale news sitemaps `build_lang_feeds.py` writes deliberately. Runs after every sitemap writer; idempotent.
+19. **`scripts/postbuild/prune_duplicate_sitemaps.py`**: deletes the per-directory `sitemap.xml` / `news-sitemap.xml` copies ssg writes into every output directory (which carried malformed double-slash URLs and stale copies such as `/fr/news-sitemap.xml`). Keeps the root sitemap, the root news sitemap, and the per-locale news sitemaps `build_lang_feeds.py` writes deliberately. Runs after every sitemap writer; idempotent.
 20. **`scripts/postbuild/fix_lang_switcher.py`**: rewrites the language-switcher hrefs to per-locale targets.
 21. **`scripts/postbuild/finalize_seo.py`** - the last SEO pass: `noindex` and hreflang removal for the locales outside `_data/seo/locale-indexing.json` (`postbuild_lib/locale_indexing.py`), sitemap pruning, unique titles and descriptions among indexable pages (`postbuild_lib/unique_meta.py`), real sitemap `<lastmod>` dates (`postbuild_lib/sitemap_lastmod.py`), and the sitemap index (`postbuild_lib/sitemap_index.py`): `/sitemap.xml` becomes a `<sitemapindex>` listing one child per indexed language and content type (`/sitemaps/en-articles.xml`, `/sitemaps/en-pages.xml`, `/sitemaps/fr-articles.xml`, `/sitemaps/fr-pages.xml`) and the news sitemaps, each with the newest `<lastmod>` of its child. Runs after `fix_lang_switcher.py`, which reads the hreflang links it strips; idempotent.
 - **`scripts/postbuild/og_cards.py`**: generates deterministic 1200x630 PNG social cards under `/_og/` and sets `og:image*` and `twitter:image` metadata on indexable pages.
@@ -153,12 +153,12 @@ This list cataloges the Python files that manage translations, feeds, and test g
 
 | Group | Modules |
 |---|---|
-| **Build stages** | `build_topics.py`, `build_translations.py`, `build_lang_feeds.py`, `build_fr_feeds.py` (legacy), `build_agent_api.py`, `build_lead_magnets.py`, `postbuild.py` |
-| **Postbuild library** | `postbuild_lib/__init__.py`, `article_furniture.py`, `github_stats.py`, `output.py`, `schemas.py`, `seo.py` |
+| **Build stages** | `build_topics.py`, `build_translations/`, `build_lang_feeds.py`, `build_agent_api.py`, `build_lead_magnets.py`, `build_trackers.py`, `build_message_references.py`, `build_qsbs_spec.py`, `build_research_series.py`, `postbuild.py` |
+| **Postbuild library** | `postbuild_lib/` modular package (`article_furniture.py`, `github_stats.py`, `output.py`, `schemas.py`, `seo.py`, `pageweight_opt.py`, `locale_indexing.py`, `thin_listings.py`, `corrections_and_trust.py`, and companion passes) |
 | **Single source of truth** | `_lang_registry.py` (active locale matrix), `project-docs/facts.json` (derived counts), `build_topics.py` (topic taxonomy), `gen_projects.py` (projects portfolio source) |
-| **In-repo CI gates** | `test_csp_strict.py`, `test_hreflang_reciprocity.py`, `test_i18n_*.py` (5 × parity gates), `test_jsonld_localized.py`, `test_lang_no_leakage.py`, `test_rtl_safe.py`, `test_search_indexes.py`, `test_sitemap_completeness.py` |
-| **One-shot generators** | `gen_articles.py`, `gen_projects.py`, `gen_layouts.py`, `fetch_github_stats.py`, `fix_cdn_urls.py`, `fix_seo_meta.py`, `topic_link.py`, `postbuild.py:scrub_localhost_urls()`, `sigstore_sign.py` |
-| **External validators** | `validate_jsonld.py`, `audit_links.py` |
+| **In-repo CI gates** | `tests/validation/` suite (count derived in `project-docs/facts.json`: CSP, SRI, hreflang, i18n parity, language purity, JSON-LD, RTL, search indexes, sitemaps, OG cards, Markdown twins, verified numbers, conversion forms, build manifest) |
+| **One-shot generators** | `gen_articles.py`, `gen_projects.py`, `gen_layouts.py`, `fetch_github_stats.py`, `fix_cdn_urls.py`, `topic_link.py`, `postbuild.py:scrub_localhost_urls()`, `sigstore_sign.py` |
+| **External validators** | `validate_jsonld.py`, `audit_links.py`, `quality_scorecard.py`, `pageweight.py`, `check_unique_titles.py` |
 
 ---
 
@@ -177,13 +177,14 @@ flowchart LR
  PB --> SEO[seo<br/>og:image, HowTo,<br/>about/mentions,<br/>image w/h]
  ```
 
-| Module | Stmts | Coverage | Responsibility |
-|---|---:|---:|---|
-| `article_furniture.py` | 470 | 100% | Tag badges, article meta bar, anchor links + ToC, citations graph, sources list, prev/next nav, hreflang, sigstore attestation, mermaid blocks. |
-| `github_stats.py` | 130 | 100% | Inject star/fork/license/last-commit pills onto project cards. |
-| `output.py` | 392 | 100% | `llms.txt`, `llms-full.txt`, sitemap splice, RSS/Atom/news-sitemap URL repair, JSON Feed write, robots.txt. |
-| `schemas.py` | 168 | 100% | SoftwareSourceCode JSON-LD on /projects/; FAQPage, Dataset and article identity. |
-| `seo.py` | 209 | 100% | `og:image` repair, HowTo schema, `about`/`mentions` Wikidata cross-links, image w/h stamping, `og:url`/`og:locale`/`og:site_name` completion, word count injection. |
+| Module | Coverage | Responsibility |
+|---|---:|---|
+| `article_furniture.py` | 100% | Tag badges, article meta bar, anchor links + ToC, citations graph, sources list, prev/next nav, hreflang, sigstore attestation, mermaid blocks. |
+| `github_stats.py` | 100% | Inject star/fork/license/last-commit pills onto project cards. |
+| `output.py` | 100% | `llms.txt`, `llms-full.txt`, sitemap splice, RSS/Atom/news-sitemap URL repair, JSON Feed write, robots.txt. |
+| `schemas.py` | 100% | SoftwareSourceCode JSON-LD on /projects/; FAQPage, Dataset and article identity. |
+| `seo.py` | 100% | `og:image` repair, HowTo schema, `about`/`mentions` Wikidata cross-links, image w/h stamping, `og:url`/`og:locale`/`og:site_name` completion, word count injection. |
+| `pageweight_opt.py`, `locale_indexing.py`, `thin_listings.py`, `corrections_and_trust.py`, and companion passes | 100% | JSON-LD `@graph` merge, dated-article CSS splitting, indexability gating, thin-listing `noindex`, editorial corrections, trust footer, and duplicate-form deduplication. |
 
 The main script uses these modules to enhance the pages.
 

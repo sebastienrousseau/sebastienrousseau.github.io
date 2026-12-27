@@ -10,25 +10,29 @@ The detailed plan behind these headings is
 [`docs/IMPLEMENTATION-PLAN.md`](docs/IMPLEMENTATION-PLAN.md). The earlier
 plans it replaced are kept in [`docs/audits/`](docs/audits/).
 
-*Last revised: 2026-08-30.*
+*Last revised: 2026-12-27.*
 
 ## What this project is
 
 The static-site pipeline behind <https://sebastienrousseau.com>: long-form
 research on applied AI, ISO 20022 payments and post-quantum cryptography for
-financial services, published in 35 languages, plus the open-source tooling that
-builds it.
+financial services, published in five active languages (`en`, `fr`, `de`, `es`,
+`ja`; thirty retired locales return `410 Gone` under
+[ADR-0015](docs/adr/0015-url-freeze-and-english-only-index.md)), plus the
+open-source tooling that builds it. Live counts are derived in
+[`project-docs/facts.json`](project-docs/facts.json).
 
 ## Intended: next 12 months
 
 ### Internationalisation
 
-- **Localise the static-page slug maps.** Seven locales (`fa`, `mr`, `ta`, `te`,
-  `ms`, `el`, `hu`) still serve English static-page slugs: `/hu/about/` where
-  Dutch serves `/nl/onderzoek/`. This needs redirects designed in, since it
-  renames live URLs. The article-slug backlog is already closed at 0%.
-- **Keep the title and body gates at zero.** The localised-title backlog is
-  closed; the ratchets exist so it cannot silently reopen.
+- **Graduate `de`, `es`, and `ja` only after native human review.** English and
+  human-reviewed French are indexed; `de`, `es`, and `ja` stay published with
+  `noindex, follow` until page-level human review clears the purity and
+  indexing gates (`ADR-0015`, D6, D28).
+- **Keep the title, body, and language-purity gates at zero.** Every indexable
+  page is gated on zero English leaks, localised alt text, and bounded title
+  and description lengths.
 
 ### Supply chain and security
 
@@ -42,19 +46,27 @@ builds it.
 
 ### Quality
 
-- **Widen the `mypy --strict` tier** outward from `scripts/lib` and
-  `postbuild_lib` until it covers the whole build pipeline.
-- **Raise overall statement coverage** from its current 67% across `scripts/`.
-  The two core library packages are held at 100% and gated; the gap is the
-  one-shot editorial and maintenance utilities.
+- **Widen the `mypy --strict` tier** outward from the strict-clean packages
+  until it covers the whole build pipeline.
+- **Hold 100.00% statement coverage across `scripts/`** and 100% line, branch,
+  and function coverage across every gated Cloudflare Worker and JS core.
+- **Retire compensating post-build passes** as upstream `ssg` releases absorb
+  native CSP, JSON-LD, and locale generation (`build.sh` under 200 lines).
 - **Keep the build byte-identical on rebuild.** The reproducibility gate exists
   and the build clock is pinned; this must not regress.
 
 ### Content and reader experience
 
-- Interactive index scorecards and real on-site search, per the
-  developer-experience plan.
-- A published content API with an OpenAPI description.
+- Complete human usability and accessibility audits: quarterly NVDA + Firefox
+  and VoiceOver + Safari screen-reader passes and five-reader navigation tree
+  testing.
+- Track Search Console recovery and monthly 20-prompt AI citation share on
+  `/trust/`, and submit QSBS v1.0 to FINOS and the KyberLib technical note to
+  arXiv / NIST PQC.
+- Expand the shipped ISO 20022 MCP Suite surfaces (Tool Schema Explorer,
+  Compliance Pack, `/mcp` JSON-RPC 2.0 endpoint, open-data trackers, and 11
+  message references) with containerised run-it-anywhere packaging once
+  `iso20022-mcp` publishes its `ghcr.io` image.
 
 ### Governance
 
@@ -70,13 +82,14 @@ Saying what a project will *not* do is as useful as saying what it will.
   deliberate constraint that keeps a large class of vulnerabilities out of
   scope, and it will not change.
 - **No server-side application.** The published output stays a static site. Edge
-  routing is the only exception, and it stays minimal.
+  routing and the sessionless `/mcp` endpoint are the only exceptions, and they
+  stay minimal.
 - **No tracking or advertising.** Analytics stay anonymous and aggregate.
 - **No bespoke cryptography.** Where cryptography is discussed it is
   NIST-standard primitives in the separately published libraries, never an
   implementation invented here.
-- **No new locales** until the existing 34 are free of English leakage. Breadth
-  at the cost of quality is not an improvement.
+- **No new locales** beyond the five active languages (`ADR-0015`). Breadth at
+  the cost of human-reviewed quality is not an improvement.
 - **No dependency added for convenience.** Every runtime dependency runs on
   every build; the list stays short and hash-pinned.
 

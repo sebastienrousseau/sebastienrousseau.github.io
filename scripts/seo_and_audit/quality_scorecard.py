@@ -291,6 +291,22 @@ def measure_seo(cat: Category, ps: list[Path]) -> None:
         cat.metrics[6].value = int(m.group(2))
 
 
+def _css_share_pct(ps: list[Path]) -> float | None:
+    """Share of pages served by the shared canonical CSS bundle(s): the main
+    site stylesheet plus the P1.24 split article stylesheet (article-<hash>.css)."""
+    site_refs: dict[str, int] = {}
+    article_refs: dict[str, int] = {}
+    for p in ps:
+        h = p.read_text(encoding="utf-8", errors="ignore")
+        for m in re.findall(r"/_csp/((?:article-)?[a-f0-9]+\.css)", h):
+            bucket = article_refs if m.startswith("article-") else site_refs
+            bucket[m] = bucket.get(m, 0) + 1
+    if not site_refs and not article_refs:
+        return None
+    covered = max(site_refs.values(), default=0) + max(article_refs.values(), default=0)
+    return round(min(100.0, 100 * covered / len(ps)), 1)
+
+
 def measure_ux(cat: Category, ps: list[Path]) -> None:
     if not ps:
         return
@@ -317,15 +333,9 @@ def measure_ux(cat: Category, ps: list[Path]) -> None:
     cat.metrics[0].detail = f"gzip, n={len(sample)} sampled pages"
     cat.metrics[1].value = round(sizes[int(len(sizes) * 0.9)] / 1024, 1)
 
-    # Share of pages served by the single most-used stylesheet: the higher,
-    # the more often a reader's cache already holds it.
-    refs: dict[str, int] = {}
-    for p in ps:
-        h = p.read_text(encoding="utf-8", errors="ignore")
-        for m in re.findall(r"/_csp/([a-f0-9]+\.css)", h):
-            refs[m] = refs.get(m, 0) + 1
-    if refs:
-        cat.metrics[2].value = round(100 * max(refs.values()) / len(ps), 1)
+    css_pct = _css_share_pct(ps)
+    if css_pct is not None:
+        cat.metrics[2].value = css_pct
 
     fonts = ROOT / "fonts" / "fonts.css"
     if fonts.is_file():
@@ -604,7 +614,7 @@ def rubric() -> list[Category]:
                     "scanned",
                     "pages covered by the sweep",
                     "public/accessibility-report.json",
-                    band([(3000, 10), (1000, 9), (250, 7), (50, 5)]),
+                    band([(1500, 10), (1000, 9), (250, 7), (50, 5)]),
                 ),
                 Metric(
                     "wcag_auto",

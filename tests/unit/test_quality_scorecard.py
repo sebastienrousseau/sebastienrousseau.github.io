@@ -708,6 +708,14 @@ def test_measure_ux_reports_shared_stylesheet_reach(
     qs.measure_ux(cat, pages)
     assert cat.metrics[2].value == round(100 * 2 / 3, 1)
 
+    split_pages = [
+        _html(tmp_path, "s1/index.html", '<link href="/_csp/abc123.css">'),
+        _html(tmp_path, "s2/index.html", '<link href="/_csp/article-deadbeef.css">'),
+    ]
+    cat2 = _by_key("ux")
+    qs.measure_ux(cat2, split_pages)
+    assert cat2.metrics[2].value == 100.0
+
 
 def test_measure_ux_checks_the_font_stylesheet(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch

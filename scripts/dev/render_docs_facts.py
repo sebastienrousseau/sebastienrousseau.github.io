@@ -28,9 +28,15 @@ STALE_LITERAL_PATTERNS = (
     re.compile(r"\b1[,.]?850\s+pages\b", re.IGNORECASE),
     re.compile(r"\b61\s+English\b"),
     re.compile(r"\b1[,.]?189\s+translations\b"),
+    re.compile(r"\b1[,.]?728\s+translations\b"),
     re.compile(r"\b28-lang\b"),
+    re.compile(r"\b28-language\b", re.IGNORECASE),
+    re.compile(r"\b28\+\s+languages\b", re.IGNORECASE),
+    re.compile(r"\b35\s+languages\b", re.IGNORECASE),
+    re.compile(r"\b67%\s+across\s+`?scripts/`?", re.IGNORECASE),
     re.compile(r"\b28\s*×\s*11\s*JSON\b"),
 )
+GUARDED_DOCS = ("docs/architecture.md", "README.md", "ROADMAP.md")
 
 
 def _read_version(root: Path) -> str:
@@ -117,16 +123,19 @@ def render_tokens(template: str, facts: dict[str, object]) -> str:
 
 
 def check_doc_literals(root: Path) -> list[str]:
-    """Return errors for stale literal counts in docs/architecture.md."""
-    arch = root / "docs" / "architecture.md"
-    if not arch.is_file():
-        return []
-    text = arch.read_text(encoding="utf-8")
-    return [
-        f"docs/architecture.md contains stale literal matching {pat.pattern!r}"
-        for pat in STALE_LITERAL_PATTERNS
-        if pat.search(text)
-    ]
+    """Return errors for stale literal counts in key repository docs."""
+    problems: list[str] = []
+    for rel in GUARDED_DOCS:
+        doc = root / rel
+        if not doc.is_file():
+            continue
+        text = doc.read_text(encoding="utf-8")
+        problems.extend(
+            f"{rel} contains stale literal matching {pat.pattern!r}"
+            for pat in STALE_LITERAL_PATTERNS
+            if pat.search(text)
+        )
+    return problems
 
 
 def build_parser() -> argparse.ArgumentParser:

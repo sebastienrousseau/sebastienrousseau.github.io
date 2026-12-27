@@ -112,5 +112,10 @@ jobs:
 
       - name: Verify live edge headers and deployed Worker SHA
         if: env.HAS_CLOUDFLARE_CREDS == 'true'
+        env:
+          CRUX_API_KEY: ${{ secrets.CRUX_API_KEY }}
         run: |
-          python3 scripts/seo_and_audit/verify_deploy.py --edge-headers --expect-worker-sha "${{ github.sha }}"
+          python3 scripts/seo_and_audit/verify_deploy.py \
+            --edge-headers \
+            --expect-worker-sha "${{ github.sha }}" \
+            --crux

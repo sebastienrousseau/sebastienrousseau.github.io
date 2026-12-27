@@ -103,10 +103,12 @@ jobs:
             printf '```\n'
           } > issue-body.md
 
+          gh label create "alarm:link-audit" --color "d93f0b" \
+            --description "Operational alarm: link-audit" --force || true
           gh issue create \
             --title "${TITLE}" \
             --body-file issue-body.md \
-            --label "link-rot,automation"
+            --label "link-rot,automation,alarm:link-audit"
 
       - name: Upload audit report
         if: always()

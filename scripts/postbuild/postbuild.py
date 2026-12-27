@@ -241,6 +241,7 @@ from postbuild_lib.html_passes import (
     inject_table_labels,
     localise_listing_titles,
     strip_duplicate_body_h1,
+    strip_duplicate_footer_newsletter,
 )
 from postbuild_lib.hub_links import inject_pillar_hub_link, repair_stub_links
 from postbuild_lib.index_scorecard import inject_index_scorecard
@@ -784,6 +785,9 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     # into <head> so pa11y AAA stops flagging "link in body".
     patched_hl, n_hoisted = hoist_body_link_stylesheets(patched_hl)
     ctx.counters.link_hoisted += n_hoisted
+    # Keep at most one email form per page by dropping the footer newsletter
+    # form whenever <main> already ships an email capture or contact form.
+    patched_hl = strip_duplicate_footer_newsletter(patched_hl)
     # Late-binding CDN-transform pass: inject_article_furniture +
     # inject_github_stats can ADD new <img src="https://cloudcdn.pro/...">
     # tags AFTER the first wrap pass ran in _apply_seo_passes. Without a

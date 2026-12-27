@@ -7,16 +7,17 @@
 <h1 align="center">sebastienrousseau.com</h1>
 
 <p align="center">
-  A secure, 28-language static-site pipeline for research on applied AI,
+  A secure, five-language static-site pipeline for research on applied AI,
   wholesale payments, and post-quantum cryptography: a Rust SSG core with automated
   Python generators and postbuild passes.
 </p>
 
 <p align="center">
   <a href="https://github.com/sebastienrousseau/sebastienrousseau.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/sebastienrousseau.github.io/ci.yml?style=for-the-badge&logo=github" alt="Build" height="28" /></a>
+  <a href="https://github.com/sebastienrousseau/sebastienrousseau.github.io/releases"><img src="https://img.shields.io/github/v/release/sebastienrousseau/sebastienrousseau.github.io?style=for-the-badge&logo=github" alt="Release" height="28" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg?style=for-the-badge" alt="License: Apache-2.0 OR MIT" height="28" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/sebastienrousseau.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/sebastienrousseau.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" height="28" /></a>
-  <a href="https://github.com/sebastienrousseau/sebastienrousseau.github.io/blob/main/docs/POLICIES.md"><img src="https://img.shields.io/badge/python-3.12+-93450a.svg?style=for-the-badge&logo=python" alt="Python 3.12+" height="28" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.12+-93450a.svg?style=for-the-badge&logo=python" alt="Python 3.12+" height="28" /></a>
 </p>
 
 <p align="center">
@@ -103,7 +104,7 @@ pip install -r requirements.txt               # Python build dependencies
 
 | Path | Contents |
 | :--- | :--- |
-| `_posts/` | Source articles (EN + 27 locale subdirs) |
+| `_posts/` | Source articles (EN + active locale subdirs; counts in `project-docs/facts.json`) |
 | `_layouts/` | Page templates |
 | `_data/` | Locale strings + taxonomy |
 | `scripts/` | Build, generator, postbuild, and audit tooling |
@@ -121,11 +122,11 @@ Source files compile, translate, and pass security checks in a linear order of s
 ```mermaid
 %%{init: {'theme':'neutral'} }%%
 flowchart TB
- subgraph SRC["Source"]
- EN["_posts/*.md<br/><i>83 English</i>"]
- T["_posts/&lt;lang&gt;/*.md<br/><i>1,728 translations</i>"]
- L["_layouts/*.html<br/><i>11 templates</i>"]
- D["_data/i18n/&lt;lang&gt;/<br/><i>28 locale dirs</i>"]
+ subgraph SRC["Source (project-docs/facts.json)"]
+ EN["_posts/*.md<br/><i>English articles</i>"]
+ T["_posts/&lt;lang&gt;/*.md<br/><i>active translations</i>"]
+ L["_layouts/*.html<br/><i>theme layouts</i>"]
+ D["_data/i18n/&lt;lang&gt;/<br/><i>5 active locales</i>"]
  end
 
  subgraph SSG["SSG Compile"]
@@ -134,13 +135,13 @@ flowchart TB
 
  subgraph GEN["Generators (Python)"]
  BT["build_topics.py"]
- BR["build_translations.py"]
+ BR["build_translations"]
  BF["build_lang_feeds.py"]
  BA["build_agent_api.py"]
  end
 
  subgraph POST["Postbuild (Python)"]
- PB["postbuild.py<br/><i>25 single-page passes</i>"]
+ PB["postbuild.py<br/><i>per-page passes</i>"]
  end
 
  subgraph CI["CI Gates"]
@@ -148,7 +149,7 @@ flowchart TB
  end
 
  subgraph OUT["Output"]
- P["public/<br/><i>~1,850 pages</i>"]
+ P["public/<br/><i>build-manifest.json</i>"]
  end
 
  EN --> COMP
@@ -175,7 +176,7 @@ Six generator steps turn English source drafts into fully translated pages:
 
 ## Postbuild passes
 
-`postbuild.py` runs ~25 single-page passes that add author metadata, image dimensions, citation lists, sitemaps, and per-page CSP script hashes. See [Postbuild Passes](docs/postbuild.md) for each pass.
+`postbuild.py` orchestrates modular single-page passes under `scripts/postbuild/postbuild_lib/` that add author metadata, image dimensions, citation lists, sitemaps, and per-page CSP script hashes. Current script and gate counts are derived in [`project-docs/facts.json`](project-docs/facts.json). See [Postbuild Passes](docs/postbuild.md) for each pass.
 
 ## Internationalisation
 
@@ -262,7 +263,7 @@ JSONL corpus and the per-article oEmbed endpoints, are where the effort goes.
 This repository is designed specifically as a high-integrity research publication and static verification pipeline. Do not use this architecture for:
 
 - **Dynamic Content Management**: If your site requires real-time editorial collaboration, inline drafting workflows, or user-submitted comments stored in a database, a static-site generator pipeline requires pre-compilation rather than request-time execution.
-- **Client-Rendered Single-Page Apps**: The site delivers pre-rendered semantic HTML across 28+ languages rather than hydrating dynamic client-side application states.
+- **Client-Rendered Single-Page Apps**: The site delivers pre-rendered semantic HTML across five active languages (with English and human-reviewed French indexed under [ADR-0015](docs/adr/0015-url-freeze-and-english-only-index.md)) rather than hydrating dynamic client-side application states.
 - **Private Authenticated Portals**: All assets are served through public content delivery networks (Cloudflare and GitHub Pages); user session stores and private relational databases require dedicated application backends.
 
 ## Development
@@ -309,6 +310,7 @@ Comprehensive guides and technical documentation:
 ## Stability guarantees
 
 - **Semantic Versioning**: The build pipeline, generator interfaces, and JSON schema graphs adhere strictly to [Semantic Versioning 2.0.0](https://semver.org/).
+- **URL Freeze and Indexing Policy**: Published article and hub URLs are frozen under [ADR-0015](docs/adr/0015-url-freeze-and-english-only-index.md) (`check_url_freeze.py` blocks unapproved moves). Search indexing is restricted to human-reviewed locales in `_data/seo/locale-indexing.json` (`en` and reviewed `fr`), with `de`, `es`, and `ja` published `noindex, follow` and 30 retired locales returning `410 Gone`.
 - **Output Stability**: Generating the site from the same source tree with pinned toolchains produces byte-reproducible HTML and metadata, verified by CI's byte-identical rebuild check.
 - **Toolchain Floor**: Pinned to Python 3.12, Node.js 22 LTS, and the pinned `ssg` compiler recorded in `.github/workflows/ci.yml`. Minimum supported versions are deprecated only across minor releases with a 30-day advance notice.
 
