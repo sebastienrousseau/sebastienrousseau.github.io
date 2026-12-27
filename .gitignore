@@ -101,6 +101,9 @@ jscpd-report/
 # --- local audit artefacts ---
 audits/lh/
 docs/audits/*.md
+!docs/audits/*-protocol.md
+!docs/audits/screen-reader-*.md
+!docs/audits/nav-tree-test-*.md
 
 # --- Cloudflare Worker local state + generated bundle ---
 workers/.wrangler/

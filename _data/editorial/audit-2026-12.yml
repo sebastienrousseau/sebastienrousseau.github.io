@@ -415,7 +415,7 @@ entries:
   impressions_now: null
   overlap_score: 0.4667
   recommendation: review
-  decision: review
+  decision: keep
   survivor: 2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026
 - url: https://sebastienrousseau.com/2026-05-26-magnifica-humanitas-ai-quantum-message-of-hope/
   slug: 2026-05-26-magnifica-humanitas-ai-quantum-message-of-hope
