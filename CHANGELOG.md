@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **The 28 December article on Medium**: published in Banking On Quantum as *Post-Quantum Handshake Recovery: What a 20-Line Check Fixes* (story `b7307bb6d578`), recorded in `_data/medium/publications.json` with its canonical link back to this site.
 - **A new article in all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: *Post-Quantum Handshake Recovery: What a 20-Line Check Fixes*, on Alfarajat et al. (`arXiv:2612.37141`) measuring TLS 1.3 gateway failover from ML-KEM to HQC, departed-client checks, and prepared secrets.
 
 ## [0.0.90] - 2026-12-28

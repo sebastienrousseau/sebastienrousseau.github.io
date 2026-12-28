@@ -251,6 +251,30 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="group" aria-labelledby="latest">
 
 <article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes" aria-label="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">
+<img alt="A glowing blue mesh of interconnected network nodes and triangular links against a dark navy background" src="https://cloudcdn.pro/stocks/images/conny-schneider-xuTJZ7uD7PI-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Post Quantum Cryptography · ML KEM · Crypto Agility</span>
+<h3><a href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html">Post-Quantum Handshake Recovery: What a 20-Line Check Fixes</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-28">December 28, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> In post-quantum handshake tests, a 20-line check skipping departed clients made fleet recovery 2.1 to 5.0 times faster than stock nginx across five hosts.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html" title="Payment Consent Can Go Stale Before a Payment Commits" aria-label="Payment Consent Can Go Stale Before a Payment Commits">
+<img alt="Two dark server racks side by side in a data centre, with bundles of yellow and blue cables and rows of green status lights" src="https://cloudcdn.pro/stocks/images/taylor-vick-M5tzZtFCOfs-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Open Banking · Payments · Agentic Payments</span>
+<h3><a href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html">Payment Consent Can Go Stale Before a Payment Commits</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-27">December 27, 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> With the network split, a payment and insurance check that kept writing let through 1.58% stale commits, against 0.31% for fresh reads before every write.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/index.html" title="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility" aria-label="Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility">
 <img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
@@ -298,30 +322,6 @@ site_software: "Static Site Generator, Rust"
 </div>
 </article>
 
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement" aria-label="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">
-<img alt="Front of a server rack, rows of drive bays lit by green and amber status lights" src="https://cloudcdn.pro/stocks/images/domaintechnik-VHmBX7FnXw0-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">MCP · Tool Poisoning · Agentic AI</span>
-<h3><a href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html">Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement</a></h3>
-<p class="newsroom-meta"><time datetime="2026-12-03">December 3, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Dynatrace researchers ran 9,720 MCP tool-poisoning tests across 12 agent frameworks and 18 models. 22.9% succeeded, and no framework had a deliberate defence.</p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-12-02-spot-checking-cloud-ai-inference/index.html" title="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees" aria-label="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees">
-<img alt="Bars of white light cutting diagonally through darkness" src="https://cloudcdn.pro/stocks/images/maximalfocus-76McKuOlI5U.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">AI · Verifiable Inference · Verifiable AI</span>
-<h3><a href="/2026-12-02-spot-checking-cloud-ai-inference/index.html">Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees</a></h3>
-<p class="newsroom-meta"><time datetime="2026-12-02">December 2, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A sampling-based protocol commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds.</p>
-</div>
-</article>
-
 
 </div>
 
@@ -355,12 +355,12 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="A glowing blue mesh of interconnected network nodes and triangular links against a dark navy background" src="https://cloudcdn.pro/stocks/images/conny-schneider-xuTJZ7uD7PI-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 33 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 34 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>
