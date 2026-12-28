@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import datetime as dt
 import importlib.util
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -138,3 +139,61 @@ def test_main_exit_code_and_edges(monkeypatch) -> None:
     assert clc.main([]) == 0
     monkeypatch.setattr(clc, "run", lambda: ["boom"])
     assert clc.main([]) == 1
+
+
+def _mid_deploy_pages() -> dict[str, str]:
+    """The live site before a merge that adds /2026-12-28-pq/ has deployed."""
+    live = "".join(f'<a href="/2026-12-2{n}-old/">' for n in (4, 7))
+    return {
+        "/": '<link rel="stylesheet" href="/_csp/s.css">'
+        f'<span class="proof-updated"><time datetime="{TODAY}">x</time></span>{live}',
+        "/iso20022-mcp/": '<section id="mcp-faq"></section>',
+        "/articles/": live,
+        "/rss.xml": "<item><link>https://sebastienrousseau.com/2026-12-27-old/</link></item>",
+        "/_csp/s.css": "@layer legacy{} --fs-display --fs-prose --measure",
+    }
+
+
+def test_run_waits_for_a_deploy_in_flight_but_not_for_a_stale_site() -> None:
+    """Regression for #630: the 15:18 probe on 2026-12-28 ran mid-deploy."""
+    pages = _mid_deploy_pages()
+    picks = ["/2026-12-28-pq", "/2026-12-27-old", "/2026-12-24-old"]
+
+    def errors(in_flight: bool) -> list[str]:
+        return clc.run(pages.__getitem__, TODAY, picks, in_flight=lambda: in_flight)
+
+    missing = "/: homepage article /2026-12-28-pq not listed (stale page?)"
+    assert errors(in_flight=True) == []
+    assert errors(in_flight=False) == [missing]
+    # An article the live index already lists must be on the homepage regardless.
+    pages["/articles/"] += '<a href="/2026-12-28-pq/">'
+    assert errors(in_flight=True) == [missing]
+
+
+def test_deploy_in_flight_reads_the_run_for_head(monkeypatch) -> None:
+    calls: list[list[str]] = []
+
+    def answer(reply: str):
+        def run(cmd, **_kwargs):
+            calls.append(cmd)
+            out = "abc123\n" if cmd[0] == "git" else reply
+            return subprocess.CompletedProcess(cmd, 0, stdout=out)
+
+        return run
+
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+    monkeypatch.setattr(clc.subprocess, "run", answer('{"workflow_runs":[{"status":"queued"}]}'))
+    assert clc.deploy_in_flight() is True
+    assert calls[1][2].startswith("repos/o/r/actions/workflows/ci.yml/runs?")
+    assert "head_sha=abc123" in calls[1][2]
+    done = '{"workflow_runs":[{"status":"completed"}]}'
+    # An unreadable answer keeps the check strict.
+    for reply in (done, '{"workflow_runs":[]}', "not json", "{}"):
+        monkeypatch.setattr(clc.subprocess, "run", answer(reply))
+        assert clc.deploy_in_flight() is False
+
+    def no_gh(cmd, **_kwargs):
+        raise FileNotFoundError(cmd[0])
+
+    monkeypatch.setattr(clc.subprocess, "run", no_gh)
+    assert clc.deploy_in_flight() is False
