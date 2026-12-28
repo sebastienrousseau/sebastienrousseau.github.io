@@ -131,8 +131,9 @@ def test_collect_packages_the_build_and_its_two_configurations(
     assert b"Not found" in (dist / "404.html").read_bytes()
     preview = json.loads((tmp_path / "preview.json").read_text())
     production = json.loads((tmp_path / "production.json").read_text())
+    routes = production.pop("routes")
     assert "routes" not in preview
-    assert [r["pattern"] for r in production.pop("routes")] == [
+    assert [r["pattern"] for r in routes] == [
         "sebastienrousseau.com/demo",
         "sebastienrousseau.com/demo/*",
     ]
@@ -221,18 +222,22 @@ def test_the_github_command_line_is_used(monkeypatch: pytest.MonkeyPatch) -> Non
 
 
 @pytest.fixture
-def server() -> Iterator[str]:
-    """A site that moves /moved and rate-limits the first request to /busy."""
+def server() -> Iterator[tuple[str, list[str]]]:
+    """A site that moves /moved and rate-limits the first request to /busy.
+
+    Yields its address and the list of user agents that asked."""
     limited = iter([True, False])
+    agents: list[str] = []
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def do_GET(self) -> None:
+            agents.append(self.headers["User-Agent"])
             status = 301 if self.path == "/moved" else 200
             if self.path == "/busy" and next(limited, False):
                 status = 429
             self.send_response(status)
             self.send_header("Location", "/")
-            self.send_header("X-Agent", self.headers["User-Agent"])
+            self.send_header("X-Kind", "demo")
             self.end_headers()
             self.wfile.write(str(status).encode())
 
@@ -241,21 +246,22 @@ def server() -> Iterator[str]:
 
     httpd = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
-    yield f"http://127.0.0.1:{httpd.server_port}"
+    yield f"http://127.0.0.1:{httpd.server_port}", agents
     httpd.shutdown()
     httpd.server_close()
 
 
 def test_fetch_reports_a_redirect_and_waits_out_a_rate_limit(
-    server: str, monkeypatch: pytest.MonkeyPatch
+    server: tuple[str, list[str]], monkeypatch: pytest.MonkeyPatch
 ) -> None:
+    base, agents = server
     waits: list[int] = []
     monkeypatch.setattr(ps.time, "sleep", waits.append)
-    status, headers, body = ps._fetch(f"{server}/")
-    assert (status, body, headers["x-agent"]) == (200, b"200", ps._UA)
-    assert ps._fetch(f"{server}/moved")[0] == 301
+    status, headers, body = ps._fetch(f"{base}/")
+    assert (status, body, headers["x-kind"], agents) == (200, b"200", "demo", [ps._UA])
+    assert ps._fetch(f"{base}/moved")[0] == 301
     assert waits == []
-    assert ps._fetch(f"{server}/busy")[0] == 200
+    assert ps._fetch(f"{base}/busy")[0] == 200
     assert waits == [10]
 
 
