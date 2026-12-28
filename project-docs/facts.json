@@ -9,15 +9,15 @@
   "active_locales": 5,
   "adrs": 17,
   "build_scripts": 50,
-  "built_pages": 1706,
-  "english_posts": 143,
+  "built_pages": 1711,
+  "english_posts": 144,
   "indexed_locale_codes": [
     "en",
     "fr"
   ],
   "indexed_locales": 2,
   "layouts": 12,
-  "translated_posts": 572,
+  "translated_posts": 576,
   "validation_gates": 46,
-  "version": "0.0.90"
+  "version": "0.0.91"
 }
