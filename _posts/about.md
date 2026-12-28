@@ -43,6 +43,7 @@ subtitle: "Shaping the Future of Banking and Financial Services through Strategi
 tags: "payments, digital finance, AI, post-quantum cryptography, blockchain, strategic leadership, operational leadership, cross-platform product design, engineering, solution architecture, ISO 20022, Rust, open source"
 theme-color: "0, 67, 165"
 title: "About Sebastien Rousseau: AI, Payments & Post-Quantum Cryptography"
+seo_title: "About Sebastien Rousseau: AI, Payments & Post-Quantum"
 url: "https://sebastienrousseau.com/about"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

@@ -279,7 +279,7 @@ def test_head_metadata_social_tags_and_unique_h1_per_locale(
             continue
         title = p.titles[0] if p.titles else ""
         desc = p.descs[0] if p.descs else ""
-        if len(p.titles) != 1 or not (15 <= len(title) <= 70):
+        if len(p.titles) != 1 or not (15 <= len(title) <= 60):
             bad.append(f"title_bounds ({len(title)}): {p.rel} -> {title!r}")
         if len(p.descs) != 1 or not (70 <= len(desc) <= 160):
             bad.append(f"desc_bounds ({len(desc)}): {p.rel}")

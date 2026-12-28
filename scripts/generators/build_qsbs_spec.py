@@ -303,7 +303,7 @@ def build_all(
         "</article>"
     )
     url = f"{BASE_URL}/spec/qsbs-1.0/"
-    title = "Quantum-Safe Banking Scorecard Spec v1.0 | Sebastien Rousseau"
+    title = "Quantum-Safe Banking Scorecard Spec v1.0"
     desc = (
         "Operational definitions, scoring.js composite formula, and Draft 2020-12 "
         "JSON Schema for the Quantum-Safe Banking Scorecard Specification v1.0 (QSBS-1.0)."

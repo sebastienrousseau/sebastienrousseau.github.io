@@ -292,8 +292,8 @@ def _render_reference_page(ref: dict[str, Any], shell: str) -> str:
     )
     raw_title = f"{code}: {plain_name}"
     title = raw_title if len(raw_title) > 52 else f"{raw_title} | ISO 20022"
-    if len(title) > 70:
-        title = title[:67].rsplit(" ", 1)[0]
+    if len(title) > 60:
+        title = title[:57].rsplit(" ", 1)[0]
     desc = _fit_desc(f"{code} ({ident}) engineering reference: {ref['summary']}")
     jsonld = _reference_jsonld(code, ident, plain_name, str(ref["summary"]), url)
     return _apply_shell(shell, title, desc, url, body, jsonld)
@@ -350,7 +350,7 @@ def _render_hub(refs: list[dict[str, Any]], shell: str) -> str:
     )
     return _apply_shell(
         shell,
-        "ISO 20022 Message References (pain, pacs, camt) | Sebastien Rousseau",
+        "ISO 20022 Message References (pain, pacs, camt)",
         (
             "Plain-English engineering references for 11 core ISO 20022 messages "
             "(pain.001, pacs.008, pacs.009, camt.053, acmt.001) with XML fields and samples."

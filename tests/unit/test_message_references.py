@@ -104,7 +104,7 @@ def test_eleven_committed_references_pass_copyright_gate_and_render(tmp_path: Pa
         assert "&lt;Document" in txt
         t_m = re.search(r"<title>([^<]+)</title>", txt)
         d_m = re.search(r'<meta name="description" content="([^"]+)"', txt)
-        assert t_m and len(t_m.group(1)) <= 70
+        assert t_m and len(t_m.group(1)) <= 60
         assert d_m and 70 <= len(d_m.group(1)) <= 160
 
 

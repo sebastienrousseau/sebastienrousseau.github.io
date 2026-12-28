@@ -104,7 +104,7 @@ def test_build_trackers_titles_and_descriptions_are_unique_and_bounded(tmp_path:
         assert t_m is not None and d_m is not None
         t_val = trk.unescape_text(t_m.group(1))
         d_val = trk.unescape_text(d_m.group(1))
-        assert len(t_val) <= 70 and 70 <= len(d_val) <= 160
+        assert len(t_val) <= 60 and 70 <= len(d_val) <= 160
         assert t_val not in titles and d_val not in descs
         titles.add(t_val)
         descs.add(d_val)
@@ -145,7 +145,7 @@ def test_build_trackers_error_branches_and_main(
     with pytest.raises(ValueError, match="empty required column"):
         trk.validate_tracker_rows("test", [{**row, "status": ""}], min_rows=1)
 
-    assert len(trk._clamp_title("A " * 40)) <= 70
+    assert len(trk._clamp_title("A " * 40)) <= 60
     assert len(trk._clamp_desc("Short.")) >= 70
     assert trk.build_all(public_dir=tmp_path, shell_path=tmp_path / "missing.html") == 1
 

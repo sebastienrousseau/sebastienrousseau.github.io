@@ -44,6 +44,7 @@ subtitle: "23-point structured-address checklist before the November 2026 SWIFT 
 tags: "ISO 20022, pacs.008, structured address, CBPR+, deadline checklist"
 theme-color: "0, 67, 165"
 title: "ISO 20022 pacs.008 Structured-Address Migration Checklist: Free PDF"
+seo_title: "ISO 20022 pacs.008 Structured-Address Checklist (Free PDF)"
 url: "https://sebastienrousseau.com/resources-pacs008-checklist"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

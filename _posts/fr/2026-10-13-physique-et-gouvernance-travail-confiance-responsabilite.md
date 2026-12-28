@@ -41,7 +41,7 @@ tags: "gouvernance de l'IA, IA, résilience opérationnelle, risque tiers, strat
 topic_clusters: "ai-governance-regulation, applied-ai-banking"
 theme-color: "0, 67, 165"
 title: "IA physique et gouvernance du travail : confiance et responsabilité"
-seo_title: "IA physique et gouvernance du travail : confiance et responsabilité"
+seo_title: "IA physique et gouvernance : confiance et responsabilité"
 url: "https://sebastienrousseau.com/fr/2026-10-13-physique-et-gouvernance-travail-confiance-responsabilite"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 atom_link: "https://sebastienrousseau.com/2026-10-13-physical-ai-robotics-workforce-governance-industrial-operations/rss.xml"

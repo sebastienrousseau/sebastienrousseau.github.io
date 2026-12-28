@@ -1,5 +1,5 @@
 {
-  "$generated_at": "2026-12-28T00:01:50+00:00",
+  "$generated_at": "2026-12-28T10:30:54+00:00",
   "stats": [
     {
       "key": "years_payments",
@@ -18,18 +18,18 @@
     {
       "key": "downloads_total",
       "label": "All-time open-source package downloads (crates.io + PyPI + npm)",
-      "value": 57335752,
+      "value": 57359209,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "57.3M"
+      "display": "57.4M"
     },
     {
       "key": "downloads_30d",
       "label": "Downloads in the last 30 days (crates.io + PyPI + npm)",
-      "value": 2373263,
+      "value": 2336409,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "2.4M"
+      "display": "2.3M"
     },
     {
       "key": "github_stars",
