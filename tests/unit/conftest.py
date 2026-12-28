@@ -20,6 +20,7 @@ import subprocess
 import sys
 import types
 import weakref
+from collections.abc import Callable
 from pathlib import Path
 
 import pytest
@@ -110,6 +111,12 @@ def _clone_tree(src: Path, dst: Path) -> None:
         except (OSError, subprocess.SubprocessError):
             continue
     shutil.copytree(src, dst)
+
+
+@pytest.fixture(scope="session")
+def clone_tree() -> Callable[[Path, Path], None]:
+    """``_clone_tree``, for a test module that needs its own copy of a tree."""
+    return _clone_tree
 
 
 def _repoint(mod: object, sandbox: Path, mp: pytest.MonkeyPatch) -> None:
