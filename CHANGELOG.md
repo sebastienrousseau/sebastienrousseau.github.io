@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- **Project sites can leave GitHub Pages** (`.github/workflows/project-sites.yml`, `workers/project-site.js`, `scripts/build/project_sites.py`): 98 project documentation sites under this domain are still served by GitHub Pages, which keeps it from being switched off. Each now gets its own Cloudflare Worker, fed from the build its repository already makes, starting with `acmt001-mcp`, `agtmls` and `bankstatementparser-loader-bacs`. A site moves only after every file matches what is live, no address changes, and a failed switch gives the address back to Pages. Decision and trade-offs: ADR-0018.
+
 ### Changed
 
 - **Lighthouse and the visual checks run in parallel parts** (`.github/workflows/ci.yml`): each took about 8 minutes side by side after the build, which set the pace of every deploy. Each is now three jobs of about three minutes. Every page, run, script and threshold is kept: `scripts/seo_and_audit/lighthouse_shard.py` only divides the URLs of `lighthouserc.json`, and `tests/unit/test_ci_shards.py` fails if a page or tool is left out. The two required check names are unchanged and fail, not skip, when a part does not pass.

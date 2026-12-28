@@ -69,14 +69,14 @@ What is left, in the order to do it:
 | P1.27 Screen-reader pass | Blocked | Protocol ready, no record | Owner: NVDA with Firefox and VoiceOver with Safari |
 | P1.31 Medium canonicals | Partial | 88 of 95 stories confirmed | Owner: check 7 in a browser, two of them on `generativeai.pub` |
 | P1.21 Console actions | Partial | Search Console, Bing, bot, WAF and HSTS steps logged 2026-12-23 | Owner: five Cloudflare and registrar checks and the Ahrefs crawl |
-| P0.1 GitHub Pages fallback | Partial | Pages still serves 98 project sites under this domain; `https_enforced` is `false` | Owner: decide D30 again; its first wording said two pages |
+| P0.1 GitHub Pages fallback | Partial | Pages still serves 98 project sites under this domain; `https_enforced` is `false` | Merge `v0.0.93`, which moves the first three; then the other 95 in batches |
 | P0.15 Hold the index at English and French | Partial | `locale-indexing.json` lists `en` and `fr` | Wait until 2027-02-15, then judge; D6 decides German, Spanish and Japanese |
 | P1.28 Second maintainer | Partial | 0 required approvals | Owner: recruit one |
 | P1.10 Secret-scanning validity checks | Blocked | Both settings `disabled` | A GitHub plan that offers them |
 | P1.22 Retire post-build passes | Blocked | `build.sh` is 624 lines; 3 `fix_*` modules | Upstream `ssg` releases; the latest is still 0.0.77 |
 | P2.3 Docker and Codespaces for the MCP suite | Blocked | No `Dockerfile` or published image | Work in the `iso20022-mcp` repository |
 
-**Next:** `v0.0.93`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The owner decides D30 and runs the AI panel before 2027-01-26.
+**Next:** `v0.0.93`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The first three project sites move with it (P0.1). The owner runs the AI panel before 2027-01-26.
 
 ### Earlier Status
 
@@ -96,7 +96,6 @@ What is left, in the order to do it:
 | ID | Question | Options | Recommendation | Blocks |
 | --- | --- | --- | --- | --- |
 | D6 | Who reviews `de`, `es`, and `ja` before any graduation into the index? | A: name a native reviewer per locale; B: keep `de`, `es`, `ja` published with `noindex, follow` until reviewed | B until named reviewers complete page-level review under `ADR-0015` | P0.15 |
-| D30 | What happens to GitHub Pages, now a Worker serves the site? | A: leave Pages on for the 98 project sites and move each to a Worker with its own next release, then switch it off; B: move all 98 first, as one project; C: keep Pages for good and get it a valid certificate | A. Switching Pages off today would take down 98 live sites, not the two this question first named. C conflicts with D26: GitHub issues the certificate only while DNS points straight at it, and that caused the 2026-12-02 incident | P0.1 |
 
 ### Made
 
@@ -130,6 +129,7 @@ What is left, in the order to do it:
 | D27 | Commit-pinned `cloudflare/wrangler-action` v4.1.3 approved solely for `site-worker` deploy job | 2026-12-03 | `workers.yml` uses `npx wrangler@4.173.1` with zero new action dependencies |
 | D28 | A: index only human-reviewed locales/pages (`en` and reviewed `fr`), keeping unreviewed active locales `noindex, follow` | 2026-12-12 | Enforced by `finalize_seo.py` and `test_indexed_locales_reviewed.py` |
 | D29 | A: split Lighthouse and the visual regression job in `.github/workflows/ci.yml` into parallel parts | 2026-12-28 | Unblocked P1.32; every page, run and threshold is kept |
+| D30 | B: move all 98 project sites off GitHub Pages now, as one project, one Worker each, starting with three (`docs/adr/0018-project-sites-on-workers.md`) | 2026-12-28 | Unblocks P0.1; Pages is switched off last |
 
 ## 3. Snapshot
 
@@ -139,7 +139,7 @@ What is left, in the order to do it:
 
 **Family.** `sebastienrousseau/sebastienrousseau.github.io` is the lead repository in this plan (section 12), alongside its Cloudflare Worker in `workers/` and the ISO 20022 MCP Suite product surfaces. The `ssg` compiler and `iso20022-mcp` Python packages have their own repositories.
 
-**The plan.** Plan 9 of 2026-12-28 updates plan 8 of the same day after `v0.0.90` to `v0.0.92` shipped. Of 68 items, 49 are Done, 2 are Dropped and 17 are open. It adds P1.32 to P1.35 and P2.18, reopens P0.3, and adds decisions D29 and D30. Plan 10, the same day, records D29 as made and corrects D30: Pages serves 98 project sites, not two (F61).
+**The plan.** Plan 9 of 2026-12-28 updates plan 8 of the same day after `v0.0.90` to `v0.0.92` shipped. Of 68 items, 49 are Done, 2 are Dropped and 17 are open. It adds P1.32 to P1.35 and P2.18, reopens P0.3, and adds decisions D29 and D30. Plan 10, the same day, records D29 and D30 as made and corrects what D30 rested on: Pages serves 98 project sites, not two (F61).
 
 ### Drift Between the Plan and the Code
 
@@ -392,7 +392,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 | Item | Mark | State | Change | Done When |
 | --- | --- | --- | --- | --- |
-| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; settle the GitHub Pages fallback (D30) | No project site is served by Pages and it is switched off, with every project URL still working |
+| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; move the 98 project sites to Workers (D30) | No project site is served by Pages and it is switched off, with every project URL still working |
 | P0.2 Tag the merged versions and make release drift catch it (WP-R1) | Kept | Done | Backfilled signed tags/releases through `v0.0.85`; `--max-untagged-hours 24` in `release-drift.yml` | Done 2026-12-21 (`verify-release-versions.sh`, `test_verify_release_versions.py`) |
 | P0.3 Start the weekly Search Console report (WP-N3) | Modified | Partial | The report has run weekly since 2026-12-11; the events step broke the 2026-12-28 run and is fixed in `55593a511a` | The scheduled run of 2027-01-04 is green and its artifact holds the CSV and the events report |
 | P0.4 Make the newsletter form subscribe without putting the e-mail in a URL (WP-F7) | Kept | Done | Newsletter forms POST directly to Formspree (`D7 = A`) | Done 2026-12-17 (0 `method="get"` email forms) |
@@ -476,14 +476,14 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 #### P0.1. Restore a Valid Certificate on the Apex and Watch It (WP-E0)
 
 - **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the origin of 98 project sites under this domain, has no certificate and does not enforce HTTPS.
-- **Change:** Under D30 option A, each project site moves to a Worker with its own next release. When none is left, remove the fallback in the Worker and switch Pages off.
-- **Files:** `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, the project repositories, GitHub Pages settings.
+- **Change:** Under D30 option B, `project-sites.yml` deploys each project's own build to its own Worker, in batches from `workers/project-sites.json`, and only once every file matches the live site. When none is left, remove the fallback in the Worker and switch Pages off.
+- **Files:** `.github/workflows/project-sites.yml`, `workers/project-site.js`, `workers/project-sites.json`, `scripts/build/project_sites.py`, `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, GitHub Pages settings.
 - **Interface:** Every project URL keeps answering 200 or one 301.
 - **Test first:** Count the project URLs whose response carries `x-github-request-id`: 98 today.
 - **Done when:** That count is 0, the Pages API answers 404, and every project URL that works today still works.
-- **Gate:** `.github/workflows/cert-expiry.yml` and the Worker route tests.
+- **Gate:** `.github/workflows/cert-expiry.yml`, `tests/unit/test_project_sites.py` and the Worker route tests.
 - **Breaking:** None for readers if every project URL keeps working.
-- **Rollback:** Switch Pages back on and restore the fallback route.
+- **Rollback:** Per project, delete its Worker and Pages answers again; after the switch-off, turn Pages back on and restore the fallback route.
 - **Effort:** L (98 repositories) · **Depends on:** D30 · **Owner:** Sebastien Rousseau
 
 #### P0.3. Start the Weekly Search Console Report (WP-N3)
@@ -701,12 +701,12 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | `v0.0.75` to `v0.0.85` (shipped) | P0, P1 | P0.2, P0.4, P0.6, P0.7, P0.10, P0.11, P1.1, P1.5, P1.6, P1.8, P1.9, P1.18, P1.23, P1.30 | 30 retired locales answer `410 Gone` (`ADR-0015`) | C4, C6, C7, C11, C12, C13 | Shipped 2026-12-02 to 2026-12-18 |
 | `v0.0.86` to `v0.0.89` (shipped) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C3, C4, C6, C7, C8, C9, C11, C12, C13, C14 | Shipped 2026-12-21 to 2026-12-28 |
 | `v0.0.90` to `v0.0.92` (shipped) | P1 | 60-character titles, translation-error template, paired CTA gate, the 28 December article, P1.33, P1.34 and a faster unit-test step | No | C6, C8, C11, C12, C13 | Shipped 2026-12-28 |
-| `v0.0.93` | P0, P1 | P1.35, P0.8, P0.3 | No | C11, C13, C14 | 2027-01 |
-| After D30 | P0 | P0.1 | None if every project URL keeps working | C6, C7 | 2027-01 |
+| `v0.0.93` | P0, P1 | P1.35, P0.8, P0.3, first three sites of P0.1 | No | C11, C13, C14 | 2027-01 |
+| After `v0.0.93` | P0 | P0.1, the other 95 sites | None if every project URL keeps working | C6, C7 | 2027-01 |
 | Owner operations, no release | P0, P1, P2 | P0.15, P1.10, P1.21, P1.26, P1.27, P1.28, P1.31, P2.15, P2.16, P2.18 | No | C7, C8, C10, C12, C14 | 2027-01 to 2027-03 |
 | Waiting on other repositories | P1, P2 | P1.22 (`ssg`), P2.3 (`iso20022-mcp`) | No | C3, C12 | With those releases |
 
-**This week:** merge the CI split (P1.32), decide D30, roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
+**This week:** merge the CI split (P1.32) and the first three project sites (P0.1), roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
 
 ## 8. Risks and Trade-offs
 
@@ -792,4 +792,4 @@ Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 | 7 | 2026-12-27 | Completed all remaining code-deliverable items on `v0.0.89`: zero inline Python in `build.sh`, live 28-day Search Console impression ingestion into `_data/editorial/audit-2026-12.yml`, 9 live-verified Cloudflare zone controls, FINOS submission package, and human audit protocols; Engineering lifted to 8.8 and Repository Standard to 9.0 |
 | 8 | 2026-12-28 | Closed the final three literal Plan 4 code bars on `feat/v0.0.90` (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer site-footer CTA gating in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages) and cleaned up remaining Plan 5 (`v0.0.86`) middle-section prose |
 | 9 | 2026-12-28 | Re-measured at `0f5ed26f18` (`v0.0.92`): added F56 to F60, D29, D30, P1.32 to P1.35 and P2.18; reopened P0.3; corrected the P0.8 claim and the item counts; Engineering lowered from 8.8 to 8.4 on live evidence, Repository Standard unchanged at 9.0; artifact brought from plan 4 to plan 9 |
-| 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged |
+| 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged; the owner then chose D30 option B, built on the same branch |

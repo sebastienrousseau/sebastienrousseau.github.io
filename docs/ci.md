@@ -68,6 +68,7 @@ Six jobs run fourteen gates based on specific rules.
 | `ci.yml` (build-audit) | every push + PR |
 | `lighthouse.yml` | every push + weekly cron |
 | `pages-deploy.yml` | push to `main` |
+| `project-sites.yml` | every 6 hours + manual + changes to it (ADR-0018) |
 | `schema-diff.yml` | every PR |
 | `refresh-gh-stats.yml` | nightly cron + manual |
 | `link-audit.yml` | first of every month |

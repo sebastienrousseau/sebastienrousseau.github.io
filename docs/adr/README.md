@@ -24,3 +24,4 @@ Canonical index of Architecture Decision Records (ADRs) for `sebastienrousseau.c
 | [ADR-0015](0015-url-freeze-and-english-only-index.md) | Freeze published URLs and index English only | Accepted | 2026-11-21 |
 | [ADR-0016](0016-worker-deployed-from-ci.md) | Deploy the `lang-router` edge Worker from CI | Accepted | 2026-12-21 |
 | [ADR-0017](0017-hash-only-csp.md) | Enforce `script-src` without `'unsafe-inline'` at the edge and build | Accepted | 2026-12-21 |
+| [ADR-0018](0018-project-sites-on-workers.md) | Serve each project site from its own Worker | Accepted | 2026-12-28 |
