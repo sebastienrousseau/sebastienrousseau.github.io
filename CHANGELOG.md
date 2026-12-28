@@ -12,6 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.91] - 2026-12-28
+
+### Added
+
+- **A new article in all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: *Post-Quantum Handshake Recovery: What a 20-Line Check Fixes*, on Alfarajat et al. (`arXiv:2612.37141`) measuring TLS 1.3 gateway failover from ML-KEM to HQC, departed-client checks, and prepared secrets.
+
 ## [0.0.90] - 2026-12-28
 
 ### Added

@@ -178,6 +178,7 @@
     "2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared": "2026-12-24-iso-20022-zahlungsinfrastruktur-blockchain-emulation-fehlererkennung",
     "2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand": "2026-12-24-post-quanten-risiko-digitales-geld-was",
     "2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility": "2026-12-24-quantensicheres-banking-wo-drei-quellen-bei",
-    "2026-12-27-payment-consent-can-go-stale-before-a-payment-commits": "2026-12-27-zahlungseinwilligung-kann-vor-buchung-veralten"
+    "2026-12-27-payment-consent-can-go-stale-before-a-payment-commits": "2026-12-27-zahlungseinwilligung-kann-vor-buchung-veralten",
+    "2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes": "2026-12-28-post-quanten-handshakes-was-20-zeilen"
   }
 }
