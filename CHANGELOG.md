@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Lighthouse and the visual checks run in parallel parts** (`.github/workflows/ci.yml`): each took about 8 minutes side by side after the build, which set the pace of every deploy. Each is now three jobs of about three minutes. Every page, run, script and threshold is kept: `scripts/seo_and_audit/lighthouse_shard.py` only divides the URLs of `lighthouserc.json`, and `tests/unit/test_ci_shards.py` fails if a page or tool is left out. The two required check names are unchanged and fail, not skip, when a part does not pass.
+
 ## [0.0.92] - 2026-12-28
 
 ### Fixed

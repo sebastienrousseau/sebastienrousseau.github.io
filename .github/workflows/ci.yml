@@ -765,11 +765,20 @@ jobs:
           path: _data/pa11y-cache.json
           key: pa11y-cache-v1-${{ runner.os }}-${{ github.run_id }}
 
-  visual:
-    name: Visual regression (6 pages, 1440 light)
+  # Three parallel parts of about three minutes each: `components` (reader,
+  # card, hub and suite checks), `sweep` (the design-system gate over every
+  # sitemap page) and `pixels` (screenshots, type scale, and the
+  # design-system gate at every width). The required check is the `visual`
+  # job below.
+  visual-part:
+    name: Visual part ${{ matrix.part }}
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [components, sweep, pixels]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -791,22 +800,17 @@ jobs:
           python3 -m http.server 8200 --directory public --bind 127.0.0.1 &
           sleep 2
 
-      - name: Check layout, typography and responsive controls (content-only PR fast path)
-        if: needs.build.outputs.content-only == 'true'
-        env:
-          VISUAL_PATHS: ${{ needs.build.outputs.visual-paths }}
+      - name: Check components (content-only PR fast path)
+        if: matrix.part == 'components' && needs.build.outputs.content-only == 'true'
         run: |
           node .github/ci-tools/visual/reader-structure.mjs public
           node .github/ci-tools/visual/reader-view.mjs http://127.0.0.1:8200
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /fr/
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ja/
-          node .github/ci-tools/visual/design-system.mjs \
-            --base http://127.0.0.1:8200 --paths "${VISUAL_PATHS}" --all-spacing \
-            --widths 320,768,1440,3840 --concurrency 4
 
-      - name: Check layout, typography and responsive controls
-        if: needs.build.outputs.content-only != 'true'
+      - name: Check components
+        if: matrix.part == 'components' && needs.build.outputs.content-only != 'true'
         run: |
           node .github/ci-tools/visual/reader-structure.mjs public
           node .github/ci-tools/visual/finale-contrast.mjs http://127.0.0.1:8200
@@ -820,24 +824,42 @@ jobs:
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /fr/
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ja/
+
+      - name: Check changed pages (content-only PR fast path)
+        if: matrix.part == 'sweep' && needs.build.outputs.content-only == 'true'
+        env:
+          VISUAL_PATHS: ${{ needs.build.outputs.visual-paths }}
+        run: |
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --paths "${VISUAL_PATHS}" --all-spacing \
+            --widths 320,768,1440,3840 --concurrency 4
+
+      - name: Check every sitemap page
+        if: matrix.part == 'sweep' && needs.build.outputs.content-only != 'true'
+        run: |
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --all --all-spacing \
+            --widths 320,768,1440,3840 --concurrency 4
+
+      - name: Check key pages at every width
+        if: matrix.part == 'pixels' && needs.build.outputs.content-only != 'true'
+        run: |
           node .github/ci-tools/visual/design-system.mjs \
             --base http://127.0.0.1:8200
           node .github/ci-tools/visual/design-system.mjs \
             --base http://127.0.0.1:8200 --paths / --height 650
           node .github/ci-tools/visual/design-system.mjs \
             --base http://127.0.0.1:8200 --paths / --height 1547
-          node .github/ci-tools/visual/design-system.mjs \
-            --base http://127.0.0.1:8200 --all --all-spacing \
-            --widths 320,768,1440,3840 --concurrency 4
 
       - name: Screenshot key pages
+        if: matrix.part == 'pixels'
         run: |
           node .github/ci-tools/visual/visual.mjs shoot \
             --base http://127.0.0.1:8200 \
             --out visual-current
 
       - name: Upload refreshed baselines (refresh-baselines dispatch only)
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh-baselines
+        if: matrix.part == 'pixels' && github.event_name == 'workflow_dispatch' && inputs.refresh-baselines
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: visual-baselines-refresh
@@ -845,6 +867,7 @@ jobs:
           retention-days: 7
 
       - name: Type scale (11 pages at 390, 1024, 1440 and 1920 px)
+        if: matrix.part == 'pixels'
         # Every visible heading, paragraph, list item and eyebrow must
         # render at one of the --fs-* token sizes, and no page may scroll
         # sideways. tests/unit/test_type_scale.py checks the CSS source;
@@ -852,7 +875,7 @@ jobs:
         run: node .github/ci-tools/visual/type-scale.mjs --base http://127.0.0.1:8200 --report
 
       - name: Compare against committed baselines
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.refresh-baselines) }}
+        if: ${{ matrix.part == 'pixels' && !(github.event_name == 'workflow_dispatch' && inputs.refresh-baselines) }}
         run: |
           node .github/ci-tools/visual/visual.mjs compare \
             --baseline .github/ci-tools/visual/baseline \
@@ -861,7 +884,7 @@ jobs:
             --max-diff-ratio 0.01
 
       - name: Upload diff artifacts on failure
-        if: failure()
+        if: failure() && matrix.part == 'pixels'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: visual-diff
@@ -870,14 +893,78 @@ jobs:
             visual-diffs/
           retention-days: 7
 
+  # Branch protection requires this check by name. It must run and fail when
+  # a part does not pass: a required check that is skipped counts as passed.
+  visual:
+    name: Visual regression (6 pages, 1440 light)
+    needs: visual-part
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require every visual part
+        env:
+          RESULT: ${{ needs.visual-part.result }}
+        run: |
+          echo "visual parts: ${RESULT}"
+          test "${RESULT}" = success
+
   # =========================================================================
-  # Stage 3: merge pa11y shard results, run Lighthouse, update the cache,
+  # Stage 2c: Lighthouse, three shards of about three minutes each. Every
+  # page keeps its three runs and every assertion of lighthouserc.json;
+  # lighthouse_shard.py only divides the URLs. finalise refuses to deploy
+  # unless every shard passed.
+  # =========================================================================
+  lighthouse:
+    name: Lighthouse shard ${{ matrix.shard }}
+    needs: build
+    if: needs.build.outputs.content-only != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
+        with:
+          node-version: "22"
+
+      - name: Install Lighthouse CI
+        # Hash-pinned via .github/ci-tools/lighthouse/package-lock.json (npm ci,
+        # OpenSSF Scorecard Pinned-Dependencies; version is ADR-0002).
+        run: |
+          npm ci --prefix .github/ci-tools/lighthouse
+          echo "$PWD/.github/ci-tools/lighthouse/node_modules/.bin" >> "$GITHUB_PATH"
+
+      - name: Download build artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: build-output
+
+      - name: Run Lighthouse CI
+        # lhci starts the gzip+cache fixture server itself via
+        # collect.startServerCommand (.github/ci-tools/lighthouse/serve.js),
+        # so scores reflect Cloudflare's compressed, long-cached delivery.
+        run: |
+          python3 scripts/seo_and_audit/lighthouse_shard.py \
+            --shard ${{ matrix.shard }} --total ${{ strategy.job-total }} \
+            --out "${RUNNER_TEMP}/lighthouserc.json"
+          lhci autorun --config="${RUNNER_TEMP}/lighthouserc.json"
+        env:
+          LHCI_BUILD_CONTEXT__CURRENT_HASH: ${{ github.sha }}
+
+  # =========================================================================
+  # Stage 3: merge pa11y shard results, check Lighthouse, update the cache,
   # and deploy on main. Runs even if the matrix was skipped (full cache
-  # hit) so Lighthouse + deploy still happen.
+  # hit) so the deploy still happens.
   # =========================================================================
   finalise:
     name: Merge pa11y, Lighthouse, deploy
-    needs: [build, pa11y]
+    needs: [build, pa11y, lighthouse]
     if: always() && needs.build.result == 'success' && (needs.pa11y.result == 'success' || needs.pa11y.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -903,19 +990,6 @@ jobs:
         with:
           python-version: "3.12"
           cache: 'pip'
-
-      - name: Setup Node
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
-        with:
-          node-version: "22"
-
-      - name: Install Lighthouse CI
-        if: needs.build.outputs.content-only != 'true'
-        # Hash-pinned via .github/ci-tools/lighthouse/package-lock.json (npm ci,
-        # OpenSSF Scorecard Pinned-Dependencies; version is ADR-0002).
-        run: |
-          npm ci --prefix .github/ci-tools/lighthouse
-          echo "$PWD/.github/ci-tools/lighthouse/node_modules/.bin" >> "$GITHUB_PATH"
 
       - name: Download build artifact
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
@@ -993,14 +1067,17 @@ jobs:
           path: _data/pa11y-cache.json
           key: pa11y-cache-v1-${{ runner.os }}-${{ github.run_id }}
 
-      - name: Run Lighthouse CI
-        if: needs.build.outputs.content-only != 'true'
-        # lhci starts the gzip+cache fixture server itself via
-        # collect.startServerCommand (.github/ci-tools/lighthouse/serve.js),
-        # so scores reflect Cloudflare's compressed, long-cached delivery.
-        run: lhci autorun
+      - name: Require every Lighthouse shard
+        # A content-only PR skips Lighthouse; nothing else may. This step
+        # fails rather than letting the job be skipped, because branch
+        # protection counts a skipped required check as passed.
         env:
-          LHCI_BUILD_CONTEXT__CURRENT_HASH: ${{ github.sha }}
+          RESULT: ${{ needs.lighthouse.result }}
+          CONTENT_ONLY: ${{ needs.build.outputs.content-only }}
+        run: |
+          echo "Lighthouse shards: ${RESULT} (content-only: ${CONTENT_ONLY:-false})"
+          test "${RESULT}" = success ||
+            { test "${RESULT}" = skipped && test "${CONTENT_ONLY}" = true; }
 
       - name: Attest SBOM and build manifest provenance
         # SLSA build-provenance attestation for the deployed SBOM and build
