@@ -15,10 +15,9 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+import lighthouse_shard
 import pytest
 import yaml
-
-from scripts.seo_and_audit import lighthouse_shard
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = json.loads((ROOT / "lighthouserc.json").read_text(encoding="utf-8"))
