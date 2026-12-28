@@ -12,6 +12,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.89] - 2026-12-27
+
+### Added
+
+- **Zero inline Python in `build.sh` (C3)**: extracted the service-worker precache fingerprint rewriter (`scripts/postbuild/repoint_sw_precache.py`) and syntect WCAG 2.2 AAA recolor pass (`scripts/postbuild/recolor_syntect_aaa.py`) into standalone, 100%-covered Python modules, guarded against regression by `test_build_sh_has_no_inline_python`.
+- **Live edge, CI-duration, and conversion-form gates**: added `scripts/seo_and_audit/check_edge_probes.py` (`POST /mcp` `initialize`, `pref-lang=fr` redirect, Worker SHA), `scripts/seo_and_audit/check_ci_duration.py` (25-minute default-branch CI budget), `tests/validation/test_conversion_forms.py`, and `postbuild_lib.html_passes.strip_duplicate_footer_newsletter`.
+- **Operational alarm automation and submission/audit packages**: added `check_alarms.py --emit-issue` across scheduled workflows (`deploy-drift`, `cert-expiry`, `release-drift`, `lighthouse`, `search-weekly`, `link-audit`), weekly `events_report.py` execution in `search-weekly.yml`, `spec/finos-qsbs-submission.md` (FINOS WG contribution package), and human accessibility/navigation audit protocols (`docs/audits/screen-reader-protocol.md`, `docs/audits/nav-tree-test-protocol.md`).
+
+### Fixed
+
+- **Full-corpus pageweight, live CrUX, freshness gates, and documentation parity**: `build.sh` audits all 143 dated English articles via `pageweight.py --sample 0 --p95-article-gzip-kb 45 --max-article-gzip-kb 60 --max-jsonld-blocks 1`; `verify_deploy.py --crux` is wired into `ci.yml` and `workers.yml`; `content_audit.py` ingests `search-weekly.csv` 28-day Search Console impressions directly into `_data/editorial/audit-2026-12.yml` (143/143 decided); `test_verified_numbers.py` enforces live 40-day AI panel age and `articles_signed` parity (`143`); `test_wcag_manual_criteria.py` enforces 90-day screen-reader audit freshness; `README.md`, `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md`, `docs/WEBSITE-RUNBOOK.md`, `Makefile`, `quality_scorecard.py`, and `docs/IMPLEMENTATION-PLAN.md` (Plan 7) are synced to `project-docs/facts.json` and gated against literal drift.
+
 ## [0.0.88] - 2026-12-27
 
 ### Added
@@ -23,7 +35,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
-- **Full-corpus pageweight, live CrUX/edge/CI-duration probes, alarm automation, and conversion form hygiene**: `build.sh` now audits every dated English article with `pageweight.py --sample 0`; `postbuild_lib.html_passes.strip_duplicate_footer_newsletter` removes redundant footer newsletter forms on pages whose `<main>` already carries an email form (gated by `tests/validation/test_conversion_forms.py`); `check_edge_probes.py` and `check_ci_duration.py` monitor `/mcp` `initialize`, `pref-lang=fr` redirects, and the 25-minute CI budget in `deploy-drift.yml`; `check_alarms.py --emit-issue` opens or updates `alarm:<name>` issues on scheduled workflow failures; `verify_deploy.py --crux` is wired into `ci.yml` and `workers.yml`; `test_verified_numbers.py` enforces the live 40-day AI panel age check and `articles_signed` parity (`143`); `test_wcag_manual_criteria.py` adds the 90-day screen-reader audit freshness check; `README.md`, `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md`, `Makefile`, `quality_scorecard.py`, and `docs/IMPLEMENTATION-PLAN.md` are synced to current facts and gated against stale literal drift.
 - **The live check no longer trips the site's own rate limit** (`scripts/seo_and_audit/verify_deploy.py`): it pauses 0.25 seconds between pages, and on HTTP 429 waits as long as `Retry-After` asks (at most 30 seconds a time, 120 in all) and asks for the refused page again. A page that stays refused still fails the job. The `workers` job had failed on HTTP 429 alone after two merges on 27 December.
 - **Translations keep their hand-written summary** (`scripts/generators/build_translations/_article.py`): the generator discarded every translated lead and rebuilt one from the description and the first H2s, whatever the source said. It now publishes a lead marked `<!-- lead-start: manual -->` as written, with its article links in the page's own language, as `post_enrich.py` already does in English. Unmarked leads are still generated.
 - **Hand-written summaries restored on the May to December 2026 articles**: the ones written by hand now carry that marker in English, French, German, Spanish and Japanese. Leads made of the article's own headings stay generated. Code terms in them use `<code>`, because Markdown backticks are not rendered inside an HTML block, and four June leads move to the `post-lead` markup.

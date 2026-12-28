@@ -72,3 +72,10 @@ def test_architecture_doc_has_no_stale_literal_counts() -> None:
         "project-docs/facts.json drifted from repository sources; "
         "run python3 scripts/dev/render_docs_facts.py"
     )
+
+
+def test_build_sh_has_no_inline_python() -> None:
+    text = BUILD_SH.read_text(encoding="utf-8")
+    assert not re.search(r"(?m)^\s*python3\s+-\s*<<", text), (
+        "build.sh must not embed inline python3 heredocs; extract to scripts/"
+    )

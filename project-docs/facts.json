@@ -8,8 +8,8 @@
   ],
   "active_locales": 5,
   "adrs": 17,
-  "build_scripts": 48,
-  "built_pages": 0,
+  "build_scripts": 50,
+  "built_pages": 1706,
   "english_posts": 143,
   "indexed_locale_codes": [
     "en",
@@ -19,5 +19,5 @@
   "layouts": 12,
   "translated_posts": 572,
   "validation_gates": 46,
-  "version": "0.0.88"
+  "version": "0.0.89"
 }

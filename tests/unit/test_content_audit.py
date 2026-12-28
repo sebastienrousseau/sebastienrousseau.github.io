@@ -256,3 +256,35 @@ def test_content_audit_edge_cases_and_cli_validation(tmp_path: Path) -> None:
     # CLI error branches: missing posts-dir and single CSV without its pair
     assert ca.main(["--posts-dir", str(tmp_path / "missing")]) == 1
     assert ca.main(["--posts-dir", str(posts), "--before-csv", str(csv_file)]) == 1
+
+    # search-weekly.csv support: ignores locale rows, ingests page impressions_28d,
+    # and preserves existing non-default decisions in --out
+    weekly = tmp_path / "search-weekly.csv"
+    weekly.write_text(
+        "scope,key,locale,kept,impressions,impressions_28d\n"
+        "locale,en,en,yes,82,327\n"
+        "page,/2026-06-03-list-tags/,en,yes,5,19\n",
+        encoding="utf-8",
+    )
+    assert ca.load_gsc_csv(weekly) == {"2026-06-03-list-tags": 19}
+    out_yml = tmp_path / "weekly_audit.yml"
+    ca.write_audit_yaml([{"slug": "2026-06-03-list-tags", "decision": "noindex"}], out_yml)
+    assert (
+        ca.main(
+            [
+                "--posts-dir",
+                str(posts),
+                "--taxonomy",
+                str(tax),
+                "--corpus-only",
+                "--weekly-csv",
+                str(weekly),
+                "--out",
+                str(out_yml),
+            ]
+        )
+        == 0
+    )
+    loaded = {e["slug"]: e for e in ca.load_audit_entries(out_yml)}
+    assert loaded["2026-06-03-list-tags"]["impressions_now"] == 19
+    assert loaded["2026-06-03-list-tags"]["decision"] == "noindex"

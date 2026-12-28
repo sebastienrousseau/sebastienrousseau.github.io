@@ -1,5 +1,5 @@
 {
-  "$generated_at": "2026-12-27T22:46:54+00:00",
+  "$generated_at": "2026-12-28T00:01:50+00:00",
   "stats": [
     {
       "key": "years_payments",
@@ -18,34 +18,34 @@
     {
       "key": "downloads_total",
       "label": "All-time open-source package downloads (crates.io + PyPI + npm)",
-      "value": 56618194,
+      "value": 57335752,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "56.6M"
+      "display": "57.3M"
     },
     {
       "key": "downloads_30d",
       "label": "Downloads in the last 30 days (crates.io + PyPI + npm)",
-      "value": 2518244,
+      "value": 2373263,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "2.5M"
+      "display": "2.4M"
     },
     {
       "key": "github_stars",
       "label": "GitHub stars across owned repositories",
-      "value": 777,
+      "value": 776,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "777"
+      "display": "776"
     },
     {
       "key": "packages_published",
       "label": "Packages published across crates.io, PyPI, and npm",
-      "value": 217,
+      "value": 218,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "217"
+      "display": "218"
     },
     {
       "key": "github_forks",
