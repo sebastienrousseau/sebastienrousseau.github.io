@@ -21,7 +21,10 @@ from __future__ import annotations
 import argparse
 import datetime as _dt
 import importlib.util
+import json
+import os
 import re
+import subprocess
 import sys
 import urllib.request
 from collections.abc import Callable
@@ -31,6 +34,7 @@ from types import ModuleType
 BASE = "https://sebastienrousseau.com"
 UA = "sebastienrousseau.com deploy-drift check (+https://github.com/sebastienrousseau)"
 MAX_STAMP_AGE_DAYS = 31
+REPO = "sebastienrousseau/sebastienrousseau.github.io"
 
 
 def _attr(name: str, value: str) -> re.Pattern[str]:
@@ -154,6 +158,29 @@ def homepage_paths() -> list[str]:
     return [f"/{row[0]}" for row in _load_generator()._collect_top_six()]
 
 
+def deploy_in_flight() -> bool:
+    """True while main's own build-audit run, which deploys it, is unfinished.
+
+    The homepage picks come from main's posts, so between a merge and its
+    deploy the live homepage is correctly behind them. Any failure to find
+    out counts as False, which keeps the check strict."""
+    try:
+        head = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=True
+        ).stdout.strip()
+        repo = os.environ.get("GITHUB_REPOSITORY", REPO)
+        query = f"branch=main&event=push&head_sha={head}&per_page=5"
+        reply = subprocess.run(
+            ["gh", "api", f"repos/{repo}/actions/workflows/ci.yml/runs?{query}"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout
+        return any(r["status"] != "completed" for r in json.loads(reply)["workflow_runs"])
+    except (OSError, subprocess.CalledProcessError, ValueError, KeyError):
+        return False
+
+
 def _fetch(path: str, timeout: int = 30) -> str:
     req = urllib.request.Request(
         BASE + path, headers={"User-Agent": UA, "Cache-Control": "no-cache"}
@@ -166,6 +193,7 @@ def run(
     fetch: Callable[[str], str] = _fetch,
     today: _dt.date | None = None,
     home: list[str] | None = None,
+    in_flight: Callable[[], bool] = deploy_in_flight,
 ) -> list[str]:
     today = today or _dt.datetime.now(_dt.UTC).date()
     picks = homepage_paths() if home is None else home
@@ -173,6 +201,9 @@ def run(
     hub = fetch("/iso20022-mcp/")
     articles = fetch("/articles/")
     rss = fetch("/rss.xml")
+    listed = [path for path in picks if path in articles]
+    if listed != picks and in_flight():
+        picks = listed
     css = "".join(fetch(u) for u in stylesheet_urls(home_html))
     return (
         check_hub(hub)

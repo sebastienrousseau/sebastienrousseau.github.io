@@ -12,6 +12,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.92] - 2026-12-28
+
+### Fixed
+
+- **A Medium draft can no longer be recorded as published** (`scripts/editorial/medium_syndicate.py`): `record` now looks for the story in the Medium feed of its publication before writing `_data/medium/publications.json`, and refuses a draft, a story in another publication, or an unreadable feed. On 28 December story `b7307bb6d578` was recorded while it held only a title, so the article linked to a page nobody could open. A story scheduled with `--live-from` for a later day is still accepted, because the build holds its link back until then.
+- **The hourly drift check waits for a deploy in flight (#630)** (`scripts/seo_and_audit/check_live_content.py`): between a merge and its deploy, the live homepage is correctly behind `main`'s posts. The check now asks whether `main`'s own run is unfinished before it calls a missing article stale. An article the live index already lists must still be on the homepage, and any failure to find out keeps the check strict.
+
+### Changed
+
+- **Faster unit-test step in CI (#628)**: `tests/unit/test_builder_main_smoke.py` gives its 22 builder tests one private copy of the build tree and restores what each test changed, where every test used to copy and delete about 11,500 files; the module went from 109 s to 35 s on the same machine. Coverage now uses Python's `sys.monitoring` tracer (`core = "sysmon"`), which recorded the same coverage over the full suite with 20 % less CPU. No test, threshold or gate was removed or lowered.
+
 ## [0.0.91] - 2026-12-28
 
 ### Added

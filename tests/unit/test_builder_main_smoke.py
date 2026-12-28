@@ -36,9 +36,10 @@ from __future__ import annotations
 
 import contextlib
 import hashlib
+import os
 import shutil
-import subprocess
 import sys
+from collections.abc import Callable, Iterator
 from pathlib import Path
 
 import pytest
@@ -238,8 +239,64 @@ def test_jsonld_diff_main_runs():
 # ---------------------------------------------------------------------------
 
 
-def _isolated_tree(tmp_path: Path) -> Path:
-    """A private clone of the build tree for one test.
+Stamp = tuple[int, int]
+Clone = Callable[[Path, Path], None]
+
+
+def _stamps(tree: Path) -> tuple[dict[Path, Stamp], set[Path]]:
+    """(size, mtime_ns) of every file under ``tree``, and its directories."""
+    files: dict[Path, Stamp] = {}
+    dirs: set[Path] = set()
+    for root, subdirs, names in os.walk(tree):
+        here = Path(root)
+        dirs.update(here / d for d in subdirs)
+        for name in names:
+            st = (here / name).lstat()
+            files[here / name] = (st.st_size, st.st_mtime_ns)
+    return files, dirs
+
+
+class _PristineTree:
+    """A private copy of the build tree that every test finds unchanged.
+
+    ``reset`` compares the copy with the stamps taken when it was made: it
+    copies back each file a test changed or deleted, and removes what it
+    added. A test touches a few hundred of the 11,000 files at most, so this
+    replaces a full copy and delete per test.
+    """
+
+    def __init__(self, src: Path, tree: Path, clone: Clone) -> None:
+        self.path = tree / "work"
+        self._spare = tree / "spare"
+        for copy, origin in ((self._spare, src), (self.path, self._spare)):
+            copy.mkdir()
+            for name in ("public", "_posts", "_data", "_layouts"):
+                if (origin / name).is_dir():
+                    clone(origin / name, copy / name)
+        self._files, self._dirs = _stamps(self.path)
+
+    def reset(self) -> None:
+        files, dirs = _stamps(self.path)
+        for extra in files.keys() - self._files.keys():
+            extra.unlink()
+        for extra in sorted(dirs - self._dirs, reverse=True):
+            extra.rmdir()
+        for path, stamp in self._files.items():
+            if files.get(path) != stamp:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(self._spare / path.relative_to(self.path), path)
+                st = path.lstat()
+                self._files[path] = (st.st_size, st.st_mtime_ns)
+
+
+@pytest.fixture(scope="module")
+def _pristine(tmp_path_factory: pytest.TempPathFactory, clone_tree: Clone) -> _PristineTree:
+    return _PristineTree(Path.cwd(), tmp_path_factory.mktemp("pristine"), clone_tree)
+
+
+@pytest.fixture
+def isolated_tree(_pristine: _PristineTree) -> Iterator[Path]:
+    """A private copy of the build tree for one test.
 
     The session sandbox in conftest is shared by every test, so a builder that
     writes into it leaves that state for whatever runs next. These builders
@@ -249,30 +306,33 @@ def _isolated_tree(tmp_path: Path) -> Path:
     shared sandbox made test_csp_strict_passes fail with 6,862 defects: the
     exact order-dependence the sandbox exists to prevent, reintroduced.
 
-    Cloning per test costs a copy-on-write clone on APFS/btrfs and keeps the
-    blast radius inside the test that caused it.
+    The copy is reset after each test, which keeps the blast radius inside
+    the test that caused it.
     """
-    dst = tmp_path / "tree"
-    dst.mkdir()
-    src_root = Path.cwd()
-    for name in ("public", "_posts", "_data", "_layouts"):
-        src = src_root / name
-        if not src.is_dir():
-            continue
-        for cmd in (["cp", "--reflink=auto", "-R"], ["cp", "-c", "-R"], ["cp", "-R"]):
-            try:
-                if (
-                    subprocess.run(
-                        [*cmd, str(src), str(dst / name)], capture_output=True, timeout=1800
-                    ).returncode
-                    == 0
-                ):
-                    break
-            except (OSError, subprocess.SubprocessError):
-                continue
-        else:  # pragma: no cover - only on a filesystem where every cp failed
-            shutil.copytree(src, dst / name)
-    return dst
+    yield _pristine.path
+    _pristine.reset()
+
+
+def test_pristine_tree_undoes_every_kind_of_change(tmp_path, clone_tree):
+    src = tmp_path / "src"
+    (src / "public" / "fr").mkdir(parents=True)
+    for name in ("index.html", "gone.html", "fr/index.html"):
+        (src / "public" / name).write_text(name)
+    (tmp_path / "copies").mkdir()
+    pristine = _PristineTree(src, tmp_path / "copies", clone_tree)
+    public = pristine.path / "public"
+
+    for _ in range(2):  # a restored file is watched like the original
+        (public / "index.html").write_text("INDEX.html")  # same size
+        (public / "gone.html").unlink()
+        shutil.rmtree(public / "fr")
+        (public / "new" / "deep").mkdir(parents=True)
+        (public / "new" / "deep" / "x.html").write_text("x")
+        pristine.reset()
+        found = {str(p.relative_to(public)): p.read_text() for p in public.rglob("*.html")}
+        assert found == {n: n for n in ("index.html", "gone.html", "fr/index.html")}
+        assert not (public / "new").exists()
+    assert (src / "public" / "index.html").read_text() == "index.html"
 
 
 def _sandbox_module(mod, monkeypatch, tree: Path) -> None:
@@ -303,22 +363,22 @@ def _sandbox_module(mod, monkeypatch, tree: Path) -> None:
 
 
 @SKIP_IF_NO_BUILD
-def test_build_speaking_main_runs(monkeypatch, tmp_path):
+def test_build_speaking_main_runs(monkeypatch, isolated_tree):
     """Renders /speaking/ and its locale forks from front matter."""
     import build_speaking
 
-    _sandbox_module(build_speaking, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_speaking, monkeypatch, isolated_tree)
 
     rc = build_speaking.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_listings_main_runs(monkeypatch, tmp_path):
+def test_build_listings_main_runs(monkeypatch, isolated_tree):
     """Paged article listings and year archives, EN + 34 locales."""
     import build_listings
 
-    _sandbox_module(build_listings, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_listings, monkeypatch, isolated_tree)
 
     monkeypatch.setattr(sys, "argv", ["build_listings"])
     rc = build_listings.main()
@@ -326,11 +386,11 @@ def test_build_listings_main_runs(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_build_tag_landings_main_runs(monkeypatch, tmp_path):
+def test_build_tag_landings_main_runs(monkeypatch, isolated_tree):
     """Per-tag landing pages and their locale forks."""
     import build_tag_landings
 
-    _sandbox_module(build_tag_landings, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_tag_landings, monkeypatch, isolated_tree)
 
     monkeypatch.setattr(sys, "argv", ["build_tag_landings"])
     rc = build_tag_landings.main()
@@ -338,10 +398,10 @@ def test_build_tag_landings_main_runs(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_build_tags_main_runs(monkeypatch, tmp_path):
+def test_build_tags_main_runs(monkeypatch, isolated_tree):
     import build_tags
 
-    _sandbox_module(build_tags, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_tags, monkeypatch, isolated_tree)
 
     monkeypatch.setattr(sys, "argv", ["build_tags"])
     rc = build_tags.main()
@@ -349,11 +409,11 @@ def test_build_tags_main_runs(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_build_case_studies_main_runs(monkeypatch, tmp_path):
+def test_build_case_studies_main_runs(monkeypatch, isolated_tree):
     """Case-study pages; exercises case_studies_render and _components."""
     import build_case_studies
 
-    _sandbox_module(build_case_studies, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_case_studies, monkeypatch, isolated_tree)
 
     monkeypatch.setattr(sys, "argv", ["build_case_studies"])
     rc = build_case_studies.main()
@@ -361,41 +421,41 @@ def test_build_case_studies_main_runs(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_build_trust_main_runs(monkeypatch, tmp_path):
+def test_build_trust_main_runs(monkeypatch, isolated_tree):
     import build_trust
 
-    _sandbox_module(build_trust, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_trust, monkeypatch, isolated_tree)
 
     rc = build_trust.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_datasets_main_runs(monkeypatch, tmp_path):
+def test_build_datasets_main_runs(monkeypatch, isolated_tree):
     """Emits public/data/*.json|csv and the Dataset JSON-LD they back."""
     import build_datasets
 
-    _sandbox_module(build_datasets, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_datasets, monkeypatch, isolated_tree)
 
     rc = build_datasets.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_search_ui_main_runs(monkeypatch, tmp_path):
+def test_build_search_ui_main_runs(monkeypatch, isolated_tree):
     import build_search_ui
 
-    _sandbox_module(build_search_ui, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_search_ui, monkeypatch, isolated_tree)
 
     rc = build_search_ui.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_changelog_main_runs(monkeypatch, tmp_path):
+def test_build_changelog_main_runs(monkeypatch, isolated_tree):
     import build_changelog
 
-    _sandbox_module(build_changelog, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_changelog, monkeypatch, isolated_tree)
 
     rc = build_changelog.main()
     assert rc in (None, 0)
@@ -412,76 +472,76 @@ def test_build_changelog_main_runs(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_check_taxonomy_main_runs(monkeypatch, tmp_path):
+def test_check_taxonomy_main_runs(monkeypatch, isolated_tree):
     """Structural validation of the canonical tag vocabulary."""
     import check_taxonomy
 
-    _sandbox_module(check_taxonomy, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(check_taxonomy, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["check_taxonomy"])
     rc = check_taxonomy.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_audit_translations_main_runs(monkeypatch, tmp_path):
+def test_audit_translations_main_runs(monkeypatch, isolated_tree):
     """Scans every locale post for untranslated-stub markers."""
     import audit_translations
 
-    _sandbox_module(audit_translations, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(audit_translations, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["audit_translations"])
     rc = audit_translations.main()
     assert rc in (None, 0, 1)  # non-zero simply means defects were found
 
 
 @SKIP_IF_NO_BUILD
-def test_regen_homepage_main_runs(monkeypatch, tmp_path):
+def test_regen_homepage_main_runs(monkeypatch, isolated_tree):
     import regen_homepage
 
-    _sandbox_module(regen_homepage, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(regen_homepage, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["regen_homepage"])
     rc = regen_homepage.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_regen_slug_maps_main_runs(monkeypatch, tmp_path):
+def test_regen_slug_maps_main_runs(monkeypatch, isolated_tree):
     import regen_slug_maps
 
-    _sandbox_module(regen_slug_maps, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(regen_slug_maps, monkeypatch, isolated_tree)
     rc = regen_slug_maps.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_fix_lang_switcher_main_runs(monkeypatch, tmp_path):
+def test_fix_lang_switcher_main_runs(monkeypatch, isolated_tree):
     import fix_lang_switcher
 
-    _sandbox_module(fix_lang_switcher, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(fix_lang_switcher, monkeypatch, isolated_tree)
     rc = fix_lang_switcher.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_rag_corpus_main_runs(monkeypatch, tmp_path):
+def test_build_rag_corpus_main_runs(monkeypatch, isolated_tree):
     """Emits the JSONL corpus and per-tag shards the MCP server serves."""
     import build_rag_corpus
 
-    _sandbox_module(build_rag_corpus, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_rag_corpus, monkeypatch, isolated_tree)
     rc = build_rag_corpus.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_build_worker_assets_main_runs(monkeypatch, tmp_path):
+def test_build_worker_assets_main_runs(monkeypatch, isolated_tree):
     import build_worker_assets
 
-    _sandbox_module(build_worker_assets, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(build_worker_assets, monkeypatch, isolated_tree)
     rc = build_worker_assets.main()
     assert rc in (None, 0)
 
 
 @SKIP_IF_NO_BUILD
-def test_check_voice_main_runs_offline(monkeypatch, tmp_path):
+def test_check_voice_main_runs_offline(monkeypatch, isolated_tree):
     """The editorial gate, driven through its CLI with the network disabled.
 
     --no-network is passed rather than stubbed: it is the flag a maintainer
@@ -490,9 +550,8 @@ def test_check_voice_main_runs_offline(monkeypatch, tmp_path):
     """
     import check_voice
 
-    tree = _isolated_tree(tmp_path)
-    _sandbox_module(check_voice, monkeypatch, tree)
-    post = next(iter(sorted((tree / "_posts").glob("20*.md"))), None)
+    _sandbox_module(check_voice, monkeypatch, isolated_tree)
+    post = next(iter(sorted((isolated_tree / "_posts").glob("20*.md"))), None)
     if post is None:  # pragma: no cover - the fixture tree always has posts
         pytest.skip("no dated post in the tree")
     monkeypatch.setattr(sys, "argv", ["check_voice", str(post), "--no-network", "--no-date-check"])
@@ -501,48 +560,48 @@ def test_check_voice_main_runs_offline(monkeypatch, tmp_path):
 
 
 @SKIP_IF_NO_BUILD
-def test_check_voice_main_reports_a_missing_path(monkeypatch, tmp_path):
+def test_check_voice_main_reports_a_missing_path(monkeypatch, isolated_tree):
     import check_voice
 
-    _sandbox_module(check_voice, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(check_voice, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["check_voice", "no-such-file.md", "--no-network"])
     assert check_voice.main() == 1
 
 
 @SKIP_IF_NO_BUILD
-def test_check_voice_main_prints_help_without_a_target(monkeypatch, tmp_path):
+def test_check_voice_main_prints_help_without_a_target(monkeypatch, isolated_tree):
     import check_voice
 
-    _sandbox_module(check_voice, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(check_voice, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["check_voice"])
     assert check_voice.main() == 2
 
 
 @SKIP_IF_NO_BUILD
-def test_pick_banner_main_lists(monkeypatch, tmp_path):
+def test_pick_banner_main_lists(monkeypatch, isolated_tree):
     import pick_banner
 
-    _sandbox_module(pick_banner, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(pick_banner, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["pick_banner", "list", "--limit", "3"])
     with contextlib.suppress(SystemExit):
         pick_banner.main()
 
 
 @SKIP_IF_NO_BUILD
-def test_automate_tags_main_runs(monkeypatch, tmp_path):
+def test_automate_tags_main_runs(monkeypatch, isolated_tree):
     """Rewrites the tags line across every post and locale: in a private tree."""
     import automate_tags
 
-    _sandbox_module(automate_tags, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(automate_tags, monkeypatch, isolated_tree)
     with contextlib.suppress(SystemExit):
         automate_tags.main()
 
 
 @SKIP_IF_NO_BUILD
-def test_backfill_locale_frontmatter_main_runs(monkeypatch, tmp_path):
+def test_backfill_locale_frontmatter_main_runs(monkeypatch, isolated_tree):
     import backfill_locale_frontmatter
 
-    _sandbox_module(backfill_locale_frontmatter, monkeypatch, _isolated_tree(tmp_path))
+    _sandbox_module(backfill_locale_frontmatter, monkeypatch, isolated_tree)
     monkeypatch.setattr(sys, "argv", ["backfill_locale_frontmatter"])
     with contextlib.suppress(SystemExit):
         backfill_locale_frontmatter.main()
