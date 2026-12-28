@@ -412,6 +412,10 @@
     "2026-12-27-payment-consent-can-go-stale-before-a-payment-commits": {
       "id": "295344df3940",
       "publication": "ai"
+    },
+    "2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes": {
+      "id": "b7307bb6d578",
+      "publication": "quantum"
     }
   }
 }

@@ -134,12 +134,12 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="Smiling person with long red hair standing beside a whiteboard covered in handwritten notes" src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="A glowing blue mesh of interconnected network nodes and triangular links against a dark navy background" src="https://cloudcdn.pro/stocks/images/conny-schneider-xuTJZ7uD7PI-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 33 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 34 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>
