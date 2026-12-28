@@ -13,7 +13,7 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`
 | Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`, release `v0.0.92` |
 | Owner | Sebastien Rousseau |
 | Next review | 2027-01-25 |
-| Plan version | 9 (history in section 14) |
+| Plan version | 10 (history in section 14) |
 | View | [claude.ai artifact](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) |
 
 **Key Figures:**
@@ -62,21 +62,21 @@ What is left, in the order to do it:
 | P0.3 Weekly search report | Partial | 2026-12-28 run failed; fix `55593a511a` | A green scheduled run on 2027-01-04 that uploads the CSV and the events report |
 | P2.16 AI prompt panel | Partial | 20 prompts registered 2026-12-17, 0 answers recorded | Owner: run the first panel by 2027-01-26. From 2027-01-27 `test_verified_numbers.py` fails the build |
 | P0.8 English content audit | Partial | 143 of 144 articles audited, all `keep`; every `impressions_before` is empty | Load the pre-drop figures, audit the 28 December article, then decide merges or `noindex` again |
-| P1.32 CI under 25 minutes | Blocked | Five of the last ten `main` runs were over | Owner: decide D29, which needs a workflow edit |
+| P1.32 CI under 25 minutes | Partial | Both 8-minute jobs are split on `feat/v0.0.93`; five of the last ten `main` runs were over | Merge `v0.0.93`, then ten `main` runs in a row under 25 minutes |
 | P2.18 Submit QSBS v1.0 to FINOS | Open | `spec/finos-qsbs-submission.md` is written | Owner: send it |
 | P2.15 KyberLib technical note | Open | No note in the repository | Owner: write and submit it |
 | P1.26 Navigation test with five readers | Blocked | Protocol ready, no record | Owner: run five sessions |
 | P1.27 Screen-reader pass | Blocked | Protocol ready, no record | Owner: NVDA with Firefox and VoiceOver with Safari |
 | P1.31 Medium canonicals | Partial | 88 of 95 stories confirmed | Owner: check 7 in a browser, two of them on `generativeai.pub` |
 | P1.21 Console actions | Partial | Search Console, Bing, bot, WAF and HSTS steps logged 2026-12-23 | Owner: five Cloudflare and registrar checks and the Ahrefs crawl |
-| P0.1 GitHub Pages fallback | Partial | Edge certificate valid; Pages `https_enforced` is `false` | Owner: decide D30 |
+| P0.1 GitHub Pages fallback | Partial | Pages still serves 98 project sites under this domain; `https_enforced` is `false` | Owner: decide D30 again; its first wording said two pages |
 | P0.15 Hold the index at English and French | Partial | `locale-indexing.json` lists `en` and `fr` | Wait until 2027-02-15, then judge; D6 decides German, Spanish and Japanese |
 | P1.28 Second maintainer | Partial | 0 required approvals | Owner: recruit one |
 | P1.10 Secret-scanning validity checks | Blocked | Both settings `disabled` | A GitHub plan that offers them |
 | P1.22 Retire post-build passes | Blocked | `build.sh` is 624 lines; 3 `fix_*` modules | Upstream `ssg` releases; the latest is still 0.0.77 |
 | P2.3 Docker and Codespaces for the MCP suite | Blocked | No `Dockerfile` or published image | Work in the `iso20022-mcp` repository |
 
-**Next:** `v0.0.93`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The owner decides D29 and D30 and runs the AI panel before 2027-01-26.
+**Next:** `v0.0.93`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The owner decides D30 and runs the AI panel before 2027-01-26.
 
 ### Earlier Status
 
@@ -96,8 +96,7 @@ What is left, in the order to do it:
 | ID | Question | Options | Recommendation | Blocks |
 | --- | --- | --- | --- | --- |
 | D6 | Who reviews `de`, `es`, and `ja` before any graduation into the index? | A: name a native reviewer per locale; B: keep `de`, `es`, `ja` published with `noindex, follow` until reviewed | B until named reviewers complete page-level review under `ADR-0015` | P0.15 |
-| D29 | How does CI get safely under 25 minutes? | A: allow an edit to `.github/workflows/ci.yml` that splits Lighthouse and the visual regression job into parallel shards; B: keep the workflow and accept runs near the budget; C: raise the budget | A. After the build, both jobs run side by side for about 8 minutes (8m04s and 8m18s on run 52340837256), so splitting only one saves nothing. C would weaken a gate | P1.32 |
-| D30 | What happens to GitHub Pages, now a Worker serves the site? | A: move the remaining project pages (`/pain001-lsp/`, `/pain001-loader-xlsx/`) off it and switch it off; B: keep it as a fallback and get a valid certificate | A: `WEBSITE-STANDARD.md` says GitHub holds the source only, and Pages has no certificate today | P0.1 |
+| D30 | What happens to GitHub Pages, now a Worker serves the site? | A: leave Pages on for the 98 project sites and move each to a Worker with its own next release, then switch it off; B: move all 98 first, as one project; C: keep Pages for good and get it a valid certificate | A. Switching Pages off today would take down 98 live sites, not the two this question first named. C conflicts with D26: GitHub issues the certificate only while DNS points straight at it, and that caused the 2026-12-02 incident | P0.1 |
 
 ### Made
 
@@ -130,6 +129,7 @@ What is left, in the order to do it:
 | D26 | Cloudflare proxy and edge Worker remain permanent | 2026-12-02 | Implemented in P0.5 |
 | D27 | Commit-pinned `cloudflare/wrangler-action` v4.1.3 approved solely for `site-worker` deploy job | 2026-12-03 | `workers.yml` uses `npx wrangler@4.173.1` with zero new action dependencies |
 | D28 | A: index only human-reviewed locales/pages (`en` and reviewed `fr`), keeping unreviewed active locales `noindex, follow` | 2026-12-12 | Enforced by `finalize_seo.py` and `test_indexed_locales_reviewed.py` |
+| D29 | A: split Lighthouse and the visual regression job in `.github/workflows/ci.yml` into parallel parts | 2026-12-28 | Unblocked P1.32; every page, run and threshold is kept |
 
 ## 3. Snapshot
 
@@ -139,7 +139,7 @@ What is left, in the order to do it:
 
 **Family.** `sebastienrousseau/sebastienrousseau.github.io` is the lead repository in this plan (section 12), alongside its Cloudflare Worker in `workers/` and the ISO 20022 MCP Suite product surfaces. The `ssg` compiler and `iso20022-mcp` Python packages have their own repositories.
 
-**The plan.** Plan 9 of 2026-12-28 updates plan 8 of the same day after `v0.0.90` to `v0.0.92` shipped. Of 68 items, 49 are Done, 2 are Dropped and 17 are open. It adds P1.32 to P1.35 and P2.18, reopens P0.3, and adds decisions D29 and D30.
+**The plan.** Plan 9 of 2026-12-28 updates plan 8 of the same day after `v0.0.90` to `v0.0.92` shipped. Of 68 items, 49 are Done, 2 are Dropped and 17 are open. It adds P1.32 to P1.35 and P2.18, reopens P0.3, and adds decisions D29 and D30. Plan 10, the same day, records D29 as made and corrects D30: Pages serves 98 project sites, not two (F61).
 
 ### Drift Between the Plan and the Code
 
@@ -148,7 +148,7 @@ What is left, in the order to do it:
 | Plan 8 said P0.8 had "143/143 decided" | All 143 decisions are `keep`, no entry has a pre-drop figure, and the 28 December article is missing | P0.8 stays Partial with a new first step |
 | Plan 8 said P0.3 was Done | The 2026-12-28 scheduled run failed and uploaded nothing | P0.3 reopened until a scheduled run is green |
 | Plan 8 counted 49 items Done and 12 open | Its own tables held 48 Done, 2 Dropped and 13 open | Counts in this plan are taken from the tables |
-| The CI bar says `main` finishes in under 25 minutes | Five of the last ten runs did not | P1.32 and D29 |
+| The CI bar says `main` finishes in under 25 minutes | Five of the last ten runs did not | P1.32 |
 | Plan 8 said the CSV exports for P0.8 must come from the owner | The Search Console API already serves the weekly report with the stored service account, and `fetch_rows` takes any start and end date | P0.8 changed to fetch them |
 | Plan 4 said tags stopped at `v0.0.75` and `search-weekly.yml` had never run | Tags and releases reach `v0.0.89`, and `search-weekly.yml` has run weekly since 2026-12-11 | Resolved in Plans 5 to 8 status and item tables |
 | Plan 4 said `script-src` carried `'unsafe-inline'` and `/mcp/v1/` was REST-only | `workers/lang-router.js` omits `'unsafe-inline'` from `script-src` (`ADR-0017`) and `workers/mcp.js` serves JSON-RPC 2.0 at `POST /mcp` | Resolved by P1.4 and P2.4 (shipped in `v0.0.86`) |
@@ -212,7 +212,7 @@ Scored by Claude on 2026-12-28 at `0f5ed26f18` (`v0.0.92`); not re-scored by the
 | Architecture and Features | 8/10 | English search is at about 3 % of its July to September level (F1); `build.sh` is 624 lines with 3 `fix_*` passes waiting on `ssg` (F28) | Retire compensating passes as `ssg` absorbs them (P1.22) and sustain 28-day search recovery (P0.8, P0.15) |
 | Performance and Resources | 8/10 | CrUX 28-day field telemetry awaits higher traffic volume (F16) | 28 consecutive days of live CrUX p75 LCP < 2.5 s and INP < 200 ms (P1.13) |
 | Security and Supply Chain | 9/10 | GitHub repository secret-scanning validity toggles require GitHub Secret Protection (F12); single maintainer limits Scorecard Code-Review (F30) | Enable validity checks when plan supports it (P1.10) and onboard second reviewer (P1.28) |
-| Verification and Reliability | 9/10 | Five of the last ten `main` runs passed 25 minutes (F58); no screen-reader record (F38) | Split the two 8-minute jobs (P1.32, D29); record the NVDA and VoiceOver pass (P1.27) |
+| Verification and Reliability | 9/10 | Five of the last ten `main` runs passed 25 minutes (F58); no screen-reader record (F38) | Merge the split of the two 8-minute jobs (P1.32); record the NVDA and VoiceOver pass (P1.27) |
 | Product, DX and Observability | 8/10 | No event or vitals review, AI panel run or reader test has been recorded (F39, F59); no outside citation | A green weekly report (P0.3), three panel runs (P2.16), the reader test (P1.26), FINOS and the KyberLib note (P2.18, P2.15) |
 
 ### Architecture and Features 8 -> 10
@@ -318,7 +318,7 @@ Scored by Claude on 2026-12-28 at `0f5ed26f18` (`v0.0.92`); not re-scored by the
 
 ## 6. Findings
 
-F1 to F55 come from plans 1 to 4 and keep their provenance; their fixes were not all re-tested for plan 9. F56 to F60 were found and checked on 2026-12-28.
+F1 to F55 come from plans 1 to 4 and keep their provenance; their fixes were not all re-tested for plan 9. F56 to F61 were found and checked on 2026-12-28.
 
 | ID | Severity | Category | Finding | Evidence | Provenance | Fixed By |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -382,6 +382,7 @@ F1 to F55 come from plans 1 to 4 and keep their provenance; their fixes were not
 | F58 | Medium | Quality Gates in CI (C6) | Five of the last ten `main` runs passed the 25-minute budget (25.1 to 38.1 min). The unit-test step is now faster (#628), but Lighthouse and visual regression still take 8 minutes side by side. | `gh api .../workflows/ci.yml/runs`; job times of run 52340837256 | Verified | P1.32 |
 | F59 | Medium | Product, DX and Observability (C13) | The weekly report failed on 2026-12-28: the workflow passed `--out`, which `events_report.py` does not accept, so the CSV was not uploaded. Fixed in `55593a511a`. A failed events query is now only a warning, so it can still go unseen. | Log of run 52247637540; `.github/workflows/search-weekly.yml` | Verified | P0.3 |
 | F60 | High | Product, DX and Observability (C14) | The content audit decided `keep` for all 143 articles without pre-drop data: every `impressions_before` is `null`, and only 28 articles have any recent impression. | `_data/editorial/audit-2026-12.yml` | Verified | P0.8 |
+| F61 | High | Architecture and Features (C13) | GitHub Pages is not a spare copy: it serves 98 project sites under `sebastienrousseau.com/<repo>/`. Plan 9 named only two, so switching Pages off under D30 would have taken the other 96 down unannounced. | Pages API and a request to each of the 105 project URLs, 2026-12-28: 98 answer 200 from GitHub, 7 answer 404 | Verified | P0.1 |
 
 ## 7. The Plan
 
@@ -391,7 +392,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 | Item | Mark | State | Change | Done When |
 | --- | --- | --- | --- | --- |
-| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; settle the GitHub Pages fallback (D30) | Pages is switched off, or serves a valid certificate with `https_enforced` set to `true` |
+| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; settle the GitHub Pages fallback (D30) | No project site is served by Pages and it is switched off, with every project URL still working |
 | P0.2 Tag the merged versions and make release drift catch it (WP-R1) | Kept | Done | Backfilled signed tags/releases through `v0.0.85`; `--max-untagged-hours 24` in `release-drift.yml` | Done 2026-12-21 (`verify-release-versions.sh`, `test_verify_release_versions.py`) |
 | P0.3 Start the weekly Search Console report (WP-N3) | Modified | Partial | The report has run weekly since 2026-12-11; the events step broke the 2026-12-28 run and is fixed in `55593a511a` | The scheduled run of 2027-01-04 is green and its artifact holds the CSV and the events report |
 | P0.4 Make the newsletter form subscribe without putting the e-mail in a URL (WP-F7) | Kept | Done | Newsletter forms POST directly to Formspree (`D7 = A`) | Done 2026-12-17 (0 `method="get"` email forms) |
@@ -442,7 +443,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | P1.29 Localised static slugs for seven locales (WP-S1.5) | Cut | Dropped | Frozen by `ADR-0015` URL freeze (D18) and retirement of the seven locales in `v0.0.84` | Not applicable (`ADR-0015`) |
 | P1.30 One article entity per page, linked to its original (WP-I7) | Kept | Done | Single `BlogPosting` with `translationOfWork` and `workTranslation` | Done 2026-12-18 (`v0.0.85`, `validate_jsonld.py`) |
 | P1.31 Medium canonical audit (WP-I8) | Modified | Partial | 87 of 89 stories confirmed on 2026-12-10 and one of the six added since; 95 recorded today | The remaining 7 stories are checked in a browser and 95 of 95 is logged |
-| P1.32 CI under 25 minutes on `main` | Added | Blocked | Split Lighthouse and visual regression into parallel shards (D29) | Ten `main` runs in a row finish in under 25 minutes |
+| P1.32 CI under 25 minutes on `main` | Modified | Partial | Lighthouse and visual regression split into three parallel parts each (D29) | Ten `main` runs in a row finish in under 25 minutes |
 | P1.33 Refuse Medium drafts in the syndication record | Added | Done | `record` looks for the story in its publication's feed and refuses it if absent or unreadable | Done 2026-12-28 (`v0.0.92`, `tests/unit/test_medium_syndicate.py`) |
 | P1.34 Drift check waits for a running deploy | Added | Done | A missing homepage article counts as drift only when the run on `main` has finished | Done 2026-12-28 (`v0.0.92`, #630 closed) |
 | P1.35 Roll the footer year to 2027 | Added | Next | Run `scripts/dev/roll_footer_year.py` on 2027-01-01 | Every live page shows 2027 in its copyright line |
@@ -474,16 +475,16 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 #### P0.1. Restore a Valid Certificate on the Apex and Watch It (WP-E0)
 
-- **Problem:** F45, F46. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the fallback for two project pages, has no certificate and does not enforce HTTPS.
-- **Change:** Under D30 option A, move `/pain001-lsp/` and `/pain001-loader-xlsx/` off Pages, remove the fallback in the Worker and switch Pages off. Under option B, get a Pages certificate and enforce HTTPS.
-- **Files:** `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, GitHub Pages settings.
-- **Interface:** Two project page URLs keep answering 200 or one 301.
-- **Test first:** `gh api repos/sebastienrousseau/sebastienrousseau.github.io/pages --jq .https_enforced` prints `false` today.
-- **Done when:** The Pages API answers 404 (option A) or prints `true` (option B), and both project URLs still work.
+- **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the origin of 98 project sites under this domain, has no certificate and does not enforce HTTPS.
+- **Change:** Under D30 option A, each project site moves to a Worker with its own next release. When none is left, remove the fallback in the Worker and switch Pages off.
+- **Files:** `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, the project repositories, GitHub Pages settings.
+- **Interface:** Every project URL keeps answering 200 or one 301.
+- **Test first:** Count the project URLs whose response carries `x-github-request-id`: 98 today.
+- **Done when:** That count is 0, the Pages API answers 404, and every project URL that works today still works.
 - **Gate:** `.github/workflows/cert-expiry.yml` and the Worker route tests.
-- **Breaking:** None for readers if the two URLs keep working.
+- **Breaking:** None for readers if every project URL keeps working.
 - **Rollback:** Switch Pages back on and restore the fallback route.
-- **Effort:** S (0.5 d) · **Depends on:** D30 · **Owner:** Sebastien Rousseau
+- **Effort:** L (98 repositories) · **Depends on:** D30 · **Owner:** Sebastien Rousseau
 
 #### P0.3. Start the Weekly Search Console Report (WP-N3)
 
@@ -618,13 +619,13 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 #### P1.32. CI Under 25 Minutes on `main`
 
 - **Problem:** F58. The build takes about 12 minutes; then Lighthouse and visual regression each take about 8 minutes side by side before the Worker deploys.
-- **Change:** Split both into parallel shards, keeping every page, run and threshold. Splitting one alone saves nothing, because the other still sets the pace.
-- **Files:** `.github/workflows/ci.yml`, `lighthouserc.json`, `.github/ci-tools/visual/`.
-- **Interface:** Two jobs become matrix jobs; the required check names must still report.
+- **Change:** Done on `feat/v0.0.93`: both are split into three parallel parts, keeping every page, run and threshold. Splitting one alone saves nothing, because the other still sets the pace.
+- **Files:** `.github/workflows/ci.yml`, `scripts/seo_and_audit/lighthouse_shard.py`, `tests/unit/test_ci_shards.py`.
+- **Interface:** Two jobs become matrix jobs; the two required check names still report, and fail when a part does not pass.
 - **Test first:** `scripts/seo_and_audit/check_ci_duration.py` over the last ten runs: five are over budget today.
 - **Done when:** Ten `main` runs in a row finish in under 25 minutes.
 - **Gate:** `alarm:ci-duration` in `deploy-drift.yml`.
-- **Breaking:** Required status checks may need renaming.
+- **Breaking:** None; the required check names are unchanged.
 - **Rollback:** Revert the workflow commit.
 - **Effort:** M (1 d) · **Depends on:** D29 · **Owner:** Sebastien Rousseau
 
@@ -701,11 +702,11 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | `v0.0.86` to `v0.0.89` (shipped) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C3, C4, C6, C7, C8, C9, C11, C12, C13, C14 | Shipped 2026-12-21 to 2026-12-28 |
 | `v0.0.90` to `v0.0.92` (shipped) | P1 | 60-character titles, translation-error template, paired CTA gate, the 28 December article, P1.33, P1.34 and a faster unit-test step | No | C6, C8, C11, C12, C13 | Shipped 2026-12-28 |
 | `v0.0.93` | P0, P1 | P1.35, P0.8, P0.3 | No | C11, C13, C14 | 2027-01 |
-| After D29 and D30 | P0, P1 | P1.32, P0.1 | Check names may change | C6, C7 | 2027-01 |
+| After D30 | P0 | P0.1 | None if every project URL keeps working | C6, C7 | 2027-01 |
 | Owner operations, no release | P0, P1, P2 | P0.15, P1.10, P1.21, P1.26, P1.27, P1.28, P1.31, P2.15, P2.16, P2.18 | No | C7, C8, C10, C12, C14 | 2027-01 to 2027-03 |
 | Waiting on other repositories | P1, P2 | P1.22 (`ssg`), P2.3 (`iso20022-mcp`) | No | C3, C12 | With those releases |
 
-**This week:** decide D29 and D30, roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
+**This week:** merge the CI split (P1.32), decide D30, roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
 
 ## 8. Risks and Trade-offs
 
@@ -717,7 +718,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | Upstream `ssg` bump alters HTML/CSS structure | Low | Medium | Exact `SSG_VERSION: "0.0.77"` pin across CI, `Makefile`, and `mise.toml` (`test_ssg_pin_single_source.py`) | `ssg-version-check.yml` opens bump issue |
 | Solo maintainer availability bottlenecks PR review | Medium | Medium | Small atomic releases, 100 % automated coverage gates, and `MAINTAINERS.md` / `CODEOWNERS` ready for second reviewer (P1.28) | 30 days without a release |
 | The AI panel test turns every build red from 2027-01-27 | High | Medium | Run the first panel in January (P2.16); do not raise the limit | No new entry by 2027-01-20 |
-| CI passes 25 minutes again on a slow runner | Medium | Low | Split the two 8-minute jobs (P1.32, D29) | `alarm:ci-duration` opens an issue |
+| CI passes 25 minutes again on a slow runner | Medium | Low | The two 8-minute jobs run in parallel parts (P1.32) | `alarm:ci-duration` opens an issue |
 
 ## 9. Not to Build
 
@@ -768,7 +769,7 @@ Related repositories outside this plan's release cadence: `sebastienrousseau/sta
 
 Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 
-- **Verified** Plan 4 canonical Claude artifact, [https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) (read 2026-12-28; replaced by plan 9 the same day).
+- **Verified** Plan 4 canonical Claude artifact, [https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) (read 2026-12-28; replaced by plans 9 and 10 the same day).
 - **Read** `sebastienrousseau.com` 10/10 UX, CRO and WCAG 2.2 Implementation Plan, [https://claude.ai/artifact/VocXKZacvJYYrkUS2LTy7A](https://claude.ai/artifact/VocXKZacvJYYrkUS2LTy7A).
 - **Read** Homepage 10/10: SEO and AI Search Implementation Plan, [https://claude.ai/artifact/9bL4sqWZDfJgvEZdDBQbTg](https://claude.ai/artifact/9bL4sqWZDfJgvEZdDBQbTg).
 - **Read** `sebastienrousseau.com` Pipeline Audit, [https://claude.ai/artifact/PC9X5QMG8fSWEcGn4DwDP6](https://claude.ai/artifact/PC9X5QMG8fSWEcGn4DwDP6).
@@ -791,3 +792,4 @@ Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 | 7 | 2026-12-27 | Completed all remaining code-deliverable items on `v0.0.89`: zero inline Python in `build.sh`, live 28-day Search Console impression ingestion into `_data/editorial/audit-2026-12.yml`, 9 live-verified Cloudflare zone controls, FINOS submission package, and human audit protocols; Engineering lifted to 8.8 and Repository Standard to 9.0 |
 | 8 | 2026-12-28 | Closed the final three literal Plan 4 code bars on `feat/v0.0.90` (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer site-footer CTA gating in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages) and cleaned up remaining Plan 5 (`v0.0.86`) middle-section prose |
 | 9 | 2026-12-28 | Re-measured at `0f5ed26f18` (`v0.0.92`): added F56 to F60, D29, D30, P1.32 to P1.35 and P2.18; reopened P0.3; corrected the P0.8 claim and the item counts; Engineering lowered from 8.8 to 8.4 on live evidence, Repository Standard unchanged at 9.0; artifact brought from plan 4 to plan 9 |
+| 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged |
