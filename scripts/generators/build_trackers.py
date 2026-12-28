@@ -246,9 +246,9 @@ def _apply_shell(
 
 def _clamp_title(raw: str, suffix: str = " | Sebastien Rousseau") -> str:
     full = f"{raw}{suffix}"
-    if len(full) <= 70:
+    if len(full) <= 60:
         return full
-    budget = 70 - len(suffix) - 1
+    budget = 60 - len(suffix) - 1
     trimmed = raw[:budget].rsplit(" ", 1)[0]
     return f"{trimmed}{suffix}"
 

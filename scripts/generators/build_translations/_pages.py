@@ -72,7 +72,7 @@ def render_home() -> str | None:  # noqa: C901, orchestrates the FR home fork en
         "de": "Sebastien Rousseau: KI, Zahlungen und Quantenkryptografie",
         "es": "Sebastien Rousseau: IA, pagos y criptografía cuántica",
         "fil": "Sebastien Rousseau: AI, mga pagbabayad at quantum cryptography",
-        "fr": "Sebastien Rousseau : IA, paiements et cryptographie quantique",
+        "fr": "Sebastien Rousseau : IA, paiements, cryptographie quantique",
         "ha": "Sebastien Rousseau: AI, biyan kuɗi da quantum cryptography",
         "he": "סבסטיאן רוסו: בינה מלאכותית, תשלומים והצפנה קוונטית",
         "hi": "Sebastien Rousseau: एआई, पेमेंट्स और क्वांटम क्रिप्टोग्राफी",

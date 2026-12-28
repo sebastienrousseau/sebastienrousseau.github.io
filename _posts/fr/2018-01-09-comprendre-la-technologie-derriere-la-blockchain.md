@@ -1,5 +1,6 @@
 ---
 title: "Comprendre la technologie derrière la blockchain"
+seo_title: "Comprendre la technologie derrière la blockchain"
 subtitle: "Construire une cryptomonnaie sur Ethereum, étape par étape"
 description: "Construire une cryptomonnaie sur la blockchain Ethereum : un guide complet du développement blockchain, de la tokenisation et de l'implémentation."
 date: "January 9, 2018"

@@ -43,6 +43,7 @@ subtitle: "Optimising Credit Ratio Analysis with IBM Qiskit and Quantum Fourier 
 tags: "Qiskit, quantum computing, Credit Analysis, FinTech, QFT, Risk Management, Finance, Data Science, Algorithm, Quantum Technology, ISO 20022, post-quantum cryptography, AI, open source"
 theme-color: "0, 67, 165"
 title: "Qiskit and Quantum Fourier Transform for Credit Ratio Analysis"
+seo_title: "Qiskit & Quantum Fourier Transform for Credit Ratio Analysis"
 url: "https://sebastienrousseau.com/2024-01-08-optimising-credit-ratio-analysis-with-ibm-qiskit-and-quantum-fourier-transform/index.html"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

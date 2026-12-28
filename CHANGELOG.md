@@ -12,6 +12,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.90] - 2026-12-28
+
+### Added
+
+- **Translation-error issue template (C8)**: added `.github/ISSUE_TEMPLATE/translation_error.md` alongside `content_correction.md` so readers can report mistranslations, untranslated English fragments, and broken localised links directly.
+- **Paired human and developer CTA DOM gate (C12)**: extended `tests/validation/test_conversion_forms.py` (with unit tests in `tests/unit/test_conversion_forms.py`) to inspect the site-level `<footer>` across every non-redirect page outside `labs/` and error pages, verifying both a human CTA (contact link) and a developer CTA (GitHub, ISO 20022 MCP, projects, or `build-manifest.json` link) alongside email-form hygiene.
+- **2027 footer rollover tooling and fintech monetisation playbook**: added `scripts/dev/roll_footer_year.py` (100% unit-tested in `tests/unit/test_roll_footer_year.py`) to deterministically roll `copyright:` frontmatter and locale footer/feed strings from 2026 to 2027 across ASCII and Bengali numerals, and added `docs/fintech-monetization-playbook.md` (£0 Rust SSG + Medium + Kit execution playbook with UK FCA compliance disclaimer).
+
+### Changed
+
+- **Strict 60-character `<title>` bound across all indexed pages (C11)**: tightened `TITLE_MAX` from 70 to 60 in `scripts/seo_and_audit/check_unique_titles.py`, `scripts/editorial/preflight_article.py`, `tests/validation/test_gsc_bing_ahrefs_zero_issues.py`, `scripts/generators/build_trackers.py`, `scripts/generators/build_message_references.py`, `scripts/generators/build_qsbs_spec.py`, and `scripts/generators/build_translations/_pages.py`, and shortened `seo_title` / page titles across 121 indexed English and French pages so all 471 indexable pages render `<title>` within 15 to 60 characters.
+- **Implementation Plan parity**: refreshed `docs/IMPLEMENTATION-PLAN.md` to Plan 8 (`2026-12-28`, `v0.0.89` / `feat/v0.0.90`), replacing all remaining Plan 5 (`v0.0.86`) middle-section references.
+
 ## [0.0.89] - 2026-12-27
 
 ### Added

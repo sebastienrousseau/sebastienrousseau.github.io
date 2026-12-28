@@ -43,6 +43,7 @@ subtitle: "Neo soul, jazz funk, boom bap, French touch, deep house and West Afri
 tags: "best spotify playlists, jazz playlists, soul playlists, hip hop playlists, rap playlists, r&b playlists, neo soul playlists, house music playlists, indie rock playlists, pop music playlists"
 theme-color: "0, 67, 165"
 title: "39 Playlists for Focus and Deep Work: Soul, Jazz, Hip-Hop, House"
+seo_title: "39 Focus & Deep Work Playlists: Soul, Jazz, Hip-Hop, House"
 url: "https://sebastienrousseau.com/playlists"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

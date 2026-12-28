@@ -43,7 +43,7 @@ subtitle: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, Bla
 tags: "BlackRock, BRSRV, BSTBL, BUIDL, GENIUS Act, OCC, stablecoins, tokenised money market fund, Securitize, BNY Mellon, ERC-20, Ethereum, payments, regulation, ISO 20022, post-quantum cryptography, AI, tokenised deposits, cross-border payments"
 theme-color: "0, 67, 165"
 title: "Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded"
-seo_title: "BlackRock's BRSRV and BSTBL: Stablecoin Yield by Another Name"
+seo_title: "BlackRock BRSRV & BSTBL: Stablecoin Yield by Another Name"
 url: "https://sebastienrousseau.com/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

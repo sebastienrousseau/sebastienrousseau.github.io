@@ -42,7 +42,7 @@ from _core import parse_frontmatter
 from _romanise import derive_slug
 
 ROOT = _ROOT
-TITLE_MAX = 70
+TITLE_MAX = 60
 DESC_MIN = 70
 DESC_MAX = 160
 READER_MIN_WORDS = 300

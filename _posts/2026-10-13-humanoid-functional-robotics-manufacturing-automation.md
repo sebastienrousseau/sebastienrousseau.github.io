@@ -44,7 +44,7 @@ tags: "AI, agentic-ai, platform engineering, operational-resilience, technology-
 topic_clusters: "physical-ai-robotics"
 theme-color: "0, 67, 165"
 title: "Humanoid vs Functional Robotics in Manufacturing Automation: Why Form Follows Function on the Factory Floor"
-seo_title: "Humanoid or Functional Robots? Form Follows Function in Factories"
+seo_title: "Humanoid or Functional Robots? Form Follows Function"
 url: "https://sebastienrousseau.com/2026-10-13-humanoid-functional-robotics-manufacturing-automation"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

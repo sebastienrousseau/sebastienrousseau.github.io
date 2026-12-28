@@ -44,6 +44,7 @@ tags: "AI, ai-governance, banking, technology-strategy, operational-resilience, 
 topic_clusters: "applied-ai-banking, ai-governance-regulation"
 theme-color: "0, 67, 165"
 title: "Modernisation Never Finishes, and the Exceptions Are What Pile Up"
+seo_title: "Modernisation Never Finishes, and Exceptions Pile Up"
 url: "https://sebastienrousseau.com/2026-10-24-modernisation-never-finishes-exceptions-pile-up"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

@@ -16,6 +16,8 @@ sys.path.insert(0, str(ROOT / "tests" / "validation"))
 import test_conversion_forms as tcf
 from postbuild_lib.html_passes import strip_duplicate_footer_newsletter
 
+_CTA_FOOTER = '<footer><a href="/contact/">Contact</a><a href="/iso20022-mcp/">MCP</a></footer>'
+
 
 def test_strip_duplicate_footer_newsletter_drops_footer_form_only() -> None:
     html = (
@@ -48,14 +50,22 @@ def test_conversion_forms_audit_catches_get_duplicate_and_redundant_footer(tmp_p
         '<input id="ap-newsletter-email" type="email"></form></footer>'
     )
     defects = tcf.audit_html("bad/index.html", bad)
-    assert len(defects) == 4
+    assert len(defects) == 6
+    assert any("human CTA" in d for d in defects)
+    assert any("developer CTA" in d for d in defects)
+
+    assert tcf.audit_html("nofoot/index.html", "<main><p>hi</p></main>") == [
+        "nofoot/index.html: missing site <footer>"
+    ]
+    assert tcf.audit_html("404.html", "<main><p>Not found</p></main>") == []
+    assert tcf.audit_html("labs/demo/index.html", "<main><p>Demo</p></main>") == []
 
     good = (
-        '<main><form class="mcp-cp-form" method="post">'
+        "<main><article><footer><p>card</p></footer></article>"
+        '<form class="mcp-cp-form" method="post">'
         '<input id="mcp-cp-email" type="email"></form>'
         '<form class="ap-newsletter" method="post">'
-        '<input id="ap-newsletter-email" type="email"></form></main>'
-        "<footer><p>ok</p></footer>"
+        '<input id="ap-newsletter-email" type="email"></form></main>' + _CTA_FOOTER
     )
     assert tcf.audit_html("ok/index.html", good) == []
 

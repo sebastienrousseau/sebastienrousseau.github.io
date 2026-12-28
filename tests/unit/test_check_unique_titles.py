@@ -86,20 +86,20 @@ def test_noindex_refresh_labs_and_cross_locale_are_exempt(tmp_path: Path) -> Non
 
 
 def test_title_and_description_lengths_on_indexable_pages(tmp_path: Path) -> None:
-    _write_page(tmp_path, "ok", "T" * 70, "D" * 160)
+    _write_page(tmp_path, "ok", "T" * 60, "D" * 160)
     _write_page(tmp_path, "floor", "Floor", "F" * 70)
-    _write_page(tmp_path, "long", "L" * 71, "M" * 161)
+    _write_page(tmp_path, "long", "L" * 61, "M" * 161)
     _write_page(tmp_path, "short", "Short", "S" * 69)
     errors = cut.scan_tree(tmp_path)
     assert errors == [
-        "<title> too long (71 > 70) [en] /long/",
+        "<title> too long (61 > 60) [en] /long/",
         "description too long (161 > 160) [en] /long/",
         "description too short (69 < 70) [en] /short/",
     ]
 
 
 def test_lengths_count_characters_not_entities(tmp_path: Path) -> None:
-    _write_page(tmp_path, "amp", "A &amp; B" + "x" * 64, "&quot;" + "d" * 158 + "&quot;")
+    _write_page(tmp_path, "amp", "A &amp; B" + "x" * 54, "&quot;" + "d" * 158 + "&quot;")
     assert cut.scan_tree(tmp_path) == []
 
 

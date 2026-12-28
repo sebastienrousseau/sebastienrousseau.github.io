@@ -44,6 +44,7 @@ subtitle: "20 steps from awareness to action, built on the EPAA's November 2026 
 tags: "post-quantum cryptography, quantum-safe payments, EPAA, readiness checklist"
 theme-color: "0, 67, 165"
 title: "Quantum-Safe Readiness Checklist for Payment Firms - Free PDF"
+seo_title: "Quantum-Safe Readiness Checklist for Payment Firms (PDF)"
 url: "https://sebastienrousseau.com/resources-quantum-safe-readiness-checklist"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 

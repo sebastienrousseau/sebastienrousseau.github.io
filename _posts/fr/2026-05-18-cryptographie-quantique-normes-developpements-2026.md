@@ -1,6 +1,6 @@
 ---
 title: "La réinitialisation de la cryptographie quantique en 2026 : normes PQC, assurance QKD et le chantier de migration que les banques ne peuvent plus différer"
-seo_title: "Cryptographie quantique 2026 : normes PQC et migration bancaire"
+seo_title: "Cryptographie quantique 2026 : normes PQC et banques"
 subtitle: "La cryptographie quantique est passée de la prospective à la discipline d'implémentation : les normes NIST PQC sont prêtes, la guidance du NCSC britannique a resserré le choix des algorithmes, le travail protocolaire de l'IETF mûrit encore, et l'assurance QKD passe de la confiance laboratoire au langage de certification."
 description: "En 2026, la cryptographie quantique est un chantier de migration : normes post-quantiques, crypto-agilité, assurance QKD, fournisseurs et données exposées."
 date: "May 18, 2026"

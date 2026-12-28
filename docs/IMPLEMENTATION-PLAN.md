@@ -2,18 +2,18 @@
 
 # sebastienrousseau.github.io - Plan
 
-**All code-deliverable P0, P1, and P2 plan items, inline-Python removals, live Search Console 28-day ingestion, and gate-alignment gaps are now implemented and verified on `feat/v0.0.89` over `f917461f06` (`v0.0.88` tagged), lifting the engineering average to 8.8 and Repository Standard average to 9.0; the remaining gaps to 10/10 are strictly external owner/human sessions, upstream repositories, GitHub plan limits, and organic search/CrUX traffic windows.**
+**All code-deliverable P0, P1, and P2 plan items, inline-Python removals, live Search Console 28-day ingestion, 60-character indexed title bounds, paired human/developer CTA gating, translation-error issue template, and gate-alignment gaps are now implemented and verified on `feat/v0.0.90` over `5c143ed4f2` (`v0.0.89` tagged), lifting the engineering average to 8.8 and Repository Standard average to 9.0; the remaining gaps to 10/10 are strictly external owner/human sessions, upstream repositories, GitHub plan limits, and organic search/CrUX traffic windows.**
 
-This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `f917461f06` on 2026-12-27 (tag `v0.0.88`, branch `feat/v0.0.89`), its Cloudflare Worker in `workers/`, the site theme in `ssg-themes`, and the ISO 20022 MCP Suite product pages. Plan 4 averaged 6.6 across the five engineering categories and 6.4 on the Repository Standard on 2026-12-10; Plan 5 (`v0.0.86`, 2026-12-21) lifted both to 8.4; Plan 6 (PR #624, 2026-12-27) lifted them to 8.6 / 8.9; Plan 7 (`feat/v0.0.89`, 2026-12-27) eliminates all inline Python from `build.sh`, ingests real 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml`, verifies 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and ships the FINOS QSBS submission package and human audit protocols, lifting Engineering to 8.8 and Repository Standard to 9.0.
+This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `5c143ed4f2` on 2026-12-28 (tag `v0.0.89`, branch `feat/v0.0.90`), its Cloudflare Worker in `workers/`, the site theme in `ssg-themes`, and the ISO 20022 MCP Suite product pages. Plan 4 averaged 6.6 across the five engineering categories and 6.4 on the Repository Standard on 2026-12-10; Plan 5 (`v0.0.86`, 2026-12-21) lifted both to 8.4; Plan 6 (PR #624, 2026-12-27) lifted them to 8.6 / 8.9; Plan 7 (`v0.0.89`, PR #626, 2026-12-27) eliminated all inline Python from `build.sh`, ingested live 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml`, verified 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and shipped the FINOS QSBS submission package and human audit protocols (Engineering 8.8 / Repository Standard 9.0); Plan 8 (`feat/v0.0.90`, 2026-12-28) closes the final three literal Plan 4 code bars (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer CTA verification in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages).
 
 | Field | Value |
 | --- | --- |
 | Status | Accepted |
-| As of | 2026-12-27 |
-| Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `f917461f06` (`v0.0.88`, `feat/v0.0.89`) |
+| As of | 2026-12-28 |
+| Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `5c143ed4f2` (`v0.0.89`, `feat/v0.0.90`) |
 | Owner | Sebastien Rousseau |
-| Next review | 2027-01-24 |
-| Plan version | 7 |
+| Next review | 2027-01-25 |
+| Plan version | 8 |
 
 | Category | Score |
 | --- | --- |
@@ -24,19 +24,19 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `f917461f06`
 | Product, DX and Observability | 9 |
 | **Average** | **8.8** |
 
-Scored on 2026-12-27 from the repository gates and build outputs below (was 6.6 in plan 4, 8.4 in plan 5, 8.6 in plan 6). Rendered copy synchronized with `https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`; when they differ, this file wins.
+Scored on 2026-12-28 from the repository gates and build outputs below (was 6.6 in plan 4, 8.4 in plan 5, 8.6 in plan 6, 8.8 in plan 7). Rendered copy synchronized with `https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`; when they differ, this file wins.
 
 ## 1. Status
 
-### Status on 2026-12-27
+### Status on 2026-12-28
 
-**All agent-implementable P0, P1, and P2 engineering work is complete and verified on `feat/v0.0.89` over `main` (`f917461f06`, `v0.0.88` tagged), compiled with Rust `ssg 0.0.77` and Skeletonic Core `v0.0.17`.** Release `v0.0.89` closes every remaining code-implementable gap: zero inline Python in `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), live 28-day Search Console impressions ingested into `_data/editorial/audit-2026-12.yml` (143/143 decided), full-corpus article pageweight (`pageweight.py --sample 0`), conversion-form deduplication (`strip_duplicate_footer_newsletter` + `test_conversion_forms.py`), live edge probes (`check_edge_probes.py`), CI duration monitoring (`check_ci_duration.py`), `alarm:<name>` GitHub issue emission across scheduled workflows (`check_alarms.py --emit-issue`), `verify_deploy.py --crux`, weekly `events_report.py`, live 40-day AI panel & `articles_signed` parity (`143`), 90-day screen-reader audit freshness gating, 9 live-verified Cloudflare zone checks in `docs/WEBSITE-RUNBOOK.md`, `spec/finos-qsbs-submission.md`, and human audit protocols (`docs/audits/screen-reader-protocol.md`, `docs/audits/nav-tree-test-protocol.md`).
+**All agent-implementable P0, P1, and P2 engineering work is complete and verified on `feat/v0.0.90` over `main` (`5c143ed4f2`, `v0.0.89` tagged), compiled with Rust `ssg 0.0.77` and Skeletonic Core `v0.0.17`.** Releases `v0.0.89` and `v0.0.90` close every remaining code-implementable gap against Plan 4: zero inline Python in `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), live 28-day Search Console impressions ingested into `_data/editorial/audit-2026-12.yml` (143/143 decided), strict `<= 60` character `<title>` bounds across all 471 indexed pages (`check_unique_titles.py`, `preflight_article.py`, `test_gsc_bing_ahrefs_zero_issues.py`), paired human + developer site-footer CTA gating alongside email-form hygiene (`test_conversion_forms.py`), `.github/ISSUE_TEMPLATE/translation_error.md`, full-corpus article pageweight (`pageweight.py --sample 0`), live edge probes (`check_edge_probes.py`), CI duration monitoring (`check_ci_duration.py`), `alarm:<name>` GitHub issue emission across scheduled workflows (`check_alarms.py --emit-issue`), `verify_deploy.py --crux`, weekly `events_report.py`, live 40-day AI panel & `articles_signed` parity (`143`), 90-day screen-reader audit freshness gating, 9 live-verified Cloudflare zone checks in `docs/WEBSITE-RUNBOOK.md`, `spec/finos-qsbs-submission.md`, and human audit protocols (`docs/audits/screen-reader-protocol.md`, `docs/audits/nav-tree-test-protocol.md`).
 
 | Measure | Value | How It Was Measured |
 | --- | --- | --- |
-| Release | `v0.0.88` tagged (`504514d8f6`); PR #624 merged at `f917461f06`; `feat/v0.0.89` prepared | `gh release list -L 3`; `git log -1 origin/main` (`f917461f06`) |
-| Default branch CI | Green on `v0.0.88` and PR #624 (`21/21` checks); `main` `f917461f06` `workers`, `codeql`, `scorecard`, `fuzz` green | `gh run list --branch main` |
-| Open alerts and work | 0 Dependabot, 0 code scanning, 0 secret scanning, 0 open PRs | `gh api repos/sebastienrousseau/sebastienrousseau.github.io/.../alerts?state=open`, 2026-12-27 |
+| Release | `v0.0.89` tagged and released (`5c143ed4f2`); `feat/v0.0.90` prepared | `gh release list -L 3`; `git log -1 origin/main` (`5c143ed4f2`) |
+| Default branch CI | Green on PR #626 (`21/21` checks) and `v0.0.89` release workflows | `gh pr checks 626`; `gh run list --branch main` |
+| Open alerts and work | 0 Dependabot, 0 code scanning, 0 secret scanning, 0 open PRs, 0 open issues | `gh api repos/sebastienrousseau/sebastienrousseau.github.io/.../alerts?state=open`, 2026-12-28 |
 | Indexed locales | 2 (`en`, reviewed `fr`); 3 preview `noindex` (`de`, `es`, `ja`); 30 retired (`410 Gone`) | `_data/seo/locale-indexing.json`; `docs/adr/0015-url-freeze-and-english-only-index.md` |
 | Coverage | 100.00 % across `scripts/` and 100 % line/branch/function across gated Worker and JS cores | `pytest tests/unit/ --cov=scripts`; `node --test --experimental-test-coverage` |
 | Compiler and CSS | Rust `ssg 0.0.77` pinned; Skeletonic Core `v0.0.17` byte-verified (`sha256:cab5b7bd...`) | `ssg --version`; `shasum -a 256 assets/css/skeletonic-core.min.css` |
@@ -47,10 +47,10 @@ Scored on 2026-12-27 from the repository gates and build outputs below (was 6.6 
 | Editorial purity, cadence, OG cards, and Markdown twins (P0.9, P0.12, P1.19, P1.20) | Done | `check_cadence.py`, `check_language_purity.py`, `og_cards.py`, `markdown_twins.py` at 100 % coverage | Nothing in code |
 | ISO 20022 MCP Explorer, Compliance Pack, and AAA theme (P2.1, P2.2, P2.6) | Done | `mcp_tools_explorer.py` (87 tools), `build_compliance_pack.py`, `mcp-suite.css` (>= 7.98:1 contrast) | Nothing in code |
 | Pillar hubs, trackers, 11 message refs, QSBS v1.0, corrections, series, home cap (P2.7 to P2.14, P2.17) | Done | `build_trackers.py`, `build_message_references.py`, `build_qsbs_spec.py`, `corrections_and_trust.py`, `build_research_series.py` | Submit QSBS v1.0 to FINOS WG |
-| Manifest, mobile Lighthouse, scorecard gate, page weight < 45 KiB, provenance (P1.7, P1.11 to P1.16, P1.24, P1.25) | Done | `write_manifest.py`, `lighthouserc.mobile.json`, `quality_scorecard.py` (9.44 / 10), `pageweight.py` (23.94 KiB gz max), `ci.yml` | Monitor mobile scores on `main` |
-| External console, human tests, and upstream suite container (P0.1, P0.8, P1.10, P1.21, P1.22, P1.26 to P1.28, P2.3, P2.15, P2.16) | Partial | Runbooks, scripts, baseline files, and governance files committed | Owner console actions, GSC CSV export, human sessions, and `iso20022-mcp` Dockerfile |
+| Manifest, mobile Lighthouse, scorecard gate, page weight < 45 KiB p95, provenance (P1.7, P1.11 to P1.16, P1.24, P1.25) | Done | `write_manifest.py`, `lighthouserc.mobile.json`, `quality_scorecard.py` (9.44 / 10), `pageweight.py --sample 0` (30.12 KiB gz p95), `ci.yml` | Monitor mobile scores and CrUX on `main` |
+| External console, human tests, and upstream suite container (P0.1, P0.8, P1.10, P1.21, P1.22, P1.26 to P1.28, P2.3, P2.15, P2.16) | Partial | Runbooks, protocols, submission spec, baseline files, and governance files committed | Owner console actions, human sessions, external submissions, and `iso20022-mcp` Dockerfile |
 
-**Next:** inspect the locally built `feat/v0.0.86` site on `http://127.0.0.1:8000`, open the single release PR `feat/v0.0.86`, and complete the owner console checks in `docs/seo-runbook.md` and `docs/WEBSITE-RUNBOOK.md`.
+**Next:** merge and release `feat/v0.0.90`, execute the remaining owner console checks in `docs/seo-runbook.md` and `docs/WEBSITE-RUNBOOK.md`, schedule the human audit sessions (`docs/audits/screen-reader-protocol.md`, `docs/audits/nav-tree-test-protocol.md`), and ship the upstream `iso20022-mcp` Dockerfile (`P2.3`).
 
 ### Earlier Status
 
@@ -108,15 +108,15 @@ Scored on 2026-12-27 from the repository gates and build outputs below (was 6.6 
 
 **Family.** `sebastienrousseau/sebastienrousseau.github.io` is the lead repository in this plan (section 12), alongside its Cloudflare Worker in `workers/` and the ISO 20022 MCP Suite product surfaces. The `ssg` compiler and `iso20022-mcp` Python packages have their own repositories.
 
-**The plan.** Plan 5 of 2026-12-21 updates Plan 4 (2026-12-10) after shipping `v0.0.80` to `v0.0.85` and implementing all remaining code-deliverable P0, P1, and P2 work on `feat/v0.0.86`. Forty-nine items are `Done`, two are `Dropped` (`Cut`), and twelve await owner console clicks, human testing sessions, or external repository/publication milestones.
+**The plan.** Plan 8 of 2026-12-28 updates Plan 7 (`v0.0.89`, 2026-12-27) after shipping `v0.0.80` through `v0.0.89` and closing the final three literal Plan 4 code bars on `feat/v0.0.90`. Forty-nine items are `Done`, two are `Dropped` (`Cut`), and twelve await owner console clicks, human testing sessions, or external repository/publication milestones.
 
 ### Drift Between the Plan and the Code
 
 | Plan Says | Code or Repository Says | Action |
 | --- | --- | --- |
-| Plan 4 said tags stopped at `v0.0.75` and `search-weekly.yml` had never run | Tags and releases reach `v0.0.85`, and `search-weekly.yml` has run weekly since 2026-12-11 | Resolved in Plan 5 status and item tables |
-| Plan 4 said `script-src` carried `'unsafe-inline'` and `/mcp/v1/` was REST-only | `workers/lang-router.js` omits `'unsafe-inline'` from `script-src` (`ADR-0017`) and `workers/mcp.js` serves JSON-RPC 2.0 at `POST /mcp` | Resolved by P1.4 and P2.4 on `feat/v0.0.86` |
-| Plan 4 said `docs/architecture.md` carried stale literal counts (`1,850 pages`) and in-repo `docs/IMPLEMENTATION-PLAN.md` lacked the 14-section template | `render_docs_facts.py` writes `project-docs/facts.json`, `docs/architecture.md` carries zero stale counts, and `check_plan.py` validates this file | Resolved by P1.2 and P1.15 on `feat/v0.0.86` |
+| Plan 4 said tags stopped at `v0.0.75` and `search-weekly.yml` had never run | Tags and releases reach `v0.0.89`, and `search-weekly.yml` has run weekly since 2026-12-11 | Resolved in Plans 5 to 8 status and item tables |
+| Plan 4 said `script-src` carried `'unsafe-inline'` and `/mcp/v1/` was REST-only | `workers/lang-router.js` omits `'unsafe-inline'` from `script-src` (`ADR-0017`) and `workers/mcp.js` serves JSON-RPC 2.0 at `POST /mcp` | Resolved by P1.4 and P2.4 (shipped in `v0.0.86`) |
+| Plan 4 said `docs/architecture.md` carried stale literal counts (`1,850 pages`) and in-repo `docs/IMPLEMENTATION-PLAN.md` lacked the 14-section template | `render_docs_facts.py` writes `project-docs/facts.json`, `README.md`/`ROADMAP.md`/`docs/architecture.md` carry zero stale counts, and `check_plan.py` validates this file | Resolved by P1.2 and P1.15 (shipped in `v0.0.86`..`v0.0.89`) |
 
 ## 4. Commercial Lens
 
@@ -167,19 +167,19 @@ Adoption figures were not independently audited across third-party benchmarks; c
 
 ## 5. Scored Audit
 
-Scores reflect repository gates and build verification on 2026-12-21 (`feat/v0.0.86` over `v0.0.85`). In accordance with the Repository Standard rubric, any category still awaiting external traffic windows, human usability sessions, or a second human maintainer is capped below 10.
+Scores reflect repository gates and build verification on 2026-12-28 (`feat/v0.0.90` over `v0.0.89`). In accordance with the Repository Standard rubric, any category still awaiting external traffic windows, human usability sessions, or a second human maintainer is capped below 10.
 
 ### Engineering Scorecard
 
 | Category | Current | Primary Bottleneck | Key Unlock to 10 |
 | --- | --- | --- | --- |
-| Architecture and Features | 8/10 | `build.sh` still orchestrates compensating post-build passes awaiting upstream `ssg` absorption (F28); English search impressions still recovering (F1) | Retire compensating passes as `ssg` absorbs them (P1.22) and sustain 28-day search recovery (P0.8, P0.15) |
+| Architecture and Features | 9/10 | `build.sh` still orchestrates 3 compensating `fix_*` passes awaiting upstream `ssg` absorption (F28); English search impressions still recovering (F1) | Retire compensating passes as `ssg` absorbs them (P1.22) and sustain 28-day search recovery (P0.8, P0.15) |
 | Performance and Resources | 8/10 | CrUX 28-day field telemetry awaits higher traffic volume (F16) | 28 consecutive days of live CrUX p75 LCP < 2.5 s and INP < 200 ms (P1.13) |
-| Security and Supply Chain | 9/10 | GitHub repository secret-scanning validity toggles require owner admin action (F12); single maintainer limits Scorecard Code-Review (F30) | Enable validity checks in repo settings (P1.10) and onboard second reviewer (P1.28) |
+| Security and Supply Chain | 9/10 | GitHub repository secret-scanning validity toggles require GitHub Secret Protection (F12); single maintainer limits Scorecard Code-Review (F30) | Enable validity checks when plan supports it (P1.10) and onboard second reviewer (P1.28) |
 | Verification and Reliability | 9/10 | Eight manual WCAG checks and quarterly NVDA + VoiceOver pass require human execution (F38) | Record dated NVDA and VoiceOver audit in `docs/audits/` (P1.27) |
-| Product, DX and Observability | 8/10 | Five-reader nav test (F39), 3-month AI prompt panel series (P2.16), and external spec/note citations (P2.11, P2.15) need calendar time and people | Complete P1.21, P1.26, P2.15, and three monthly AI panel runs (P2.16) |
+| Product, DX and Observability | 9/10 | Five-reader nav test (F39), 3-month AI prompt panel series (P2.16), upstream `iso20022-mcp` container (P2.3), and external spec/note citations (P2.11, P2.15) need calendar time and people | Complete P1.21, P1.26, P2.3, P2.15, and three monthly AI panel runs (P2.16) |
 
-### Architecture and Features 8 -> 10
+### Architecture and Features 9 -> 10
 
 **Strong.** Rust `ssg 0.0.77` + Skeletonic Core `v0.0.17`; five-language architecture (`ADR-0015`) with 30 retired locales answering `410 Gone`; single `BlogPosting` entity with `translationOfWork` (P1.30); 1200x630 PNG OG cards (P1.19); Markdown twins linked in `<head>` and `llms.txt` (P1.20); sessionless MCP JSON-RPC 2.0 at `POST /mcp` (P2.4); four standardized pillar hubs (P2.7), two 21-row open-data trackers (P2.8), 11 ISO 20022 message references (P2.9), QSBS v1.0 specification (P2.11), and quarterly research series + media kit (P2.14).
 
@@ -194,7 +194,7 @@ Scores reflect repository gates and build verification on 2026-12-21 (`feat/v0.0
 
 ### Performance and Resources 8 -> 10
 
-**Strong.** `pageweight_opt.py` merges JSON-LD into one `@graph` block per page and splits dated-article stylesheets to 23.94 KiB max gzipped HTML+CSS, well below the 45 KiB budget (P1.24); mobile `.offer-media` ordering (`order:1` under 960 px) and startup forced-reflow removal (`578846a`) and quote-free `<head>` comments (`1765a4a`) are synced from `ssg-themes` `themes/academic`; `lighthouserc.mobile.json` adds mobile Lighthouse CI budgets alongside desktop (P1.12); `verify_deploy.py --crux` checks origin field vitals cleanly (P1.13).
+**Strong.** `pageweight_opt.py` merges JSON-LD into one `@graph` block per page and splits dated-article stylesheets to 30.12 KiB p95 gzipped HTML+CSS across all 143 dated English articles, well below the 45 KiB p95 budget (`pageweight.py --sample 0`, P1.24); mobile `.offer-media` ordering (`order:1` under 960 px) and startup forced-reflow removal (`578846a`) and quote-free `<head>` comments (`1765a4a`) are synced from `ssg-themes` `themes/academic`; `lighthouserc.mobile.json` adds mobile Lighthouse CI budgets alongside desktop (P1.12); `verify_deploy.py --crux` checks origin field vitals cleanly (P1.13).
 
 **Blockers.**
 
@@ -229,7 +229,7 @@ Scores reflect repository gates and build verification on 2026-12-21 (`feat/v0.0
 
 **The 10/10 bar.** All automated gates green in < 25 minutes on `main` pushes plus a < 90-day dated screen-reader and manual WCAG audit record. **Gate:** `Build + smoke tests + partition`, `Reproducible build`, `pa11y` shards, and `Visual regression`.
 
-### Product, DX and Observability 8 -> 10
+### Product, DX and Observability 9 -> 10
 
 **Strong.** Weekly Search Console report active (P0.3); Formspree POST newsletter and Compliance Pack forms (P0.4, P2.2); `public/build-manifest.json` written every build and verified live (P1.11); Workers Logs enabled with structured JSON error/redirect lines (P1.3); 9 owned `alarm:<name>` workflows verified by `check_alarms.py` (P1.16); ISO 20022 MCP Tool Schema Explorer (87 tools, < 5 ms filter, P2.1), Compliance Pack PDF/JSON (P2.2), and AAA terminal theme (P2.6); `/editorial/#corrections` log and localised trust footer (P2.12); verified numbers linked to `/data/metrics-sources.json` (P2.10); home capped at <= 7 sections with "Get in touch" primary CTA (P2.17).
 
@@ -249,18 +249,19 @@ Scores reflect repository gates and build verification on 2026-12-21 (`feat/v0.0
 | C1 | Identity and README | 10 | README follows canonical layout with resolved badges (CI, Release, License, Scorecard, Python), ADR-0015 URL-freeze & indexing stability guarantees, and zero stale literal counts (`render_docs_facts.py` guards `README.md`, `ROADMAP.md`, and `docs/architecture.md`) | `test_architecture_doc_current.py` |
 | C2 | Documentation | 10 | Single `docs/IMPLEMENTATION-PLAN.md` passes `check_plan.py`; `docs/adr/README.md` indexes ADR-0001..0017; `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md`, `WEBSITE-RUNBOOK.md`, `seo-runbook.md`, and `schemas.md` synced to `project-docs/facts.json` | `check_plan.py`, `render_docs_facts.py --check`, and `audit_links.py --strict-internal` |
 | C3 | Build and Install UX | 9 | `make bootstrap` and `make verify` mirror CI (`test_make_verify.py`) with pinned `ssg 0.0.77` and zero inline Python in `build.sh` (`test_build_sh_has_no_inline_python`); remaining `fix_*` passes await upstream `ssg` releases beyond `0.0.77` (P1.22) | `Static analysis`, `test_make_verify.py`, `test_build_sh_has_no_inline_python`, and `Build` |
-| C4 | Releases and Pre-built Binaries | 9 | Signed tags and releases through `v0.0.88` (`v0.0.89` prepared); `verify-release-versions.sh --max-untagged-hours 24` + `alarm:release-drift` in `release-drift.yml`; `build-manifest.json` attested | `release-drift.yml` and `ci.yml` `finalise` |
+| C4 | Releases and Pre-built Binaries | 9 | Signed tags and releases through `v0.0.89` (`v0.0.90` prepared); `verify-release-versions.sh --max-untagged-hours 24` + `alarm:release-drift` in `release-drift.yml`; `build-manifest.json` attested | `release-drift.yml` and `ci.yml` `finalise` |
 | C5 | Packaging and Distribution | n/a | Static research website ships no installable library package; excluded from mean | None |
 | C6 | Quality Gates in CI | 9 | 100.00 % `scripts/` coverage, 100 % Worker/JS core coverage, single-rebuild `reproducible` job, `quality_scorecard.py` gate, `pageweight.py --sample 0`, `test_conversion_forms.py`, `check_ci_duration.py`, non-mutating `public/` clone | Branch protection required checks |
 | C7 | Supply Chain and Security | 9 | Worker deployed from CI (`ADR-0016`), hash-strict `script-src` (`ADR-0017`), `audit-locks.sh`, Dependabot across every manifest, CycloneDX SBOM + SLSA provenance; GitHub REST API ignores `secret_scanning_validity_checks` on personal public repos without GHAS (P1.10) | `workers.yml`, `Static analysis`, `scorecard.yml` |
-| C8 | Community and Governance | 7 | `MAINTAINERS.md` and `.github/CODEOWNERS` committed alongside `GOVERNANCE.md`; single human maintainer (0 required review approvals until second maintainer joins) | `check_naming_conventions.py` and `dco.yml` |
+| C8 | Community and Governance | 7 | `MAINTAINERS.md`, `.github/CODEOWNERS`, `.github/ISSUE_TEMPLATE/content_correction.md`, and `.github/ISSUE_TEMPLATE/translation_error.md` committed alongside `GOVERNANCE.md`; single human maintainer (0 required review approvals until second maintainer joins) | `check_naming_conventions.py` and `dco.yml` |
 |  | **Average** | **9.0** | Mean of C1..C4 and C6..C8 (63 / 7 = 9.0; C5 excluded) |  |
 
 ### Score History
 
 | Date | Engineering | Repository | Change and Reason |
 | --- | --- | --- | --- |
-| 2026-12-27 | 8.8 | 9.0 | Plan 7 (`feat/v0.0.89`): extracted all inline Python from `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), ingested live 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml` (143/143 decided), verified 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and shipped `spec/finos-qsbs-submission.md` and human audit protocols |
+| 2026-12-28 | 8.8 | 9.0 | Plan 8 (`feat/v0.0.90`): closed the final three literal Plan 4 code bars (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer site-footer CTA gating in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages) and synchronised all plan prose to `v0.0.89`/`feat/v0.0.90` |
+| 2026-12-27 | 8.8 | 9.0 | Plan 7 (`v0.0.89`): extracted all inline Python from `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), ingested live 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml` (143/143 decided), verified 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and shipped `spec/finos-qsbs-submission.md` and human audit protocols |
 | 2026-12-27 | 8.6 | 8.9 | Re-scored on `feat/v0.0.88` over `504514d8f6`: C1 & C2 reach 10/10 (`README.md`, `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md` synced and literal-guarded); wired full-corpus `pageweight --sample 0`, `test_conversion_forms.py` + footer newsletter dedupe, `check_edge_probes.py`, `check_ci_duration.py`, `check_alarms.py --emit-issue`, `verify_deploy.py --crux`, weekly `events_report.py`, live 40d AI panel & `articles_signed` parity, 90d WCAG manual audit freshness gate, and `Makefile`/`ci.yml` mirror test |
 | 2026-12-21 | 8.4 | 8.4 | Re-scored after `v0.0.80`..`v0.0.85` and `feat/v0.0.86`: 49 of 63 items Done, 100 % `scripts/` and Worker coverage, strict `script-src`, `/mcp` JSON-RPC, MCP Explorer + Compliance Pack, trackers, 11 message refs, QSBS v1.0 spec, OG cards, Markdown twins, article weight < 45 KiB, and `build-manifest.json` provenance |
 | 2026-12-09 | 6.6 | 6.4 | Plan 3 template mapping of 2026-11-29 scores (6, 7, 7, 8, 5) |
@@ -383,7 +384,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against Plan 4, and c
 | P1.15 Derived numbers in documents (WP-S5.1) | Kept | Done | `scripts/dev/render_docs_facts.py` writes `project-docs/facts.json`; stale counts removed from `docs/architecture.md` | Done 2026-12-21 (`test_architecture_doc_current.py`) |
 | P1.16 Alarms with owners (WP-S7.5) | Kept | Done | 9 `alarm:<name>` rows in `docs/operations/README.md` verified by `scripts/dev/check_alarms.py --verify-docs` | Done 2026-12-21 (`check_alarms.py`) |
 | P1.17 Review the indexed locales (WP-N5) | Modified | Done | French reviewed end-to-end (`reviewed: true`); `de`, `es`, `ja` `noindex`; gated by `test_indexed_locales_reviewed.py` | Done 2026-12-21 (`test_indexed_locales_reviewed.py`) |
-| P1.18 Title and description lengths (WP-SEO1) | Kept | Done | `<title>` reads `seo_title`; `check_unique_titles.py` enforces <= 70-char titles and 70-160-char descriptions | Done 2026-12-18 (`v0.0.85`) |
+| P1.18 Title and description lengths (WP-SEO1) | Kept | Done | `<title>` reads `seo_title`; `check_unique_titles.py`, `preflight_article.py`, and `test_gsc_bing_ahrefs_zero_issues.py` enforce <= 60-char titles and 70-160-char descriptions | Done 2026-12-18 (`v0.0.85`), tightened to <= 60 in `v0.0.90` |
 | P1.19 Generated social cards (WP-SEO2) | Kept | Done | Pure-Python 1200x630 PNG social cards generated under `/_og/` by `scripts/postbuild/og_cards.py` | Done 2026-12-21 (`tests/validation/test_og_cards.py`) |
 | P1.20 Markdown twins (WP-SEO3) | Kept | Done | `scripts/postbuild/markdown_twins.py` writes `index.md` twins, `<head>` alternate links, and `llms.txt` index | Done 2026-12-21 (`tests/validation/test_markdown_twins.py`) |
 | P1.21 Console actions (WP-P1) | Modified | Partial | `docs/WEBSITE-RUNBOOK.md` and `docs/seo-runbook.md` committed; owner Google, Bing, and Cloudflare console clicks remain | Owner dates each console step in `docs/seo-runbook.md` |
@@ -464,7 +465,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against Plan 4, and c
 #### P1.10. Secret-Scanning Validity Checks (WP-S3.6)
 
 - **Problem:** F12. GitHub secret-scanning validity checks and non-provider patterns are disabled in repository settings.
-- **Change:** Owner enables both flags via GitHub Settings -> Code security or the `gh api -X PATCH` step in the `v0.0.86` handover script.
+- **Change:** Owner enables both flags via GitHub Settings -> Code security when GitHub Secret Protection is available on the repository plan.
 - **Files:** GitHub repository settings (`security_and_analysis`).
 - **Interface:** `secret_scanning_validity_checks` and `secret_scanning_non_provider_patterns`.
 - **Test first:** `gh api repos/sebastienrousseau/sebastienrousseau.github.io --jq .security_and_analysis` shows `disabled`.
@@ -596,10 +597,11 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against Plan 4, and c
 | Release | Phase | Items | Breaking | Categories Lifted | Target |
 | --- | --- | --- | --- | --- | --- |
 | `v0.0.75` to `v0.0.85` (shipped) | P0, P1 | P0.2, P0.3, P0.4, P0.6, P0.7, P0.10, P0.11, P1.1, P1.5, P1.6, P1.8, P1.9, P1.18, P1.23, P1.30 | 30 retired locales answer `410 Gone` (`ADR-0015`) | C4, C6, C7, C11, C12, C13 | Shipped 2026-12-02 to 2026-12-18 |
-| `v0.0.86` (`feat/v0.0.86`) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C4, C6, C7, C8, C9, C11, C12, C13, C14 | 2026-12-21 |
-| `v0.0.87+` and owner operations | P0, P1, P2 | P0.1, P0.8, P0.15, P1.10, P1.21, P1.22, P1.26, P1.27, P1.28, P1.31, P2.3, P2.15, P2.16 | No | C3, C7, C8, C10, C11, C12, C14 | 2027-01 to 2027-03 |
+| `v0.0.86` to `v0.0.89` (shipped) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C3, C4, C6, C7, C8, C9, C11, C12, C13, C14 | Shipped 2026-12-21 to 2026-12-28 |
+| `v0.0.90` (`feat/v0.0.90`) | P1 | Tightened `TITLE_MAX = 60` across all 471 indexed pages, added `.github/ISSUE_TEMPLATE/translation_error.md`, extended `test_conversion_forms.py` with paired human + developer CTA gating | No | C8, C11, C12 | 2026-12-28 |
+| `v0.0.91+` and owner operations | P0, P1, P2 | P0.1, P0.8, P0.15, P1.10, P1.21, P1.22, P1.26, P1.27, P1.28, P1.31, P2.3, P2.15, P2.16 | No | C3, C7, C8, C10, C11, C12, C14 | 2027-01 to 2027-03 |
 
-**This week:** preview `feat/v0.0.86` locally, merge `feat/v0.0.86` and tag `v0.0.86`, run the GitHub settings / console steps (P0.1, P1.10, P1.21, P1.31), and export the two Search Console CSVs for `content_audit.py` (P0.8).
+**This week:** merge and release `feat/v0.0.90`, complete the remaining owner console steps (P0.1, P1.21, P1.31), submit the FINOS QSBS package (`spec/finos-qsbs-submission.md`) and KyberLib arXiv tarball (P2.15), and run the human audit protocols (P1.26, P1.27).
 
 ## 8. Risks and Trade-offs
 
@@ -634,29 +636,29 @@ The plan is complete when:
 
 ## 11. Method and Evidence
 
-**Read:** Plan 4 artifact (`https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`) and in-repo `docs/IMPLEMENTATION-PLAN.md`; `AGENTS.md`, `~/Code/AGENTS.md`, `~/Code/WEBSITE-STANDARD.md`, `~/Code/IMPLEMENTATION-PLAN-TEMPLATE.md`; `CHANGELOG.md` (`v0.0.83`..`v0.0.85`), `docs/adr/0015-url-freeze-and-english-only-index.md`, `build.sh`, `Makefile`, `.github/workflows/{ci,workers,lighthouse,release-drift,search-weekly}.yml`, `workers/{lang-router,mcp,wrangler}.*`, and `/Users/seb/Code/Public/Python/iso20022-mcp`, at `235d3e413c` on 2026-12-21. **Not done:** no live production deploy or owner browser console actions were executed during local branch preparation (`feat/v0.0.86`).
+**Read:** Plan 4 artifact (`https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`) and in-repo `docs/IMPLEMENTATION-PLAN.md`; `AGENTS.md`, `~/Code/AGENTS.md`, `~/Code/WEBSITE-STANDARD.md`, `~/Code/IMPLEMENTATION-PLAN-TEMPLATE.md`; `CHANGELOG.md` (`v0.0.83`..`v0.0.89`), `docs/adr/0015-url-freeze-and-english-only-index.md`, `build.sh`, `Makefile`, `.github/workflows/{ci,workers,lighthouse,release-drift,search-weekly}.yml`, `workers/{lang-router,mcp,wrangler}.*`, and `iso20022-mcp`, re-verified at `5c143ed4f2` (`v0.0.89`) on 2026-12-28. **Not done:** owner browser console actions, human usability/screen-reader sessions, and upstream repository releases remain outside this repository's local build scope.
 
 | Command | Result | Date |
 | --- | --- | --- |
-| `gh api repos/sebastienrousseau/sebastienrousseau.github.io/{dependabot,code-scanning,secret-scanning}/alerts?state=open` | `0`, `0`, `0` open alerts; `0` open PRs; `0` open issues | 2026-12-21 |
-| `ssg --version` and `shasum -a 256 assets/css/skeletonic-core.min.css` | `ssg 0.0.77`; Skeletonic Core matches `skeletonic-stylus v0.0.17` release (`cab5b7bd...`) | 2026-12-21 |
-| `make lint` and `make typecheck` | Ruff check/format clean across 511 files; Radon complexity allowlist empty (0 functions >= C); strict `mypy` clean across 94 files | 2026-12-21 |
-| `node --test --experimental-test-coverage` across `workers/*.js` and `assets/js/mcp-explorer/mcp-explorer-core.js` | 100.00 % line, 100.00 % branch, 100.00 % function coverage across all Worker and JS core suites | 2026-12-21 |
-| `python3 scripts/dev/check_plan.py docs/IMPLEMENTATION-PLAN.md` | `follows the template` (exit 0) | 2026-12-21 |
+| `gh api repos/sebastienrousseau/sebastienrousseau.github.io/{dependabot,code-scanning,secret-scanning}/alerts?state=open` | `0`, `0`, `0` open alerts; `0` open PRs; `0` open issues | 2026-12-28 |
+| `ssg --version` and `shasum -a 256 assets/css/skeletonic-core.min.css` | `ssg 0.0.77`; Skeletonic Core matches `skeletonic-stylus v0.0.17` release (`cab5b7bd...`) | 2026-12-28 |
+| `ruff check scripts/ tests/`, `bash scripts/typecheck.sh`, `bash scripts/dev/check-complexity.sh` | Ruff check/format clean; Radon complexity allowlist empty (0 functions >= C); strict `mypy` clean | 2026-12-28 |
+| `node --test --experimental-test-coverage` across `workers/*.js` and `assets/js/mcp-explorer/mcp-explorer-core.js` | 100.00 % line, 100.00 % branch, 100.00 % function coverage across all Worker and JS core suites | 2026-12-28 |
+| `python3 scripts/dev/check_plan.py docs/IMPLEMENTATION-PLAN.md` | `follows the template` (exit 0) | 2026-12-28 |
 
 ## 12. Family Members
 
 | Repository | Role | Latest Release | Plan Coverage |
 | --- | --- | --- | --- |
-| `sebastienrousseau/sebastienrousseau.github.io` | Lead (static research platform, Cloudflare Workers in `workers/`, and ISO 20022 MCP Suite product surfaces) | `v0.0.85` (2026-12-18); `feat/v0.0.86` prepared | This plan |
+| `sebastienrousseau/sebastienrousseau.github.io` | Lead (static research platform, Cloudflare Workers in `workers/`, and ISO 20022 MCP Suite product surfaces) | `v0.0.89` (2026-12-28); `feat/v0.0.90` prepared | This plan |
 
 Related repositories outside this plan's release cadence: `sebastienrousseau/static-site-generator` (`ssg 0.0.77`, governed by the `ssg` Implementation Plan), `sebastienrousseau/skeletonic-stylus` (`v0.0.17`), `sebastienrousseau/ssg-themes.github.io` (`ADR-0014`), and `sebastienrousseau/iso20022-mcp` (blocks P2.3 container strip).
 
 ## 13. Sources
 
-Repository facts verified on 2026-12-21 at `235d3e413c` (`v0.0.85`) and `feat/v0.0.86`.
+Repository facts verified on 2026-12-28 at `5c143ed4f2` (`v0.0.89`) and `feat/v0.0.90`.
 
-- **Verified** Plan 4 canonical Claude artifact, [https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) (extracted in full 2026-12-21).
+- **Verified** Plan 4 canonical Claude artifact, [https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) (re-verified live 2026-12-28).
 - **Read** `sebastienrousseau.com` 10/10 UX, CRO and WCAG 2.2 Implementation Plan, [https://claude.ai/artifact/VocXKZacvJYYrkUS2LTy7A](https://claude.ai/artifact/VocXKZacvJYYrkUS2LTy7A).
 - **Read** Homepage 10/10: SEO and AI Search Implementation Plan, [https://claude.ai/artifact/9bL4sqWZDfJgvEZdDBQbTg](https://claude.ai/artifact/9bL4sqWZDfJgvEZdDBQbTg).
 - **Read** `sebastienrousseau.com` Pipeline Audit, [https://claude.ai/artifact/PC9X5QMG8fSWEcGn4DwDP6](https://claude.ai/artifact/PC9X5QMG8fSWEcGn4DwDP6).
@@ -676,4 +678,5 @@ Repository facts verified on 2026-12-21 at `235d3e413c` (`v0.0.85`) and `feat/v0
 | 4 | 2026-12-10 | Added live index audit findings F47 to F55, D28, and search-recovery items P0.10 to P0.15, P1.30, and P1.31 |
 | 5 | 2026-12-21 | Re-verified at `235d3e413c` (`v0.0.85`) and implemented all remaining code-deliverable P0, P1, and P2 items on `feat/v0.0.86` (49 Done, 2 Dropped, 12 external/owner items); Engineering and Repository averages lifted to 8.4 |
 | 6 | 2026-12-27 | Audited `504514d8f6` (`v0.0.88`) against every 10/10 bar and closed remaining doc, Makefile/CI parity, full-corpus pageweight, CrUX/edge/CI-duration probe, `alarm:<name>` workflow wiring, duplicate-email-form, and freshness-gate gaps on PR #624; Engineering lifted to 8.6 and Repository Standard to 8.9 |
-| 7 | 2026-12-27 | Completed all remaining code-deliverable items on `feat/v0.0.89`: zero inline Python in `build.sh`, live 28-day Search Console impression ingestion into `_data/editorial/audit-2026-12.yml`, 9 live-verified Cloudflare zone controls, FINOS submission package, and human audit protocols; Engineering lifted to 8.8 and Repository Standard to 9.0 |
+| 7 | 2026-12-27 | Completed all remaining code-deliverable items on `v0.0.89`: zero inline Python in `build.sh`, live 28-day Search Console impression ingestion into `_data/editorial/audit-2026-12.yml`, 9 live-verified Cloudflare zone controls, FINOS submission package, and human audit protocols; Engineering lifted to 8.8 and Repository Standard to 9.0 |
+| 8 | 2026-12-28 | Closed the final three literal Plan 4 code bars on `feat/v0.0.90` (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer site-footer CTA gating in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages) and cleaned up remaining Plan 5 (`v0.0.86`) middle-section prose |

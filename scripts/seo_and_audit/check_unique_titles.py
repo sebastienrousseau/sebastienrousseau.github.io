@@ -45,7 +45,7 @@ _CANON_RE = re.compile(
     re.IGNORECASE,
 )
 _BASE_URL = "https://sebastienrousseau.com"
-TITLE_MAX = 70
+TITLE_MAX = 60
 DESC_MIN = 70
 DESC_MAX = 160
 _NON_EN_LOCALES: frozenset[str] = frozenset(

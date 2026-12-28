@@ -1,6 +1,6 @@
 {
   "suite": {
-    "title": "Suite logicielle d'IA d'entreprise pour la banque et les paiements",
+    "title": "Suite IA d'entreprise pour la banque et les paiements",
     "subtitle": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau.",
     "description": "Suite logicielle d'IA pour la banque et les paiements : la suite ISO 20022 MCP aide les agents IA à créer, vérifier et expliquer des messages de paiement.",
     "keywords": "logiciel bancaire IA, suite logicielle de paiement, ISO 20022 MCP, serveur MCP, agents IA bancaires"
@@ -31,7 +31,7 @@
     "keywords": "publications, articles, rapports, recherche, ISO 20022, IA, cryptographie post-quantique"
   },
   "projects": {
-    "title": "Open source bancaire : bibliothèques ISO 20022 et post-quantiques",
+    "title": "Open source bancaire : ISO 20022 et post-quantique",
     "subtitle": "Projets open source en Python, Rust et JavaScript pour l'avenir de la finance.",
     "description": "Bibliothèques open source Python et Rust pour les paiements ISO 20022, la cryptographie post-quantique et les données financières. Apache-2.0 ou MIT, gratuites.",
     "keywords": "projets open source, Python, Rust, paiements, ISO 20022, cryptographie post-quantique"
@@ -70,7 +70,7 @@
     "keywords": "politique de confidentialité, UK GDPR, PECR, formulaire de contact, Formspree, reCAPTCHA, comptages anonymes, cookies, stockage local, droits sur les données, Information Commissioner's Office"
   },
   "terms": {
-    "title": "Conditions générales d'utilisation du site, Sebastien Rousseau",
+    "title": "Conditions générales d'utilisation · Sebastien Rousseau",
     "subtitle": "Les conditions qui s'appliquent lorsque vous utilisez ce site et son contenu.",
     "description": "En accédant à ce site, vous reconnaissez et acceptez d'être lié par les présentes conditions générales d'utilisation et par les lois et règlements applicables.",
     "keywords": "conditions d'utilisation, mentions légales, propriété intellectuelle, droit d'auteur, limitation de responsabilité"
@@ -127,7 +127,7 @@
     "keywords": "recherche, recherche sur le site, recherche plein texte, articles, publications, études de cas, banque, paiements, cryptographie post-quantique, ISO 20022"
   },
   "iso20022-mcp": {
-    "title": "Suite ISO 20022 MCP : des paiements bancaires par agents d'IA",
+    "title": "Suite ISO 20022 MCP : paiements bancaires par agents IA",
     "description": "La couche ISO 20022 ouverte pour les agents d'IA : neuf serveurs MCP pour générer, valider, rapprocher et régler des paiements bancaires. Apache-2.0, sur PyPI.",
     "keywords": "ISO 20022 MCP, Model Context Protocol, paiements par agents d'IA, pain.001, pacs.008, camt.053, rapprochement, AP2, x402, paiements agentiques, fintech"
   },
@@ -180,14 +180,14 @@
     "hero_alt": "Champ lumineux bleu abstrait, symbole de la cryptographie post-quantique pour les systèmes financiers."
   },
   "resources-pacs008-checklist": {
-    "title": "Migration des adresses structurées pacs.008 : liste de contrôle PDF",
+    "title": "Adresses structurées pacs.008 : liste de contrôle PDF",
     "h1": "Liste de contrôle pacs.008 : adresses structurées",
     "subtitle": "23 points de contrôle sur l'adresse structurée avant l'échéance SWIFT CBPR+ de novembre 2026.",
     "description": "PDF gratuit : 23 points de contrôle pour migrer vers l'adresse structurée avant l'échéance pacs.008 de novembre 2026. Fondé sur l'EPAA, SWIFT et CBPR+.",
     "keywords": "ISO 20022, pacs.008, adresse structurée, CBPR+, SWIFT, liste de contrôle de migration, échéance de novembre 2026, paiements de gros montant"
   },
   "resources-quantum-safe-readiness-checklist": {
-    "title": "Préparation quantique des acteurs du paiement : liste de contrôle PDF",
+    "title": "Préparation quantique paiements : liste de contrôle PDF",
     "h1": "Liste de contrôle : préparation post-quantique",
     "subtitle": "20 étapes de la prise de conscience à l'action, d'après le livre blanc de l'EPAA de novembre 2026 sur la préparation quantique.",
     "description": "PDF gratuit : 20 étapes pour évaluer la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",

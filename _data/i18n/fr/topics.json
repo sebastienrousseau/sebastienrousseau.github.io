@@ -13,7 +13,7 @@
     "lede": "IA générative, LLM multimodaux et modèles vocaux : comment ils transforment les opérations bancaires, le service client et l'ingénierie produit."
   },
   "rust-open-source": {
-    "title": "Logiciels libres et outils de développement",
+    "title": "Open source et outils de développement",
     "lede": "Bibliothèques libres, infrastructures et outils de développement : cryptographie Rust, génération HTML accessible et postes de travail sécurisés."
   },
   "blockchain-digital-assets": {
@@ -41,11 +41,11 @@
     "lede": "Dépôts tokenisés, fonds monétaires, MNBC de gros, BRSRV et BSTBL de BlackRock, GENIUS Act : la monnaie programmable au sein de bilans régulés."
   },
   "generative-ai-llms": {
-    "title": "IA générative et grands modèles de langage",
+    "title": "IA générative et grands modèles (LLM)",
     "lede": "Modèles de fondation et multimodaux (Gemini, Gemma, Mistral, MM1), ingénierie des invites et modèles ouverts : ce que les banques bâtissent sur leurs données."
   },
   "voice-speech-ai": {
-    "title": "IA vocale et reconnaissance de la parole",
+    "title": "IA vocale et reconnaissance vocale",
     "lede": "Clonage vocal, reconnaissance de la parole en temps réel avec Whisper, assistants vocaux pour dirigeants et intelligence audio au service de la banque privée."
   },
   "ai-governance-regulation": {

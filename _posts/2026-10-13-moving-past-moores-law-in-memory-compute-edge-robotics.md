@@ -44,7 +44,7 @@ tags: "edge-computing, platform engineering, operational-resilience, technology-
 topic_clusters: "physical-ai-robotics"
 theme-color: "0, 67, 165"
 title: "Moving Past Moore's Law: In-Memory Compute Architecture and Modular Chiplets for Edge Robotics"
-seo_title: "Beyond Moore's Law: In-Memory Compute and Chiplets for Robotics"
+seo_title: "Beyond Moore's Law: In-Memory Compute for Edge Robotics"
 url: "https://sebastienrousseau.com/2026-10-13-moving-past-moores-law-in-memory-compute-edge-robotics"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
