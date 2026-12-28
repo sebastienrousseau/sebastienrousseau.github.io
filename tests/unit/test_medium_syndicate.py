@@ -5,11 +5,34 @@
 
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
 
 import medium_syndicate as ms
 import pytest
+
+# Every story ID the recording tests below treat as published.
+_PUBLISHED = ("a1b2c3d4e5f6", "abcdef012345", "112233445566")
+
+
+def _feed(*ids: str) -> str:
+    return "".join(
+        f'<item><guid isPermaLink="false">https://medium.com/p/{i}</guid></item>' for i in ids
+    )
+
+
+@pytest.fixture(autouse=True)
+def feed_urls(monkeypatch: pytest.MonkeyPatch) -> list[str]:
+    """Serve a canned feed, so no test reaches Medium; returns the URLs asked for."""
+    urls: list[str] = []
+
+    def read(url: str) -> str:
+        urls.append(url)
+        return _feed(*_PUBLISHED)
+
+    monkeypatch.setattr(ms, "_read_feed", read)
+    return urls
 
 
 def _seed_medium_repo(tmp_path: Path) -> tuple[Path, Path]:
@@ -231,3 +254,83 @@ def test_lead_block_keeps_tldr_takeaways_and_code() -> None:
         "**TL;DR.** Uses `epsilon < eta` & more.\n\n"
         "## Key takeaways\n\n- **One.** First.\n- **Two.** Second."
     )
+
+
+def _publications(root: Path) -> str:
+    return (root / "_data" / "medium" / "publications.json").read_text(encoding="utf-8")
+
+
+def test_record_refuses_a_story_that_is_still_a_draft(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Regression: draft b7307bb6d578 was recorded and linked on 2026-12-28."""
+    root, post = _seed_medium_repo(tmp_path)
+    before = _publications(root)
+    args = ["record", post.stem, "--id", "b7307bb6d578", "--root", str(root), "--no-refresh"]
+    assert ms.main(args) == 1
+    assert "b7307bb6d578 is not in https://medium.com/feed/" in capsys.readouterr().err
+    assert _publications(root) == before
+
+
+@pytest.mark.parametrize(
+    ("publication", "feed"),
+    [
+        ("quantum", "https://medium.com/feed/banking-on-quantum"),
+        ("ai", "https://medium.com/feed/banking-on-ai"),
+        ("profile", "https://medium.com/feed/@BankingOnQuantum"),
+        ("generative-ai", "https://medium.com/feed/@BankingOnQuantum"),
+    ],
+)
+def test_record_reads_the_feed_of_the_target_publication(
+    tmp_path: Path, feed_urls: list[str], publication: str, feed: str
+) -> None:
+    root, post = _seed_medium_repo(tmp_path)
+    ms.record_medium_story(
+        post.stem, "a1b2c3d4e5f6", publication, root=root, refresh_listings=False
+    )
+    assert feed_urls == [feed]
+
+
+def test_record_fails_closed_when_the_feed_cannot_be_read(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    root, post = _seed_medium_repo(tmp_path)
+    before = _publications(root)
+
+    def unreadable(url: str) -> str:
+        raise OSError("HTTP Error 403: Forbidden")
+
+    monkeypatch.setattr(ms, "_read_feed", unreadable)
+    with pytest.raises(ValueError, match=r"cannot confirm .* 403"):
+        ms.record_medium_story(post.stem, "a1b2c3d4e5f6", root=root, refresh_listings=False)
+    assert _publications(root) == before
+
+
+@pytest.mark.parametrize(("live_from", "checked"), [("2026-12-29", False), ("2026-12-28", True)])
+def test_only_a_story_scheduled_for_a_later_day_skips_the_check(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    feed_urls: list[str],
+    live_from: str,
+    checked: bool,
+) -> None:
+    monkeypatch.setenv("SOURCE_DATE_EPOCH", "1798459200")  # 2026-12-28T12:00:00Z
+    root, post = _seed_medium_repo(tmp_path)
+    ms.record_medium_story(
+        post.stem, "a1b2c3d4e5f6", live_from=live_from, root=root, refresh_listings=False
+    )
+    assert bool(feed_urls) is checked
+
+
+def test_read_feed_names_a_client(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Medium answers 403 to urllib's default User-Agent."""
+    monkeypatch.undo()
+    seen: list[ms.urllib.request.Request] = []
+
+    def opened(request: ms.urllib.request.Request, timeout: float) -> io.BytesIO:
+        seen.append(request)
+        return io.BytesIO(_feed("a1b2c3d4e5f6").encode())
+
+    monkeypatch.setattr(ms.urllib.request, "urlopen", opened)
+    assert "a1b2c3d4e5f6" in ms._read_feed("https://medium.com/feed/banking-on-ai")
+    assert seen[0].get_header("User-agent") == ms.USER_AGENT

@@ -9,7 +9,8 @@ Exports clean Medium-ready Markdown for an English `_posts/<slug>.md` article
 Medium-native structured callouts so raw Mermaid syntax never renders on
 Medium, selecting the canonical Medium publication and 5 fixed topics, and
 emitting the exact trailing-slash canonical link) and records 12-hex Medium
-story IDs in `_data/medium/publications.json`.
+story IDs in `_data/medium/publications.json`, once Medium's own feed shows
+the story is published: a draft has an ID too, but its link answers nobody.
 """
 
 from __future__ import annotations
@@ -30,15 +31,23 @@ import json
 import re
 import subprocess
 import sys
+import urllib.request
+from datetime import date
 from pathlib import Path
 from typing import Any, NamedTuple
 
 import _medium
 import medium_canonicals as mc
+from _build_clock import build_today
 from _core import parse_frontmatter
 
 ROOT = _ROOT
 BASE_URL = "https://sebastienrousseau.com"
+FEED_URL = "https://medium.com/feed/{source}"
+# Lists every story of the author, whichever publication holds it.
+AUTHOR_FEED = "@BankingOnQuantum"
+# Medium answers 403 to urllib's default User-Agent.
+USER_AGENT = "sebastienrousseau.github.io"
 
 PUBLICATION_META: dict[str, tuple[str, tuple[str, ...]]] = {
     "quantum": (
@@ -291,6 +300,46 @@ def export_medium_package(en_path: Path, *, base_url: str = BASE_URL) -> MediumP
     return MediumPackage(slug, canonical_url, pub_key, pub_name, topics, headlines, markdown)
 
 
+def _read_feed(url: str) -> str:
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        body: bytes = response.read()
+    return body.decode("utf-8")
+
+
+def _require_published(story_id: str, publication: str, publications: dict[str, Any]) -> None:
+    """Raise ValueError unless Medium's feed lists the story in its publication.
+
+    Story pages answer 403 to scripts whether or not the story exists, so the
+    feed is the evidence: it holds the 10 latest published stories and never a
+    draft. An unreadable feed confirms nothing, so it refuses too.
+    """
+    source = publications.get(publication, {}).get("slug", AUTHOR_FEED)
+    feed = FEED_URL.format(source=source)
+    try:
+        listed = f"/p/{story_id}</guid>" in _read_feed(feed)
+    except OSError as exc:
+        raise ValueError(f"cannot confirm story {story_id} is published: {feed}: {exc}") from exc
+    if not listed:
+        raise ValueError(
+            f"story {story_id} is not in {feed}: it is a draft, sits in another publication, "
+            "or is older than the 10 stories listed. Just published? Retry in a few minutes"
+        )
+
+
+def _scheduled(entry: dict[str, str]) -> bool:
+    """True when Medium publishes the story on a later day than today."""
+    return "live_from" in entry and date.fromisoformat(entry["live_from"]) > build_today()
+
+
+def _publication_of(post_path: Path) -> str:
+    """The publication an article belongs in, from its tags and title."""
+    fm: dict[str, str] = (
+        parse_frontmatter(post_path.read_text(encoding="utf-8"))[0] if post_path.is_file() else {}
+    )
+    return classify_publication(f"{fm.get('tags', '')} {fm.get('title', '')}")
+
+
 def record_medium_story(
     slug: str,
     story_id: str,
@@ -300,25 +349,24 @@ def record_medium_story(
     root: Path = ROOT,
     refresh_listings: bool = True,
 ) -> dict[str, str]:
-    """Record or update a Medium story mapping in `_data/medium/publications.json`."""
+    """Record or update a Medium story mapping in `_data/medium/publications.json`.
+
+    The story must be published, unless `live_from` schedules it for a later
+    day: the build holds such a link back until then.
+    """
     clean_slug = slug.removesuffix(".md").strip("/")
     post_path = root / "_posts" / f"{clean_slug}.md"
     pub_file = root / "_data" / "medium" / "publications.json"
     original_bytes = pub_file.read_text(encoding="utf-8")
     payload: dict[str, Any] = json.loads(original_bytes)
 
-    resolved_pub = publication
-    if not resolved_pub:
-        fm: dict[str, str] = (
-            parse_frontmatter(post_path.read_text(encoding="utf-8"))[0]
-            if post_path.is_file()
-            else {}
-        )
-        resolved_pub = classify_publication(f"{fm.get('tags', '')} {fm.get('title', '')}")
-
+    resolved_pub = publication or _publication_of(post_path)
     entry: dict[str, str] = {"publication": resolved_pub, "id": story_id.strip()}
     if live_from:
         entry["live_from"] = live_from.strip()
+    # A malformed ID is left to the audit below, which names the problem.
+    if mc.STORY_ID_RE.match(entry["id"]) and not _scheduled(entry):
+        _require_published(entry["id"], resolved_pub, payload["publications"])
 
     stories = dict(payload.get("stories") or {})
     stories[clean_slug] = dict(sorted(entry.items()))
