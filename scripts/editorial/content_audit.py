@@ -155,16 +155,36 @@ def _slug_from_url(raw_url: str) -> str:
     return path
 
 
+_URL_COLS = ("Top pages", "URL", "Page", "url")
+_IMP_COLS = ("Impressions", "impressions")
+
+
+def _first_nonempty(row: dict[str, Any], keys: tuple[str, ...], default: str = "") -> str:
+    for key in keys:
+        val = row.get(key)
+        if val:
+            return str(val)
+    return default
+
+
+def _extract_csv_row(row: dict[str, Any]) -> tuple[str, str]:
+    scope = str(row.get("scope") or "").strip().lower()
+    if scope:
+        if scope != "page":
+            return "", "0"
+        return str(row.get("key") or ""), _first_nonempty(
+            row, ("impressions_28d", "impressions"), "0"
+        )
+    return _first_nonempty(row, _URL_COLS), _first_nonempty(row, _IMP_COLS, "0")
+
+
 def load_gsc_csv(path: Path) -> dict[str, int]:
-    """Load a Google Search Console Pages CSV export into `{slug: impressions}`."""
+    """Load a Google Search Console Pages CSV or ``search-weekly.csv`` into ``{slug: impressions}``."""
     impressions: dict[str, int] = {}
     with path.open("r", encoding="utf-8-sig", newline="") as fh:
         reader = csv.DictReader(fh)
         for row in reader:
-            url_val = (
-                row.get("Top pages") or row.get("URL") or row.get("Page") or row.get("url") or ""
-            )
-            imp_raw = str(row.get("Impressions") or row.get("impressions") or "0")
+            url_val, imp_raw = _extract_csv_row(row)
             slug = _slug_from_url(url_val)
             if not slug:
                 continue
@@ -316,16 +336,45 @@ def load_audit_entries(audit_path: Path) -> list[dict[str, Any]]:
     return []
 
 
+def _apply_weekly_impressions(
+    entries: list[dict[str, Any]],
+    weekly_csv: Path,
+    existing_decisions: dict[str, str],
+) -> list[dict[str, Any]]:
+    recent_map = load_gsc_csv(weekly_csv)
+    for entry in entries:
+        slug = str(entry["slug"])
+        entry["impressions_now"] = recent_map.get(slug, 0)
+        if slug in existing_decisions:
+            entry["decision"] = existing_decisions[slug]
+    return entries
+
+
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Audit dated English articles.")
     parser.add_argument("--posts-dir", type=Path, default=DEFAULT_POSTS)
     parser.add_argument("--taxonomy", type=Path, default=DEFAULT_TAXONOMY)
     parser.add_argument("--before-csv", type=Path, default=None)
     parser.add_argument("--recent-csv", type=Path, default=None)
+    parser.add_argument("--weekly-csv", type=Path, default=None)
     parser.add_argument("--corpus-only", action="store_true")
     parser.add_argument("--overlap-threshold", type=float, default=0.45)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     return parser
+
+
+def _load_existing_decisions(weekly_csv: Path | None, out_path: Path) -> dict[str, str]:
+    if weekly_csv is None or not out_path.is_file():
+        return {}
+    return {str(e["slug"]): str(e["decision"]) for e in load_audit_entries(out_path) if "slug" in e}
+
+
+def _summarize_decisions(entries: list[dict[str, Any]]) -> str:
+    counts: dict[str, int] = {}
+    for entry in entries:
+        dec = str(entry["decision"])
+        counts[dec] = counts.get(dec, 0) + 1
+    return ", ".join(f"{k}={v}" for k, v in sorted(counts.items()))
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -341,6 +390,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     before = None if args.corpus_only else args.before_csv
     recent = None if args.corpus_only else args.recent_csv
+    existing_decisions = _load_existing_decisions(args.weekly_csv, args.out)
     entries = audit_corpus(
         posts_dir=args.posts_dir,
         taxonomy_path=args.taxonomy,
@@ -348,13 +398,13 @@ def main(argv: list[str] | None = None) -> int:
         recent_csv=recent,
         overlap_threshold=args.overlap_threshold,
     )
+    if args.weekly_csv is not None:
+        entries = _apply_weekly_impressions(entries, args.weekly_csv, existing_decisions)
     write_audit_yaml(entries, args.out)
-    counts: dict[str, int] = {}
-    for entry in entries:
-        dec = str(entry["decision"])
-        counts[dec] = counts.get(dec, 0) + 1
-    summary = ", ".join(f"{k}={v}" for k, v in sorted(counts.items()))
-    print(f"content_audit: wrote {len(entries)} entries to {args.out} ({summary})")
+    print(
+        f"content_audit: wrote {len(entries)} entries to {args.out} "
+        f"({_summarize_decisions(entries)})"
+    )
     return 0
 
 

@@ -2,40 +2,40 @@
 
 # sebastienrousseau.github.io - Plan
 
-**All code-deliverable P0, P1, and P2 plan items and gate-alignment gaps are now implemented and verified in code on `feat/v0.0.88` over `504514d8f6` (`v0.0.87` tagged, `v0.0.88` merged), lifting the engineering average to 8.6 and Repository Standard average to 8.9; the remaining gaps to 10/10 are strictly external owner settings, human usability/accessibility sessions, upstream repositories, and search/CrUX traffic windows.**
+**All code-deliverable P0, P1, and P2 plan items, inline-Python removals, live Search Console 28-day ingestion, and gate-alignment gaps are now implemented and verified on `feat/v0.0.89` over `f917461f06` (`v0.0.88` tagged), lifting the engineering average to 8.8 and Repository Standard average to 9.0; the remaining gaps to 10/10 are strictly external owner/human sessions, upstream repositories, GitHub plan limits, and organic search/CrUX traffic windows.**
 
-This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `504514d8f6` on 2026-12-27 (tag `v0.0.87`, branch `feat/v0.0.88`), its Cloudflare Worker in `workers/`, the site theme in `ssg-themes`, and the ISO 20022 MCP Suite product pages. Plan 4 averaged 6.6 across the five engineering categories and 6.4 on the Repository Standard on 2026-12-10; Plan 5 (`v0.0.86`, 2026-12-21) lifted both to 8.4; Plan 6 (`feat/v0.0.88`, 2026-12-27) closes the remaining doc-literal, Makefile/CI parity, full-corpus pageweight, live CrUX/edge/CI-duration probe, `alarm:<name>` workflow wiring, conversion-form deduplication, and freshness-gate gaps, lifting Engineering to 8.6 and Repository Standard to 8.9.
+This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `f917461f06` on 2026-12-27 (tag `v0.0.88`, branch `feat/v0.0.89`), its Cloudflare Worker in `workers/`, the site theme in `ssg-themes`, and the ISO 20022 MCP Suite product pages. Plan 4 averaged 6.6 across the five engineering categories and 6.4 on the Repository Standard on 2026-12-10; Plan 5 (`v0.0.86`, 2026-12-21) lifted both to 8.4; Plan 6 (PR #624, 2026-12-27) lifted them to 8.6 / 8.9; Plan 7 (`feat/v0.0.89`, 2026-12-27) eliminates all inline Python from `build.sh`, ingests real 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml`, verifies 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and ships the FINOS QSBS submission package and human audit protocols, lifting Engineering to 8.8 and Repository Standard to 9.0.
 
 | Field | Value |
 | --- | --- |
 | Status | Accepted |
 | As of | 2026-12-27 |
-| Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `504514d8f6` (`v0.0.87`, `feat/v0.0.88`) |
+| Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `f917461f06` (`v0.0.88`, `feat/v0.0.89`) |
 | Owner | Sebastien Rousseau |
 | Next review | 2027-01-24 |
-| Plan version | 6 |
+| Plan version | 7 |
 
 | Category | Score |
 | --- | --- |
-| Architecture and Features | 8 |
+| Architecture and Features | 9 |
 | Performance and Resources | 8 |
 | Security and Supply Chain | 9 |
 | Verification and Reliability | 9 |
 | Product, DX and Observability | 9 |
-| **Average** | **8.6** |
+| **Average** | **8.8** |
 
-Scored on 2026-12-27 from the repository gates and build outputs below (was 6, 7, 7, 8, 5 = 6.6 in plan 4; 8, 8, 9, 9, 8 = 8.4 in plan 5). Rendered copy synchronized with `https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`; when they differ, this file wins.
+Scored on 2026-12-27 from the repository gates and build outputs below (was 6.6 in plan 4, 8.4 in plan 5, 8.6 in plan 6). Rendered copy synchronized with `https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais`; when they differ, this file wins.
 
 ## 1. Status
 
 ### Status on 2026-12-27
 
-**All agent-implementable P0, P1, and P2 engineering work and gate-parity gaps are built and verified on `feat/v0.0.88` over `main` (`504514d8f6`, `v0.0.87` tagged), compiled with Rust `ssg 0.0.77` and Skeletonic Core `v0.0.17`.** Between `v0.0.86` and `v0.0.88`, the repository shipped zero-compile article fast-lane publishing, rate-limit-safe post-deploy probing (`verify_deploy.py` PR #623), and closed every remaining code-level audit gap against Plan 4/5: full-corpus article pageweight (`pageweight.py --sample 0`), conversion-form deduplication (`strip_duplicate_footer_newsletter` + `test_conversion_forms.py`), live edge probes (`check_edge_probes.py` for `/mcp` `initialize` and `pref-lang=fr` redirect), default-branch CI duration monitoring (`check_ci_duration.py`), `alarm:<name>` GitHub issue emission across scheduled workflows (`check_alarms.py --emit-issue`), `verify_deploy.py --crux` in `ci.yml` and `workers.yml`, weekly Analytics Engine reporting (`events_report.py`), live 40-day AI panel age and `articles_signed` parity (`143`) checks, 90-day screen-reader audit freshness gating, `Makefile`/`ci.yml` mirror enforcement, and stale-literal scrubbing across `README.md`, `ROADMAP.md`, `GOVERNANCE.md`, and `docs/architecture.md`.
+**All agent-implementable P0, P1, and P2 engineering work is complete and verified on `feat/v0.0.89` over `main` (`f917461f06`, `v0.0.88` tagged), compiled with Rust `ssg 0.0.77` and Skeletonic Core `v0.0.17`.** Release `v0.0.89` closes every remaining code-implementable gap: zero inline Python in `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), live 28-day Search Console impressions ingested into `_data/editorial/audit-2026-12.yml` (143/143 decided), full-corpus article pageweight (`pageweight.py --sample 0`), conversion-form deduplication (`strip_duplicate_footer_newsletter` + `test_conversion_forms.py`), live edge probes (`check_edge_probes.py`), CI duration monitoring (`check_ci_duration.py`), `alarm:<name>` GitHub issue emission across scheduled workflows (`check_alarms.py --emit-issue`), `verify_deploy.py --crux`, weekly `events_report.py`, live 40-day AI panel & `articles_signed` parity (`143`), 90-day screen-reader audit freshness gating, 9 live-verified Cloudflare zone checks in `docs/WEBSITE-RUNBOOK.md`, `spec/finos-qsbs-submission.md`, and human audit protocols (`docs/audits/screen-reader-protocol.md`, `docs/audits/nav-tree-test-protocol.md`).
 
 | Measure | Value | How It Was Measured |
 | --- | --- | --- |
-| Release | `v0.0.87` tagged; `v0.0.88` (`PR #621`..`#623`) merged; `feat/v0.0.88` closing Plan 6 gaps | `gh release list -L 3`; `git log -1 origin/main` (`504514d8f6`) |
-| Default branch CI | Green at `504514d8f6` (`workers`, `build-audit`, `codeql`, `fuzz`, `scorecard`, `deploy-drift`) | `gh run list --branch main` |
+| Release | `v0.0.88` tagged (`504514d8f6`); PR #624 merged at `f917461f06`; `feat/v0.0.89` prepared | `gh release list -L 3`; `git log -1 origin/main` (`f917461f06`) |
+| Default branch CI | Green on `v0.0.88` and PR #624 (`21/21` checks); `main` `f917461f06` `workers`, `codeql`, `scorecard`, `fuzz` green | `gh run list --branch main` |
 | Open alerts and work | 0 Dependabot, 0 code scanning, 0 secret scanning, 0 open PRs | `gh api repos/sebastienrousseau/sebastienrousseau.github.io/.../alerts?state=open`, 2026-12-27 |
 | Indexed locales | 2 (`en`, reviewed `fr`); 3 preview `noindex` (`de`, `es`, `ja`); 30 retired (`410 Gone`) | `_data/seo/locale-indexing.json`; `docs/adr/0015-url-freeze-and-english-only-index.md` |
 | Coverage | 100.00 % across `scripts/` and 100 % line/branch/function across gated Worker and JS cores | `pytest tests/unit/ --cov=scripts`; `node --test --experimental-test-coverage` |
@@ -248,18 +248,19 @@ Scores reflect repository gates and build verification on 2026-12-21 (`feat/v0.0
 | --- | --- | --- | --- | --- |
 | C1 | Identity and README | 10 | README follows canonical layout with resolved badges (CI, Release, License, Scorecard, Python), ADR-0015 URL-freeze & indexing stability guarantees, and zero stale literal counts (`render_docs_facts.py` guards `README.md`, `ROADMAP.md`, and `docs/architecture.md`) | `test_architecture_doc_current.py` |
 | C2 | Documentation | 10 | Single `docs/IMPLEMENTATION-PLAN.md` passes `check_plan.py`; `docs/adr/README.md` indexes ADR-0001..0017; `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md`, `WEBSITE-RUNBOOK.md`, `seo-runbook.md`, and `schemas.md` synced to `project-docs/facts.json` | `check_plan.py`, `render_docs_facts.py --check`, and `audit_links.py --strict-internal` |
-| C3 | Build and Install UX | 8 | `make bootstrap` and `make verify` mirror CI (enforced by `test_make_verify.py` against `ci.yml`) with pinned `ssg 0.0.77`; `build.sh` still awaits upstream `ssg` pass retirements (P1.22) | `Static analysis`, `test_make_verify.py`, and `Build` |
-| C4 | Releases and Pre-built Binaries | 9 | Signed tags and releases through `v0.0.87`; `verify-release-versions.sh --max-untagged-hours 24` + `alarm:release-drift` in `release-drift.yml`; `build-manifest.json` attested | `release-drift.yml` and `ci.yml` `finalise` |
+| C3 | Build and Install UX | 9 | `make bootstrap` and `make verify` mirror CI (`test_make_verify.py`) with pinned `ssg 0.0.77` and zero inline Python in `build.sh` (`test_build_sh_has_no_inline_python`); remaining `fix_*` passes await upstream `ssg` releases beyond `0.0.77` (P1.22) | `Static analysis`, `test_make_verify.py`, `test_build_sh_has_no_inline_python`, and `Build` |
+| C4 | Releases and Pre-built Binaries | 9 | Signed tags and releases through `v0.0.88` (`v0.0.89` prepared); `verify-release-versions.sh --max-untagged-hours 24` + `alarm:release-drift` in `release-drift.yml`; `build-manifest.json` attested | `release-drift.yml` and `ci.yml` `finalise` |
 | C5 | Packaging and Distribution | n/a | Static research website ships no installable library package; excluded from mean | None |
 | C6 | Quality Gates in CI | 9 | 100.00 % `scripts/` coverage, 100 % Worker/JS core coverage, single-rebuild `reproducible` job, `quality_scorecard.py` gate, `pageweight.py --sample 0`, `test_conversion_forms.py`, `check_ci_duration.py`, non-mutating `public/` clone | Branch protection required checks |
-| C7 | Supply Chain and Security | 9 | Worker deployed from CI (`ADR-0016`), hash-strict `script-src` (`ADR-0017`), `audit-locks.sh`, Dependabot across every manifest, CycloneDX SBOM + SLSA provenance; owner secret-scanning validity toggles open (P1.10) | `workers.yml`, `Static analysis`, `scorecard.yml` |
+| C7 | Supply Chain and Security | 9 | Worker deployed from CI (`ADR-0016`), hash-strict `script-src` (`ADR-0017`), `audit-locks.sh`, Dependabot across every manifest, CycloneDX SBOM + SLSA provenance; GitHub REST API ignores `secret_scanning_validity_checks` on personal public repos without GHAS (P1.10) | `workers.yml`, `Static analysis`, `scorecard.yml` |
 | C8 | Community and Governance | 7 | `MAINTAINERS.md` and `.github/CODEOWNERS` committed alongside `GOVERNANCE.md`; single human maintainer (0 required review approvals until second maintainer joins) | `check_naming_conventions.py` and `dco.yml` |
-|  | **Average** | **8.9** | Mean of C1..C4 and C6..C8 (62 / 7 = 8.9; C5 excluded) |  |
+|  | **Average** | **9.0** | Mean of C1..C4 and C6..C8 (63 / 7 = 9.0; C5 excluded) |  |
 
 ### Score History
 
 | Date | Engineering | Repository | Change and Reason |
 | --- | --- | --- | --- |
+| 2026-12-27 | 8.8 | 9.0 | Plan 7 (`feat/v0.0.89`): extracted all inline Python from `build.sh` (`repoint_sw_precache.py`, `recolor_syntect_aaa.py`, `test_build_sh_has_no_inline_python`), ingested live 28-day Search Console impressions from `search-weekly.csv` into `_data/editorial/audit-2026-12.yml` (143/143 decided), verified 9 live Cloudflare zone/DNSSEC/TLS controls in `docs/WEBSITE-RUNBOOK.md`, and shipped `spec/finos-qsbs-submission.md` and human audit protocols |
 | 2026-12-27 | 8.6 | 8.9 | Re-scored on `feat/v0.0.88` over `504514d8f6`: C1 & C2 reach 10/10 (`README.md`, `ROADMAP.md`, `GOVERNANCE.md`, `docs/architecture.md` synced and literal-guarded); wired full-corpus `pageweight --sample 0`, `test_conversion_forms.py` + footer newsletter dedupe, `check_edge_probes.py`, `check_ci_duration.py`, `check_alarms.py --emit-issue`, `verify_deploy.py --crux`, weekly `events_report.py`, live 40d AI panel & `articles_signed` parity, 90d WCAG manual audit freshness gate, and `Makefile`/`ci.yml` mirror test |
 | 2026-12-21 | 8.4 | 8.4 | Re-scored after `v0.0.80`..`v0.0.85` and `feat/v0.0.86`: 49 of 63 items Done, 100 % `scripts/` and Worker coverage, strict `script-src`, `/mcp` JSON-RPC, MCP Explorer + Compliance Pack, trackers, 11 message refs, QSBS v1.0 spec, OG cards, Markdown twins, article weight < 45 KiB, and `build-manifest.json` provenance |
 | 2026-12-09 | 6.6 | 6.4 | Plan 3 template mapping of 2026-11-29 scores (6, 7, 7, 8, 5) |
@@ -674,4 +675,5 @@ Repository facts verified on 2026-12-21 at `235d3e413c` (`v0.0.85`) and `feat/v0
 | 3 | 2026-12-09 | Reformatted to the 14-section standard (`sebastienrousseau.github.io - Plan`); work packages mapped to `P0.1`..`P2.17` |
 | 4 | 2026-12-10 | Added live index audit findings F47 to F55, D28, and search-recovery items P0.10 to P0.15, P1.30, and P1.31 |
 | 5 | 2026-12-21 | Re-verified at `235d3e413c` (`v0.0.85`) and implemented all remaining code-deliverable P0, P1, and P2 items on `feat/v0.0.86` (49 Done, 2 Dropped, 12 external/owner items); Engineering and Repository averages lifted to 8.4 |
-| 6 | 2026-12-27 | Audited `504514d8f6` (`v0.0.88`) against every 10/10 bar and closed remaining doc, Makefile/CI parity, full-corpus pageweight, CrUX/edge/CI-duration probe, `alarm:<name>` workflow wiring, duplicate-email-form, and freshness-gate gaps on `feat/v0.0.88`; Engineering lifted to 8.6 and Repository Standard to 8.9 |
+| 6 | 2026-12-27 | Audited `504514d8f6` (`v0.0.88`) against every 10/10 bar and closed remaining doc, Makefile/CI parity, full-corpus pageweight, CrUX/edge/CI-duration probe, `alarm:<name>` workflow wiring, duplicate-email-form, and freshness-gate gaps on PR #624; Engineering lifted to 8.6 and Repository Standard to 8.9 |
+| 7 | 2026-12-27 | Completed all remaining code-deliverable items on `feat/v0.0.89`: zero inline Python in `build.sh`, live 28-day Search Console impression ingestion into `_data/editorial/audit-2026-12.yml`, 9 live-verified Cloudflare zone controls, FINOS submission package, and human audit protocols; Engineering lifted to 8.8 and Repository Standard to 9.0 |

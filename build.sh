@@ -325,113 +325,12 @@ for f in public/sw.*.js; do
   cp -f "$f" "public/$short"
 done
 
-# Point the service worker's precache list at the fingerprinted filenames.
-#
-# sw.js lists "/main.js" and "/highlight.css" by bare name, but asset
-# fingerprinting emits main.<hash>.js / highlight.<hash>.css and the bare
-# aliases are deliberately no longer written (see the note above: they were
-# referenced by 0 of 6,856 pages). That measurement counted pages and missed
-# sw.js, which is not HTML and so is never touched by postbuild's
-# stamp_asset_fingerprints() rewrite.
-#
-# The consequence is not a cosmetic 404: cache.addAll() is atomic, so one
-# missing entry rejects the whole batch and NOTHING is precached, including
-# the offline page the worker exists to serve. The rejection is caught and
-# discarded, so it fails silently.
-#
-# Resolve the real names here (they exist by now; ssg emitted them above) and
-# fail the build if the rewritten list does not resolve on disk.
-python3 - <<'SWFIX'
-import pathlib, re, sys
+# Point the service worker's precache list at the fingerprinted filenames
+# and fail the build if any precache entry does not resolve on disk.
+python3 scripts/postbuild/repoint_sw_precache.py
 
-pub = pathlib.Path("public")
-subs = {}
-for bare, pattern in (("main.js", "main.*.js"), ("highlight.css", "highlight.*.css")):
-    hits = sorted(q.name for q in pub.glob(pattern) if q.name != bare)
-    if len(hits) == 1:
-        subs[bare] = hits[0]
-    elif hits:
-        sys.exit(f"sw precache: ambiguous fingerprint for {bare}: {hits}")
-
-changed = 0
-for sw in list(pub.glob("sw.*.js")) + [pub / "sw.js"]:
-    if not sw.is_file():
-        continue
-    src = sw.read_text()
-    out = src
-    for bare, fp in subs.items():
-        out = out.replace(f'"/{bare}"', f'"/{fp}"')
-    if out != src:
-        sw.write_text(out)
-        changed += 1
-
-sw = pub / "sw.js"
-if sw.is_file():
-    listed = re.search(r"PRECACHE\s*=\s*\[(.*?)\]", sw.read_text(), re.S)
-    missing = [
-        u for u in re.findall(r'"(/[^"]+)"', listed.group(1) if listed else "")
-        if not (pub / u.lstrip("/")).exists() and not u.endswith("/")
-    ]
-    if missing:
-        sys.exit(f"sw precache references files not in the build: {missing}")
-
-print(f"    service worker  : precache repointed in {changed} file(s); all entries resolve")
-SWFIX
-
-# Rewrite syntect Base16 Ocean Dark inline styles to AAA-compliant values.
-#
-# The SSG bundles Base16 Ocean Dark as its syntect highlighter theme. The
-# theme's token palette does not all clear 7:1 contrast against its own
-# background (#2b303b). pa11y under WCAG2AAA flags multiple tokens: the
-# comment colour (#65737e on #2b303b = 2.71:1) is the worst, the red error
-# colour (#bf616a) sits at 3.62:1, and tokens like #8fa1b3 / #b48ead /
-# #d08770 land in the 4-5:1 band that still fails AAA.
-#
-# A CSS override against the inner <pre style="bg"> wrapper doesn't reach
-# this page because the SSG does not link /highlight.css on syntect-only
-# pages (the existing rules only target pre.highlight). The reliable fix
-# is to rewrite the inline styles directly in the served HTML: swap the
-# inner-pre bg to pure black (max contrast headroom), then brighten the
-# two tokens that still fall short on black. The remaining Base16 tokens
-# all clear 7:1 on #000 once the bg swap is in place.
-python3 - <<'PY'
-from pathlib import Path
-import re
-
-# Inline-style remap. Keys are the original Ocean Dark inline values that
-# the SSG emits; values are AAA-passing replacements measured against a
-# pure-black background.
-REMAP = {
-    "background-color:#2b303b": "background-color:#000000",
-    # Tokens that still fail 7:1 on #000 get explicit replacements.
-    "color:#65737e": "color:#aab8cc",  # comments, 2.71:1 → 9.78:1 on #000
-    "color:#bf616a": "color:#ff8a93",  # red errors, 6.27:1 on #000 → 9.40:1
-}
-# Match either `style="...background-color:#2b303b..."` (the inner-pre wrapper)
-# or `style="color:#XXXXXX"` (per-token spans). Restrict to syntect outputs
-# by anchoring the bg-color value as a sentinel for the rest of the file.
-SENTINEL = re.compile(r'style="background-color:#2b303b')
-
-touched = 0
-total_subs = 0
-root = Path("public")
-for html in root.rglob("*.html"):
-    text = html.read_text(encoding="utf-8")
-    if not SENTINEL.search(text):
-        continue
-    new = text
-    subs = 0
-    for src, dst in REMAP.items():
-        n = new.count(src)
-        if n:
-            new = new.replace(src, dst)
-            subs += n
-    if subs:
-        html.write_text(new, encoding="utf-8")
-        touched += 1
-        total_subs += subs
-print(f"syntect-aaa-recolor: {touched} html files, {total_subs} inline-style substitutions")
-PY
+# Rewrite syntect Base16 Ocean Dark inline styles to WCAG 2.2 AAA values.
+python3 scripts/postbuild/recolor_syntect_aaa.py
 
 # Authority Playbook surfaces: fetch externally verifiable metrics first
 # (graceful fallback if any single fetch errors) so the case-study templates
