@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **Translation-error issue template (C8)**: added `.github/ISSUE_TEMPLATE/translation_error.md` alongside `content_correction.md` so readers can report mistranslations, untranslated English fragments, and broken localised links directly.
 - **Paired human and developer CTA DOM gate (C12)**: extended `tests/validation/test_conversion_forms.py` (with unit tests in `tests/unit/test_conversion_forms.py`) to inspect the site-level `<footer>` across every non-redirect page outside `labs/` and error pages, verifying both a human CTA (contact link) and a developer CTA (GitHub, ISO 20022 MCP, projects, or `build-manifest.json` link) alongside email-form hygiene.
-- **2027 footer rollover tooling and fintech monetisation strategy**: added `scripts/dev/roll_footer_year.py` (100% unit-tested in `tests/unit/test_roll_footer_year.py`) to deterministically roll `copyright:` frontmatter and locale footer/feed strings from 2026 to 2027 across ASCII and Bengali numerals, and added `docs/fintech-monetization-plan.md` (£0 Rust SSG + Medium + Kit execution plan with UK FCA compliance disclaimer).
+- **2027 footer rollover tooling and fintech monetisation playbook**: added `scripts/dev/roll_footer_year.py` (100% unit-tested in `tests/unit/test_roll_footer_year.py`) to deterministically roll `copyright:` frontmatter and locale footer/feed strings from 2026 to 2027 across ASCII and Bengali numerals, and added `docs/fintech-monetization-playbook.md` (£0 Rust SSG + Medium + Kit execution playbook with UK FCA compliance disclaimer).
 
 ### Changed
 
