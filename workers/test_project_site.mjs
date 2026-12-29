@@ -132,6 +132,17 @@ test('an address with escapes and the project 404 page find their scripts', asyn
   assert.equal((await get('/demo/%E0%A4%A', { files })).status, 404);
 });
 
+test('a malformed address the file store refuses is passed on, not a crash', async () => {
+  const refusing = env(LISTED);
+  const list = refusing.ASSETS.fetch;
+  refusing.ASSETS.fetch = async (request) => (
+    request.url.endsWith('/scripts.json') ? list(request) : new Response(null, { status: 400 })
+  );
+  const res = await handler.fetch(new Request(`https://${PRODUCTION_HOST}/demo/%E0%A4%A`), refusing);
+  assert.equal(res.status, 400);
+  assert.equal(res.headers.get(POLICY), SECURITY_HEADERS[POLICY]);
+});
+
 test('only script-src changes', async () => {
   const other = (policy) => policy.split('; ').filter((d) => !d.startsWith('script-src'));
   const home = (await get('/demo/', { files: LISTED })).headers.get(POLICY);
