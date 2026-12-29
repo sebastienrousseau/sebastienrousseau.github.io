@@ -47,6 +47,11 @@ function decoded(path) {
   }
 }
 
+/** A path as Cloudflare spells it; it redirects any other spelling, as `%21` for `!`. */
+function spelled(path) {
+  return path.split('/').map((part) => encodeURIComponent(decoded(part))).join('/');
+}
+
 /** The security policy of one file: the site's, plus that page's scripts. */
 async function policy(env, request, path) {
   const sources = (await facts(env, request)).scripts[decoded(path)];
@@ -56,7 +61,7 @@ async function policy(env, request, path) {
 
 /** The asset at `path`, or null when the project has none there. */
 async function asset(env, request, path) {
-  const res = await env.ASSETS.fetch(new Request(new URL(path, request.url), request));
+  const res = await env.ASSETS.fetch(new Request(new URL(spelled(path), request.url), request));
   if (res.status === 404) return null;
   const headers = new Headers(res.headers);
   headers.set(POLICY, await policy(env, request, path));
@@ -75,7 +80,7 @@ async function find(env, request, url) {
 
 /** A packed file, still compressed: unpacking it here would cost too much CPU. */
 async function packedFile(env, request, url, type) {
-  const plain = new Request(new URL(`/packed${url.pathname}.gz`, url), { method: request.method });
+  const plain = new Request(new URL(spelled(`/packed${url.pathname}.gz`), url), { method: request.method });
   const file = await env.ASSETS.fetch(plain);
   const { headers } = withSecurityHeaders(new Response(null), request);
   headers.set('Content-Type', type);
