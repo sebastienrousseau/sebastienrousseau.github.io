@@ -23,7 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
-- **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing.
+- **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing. The game's 45 MiB WebAssembly file is over Cloudflare's limit for one file, so it is stored and sent compressed.
 
 ## [0.0.92] - 2026-12-28
 

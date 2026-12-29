@@ -39,9 +39,14 @@ has expired.
 6. **A page may run the scripts of its own build, and no others.** Projects
    sit under the site's policy (ADR-0017), which refuses inline scripts, so
    MkDocs search and mdBook pages failed. `collect` lists the SHA-256 of each
-   page's inline scripts in `scripts.json`, and the Worker adds those to that
+   page's inline scripts in `build.json`, and the Worker adds those to that
    page's `script-src`. `'wasm-unsafe-eval'` is added only for a build that
    ships WebAssembly. Without the list, the strict policy stays.
+
+7. **A file over 25 MiB is stored compressed.** Cloudflare refuses larger
+   static files, and Pumkin Raid's WebAssembly is 45 MiB (18 MiB compressed).
+   `collect` moves such a file to `packed/`, and the Worker passes it on with
+   `Content-Encoding: gzip` without unpacking it, which would cost too much CPU.
 
 ## Consequences
 

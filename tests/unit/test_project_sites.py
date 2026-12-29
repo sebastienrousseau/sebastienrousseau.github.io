@@ -9,6 +9,7 @@ what is live, or may miss a page; each of those would reach the public site.
 from __future__ import annotations
 
 import base64
+import gzip
 import hashlib
 import http.server
 import io
@@ -195,11 +196,44 @@ def test_collect_lists_the_scripts_each_page_may_run(
     }
     web[f"{ps.BASE}/404/"] = (404, {}, b"<title>Not found</title>")
     monkeypatch.setattr(ps, "_gh", lambda _path: _archive(files))
-    listed = json.loads((ps.collect("demo", 1, "abc", tmp_path) / "scripts.json").read_text())
-    assert listed == {
+    listed = json.loads((ps.collect("demo", 1, "abc", tmp_path) / "build.json").read_text())
+    assert listed["packed"] == {}
+    assert listed["scripts"] == {
         "/demo/index.html": sorted([_source(b"a &amp;&amp; '<b>'\nb"), _source(b"c")]),
         "/demo/guide/index.html": [_source(b"c")],
     }
+
+
+def test_a_file_over_the_limit_is_published_compressed(
+    monkeypatch: pytest.MonkeyPatch, web: Pages, tmp_path: Path
+) -> None:
+    """Pumkin Raid's 45 MiB WebAssembly file made its whole deploy fail."""
+    big = b"wasm" * 100
+    monkeypatch.setattr(ps, "FILE_LIMIT", 300)
+    web[f"{ps.BASE}/404/"] = (404, {}, b"<title>Not found</title>")
+    monkeypatch.setattr(ps, "_gh", lambda _path: _archive({"index.html": PAGE, "a/b.wasm": big}))
+    dist = ps.collect("demo", 1, "abc", tmp_path)
+    facts = json.loads((dist / "build.json").read_text())
+    assert facts["packed"] == {"/demo/a/b.wasm": "application/wasm"}
+    assert facts["scripts"] == {"/demo/index.html": ["'wasm-unsafe-eval'"]}
+    assert not (dist / "demo/a/b.wasm").exists()
+    assert gzip.decompress((dist / "packed/demo/a/b.wasm.gz").read_bytes()) == big
+    web["https://x/demo/"] = (200, {}, PAGE)
+    assert ps.check(dist, "demo", "https://x", True) == ["/demo/a/b.wasm answered 404"]
+    web["https://x/demo/a/b.wasm"] = (200, {}, b"other")
+    assert ps.check(dist, "demo", "https://x", True) == ["/demo/a/b.wasm has other content"]
+    web["https://x/demo/a/b.wasm"] = (200, {}, big)
+    assert ps.check(dist, "demo", "https://x", True) == []
+
+
+def test_a_file_too_large_even_compressed_is_refused(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    monkeypatch.setattr(ps, "FILE_LIMIT", 5)
+    (tmp_path / "demo").mkdir()
+    (tmp_path / "demo/x.bin").write_bytes(b"0123456789")
+    with pytest.raises(ValueError, match=r"/demo/x\.bin is too large"):
+        ps._pack(tmp_path, "demo")
 
 
 def test_only_a_build_with_webassembly_may_run_it(tmp_path: Path) -> None:

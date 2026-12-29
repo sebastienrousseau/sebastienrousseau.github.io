@@ -105,9 +105,13 @@ const SCRIPTS = "script-src 'self' 'inline-speculation-rules'";
 const POLICY = 'Content-Security-Policy';
 const LISTED = {
   ...FILES,
-  '/scripts.json': JSON.stringify({
-    '/demo/index.html': ["'sha256-aaa='"],
-    '/demo/api.html': ["'sha256-bbb='", "'wasm-unsafe-eval'"],
+  '/packed/demo/game.wasm.gz': 'gz bytes',
+  '/build.json': JSON.stringify({
+    scripts: {
+      '/demo/index.html': ["'sha256-aaa='"],
+      '/demo/api.html': ["'sha256-bbb='", "'wasm-unsafe-eval'"],
+    },
+    packed: { '/demo/game.wasm': 'application/wasm' },
   }),
 };
 
@@ -125,7 +129,10 @@ test('an address with escapes and the project 404 page find their scripts', asyn
   const files = {
     '/demo/a%20b.html': 'spaced',
     '/demo/404.html': 'own 404',
-    '/scripts.json': JSON.stringify({ '/demo/a b.html': ["'sha256-ccc='"], '/demo/404.html': ["'sha256-ddd='"] }),
+    '/build.json': JSON.stringify({
+      scripts: { '/demo/a b.html': ["'sha256-ccc='"], '/demo/404.html': ["'sha256-ddd='"] },
+      packed: {},
+    }),
   };
   assert.match((await get('/demo/a%20b', { files })).headers.get(POLICY), /'sha256-ccc='/);
   assert.match((await get('/demo/none', { files })).headers.get(POLICY), /'sha256-ddd='/);
@@ -136,11 +143,22 @@ test('a malformed address the file store refuses is passed on, not a crash', asy
   const refusing = env(LISTED);
   const list = refusing.ASSETS.fetch;
   refusing.ASSETS.fetch = async (request) => (
-    request.url.endsWith('/scripts.json') ? list(request) : new Response(null, { status: 400 })
+    request.url.endsWith('/build.json') ? list(request) : new Response(null, { status: 400 })
   );
   const res = await handler.fetch(new Request(`https://${PRODUCTION_HOST}/demo/%E0%A4%A`), refusing);
   assert.equal(res.status, 400);
   assert.equal(res.headers.get(POLICY), SECURITY_HEADERS[POLICY]);
+});
+
+test('a packed file is passed on compressed, with its own type', async () => {
+  const res = await get('/demo/game.wasm', { files: LISTED });
+  assert.equal(res.status, 200);
+  assert.equal(await res.text(), 'gz bytes');
+  assert.equal(res.headers.get('Content-Type'), 'application/wasm');
+  assert.equal(res.headers.get('Content-Encoding'), 'gzip');
+  assert.equal(res.headers.get('X-Content-Type-Options'), 'nosniff');
+  assert.equal(res.headers.get(BUILD_HEADER), 'abc123');
+  assert.equal((await get('/demo/', { files: LISTED })).headers.get('Content-Encoding'), null);
 });
 
 test('only script-src changes', async () => {
@@ -153,7 +171,7 @@ for (const [what, path, files] of [
   ['a page that is not listed', '/demo/guide/', LISTED],
   ['a missing page', '/demo/none', LISTED],
   ['a build without a list', '/demo/', FILES],
-  ['a list that cannot be read', '/demo/', { ...FILES, '/scripts.json': '<html>' }],
+  ['a list that cannot be read', '/demo/', { ...FILES, '/build.json': '<html>' }],
 ]) {
   test(`${what} keeps the strict policy`, async () => {
     assert.equal((await get(path, { files })).headers.get(POLICY), SECURITY_HEADERS[POLICY]);

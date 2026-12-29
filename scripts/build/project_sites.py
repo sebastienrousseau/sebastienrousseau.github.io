@@ -24,9 +24,11 @@ from __future__ import annotations
 
 import argparse
 import base64
+import gzip
 import hashlib
 import io
 import json
+import mimetypes
 import re
 import subprocess
 import sys
@@ -52,6 +54,8 @@ SITES = Path("workers/project-sites.json")
 WORKER = Path("workers/project-site.js")
 BUILD_HEADER = "x-project-build"
 ATTEMPTS = 6
+# Cloudflare refuses a larger static file.
+FILE_LIMIT = 25 * 1024 * 1024
 TRUSTED_EVENTS = frozenset({"push", "schedule", "workflow_dispatch"})
 RELEASE_EVENTS = frozenset({"push", "release"})
 _RELEASE = re.compile(r"v\d+\.\d+\.\d+")
@@ -96,7 +100,9 @@ def _fetch_once(url: str) -> tuple[int, dict[str, str], bytes]:
     request = urllib.request.Request(url, headers={"User-Agent": _UA})
     try:
         with _OPENER.open(request, timeout=30) as res:
-            return res.status, _lower(res.headers), res.read()
+            headers, body = _lower(res.headers), res.read()
+            packed = headers.get("content-encoding") == "gzip"
+            return res.status, headers, gzip.decompress(body) if packed else body
     except urllib.error.HTTPError as err:
         return err.code, _lower(err.headers), err.read()
 
@@ -211,6 +217,28 @@ def _scripts(dist: Path, site: str) -> dict[str, list[str]]:
     return {path: sources for path, sources in pages.items() if sources}
 
 
+def _pack(dist: Path, site: str) -> dict[str, str]:
+    """Compress files too large to publish; their media types by file path.
+
+    They move to ``dist/packed``, outside the project's own addresses, and
+    the Worker passes them on compressed for the browser to unpack.
+    """
+    packed = {}
+    for file in sorted(p for p in (dist / site).rglob("*") if p.is_file()):
+        if file.stat().st_size <= FILE_LIMIT:
+            continue
+        path = file.relative_to(dist).as_posix()
+        body = gzip.compress(file.read_bytes(), mtime=0)
+        if len(body) > FILE_LIMIT:
+            raise ValueError(f"/{path} is too large for Cloudflare, even compressed")
+        target = dist / "packed" / f"{path}.gz"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(body)
+        file.unlink()
+        packed[f"/{path}"] = mimetypes.guess_type(path)[0] or "application/octet-stream"
+    return packed
+
+
 def _config(site: str, commit: str, routes: bool) -> dict[str, Any]:
     """Wrangler configuration for a project, with or without its routes."""
     config: dict[str, Any] = {
@@ -254,7 +282,9 @@ def collect(site: str, artifact: int, commit: str, out: Path) -> Path:
     if status != 404 or b"<title" not in page:
         raise ValueError(f"{BASE}/404/ answered {status} without its page")
     (dist / "404.html").write_bytes(page)
-    (dist / "scripts.json").write_text(json.dumps(_scripts(dist, site)), encoding="utf-8")
+    # The scripts first: they look for the WebAssembly that packing may move.
+    facts = {"scripts": _scripts(dist, site), "packed": _pack(dist, site)}
+    (dist / "build.json").write_text(json.dumps(facts), encoding="utf-8")
     for name, routes in (("preview", False), ("production", True)):
         text = json.dumps(_config(site, commit, routes), indent=2) + "\n"
         (out / f"{name}.json").write_text(text, encoding="utf-8")
@@ -269,11 +299,14 @@ def _public_path(file: Path) -> str:
 
 def _problem(file: Path, dist: Path, base: str, exact: bool) -> str | None:
     """What is wrong with one published file, or None."""
-    path = _public_path(file.relative_to(dist))
+    packed = file.is_relative_to(dist / "packed")
+    path = _public_path(
+        file.relative_to(dist / "packed").with_suffix("") if packed else file.relative_to(dist)
+    )
     status, _, live = _fetch(f"{base}/{path}")
     if status != 200:
         return f"/{path} answered {status}"
-    built = file.read_bytes()
+    built = gzip.decompress(file.read_bytes()) if packed else file.read_bytes()
     if file.suffix == ".html":
         # Cloudflare may rewrite a page's markup, so its title is compared.
         same = _TITLE.findall(built)[:1] == _TITLE.findall(live)[:1]
@@ -287,7 +320,8 @@ def check(dist: Path, site: str, base: str, exact: bool) -> list[str]:
     ``exact`` also compares the bytes of everything but the pages. Leave it
     off against GitHub Pages: a rebuild stamps new dates in its sitemap.
     """
-    files = sorted(p for p in (dist / site).rglob("*") if p.is_file())
+    roots = (dist / site, dist / "packed" / site)
+    files = sorted(p for root in roots for p in root.rglob("*") if p.is_file())
     with ThreadPoolExecutor(max_workers=4) as pool:
         found = pool.map(lambda f: _problem(f, dist, base, exact), files)
         problems = [p for p in found if p]
