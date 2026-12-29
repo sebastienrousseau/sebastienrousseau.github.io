@@ -54,6 +54,8 @@ SITES = Path("workers/project-sites.json")
 WORKER = Path("workers/project-site.js")
 BUILD_HEADER = "x-project-build"
 ATTEMPTS = 6
+# A new address takes a minute or two to exist at every Cloudflare location.
+RETRY_WAITS = (15, 30, 60)
 # Cloudflare refuses a larger static file.
 FILE_LIMIT = 25 * 1024 * 1024
 TRUSTED_EVENTS = frozenset({"push", "schedule", "workflow_dispatch"})
@@ -319,14 +321,22 @@ def check(dist: Path, site: str, base: str, exact: bool) -> list[str]:
 
     ``exact`` also compares the bytes of everything but the pages. Leave it
     off against GitHub Pages: a rebuild stamps new dates in its sitemap.
+    A file that does not match is asked for again after each of
+    ``RETRY_WAITS``; only one that never matches is a problem.
     """
     roots = (dist / site, dist / "packed" / site)
     files = sorted(p for root in roots for p in root.rglob("*") if p.is_file())
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        found = pool.map(lambda f: _problem(f, dist, base, exact), files)
-        problems = [p for p in found if p]
+    problems: dict[Path, str | None] = dict.fromkeys(files)
+    for wait in (0, *RETRY_WAITS):
+        if wait:
+            time.sleep(wait)
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            found = pool.map(lambda f: _problem(f, dist, base, exact), problems)
+            problems = {f: p for f, p in zip(problems, found, strict=True) if p}
+        if not problems:
+            break
     print(f"{site}: {len(files)} files checked at {base}, {len(problems)} problem(s)")
-    return problems
+    return [p for p in problems.values() if p]
 
 
 def _parser() -> argparse.ArgumentParser:

@@ -23,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **A project's first move to Cloudflare no longer fails on a slow start** (`scripts/build/project_sites.py`): a new address takes a minute or two to exist at every Cloudflare location, and the comparison took its 404s for missing files, so none of the first 93 previews passed. A file that does not match is now asked for again for up to two minutes.
 - **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing. The game's 45 MiB WebAssembly file is over Cloudflare's limit for one file, so it is stored and sent compressed.
 
 ## [0.0.92] - 2026-12-28
