@@ -103,10 +103,18 @@ def test_plan_deploys_only_what_is_not_live(
         web[f"{ps.BASE}/{site}/"] = (200, {ps.BUILD_HEADER: commit}, b"")
     todo = ps.plan(["fresh", "old", "same", "idle", "gone"])
     assert [(b["site"], b["first"]) for b in todo] == [("fresh", True), ("old", False)]
+    assert [b["worker"] for b in todo] == ["fresh-docs", "old-docs"]
     log = capsys.readouterr().err
     assert "same: up to date" in log
     assert "idle: live, no newer build" in log
     assert "gone: NEEDS A DOCS RUN" in log
+
+
+def test_worker_names_say_what_they_are_and_are_valid() -> None:
+    """Cloudflare takes lowercase names only; the workflow uses the same one."""
+    assert ps.worker_name("CS50x") == "cs50x-docs"
+    preview = WORKFLOW["jobs"]["deploy"]["env"]["PREVIEW"]
+    assert preview == "https://${{ matrix.build.worker }}.team-rousseau-account.workers.dev"
 
 
 def _archive(files: dict[str, bytes]) -> bytes:

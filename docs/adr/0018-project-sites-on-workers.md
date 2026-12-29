@@ -21,8 +21,8 @@ has expired.
 
 ## Decision
 
-1. **One Worker per project**, `project-<name>`, with two routes on the
-   zone: `/<name>` and `/<name>/*`. All run the same script,
+1. **One Worker per project**, `<project>-docs` in lowercase, with two
+   routes on the zone: `/<project>` and `/<project>/*`. All run the same script,
    `workers/project-site.js`, over that project's own files.
 2. **Projects keep building their own site.** `project-sites.yml` in this
    repository takes the Pages build each one uploads and deploys it. No

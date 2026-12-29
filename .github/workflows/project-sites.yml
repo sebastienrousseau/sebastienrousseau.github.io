@@ -14,7 +14,7 @@
 # - `deploy` (main): compares the build with what is live, deploys it without
 #   a route, compares the preview, and only then adds the routes.
 #
-# Rollback of one project: `wrangler delete --name project-<name>`. Its routes
+# Rollback of one project: `wrangler delete --name <project>-docs`. Its routes
 # go with it and GitHub Pages answers again, for as long as Pages stays on.
 name: project-sites
 
@@ -136,7 +136,7 @@ jobs:
       SITE: ${{ matrix.build.site }}
       ARTIFACT: ${{ matrix.build.artifact }}
       COMMIT: ${{ matrix.build.commit }}
-      PREVIEW: https://project-${{ matrix.build.site }}.team-rousseau-account.workers.dev
+      PREVIEW: https://${{ matrix.build.worker }}.team-rousseau-account.workers.dev
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:

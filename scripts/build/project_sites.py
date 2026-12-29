@@ -39,7 +39,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
-__all__ = ["check", "collect", "find_build", "main", "plan"]
+__all__ = ["check", "collect", "find_build", "main", "plan", "worker_name"]
 
 OWNER = "sebastienrousseau"
 BASE = "https://sebastienrousseau.com"
@@ -134,15 +134,20 @@ def plan(sites: Sequence[str]) -> list[dict[str, Any]]:
             state = "up to date"
         else:
             state = f"deploy {build['commit'][:10]}"
-            todo.append({**build, "first": live is None})
+            todo.append({**build, "worker": worker_name(site), "first": live is None})
         print(f"{site}: {state}", file=sys.stderr)
     return todo
+
+
+def worker_name(site: str) -> str:
+    """``<project>-docs``: Cloudflare takes lowercase names only."""
+    return f"{site.lower()}-docs"
 
 
 def _config(site: str, commit: str, routes: bool) -> dict[str, Any]:
     """Wrangler configuration for a project, with or without its routes."""
     config: dict[str, Any] = {
-        "name": f"project-{site}",
+        "name": worker_name(site),
         "main": str(WORKER.resolve()),
         "compatibility_date": "2026-11-30",
         "assets": {
