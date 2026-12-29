@@ -13,7 +13,7 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`
 | Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`, release `v0.0.92` |
 | Owner | Sebastien Rousseau |
 | Next review | 2027-01-25 |
-| Plan version | 10 (history in section 14) |
+| Plan version | 12 (history in section 14) |
 | View | [claude.ai artifact](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) |
 
 **Key Figures:**
@@ -62,21 +62,21 @@ What is left, in the order to do it:
 | P0.3 Weekly search report | Partial | 2026-12-28 run failed; fix `55593a511a` | A green scheduled run on 2027-01-04 that uploads the CSV and the events report |
 | P2.16 AI prompt panel | Partial | 20 prompts registered 2026-12-17, 0 answers recorded | Owner: run the first panel by 2027-01-26. From 2027-01-27 `test_verified_numbers.py` fails the build |
 | P0.8 English content audit | Partial | 143 of 144 articles audited, all `keep`; every `impressions_before` is empty | Load the pre-drop figures, audit the 28 December article, then decide merges or `noindex` again |
-| P1.32 CI under 25 minutes | Partial | Both 8-minute jobs are split on `feat/v0.0.93`; five of the last ten `main` runs were over | Merge `v0.0.93`, then ten `main` runs in a row under 25 minutes |
+| P1.32 CI under 25 minutes | Partial | Both 8-minute jobs are split since `v0.0.93`; the first three `main` runs took 21, 18 and 16 minutes | Ten `main` runs in a row under 25 minutes |
 | P2.18 Submit QSBS v1.0 to FINOS | Open | `spec/finos-qsbs-submission.md` is written | Owner: send it |
 | P2.15 KyberLib technical note | Open | No note in the repository | Owner: write and submit it |
 | P1.26 Navigation test with five readers | Blocked | Protocol ready, no record | Owner: run five sessions |
 | P1.27 Screen-reader pass | Blocked | Protocol ready, no record | Owner: NVDA with Firefox and VoiceOver with Safari |
 | P1.31 Medium canonicals | Partial | 88 of 95 stories confirmed | Owner: check 7 in a browser, two of them on `generativeai.pub` |
 | P1.21 Console actions | Partial | Search Console, Bing, bot, WAF and HSTS steps logged 2026-12-23 | Owner: five Cloudflare and registrar checks and the Ahrefs crawl |
-| P0.1 GitHub Pages fallback | Partial | Three of the 98 project sites are live on Cloudflare since 2026-12-29 (131 of 131 files match); `https_enforced` is `false` | Merge `v0.0.94`, which moves 93 more; then decide on the two archived projects |
+| P0.1 GitHub Pages fallback | Partial | 96 of the 98 project sites are live on Cloudflare since 2026-12-29, every file compared; `https_enforced` is `false` | Owner: decide on the two archived projects, `mini-functions` and `generator-avionic`; then switch Pages off |
 | P0.15 Hold the index at English and French | Partial | `locale-indexing.json` lists `en` and `fr` | Wait until 2027-02-15, then judge; D6 decides German, Spanish and Japanese |
 | P1.28 Second maintainer | Partial | 0 required approvals | Owner: recruit one |
 | P1.10 Secret-scanning validity checks | Blocked | Both settings `disabled` | A GitHub plan that offers them |
 | P1.22 Retire post-build passes | Blocked | `build.sh` is 624 lines; 3 `fix_*` modules | Upstream `ssg` releases; the latest is still 0.0.77 |
 | P2.3 Docker and Codespaces for the MCP suite | Blocked | No `Dockerfile` or published image | Work in the `iso20022-mcp` repository |
 
-**Next:** `v0.0.93`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The first three project sites move with it (P0.1). The owner runs the AI panel before 2027-01-26.
+**Next:** `v0.0.97`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The last two project sites wait for a decision (P0.1). The owner runs the AI panel before 2027-01-26.
 
 ### Earlier Status
 
@@ -392,7 +392,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 | Item | Mark | State | Change | Done When |
 | --- | --- | --- | --- | --- |
-| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; move the 98 project sites to Workers (D30) | No project site is served by Pages and it is switched off, with every project URL still working |
+| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; 96 of the 98 project sites are on Workers (D30), two archived ones are left | No project site is served by Pages and it is switched off, with every project URL still working |
 | P0.2 Tag the merged versions and make release drift catch it (WP-R1) | Kept | Done | Backfilled signed tags/releases through `v0.0.85`; `--max-untagged-hours 24` in `release-drift.yml` | Done 2026-12-21 (`verify-release-versions.sh`, `test_verify_release_versions.py`) |
 | P0.3 Start the weekly Search Console report (WP-N3) | Modified | Partial | The report has run weekly since 2026-12-11; the events step broke the 2026-12-28 run and is fixed in `55593a511a` | The scheduled run of 2027-01-04 is green and its artifact holds the CSV and the events report |
 | P0.4 Make the newsletter form subscribe without putting the e-mail in a URL (WP-F7) | Kept | Done | Newsletter forms POST directly to Formspree (`D7 = A`) | Done 2026-12-17 (0 `method="get"` email forms) |
@@ -475,7 +475,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 #### P0.1. Restore a Valid Certificate on the Apex and Watch It (WP-E0)
 
-- **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the origin of 98 project sites under this domain, has no certificate and does not enforce HTTPS.
+- **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the origin of two archived project sites under this domain, has no certificate and does not enforce HTTPS.
 - **Change:** Under D30 option B, `project-sites.yml` deploys each project's own build to its own Worker, in batches from `workers/project-sites.json`, and only once every file matches the live site. When none is left, remove the fallback in the Worker and switch Pages off.
 - **Files:** `.github/workflows/project-sites.yml`, `workers/project-site.js`, `workers/project-sites.json`, `scripts/build/project_sites.py`, `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, GitHub Pages settings.
 - **Interface:** Every project URL keeps answering 200 or one 301.
@@ -619,7 +619,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 #### P1.32. CI Under 25 Minutes on `main`
 
 - **Problem:** F58. The build takes about 12 minutes; then Lighthouse and visual regression each take about 8 minutes side by side before the Worker deploys.
-- **Change:** Done on `feat/v0.0.93`: both are split into three parallel parts, keeping every page, run and threshold. Splitting one alone saves nothing, because the other still sets the pace.
+- **Change:** Merged with `v0.0.93`: both are split into three parallel parts, keeping every page, run and threshold. Splitting one alone saves nothing, because the other still sets the pace.
 - **Files:** `.github/workflows/ci.yml`, `scripts/seo_and_audit/lighthouse_shard.py`, `tests/unit/test_ci_shards.py`.
 - **Interface:** Two jobs become matrix jobs; the two required check names still report, and fail when a part does not pass.
 - **Test first:** `scripts/seo_and_audit/check_ci_duration.py` over the last ten runs: five are over budget today.
@@ -702,12 +702,12 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | `v0.0.86` to `v0.0.89` (shipped) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C3, C4, C6, C7, C8, C9, C11, C12, C13, C14 | Shipped 2026-12-21 to 2026-12-28 |
 | `v0.0.90` to `v0.0.92` (shipped) | P1 | 60-character titles, translation-error template, paired CTA gate, the 28 December article, P1.33, P1.34 and a faster unit-test step | No | C6, C8, C11, C12, C13 | Shipped 2026-12-28 |
 | `v0.0.93` (merged, untagged) | P0, P1 | P1.32, first three sites of P0.1 | No | C13, C14 | Merged 2026-12-29 |
-| `v0.0.94` | P0 | P0.1, 93 more sites | None if every project URL keeps working | C6, C7 | 2026-12 |
-| After `v0.0.94` | P0, P1 | P1.35, P0.8, P0.3, the last two sites of P0.1 | None if every project URL keeps working | C6, C7, C11, C13, C14 | 2027-01 |
+| `v0.0.94` to `v0.0.96` (merged, untagged) | P0 | P0.1, 93 more sites | None: every project URL answers | C6, C7 | Merged 2026-12-29 |
+| `v0.0.97` and after | P0, P1 | P1.35, P0.8, P0.3, the last two sites of P0.1 | None if every project URL keeps working | C6, C7, C11, C13, C14 | 2027-01 |
 | Owner operations, no release | P0, P1, P2 | P0.15, P1.10, P1.21, P1.26, P1.27, P1.28, P1.31, P2.15, P2.16, P2.18 | No | C7, C8, C10, C12, C14 | 2027-01 to 2027-03 |
 | Waiting on other repositories | P1, P2 | P1.22 (`ssg`), P2.3 (`iso20022-mcp`) | No | C3, C12 | With those releases |
 
-**This week:** merge the CI split (P1.32) and the first three project sites (P0.1), roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
+**This week:** decide on the two archived project sites (P0.1), roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
 
 ## 8. Risks and Trade-offs
 
@@ -795,3 +795,4 @@ Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 | 9 | 2026-12-28 | Re-measured at `0f5ed26f18` (`v0.0.92`): added F56 to F60, D29, D30, P1.32 to P1.35 and P2.18; reopened P0.3; corrected the P0.8 claim and the item counts; Engineering lowered from 8.8 to 8.4 on live evidence, Repository Standard unchanged at 9.0; artifact brought from plan 4 to plan 9 |
 | 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged; the owner then chose D30 option B, built on the same branch |
 | 11 | 2026-12-29 | First three project sites moved and checked live (P0.1); 93 more listed on `feat/v0.0.94`, two of them published from release tags. The move also repairs them: the site's policy blocked MkDocs search and the Pumkin Raid game, and each page may now run the scripts of its own build. `generator-avionic` and `mini-functions` stay on GitHub Pages: both repositories are archived, so they cannot build; scores unchanged |
+| 12 | 2026-12-29 | 96 of 98 project sites live on Cloudflare (P0.1), in `v0.0.94` to `v0.0.96`. The first pass moved only 10 of 93: a new Cloudflare address answers 404 in places for a minute or two, so the check now retries. `libmake` and `nalufx` needed the Worker to accept `%21` for `!`; Pumkin Raid's 45 MiB file is sent compressed. A dead search button was removed from 38 config sites; scores unchanged |
