@@ -54,6 +54,13 @@ if val_path.is_dir() and str(val_path) not in sys.path:
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+# The repository root too, for ``from scripts.x import y`` and ``from
+# tests.validation import z``. Plain ``pytest``, which CI runs, does not add
+# it (``python -m pytest`` does), so those files imported only when an
+# earlier test had put it there. Last, so no name above is shadowed.
+if str(ROOT) not in sys.path:
+    sys.path.append(str(ROOT))
+
 
 # ---------------------------------------------------------------------------
 # Isolation: the unit suite runs against a disposable clone of the build tree.

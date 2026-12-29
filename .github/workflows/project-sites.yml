@@ -1,0 +1,188 @@
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+#
+# Serves the owner's project documentation (sebastienrousseau.com/<project>/)
+# from Cloudflare Workers instead of GitHub Pages.
+#
+# Each project still builds its site in its own repository. This workflow
+# takes that build and deploys it to the project's own Worker, so no other
+# repository needs a Cloudflare token. workers/project-sites.json lists the
+# projects moved so far; scripts/build/project_sites.py has the rules.
+#
+# - `plan`: finds builds of a default branch that are not live yet.
+# - `package` (pull requests): packages them and dry-runs the deploy.
+# - `deploy` (main): compares the build with what is live, deploys it without
+#   a route, compares the preview, and only then adds the routes.
+#
+# Rollback of one project: `wrangler delete --name <project>-docs`. Its routes
+# go with it and GitHub Pages answers again, for as long as Pages stays on.
+name: project-sites
+
+on:
+  schedule:
+    # GitHub keeps a Pages build for one day, so look several times a day.
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/project-sites.yml"
+      - "scripts/build/project_sites.py"
+      - "workers/project-site.js"
+      - "workers/project-sites.json"
+  pull_request:
+    paths:
+      - ".github/workflows/project-sites.yml"
+      - "scripts/build/project_sites.py"
+      - "workers/project-site.js"
+      - "workers/test_project_site.mjs"
+      - "workers/project-sites.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: project-sites-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  WRANGLER: wrangler@4.173.1
+  WRANGLER_HIDE_BANNER: "true"
+  NPM_CONFIG_YES: "true"
+
+jobs:
+  plan:
+    name: Find new project builds
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      builds: ${{ steps.plan.outputs.builds }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
+        with:
+          node-version: "22"
+      - name: Project Worker at 100% coverage
+        run: |
+          node --test --experimental-test-coverage \
+            --test-coverage-include='workers/project-site.js' \
+            --test-coverage-functions=100 --test-coverage-lines=100 \
+            --test-coverage-branches=100 \
+            workers/test_project_site.mjs
+      - name: Plan
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          builds="$(python3 scripts/build/project_sites.py plan)"
+          echo "builds=${builds}" >> "$GITHUB_OUTPUT"
+
+  package:
+    name: Package ${{ matrix.build.site }}
+    needs: plan
+    if: github.event_name == 'pull_request' && needs.plan.outputs.builds != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        build: ${{ fromJSON(needs.plan.outputs.builds) }}
+    env:
+      SITE: ${{ matrix.build.site }}
+      ARTIFACT: ${{ matrix.build.artifact }}
+      COMMIT: ${{ matrix.build.commit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
+        with:
+          node-version: "22"
+      - name: Package the build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/build/project_sites.py collect --site "$SITE" \
+            --artifact "$ARTIFACT" --commit "$COMMIT" --out "$RUNNER_TEMP/site"
+      - name: Compare the build with the live GitHub Pages site
+        if: matrix.build.first
+        run: python3 scripts/build/project_sites.py check --site "$SITE" --out "$RUNNER_TEMP/site"
+      - name: Dry-run the deploy
+        run: npx "$WRANGLER" deploy --dry-run --config "$RUNNER_TEMP/site/production.json"
+
+  deploy:
+    name: Deploy ${{ matrix.build.site }}
+    needs: plan
+    if: github.ref == 'refs/heads/main' && needs.plan.outputs.builds != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        build: ${{ fromJSON(needs.plan.outputs.builds) }}
+    env:
+      SITE: ${{ matrix.build.site }}
+      ARTIFACT: ${{ matrix.build.artifact }}
+      COMMIT: ${{ matrix.build.commit }}
+      PREVIEW: https://${{ matrix.build.worker }}.team-rousseau-account.workers.dev
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
+        with:
+          node-version: "22"
+      - name: Package the build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/build/project_sites.py collect --site "$SITE" \
+            --artifact "$ARTIFACT" --commit "$COMMIT" --out "$RUNNER_TEMP/site"
+      - name: Compare the build with the live GitHub Pages site
+        if: matrix.build.first
+        run: python3 scripts/build/project_sites.py check --site "$SITE" --out "$RUNNER_TEMP/site"
+      - name: Deploy without a route
+        if: matrix.build.first
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx "$WRANGLER" deploy --config "$RUNNER_TEMP/site/preview.json"
+      - name: Compare the build with the preview
+        if: matrix.build.first
+        run: |
+          sleep 20 # a new workers.dev address takes a moment to answer
+          python3 scripts/build/project_sites.py check --exact --site "$SITE" \
+            --out "$RUNNER_TEMP/site" --base "$PREVIEW"
+      - name: Deploy with the project's routes
+        id: routes
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx "$WRANGLER" deploy --config "$RUNNER_TEMP/site/production.json"
+      - name: Compare the build with the live site
+        run: |
+          sleep 20 # routes take a moment to reach every location
+          python3 scripts/build/project_sites.py check --exact --site "$SITE" \
+            --out "$RUNNER_TEMP/site"
+      - name: Give the address back to GitHub Pages
+        # Only for a project that had just moved: it has nothing to keep here.
+        if: failure() && matrix.build.first && steps.routes.outcome == 'success'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx "$WRANGLER" delete --force --config "$RUNNER_TEMP/site/production.json"
