@@ -11,6 +11,7 @@ from __future__ import annotations
 import base64
 import gzip
 import hashlib
+import http.client
 import http.server
 import io
 import json
@@ -254,6 +255,29 @@ def test_a_new_address_gets_time_to_reach_every_location(
     assert asked.count("") == 1, "a file that matched is not asked for again"
     assert asked.count("a.html") == 3
     assert "3 files checked at https://x, 1 problem(s)" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "error", [TimeoutError("timed out"), http.client.IncompleteRead(b"")], ids=["timeout", "cut"]
+)
+def test_a_dropped_connection_is_tried_again(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, error: Exception
+) -> None:
+    """One slow answer among the 835 of nalufx failed its whole check."""
+    (tmp_path / "demo").mkdir()
+    (tmp_path / "demo/index.html").write_bytes(PAGE)
+    answers: list[Exception | tuple[int, dict[str, str], bytes]] = [error, (200, {}, PAGE)]
+
+    def fetch(_url: str) -> tuple[int, dict[str, str], bytes]:
+        answer = answers.pop(0) if len(answers) > 1 else answers[0]
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    monkeypatch.setattr(ps, "_fetch", fetch)
+    assert ps.check(tmp_path, "demo", "https://x", True) == []
+    answers[:] = [error]
+    assert ps.check(tmp_path, "demo", "https://x", True)[0].startswith("/demo/ did not answer: ")
 
 
 def test_a_file_too_large_even_compressed_is_refused(

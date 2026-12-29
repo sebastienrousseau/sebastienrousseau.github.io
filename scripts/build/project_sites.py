@@ -41,6 +41,7 @@ from collections.abc import Iterable, Sequence
 from concurrent.futures import ThreadPoolExecutor
 from email.message import Message
 from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -305,7 +306,10 @@ def _problem(file: Path, dist: Path, base: str, exact: bool) -> str | None:
     path = _public_path(
         file.relative_to(dist / "packed").with_suffix("") if packed else file.relative_to(dist)
     )
-    status, _, live = _fetch(f"{base}/{path}")
+    try:
+        status, _, live = _fetch(f"{base}/{path}")
+    except (OSError, HTTPException) as err:
+        return f"/{path} did not answer: {err}"
     if status != 200:
         return f"/{path} answered {status}"
     built = gzip.decompress(file.read_bytes()) if packed else file.read_bytes()
