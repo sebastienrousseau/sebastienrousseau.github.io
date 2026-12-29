@@ -100,3 +100,51 @@ test('the preview address is kept out of search engines', async () => {
 test('the module exports only its handler, or the runtime refuses to start', () => {
   assert.deepEqual(Object.keys(worker), ['default']);
 });
+
+const SCRIPTS = "script-src 'self' 'inline-speculation-rules'";
+const POLICY = 'Content-Security-Policy';
+const LISTED = {
+  ...FILES,
+  '/scripts.json': JSON.stringify({
+    '/demo/index.html': ["'sha256-aaa='"],
+    '/demo/api.html': ["'sha256-bbb='", "'wasm-unsafe-eval'"],
+  }),
+};
+
+test('a page may run its own inline scripts, and only its own', async () => {
+  const home = (await get('/demo/', { files: LISTED })).headers.get(POLICY);
+  assert.ok(home.includes(SCRIPTS));
+  assert.match(home, /script-src [^;]* 'sha256-aaa=';/);
+  assert.doesNotMatch(home, /bbb|wasm/);
+  const api = (await get('/demo/api', { files: LISTED })).headers.get(POLICY);
+  assert.match(api, /script-src [^;]* 'sha256-bbb=' 'wasm-unsafe-eval';/);
+  assert.doesNotMatch(api, /aaa/);
+});
+
+test('an address with escapes and the project 404 page find their scripts', async () => {
+  const files = {
+    '/demo/a%20b.html': 'spaced',
+    '/demo/404.html': 'own 404',
+    '/scripts.json': JSON.stringify({ '/demo/a b.html': ["'sha256-ccc='"], '/demo/404.html': ["'sha256-ddd='"] }),
+  };
+  assert.match((await get('/demo/a%20b', { files })).headers.get(POLICY), /'sha256-ccc='/);
+  assert.match((await get('/demo/none', { files })).headers.get(POLICY), /'sha256-ddd='/);
+  assert.equal((await get('/demo/%E0%A4%A', { files })).status, 404);
+});
+
+test('only script-src changes', async () => {
+  const other = (policy) => policy.split('; ').filter((d) => !d.startsWith('script-src'));
+  const home = (await get('/demo/', { files: LISTED })).headers.get(POLICY);
+  assert.deepEqual(other(home), other(SECURITY_HEADERS[POLICY]));
+});
+
+for (const [what, path, files] of [
+  ['a page that is not listed', '/demo/guide/', LISTED],
+  ['a missing page', '/demo/none', LISTED],
+  ['a build without a list', '/demo/', FILES],
+  ['a list that cannot be read', '/demo/', { ...FILES, '/scripts.json': '<html>' }],
+]) {
+  test(`${what} keeps the strict policy`, async () => {
+    assert.equal((await get(path, { files })).headers.get(POLICY), SECURITY_HEADERS[POLICY]);
+  });
+}

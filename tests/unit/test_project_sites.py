@@ -8,6 +8,8 @@ what is live, or may miss a page; each of those would reach the public site.
 
 from __future__ import annotations
 
+import base64
+import hashlib
 import http.server
 import io
 import json
@@ -94,6 +96,33 @@ def test_an_untrusted_run_is_never_used(github: Callable[..., None], run: dict[s
     assert ps.find_build("demo") is None
 
 
+@pytest.mark.parametrize("event", ["push", "release"])
+def test_a_release_build_is_used(github: Callable[..., None], event: str) -> None:
+    """Some projects publish their manual from a version tag, not from main."""
+    github([_artifact(3, branch="v0.0.12")], {3: _run(head_branch="v0.0.12", event=event)})
+    assert ps.find_build("demo") == {"site": "demo", "artifact": 30, "commit": "sha3"}
+
+
+@pytest.mark.parametrize(
+    "run",
+    [
+        _run(head_branch="v0.0.12", event="pull_request"),
+        _run(head_branch="v0.0.12", event="workflow_dispatch"),
+        _run(head_branch="v0.0.12", head_repository={"id": 2}),
+        _run(head_branch="v0.0.12", conclusion="failure"),
+        _run(head_branch="v0.0.12-rc1"),
+        _run(head_branch="feat/v0.0.12"),
+        _run(event="release"),
+    ],
+    ids=["pull request", "by hand", "fork", "failed", "candidate", "release branch", "main"],
+)
+def test_a_name_like_a_release_is_not_enough(
+    github: Callable[..., None], run: dict[str, Any]
+) -> None:
+    github([_artifact(3, branch=run["head_branch"])], {3: run})
+    assert ps.find_build("demo") is None
+
+
 def test_plan_deploys_only_what_is_not_live(
     monkeypatch: pytest.MonkeyPatch, web: Pages, capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -148,6 +177,37 @@ def test_collect_packages_the_build_and_its_two_configurations(
     assert production == preview
     assert Path(preview["main"]).name == "project-site.js"
     assert preview["vars"] == {"SITE": "demo", "BUILD": "abc"}
+
+
+def _source(script: bytes) -> str:
+    return f"'sha256-{base64.b64encode(hashlib.sha256(script).digest()).decode()}'"
+
+
+def test_collect_lists_the_scripts_each_page_may_run(
+    monkeypatch: pytest.MonkeyPatch, web: Pages, tmp_path: Path
+) -> None:
+    """Search and menus stop working when a page's own script is left out."""
+    files = {
+        "index.html": b"<script>a &amp;&amp; '<b>'\r\nb</script><SCRIPT type=module>c</SCRIPT>",
+        "guide/index.html": b"<script>c</script><script>c</script>",
+        "data.html": b'<script type="application/json">{}</script><script src=x.js></script>'
+        b"<script></script><p>text</p>",
+    }
+    web[f"{ps.BASE}/404/"] = (404, {}, b"<title>Not found</title>")
+    monkeypatch.setattr(ps, "_gh", lambda _path: _archive(files))
+    listed = json.loads((ps.collect("demo", 1, "abc", tmp_path) / "scripts.json").read_text())
+    assert listed == {
+        "/demo/index.html": sorted([_source(b"a &amp;&amp; '<b>'\nb"), _source(b"c")]),
+        "/demo/guide/index.html": [_source(b"c")],
+    }
+
+
+def test_only_a_build_with_webassembly_may_run_it(tmp_path: Path) -> None:
+    (tmp_path / "game").mkdir()
+    (tmp_path / "game/index.html").write_text("<p>play</p>")
+    assert ps._scripts(tmp_path, "game") == {}
+    (tmp_path / "game/app.wasm").write_bytes(b"")
+    assert ps._scripts(tmp_path, "game") == {"/game/index.html": ["'wasm-unsafe-eval'"]}
 
 
 def test_collect_refuses_a_build_without_a_home_page(
