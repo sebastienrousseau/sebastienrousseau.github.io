@@ -37,10 +37,11 @@ import time
 import urllib.error
 import urllib.request
 import zipfile
-from collections.abc import Sequence
+from collections.abc import Iterable, Sequence
 from concurrent.futures import ThreadPoolExecutor
 from email.message import Message
 from html.parser import HTMLParser
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -54,6 +55,8 @@ SITES = Path("workers/project-sites.json")
 WORKER = Path("workers/project-site.js")
 BUILD_HEADER = "x-project-build"
 ATTEMPTS = 6
+# A new address takes a minute or two to exist at every Cloudflare location.
+RETRY_WAITS = (15, 30, 60)
 # Cloudflare refuses a larger static file.
 FILE_LIMIT = 25 * 1024 * 1024
 TRUSTED_EVENTS = frozenset({"push", "schedule", "workflow_dispatch"})
@@ -303,7 +306,10 @@ def _problem(file: Path, dist: Path, base: str, exact: bool) -> str | None:
     path = _public_path(
         file.relative_to(dist / "packed").with_suffix("") if packed else file.relative_to(dist)
     )
-    status, _, live = _fetch(f"{base}/{path}")
+    try:
+        status, _, live = _fetch(f"{base}/{path}")
+    except (OSError, HTTPException) as err:
+        return f"/{path} did not answer: {err}"
     if status != 200:
         return f"/{path} answered {status}"
     built = gzip.decompress(file.read_bytes()) if packed else file.read_bytes()
@@ -314,19 +320,31 @@ def _problem(file: Path, dist: Path, base: str, exact: bool) -> str | None:
     return f"/{path} has other content" if exact and built != live else None
 
 
+def _mismatches(files: Iterable[Path], dist: Path, base: str, exact: bool) -> dict[Path, str]:
+    """The files ``base`` does not answer as built, each with what is wrong."""
+    files = list(files)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        found = pool.map(lambda f: _problem(f, dist, base, exact), files)
+        return {f: p for f, p in zip(files, found, strict=True) if p}
+
+
 def check(dist: Path, site: str, base: str, exact: bool) -> list[str]:
     """Every file of the build that ``base`` does not answer as built.
 
     ``exact`` also compares the bytes of everything but the pages. Leave it
     off against GitHub Pages: a rebuild stamps new dates in its sitemap.
+    A file that does not match is asked for again after each of
+    ``RETRY_WAITS``; only one that never matches is a problem.
     """
     roots = (dist / site, dist / "packed" / site)
     files = sorted(p for root in roots for p in root.rglob("*") if p.is_file())
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        found = pool.map(lambda f: _problem(f, dist, base, exact), files)
-        problems = [p for p in found if p]
+    problems = _mismatches(files, dist, base, exact)
+    for wait in RETRY_WAITS:
+        if problems:
+            time.sleep(wait)
+            problems = _mismatches(problems, dist, base, exact)
     print(f"{site}: {len(files)} files checked at {base}, {len(problems)} problem(s)")
-    return problems
+    return list(problems.values())
 
 
 def _parser() -> argparse.ArgumentParser:

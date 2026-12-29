@@ -11,6 +11,7 @@ from __future__ import annotations
 import base64
 import gzip
 import hashlib
+import http.client
 import http.server
 import io
 import json
@@ -47,6 +48,12 @@ def _run(**changes: Any) -> dict[str, Any]:
 def _artifact(number: int, branch: str = "main", expired: bool = False) -> dict[str, Any]:
     source = {"id": number, "head_branch": branch, "head_sha": f"sha{number}"}
     return {"id": number * 10, "expired": expired, "workflow_run": source}
+
+
+@pytest.fixture(autouse=True)
+def _no_waiting(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Retries wait for minutes in production, not here."""
+    monkeypatch.setattr(ps.time, "sleep", lambda _seconds: None)
 
 
 @pytest.fixture
@@ -224,6 +231,53 @@ def test_a_file_over_the_limit_is_published_compressed(
     assert ps.check(dist, "demo", "https://x", True) == ["/demo/a/b.wasm has other content"]
     web["https://x/demo/a/b.wasm"] = (200, {}, big)
     assert ps.check(dist, "demo", "https://x", True) == []
+
+
+def test_a_new_address_gets_time_to_reach_every_location(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """The first 93 previews answered 404 here and there, so no site moved."""
+    (tmp_path / "demo").mkdir()
+    for name in ("index.html", "a.html", "gone.html"):
+        (tmp_path / "demo" / name).write_bytes(PAGE)
+    waits: list[float] = []
+    asked: list[str] = []
+
+    def fetch(url: str) -> tuple[int, dict[str, str], bytes]:
+        asked.append(url.rsplit("/", 1)[1])
+        missing = url.endswith("gone.html") or (url.endswith("a.html") and len(waits) < 2)
+        return (404, {}, b"") if missing else (200, {}, PAGE)
+
+    monkeypatch.setattr(ps, "_fetch", fetch)
+    monkeypatch.setattr(ps.time, "sleep", waits.append)
+    assert ps.check(tmp_path, "demo", "https://x", True) == ["/demo/gone.html answered 404"]
+    assert waits == list(ps.RETRY_WAITS)
+    assert asked.count("") == 1, "a file that matched is not asked for again"
+    assert asked.count("a.html") == 3
+    assert "3 files checked at https://x, 1 problem(s)" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "error", [TimeoutError("timed out"), http.client.IncompleteRead(b"")], ids=["timeout", "cut"]
+)
+def test_a_dropped_connection_is_tried_again(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path, error: Exception
+) -> None:
+    """One slow answer among the 835 of nalufx failed its whole check."""
+    (tmp_path / "demo").mkdir()
+    (tmp_path / "demo/index.html").write_bytes(PAGE)
+    answers: list[Exception | tuple[int, dict[str, str], bytes]] = [error, (200, {}, PAGE)]
+
+    def fetch(_url: str) -> tuple[int, dict[str, str], bytes]:
+        answer = answers.pop(0) if len(answers) > 1 else answers[0]
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    monkeypatch.setattr(ps, "_fetch", fetch)
+    assert ps.check(tmp_path, "demo", "https://x", True) == []
+    answers[:] = [error]
+    assert ps.check(tmp_path, "demo", "https://x", True)[0].startswith("/demo/ did not answer: ")
 
 
 def test_a_file_too_large_even_compressed_is_refused(
