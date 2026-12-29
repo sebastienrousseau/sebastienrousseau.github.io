@@ -37,7 +37,7 @@ import time
 import urllib.error
 import urllib.request
 import zipfile
-from collections.abc import Sequence
+from collections.abc import Iterable, Sequence
 from concurrent.futures import ThreadPoolExecutor
 from email.message import Message
 from html.parser import HTMLParser
@@ -316,6 +316,14 @@ def _problem(file: Path, dist: Path, base: str, exact: bool) -> str | None:
     return f"/{path} has other content" if exact and built != live else None
 
 
+def _mismatches(files: Iterable[Path], dist: Path, base: str, exact: bool) -> dict[Path, str]:
+    """The files ``base`` does not answer as built, each with what is wrong."""
+    files = list(files)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        found = pool.map(lambda f: _problem(f, dist, base, exact), files)
+        return {f: p for f, p in zip(files, found, strict=True) if p}
+
+
 def check(dist: Path, site: str, base: str, exact: bool) -> list[str]:
     """Every file of the build that ``base`` does not answer as built.
 
@@ -326,17 +334,13 @@ def check(dist: Path, site: str, base: str, exact: bool) -> list[str]:
     """
     roots = (dist / site, dist / "packed" / site)
     files = sorted(p for root in roots for p in root.rglob("*") if p.is_file())
-    problems: dict[Path, str | None] = dict.fromkeys(files)
-    for wait in (0, *RETRY_WAITS):
-        if wait:
+    problems = _mismatches(files, dist, base, exact)
+    for wait in RETRY_WAITS:
+        if problems:
             time.sleep(wait)
-        with ThreadPoolExecutor(max_workers=4) as pool:
-            found = pool.map(lambda f: _problem(f, dist, base, exact), problems)
-            problems = {f: p for f, p in zip(problems, found, strict=True) if p}
-        if not problems:
-            break
+            problems = _mismatches(problems, dist, base, exact)
     print(f"{site}: {len(files)} files checked at {base}, {len(problems)} problem(s)")
-    return [p for p in problems.values() if p]
+    return list(problems.values())
 
 
 def _parser() -> argparse.ArgumentParser:
