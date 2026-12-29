@@ -9,7 +9,7 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`
 | Field | Value |
 | --- | --- |
 | Status | Accepted |
-| As of | 2026-12-28 |
+| As of | 2026-12-29 |
 | Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`, release `v0.0.92` |
 | Owner | Sebastien Rousseau |
 | Next review | 2027-01-25 |
@@ -69,7 +69,7 @@ What is left, in the order to do it:
 | P1.27 Screen-reader pass | Blocked | Protocol ready, no record | Owner: NVDA with Firefox and VoiceOver with Safari |
 | P1.31 Medium canonicals | Partial | 88 of 95 stories confirmed | Owner: check 7 in a browser, two of them on `generativeai.pub` |
 | P1.21 Console actions | Partial | Search Console, Bing, bot, WAF and HSTS steps logged 2026-12-23 | Owner: five Cloudflare and registrar checks and the Ahrefs crawl |
-| P0.1 GitHub Pages fallback | Partial | Pages still serves 98 project sites under this domain; `https_enforced` is `false` | Merge `v0.0.93`, which moves the first three; then the other 95 in batches |
+| P0.1 GitHub Pages fallback | Partial | Three of the 98 project sites are live on Cloudflare since 2026-12-29 (131 of 131 files match); `https_enforced` is `false` | Merge `v0.0.94`, which moves 93 more; then decide on the two archived projects |
 | P0.15 Hold the index at English and French | Partial | `locale-indexing.json` lists `en` and `fr` | Wait until 2027-02-15, then judge; D6 decides German, Spanish and Japanese |
 | P1.28 Second maintainer | Partial | 0 required approvals | Owner: recruit one |
 | P1.10 Secret-scanning validity checks | Blocked | Both settings `disabled` | A GitHub plan that offers them |
@@ -701,8 +701,9 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | `v0.0.75` to `v0.0.85` (shipped) | P0, P1 | P0.2, P0.4, P0.6, P0.7, P0.10, P0.11, P1.1, P1.5, P1.6, P1.8, P1.9, P1.18, P1.23, P1.30 | 30 retired locales answer `410 Gone` (`ADR-0015`) | C4, C6, C7, C11, C12, C13 | Shipped 2026-12-02 to 2026-12-18 |
 | `v0.0.86` to `v0.0.89` (shipped) | P0, P1, P2 | P0.5, P0.8, P0.9, P0.12, P0.13, P0.14, P1.2, P1.3, P1.4, P1.7, P1.11, P1.12, P1.13, P1.14, P1.15, P1.16, P1.17, P1.19, P1.20, P1.24, P1.25, P1.28, P1.31, P2.1, P2.2, P2.4, P2.6, P2.7, P2.8, P2.9, P2.10, P2.11, P2.12, P2.13, P2.14, P2.16, P2.17 | No (`script-src` drops `'unsafe-inline'`, proven safe by `test_no_inline_js.py`) | C1, C2, C3, C4, C6, C7, C8, C9, C11, C12, C13, C14 | Shipped 2026-12-21 to 2026-12-28 |
 | `v0.0.90` to `v0.0.92` (shipped) | P1 | 60-character titles, translation-error template, paired CTA gate, the 28 December article, P1.33, P1.34 and a faster unit-test step | No | C6, C8, C11, C12, C13 | Shipped 2026-12-28 |
-| `v0.0.93` | P0, P1 | P1.35, P0.8, P0.3, first three sites of P0.1 | No | C11, C13, C14 | 2027-01 |
-| After `v0.0.93` | P0 | P0.1, the other 95 sites | None if every project URL keeps working | C6, C7 | 2027-01 |
+| `v0.0.93` (merged, untagged) | P0, P1 | P1.32, first three sites of P0.1 | No | C13, C14 | Merged 2026-12-29 |
+| `v0.0.94` | P0 | P0.1, 93 more sites | None if every project URL keeps working | C6, C7 | 2026-12 |
+| After `v0.0.94` | P0, P1 | P1.35, P0.8, P0.3, the last two sites of P0.1 | None if every project URL keeps working | C6, C7, C11, C13, C14 | 2027-01 |
 | Owner operations, no release | P0, P1, P2 | P0.15, P1.10, P1.21, P1.26, P1.27, P1.28, P1.31, P2.15, P2.16, P2.18 | No | C7, C8, C10, C12, C14 | 2027-01 to 2027-03 |
 | Waiting on other repositories | P1, P2 | P1.22 (`ssg`), P2.3 (`iso20022-mcp`) | No | C3, C12 | With those releases |
 
@@ -793,3 +794,4 @@ Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 | 8 | 2026-12-28 | Closed the final three literal Plan 4 code bars on `feat/v0.0.90` (`.github/ISSUE_TEMPLATE/translation_error.md`, paired human + developer site-footer CTA gating in `test_conversion_forms.py`, and `TITLE_MAX = 60` across all 471 indexed pages) and cleaned up remaining Plan 5 (`v0.0.86`) middle-section prose |
 | 9 | 2026-12-28 | Re-measured at `0f5ed26f18` (`v0.0.92`): added F56 to F60, D29, D30, P1.32 to P1.35 and P2.18; reopened P0.3; corrected the P0.8 claim and the item counts; Engineering lowered from 8.8 to 8.4 on live evidence, Repository Standard unchanged at 9.0; artifact brought from plan 4 to plan 9 |
 | 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged; the owner then chose D30 option B, built on the same branch |
+| 11 | 2026-12-29 | First three project sites moved and checked live (P0.1); 93 more listed on `feat/v0.0.94`, two of them published from release tags. The move also repairs them: the site's policy blocked MkDocs search and the Pumkin Raid game, and each page may now run the scripts of its own build. `generator-avionic` and `mini-functions` stay on GitHub Pages: both repositories are archived, so they cannot build; scores unchanged |

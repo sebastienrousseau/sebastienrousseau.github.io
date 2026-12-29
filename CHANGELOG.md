@@ -18,7 +18,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **93 more project sites move from GitHub Pages to Cloudflare** (`workers/project-sites.json`, `scripts/build/project_sites.py`): after the first three went live with every file matching, every project that can still build its site is listed. Builds from a project's own version tags now count as well as those from its default branch, because two projects publish their manual that way; a pull request or a fork still never does. No address changes, and each site moves only after its build matches what is live. `generator-avionic` and `mini-functions` stay on Pages, because an archived repository cannot build.
 - **Lighthouse and the visual checks run in parallel parts** (`.github/workflows/ci.yml`): each took about 8 minutes side by side after the build, which set the pace of every deploy. Each is now three jobs of about three minutes. Every page, run, script and threshold is kept: `scripts/seo_and_audit/lighthouse_shard.py` only divides the URLs of `lighthouserc.json`, and `tests/unit/test_ci_shards.py` fails if a page or tool is left out. The two required check names are unchanged and fail, not skip, when a part does not pass.
+
+### Fixed
+
+- **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing. The game's 45 MiB WebAssembly file is over Cloudflare's limit for one file, so it is stored and sent compressed.
 
 ## [0.0.92] - 2026-12-28
 
