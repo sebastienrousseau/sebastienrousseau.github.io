@@ -161,6 +161,25 @@ test('a packed file is passed on compressed, with its own type', async () => {
   assert.equal((await get('/demo/', { files: LISTED })).headers.get('Content-Encoding'), null);
 });
 
+test('an address is found however its characters are written', async () => {
+  // Cloudflare answers a path that is not in its own spelling with a redirect.
+  const strict = env({ '/demo/macro.a!.html': 'macro', '/demo/a%2Bb.html': 'plus' });
+  const list = strict.ASSETS.fetch;
+  strict.ASSETS.fetch = async (request) => {
+    const { pathname } = new URL(request.url);
+    const own = pathname.split('/').map((part) => encodeURIComponent(decodeURIComponent(part))).join('/');
+    return own === pathname ? list(request) : new Response(null, { status: 307, headers: { Location: own } });
+  };
+  for (const [path, body] of [
+    ['macro.a%21.html', 'macro'], ['macro.a!.html', 'macro'], ['macro.a%21', 'macro'],
+    ['a+b.html', 'plus'], ['a%2Bb.html', 'plus'],
+  ]) {
+    const res = await handler.fetch(new Request(`https://${PRODUCTION_HOST}/demo/${path}`), strict);
+    assert.equal(res.status, 200, path);
+    assert.equal(await res.text(), body, path);
+  }
+});
+
 test('only script-src changes', async () => {
   const other = (policy) => policy.split('; ').filter((d) => !d.startsWith('script-src'));
   const home = (await get('/demo/', { files: LISTED })).headers.get(POLICY);
