@@ -13,7 +13,7 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`
 | Baseline | `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`, release `v0.0.92` |
 | Owner | Sebastien Rousseau |
 | Next review | 2027-01-25 |
-| Plan version | 12 (history in section 14) |
+| Plan version | 13 (history in section 14) |
 | View | [claude.ai artifact](https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais) |
 
 **Key Figures:**
@@ -22,7 +22,7 @@ This plan covers `sebastienrousseau/sebastienrousseau.github.io` at `0f5ed26f18`
 | --- | --- | --- |
 | Engineering average | 8.4 | out of 10, from 8.8 in plan 8 and 6.6 in plan 4; two scores lowered on evidence, section 5 |
 | English search, 28 days | 327 | impressions and 1 click, `search-weekly.csv` of the 2026-12-21 run |
-| Plan items closed | 51 | of 68; 17 are left, section 1 |
+| Plan items closed | 52 | of 68; 16 are left, section 1 |
 
 | Category | Score |
 | --- | --- |
@@ -69,14 +69,13 @@ What is left, in the order to do it:
 | P1.27 Screen-reader pass | Blocked | Protocol ready, no record | Owner: NVDA with Firefox and VoiceOver with Safari |
 | P1.31 Medium canonicals | Partial | 88 of 95 stories confirmed | Owner: check 7 in a browser, two of them on `generativeai.pub` |
 | P1.21 Console actions | Partial | Search Console, Bing, bot, WAF and HSTS steps logged 2026-12-23 | Owner: five Cloudflare and registrar checks and the Ahrefs crawl |
-| P0.1 GitHub Pages fallback | Partial | 96 of the 98 project sites are live on Cloudflare since 2026-12-29, every file compared; `https_enforced` is `false` | Owner: decide on the two archived projects, `mini-functions` and `generator-avionic`; then switch Pages off |
 | P0.15 Hold the index at English and French | Partial | `locale-indexing.json` lists `en` and `fr` | Wait until 2027-02-15, then judge; D6 decides German, Spanish and Japanese |
 | P1.28 Second maintainer | Partial | 0 required approvals | Owner: recruit one |
 | P1.10 Secret-scanning validity checks | Blocked | Both settings `disabled` | A GitHub plan that offers them |
 | P1.22 Retire post-build passes | Blocked | `build.sh` is 624 lines; 3 `fix_*` modules | Upstream `ssg` releases; the latest is still 0.0.77 |
 | P2.3 Docker and Codespaces for the MCP suite | Blocked | No `Dockerfile` or published image | Work in the `iso20022-mcp` repository |
 
-**Next:** `v0.0.97`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The last two project sites wait for a decision (P0.1). The owner runs the AI panel before 2027-01-26.
+**Next:** `v0.0.97`, starting with the 2027 footer (P1.35) and the pre-drop search figures (P0.8). The owner runs the AI panel before 2027-01-26.
 
 ### Earlier Status
 
@@ -129,7 +128,8 @@ What is left, in the order to do it:
 | D27 | Commit-pinned `cloudflare/wrangler-action` v4.1.3 approved solely for `site-worker` deploy job | 2026-12-03 | `workers.yml` uses `npx wrangler@4.173.1` with zero new action dependencies |
 | D28 | A: index only human-reviewed locales/pages (`en` and reviewed `fr`), keeping unreviewed active locales `noindex, follow` | 2026-12-12 | Enforced by `finalize_seo.py` and `test_indexed_locales_reviewed.py` |
 | D29 | A: split Lighthouse and the visual regression job in `.github/workflows/ci.yml` into parallel parts | 2026-12-28 | Unblocked P1.32; every page, run and threshold is kept |
-| D30 | B: move all 98 project sites off GitHub Pages now, as one project, one Worker each, starting with three (`docs/adr/0018-project-sites-on-workers.md`) | 2026-12-28 | Unblocks P0.1; Pages is switched off last |
+| D30 | B: move all 98 project sites off GitHub Pages now, as one project, one Worker each, starting with three (`docs/adr/0018-project-sites-on-workers.md`) | 2026-12-28 | Unblocked P0.1; amended by D31 |
+| D31 | `mini-functions` and `generator-avionic` stay archived on GitHub Pages: no move, no redirect | 2026-12-29 | Closes P0.1 at 96 of 98 sites; Pages stays on for these two |
 
 ## 3. Snapshot
 
@@ -392,7 +392,7 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 | Item | Mark | State | Change | Done When |
 | --- | --- | --- | --- | --- |
-| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Partial | Edge TLS is valid and watched daily; 96 of the 98 project sites are on Workers (D30), two archived ones are left | No project site is served by Pages and it is switched off, with every project URL still working |
+| P0.1 Restore a valid certificate on the apex and watch it (WP-E0) | Modified | Done | Edge TLS is valid and watched daily; 96 of the 98 project sites are on Workers (D30); the two archived ones stay on Pages (D31) | Done 2026-12-29 (`workers/project-sites.json`, D31) |
 | P0.2 Tag the merged versions and make release drift catch it (WP-R1) | Kept | Done | Backfilled signed tags/releases through `v0.0.85`; `--max-untagged-hours 24` in `release-drift.yml` | Done 2026-12-21 (`verify-release-versions.sh`, `test_verify_release_versions.py`) |
 | P0.3 Start the weekly Search Console report (WP-N3) | Modified | Partial | The report has run weekly since 2026-12-11; the events step broke the 2026-12-28 run and is fixed in `55593a511a` | The scheduled run of 2027-01-04 is green and its artifact holds the CSV and the events report |
 | P0.4 Make the newsletter form subscribe without putting the e-mail in a URL (WP-F7) | Kept | Done | Newsletter forms POST directly to Formspree (`D7 = A`) | Done 2026-12-17 (0 `method="get"` email forms) |
@@ -475,12 +475,12 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 
 #### P0.1. Restore a Valid Certificate on the Apex and Watch It (WP-E0)
 
-- **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, still the origin of two archived project sites under this domain, has no certificate and does not enforce HTTPS.
-- **Change:** Under D30 option B, `project-sites.yml` deploys each project's own build to its own Worker, in batches from `workers/project-sites.json`, and only once every file matches the live site. When none is left, remove the fallback in the Worker and switch Pages off.
+- **Problem:** F45, F46, F61. The edge certificate is valid to 2027-02-22 and watched daily. GitHub Pages, which stays the origin of two archived project sites under this domain (D31), has no certificate and does not enforce HTTPS; readers reach both through Cloudflare's certificate.
+- **Change:** Under D30 option B, `project-sites.yml` deploys each project's own build to its own Worker, in batches from `workers/project-sites.json`, and only once every file matches the live site. The Worker keeps its Pages fallback for the two archived projects (D31).
 - **Files:** `.github/workflows/project-sites.yml`, `workers/project-site.js`, `workers/project-sites.json`, `scripts/build/project_sites.py`, `workers/edge-routes.js`, `docs/WEBSITE-RUNBOOK.md`, GitHub Pages settings.
 - **Interface:** Every project URL keeps answering 200 or one 301.
 - **Test first:** Count the project URLs whose response carries `x-github-request-id`: 98 today.
-- **Done when:** That count is 0, the Pages API answers 404, and every project URL that works today still works.
+- **Done when:** That count is 2, the archived projects of D31, and every project URL that works today still works.
 - **Gate:** `.github/workflows/cert-expiry.yml`, `tests/unit/test_project_sites.py` and the Worker route tests.
 - **Breaking:** None for readers if every project URL keeps working.
 - **Rollback:** Per project, delete its Worker and Pages answers again; after the switch-off, turn Pages back on and restore the fallback route.
@@ -703,11 +703,11 @@ Every item is marked `Kept`, `Modified`, `Added`, or `Cut` against plan 4, or ag
 | `v0.0.90` to `v0.0.92` (shipped) | P1 | 60-character titles, translation-error template, paired CTA gate, the 28 December article, P1.33, P1.34 and a faster unit-test step | No | C6, C8, C11, C12, C13 | Shipped 2026-12-28 |
 | `v0.0.93` (merged, untagged) | P0, P1 | P1.32, first three sites of P0.1 | No | C13, C14 | Merged 2026-12-29 |
 | `v0.0.94` to `v0.0.96` (merged, untagged) | P0 | P0.1, 93 more sites | None: every project URL answers | C6, C7 | Merged 2026-12-29 |
-| `v0.0.97` and after | P0, P1 | P1.35, P0.8, P0.3, the last two sites of P0.1 | None if every project URL keeps working | C6, C7, C11, C13, C14 | 2027-01 |
+| `v0.0.97` and after | P0, P1 | P1.35, P0.8, P0.3 | None if every project URL keeps working | C6, C7, C11, C13, C14 | 2027-01 |
 | Owner operations, no release | P0, P1, P2 | P0.15, P1.10, P1.21, P1.26, P1.27, P1.28, P1.31, P2.15, P2.16, P2.18 | No | C7, C8, C10, C12, C14 | 2027-01 to 2027-03 |
 | Waiting on other repositories | P1, P2 | P1.22 (`ssg`), P2.3 (`iso20022-mcp`) | No | C3, C12 | With those releases |
 
-**This week:** decide on the two archived project sites (P0.1), roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
+**This week:** roll the footer to 2027 (P1.35), and load the pre-drop search figures (P0.8). Check the weekly report on 2027-01-04 (P0.3).
 
 ## 8. Risks and Trade-offs
 
@@ -796,3 +796,4 @@ Repository facts read on 2026-12-28 at `0f5ed26f18` (`v0.0.92`).
 | 10 | 2026-12-28 | D29 decided and P1.32 built on `feat/v0.0.93`; F61 corrects D30 and P0.1, which had named two project sites on GitHub Pages where there are 98; scores unchanged; the owner then chose D30 option B, built on the same branch |
 | 11 | 2026-12-29 | First three project sites moved and checked live (P0.1); 93 more listed on `feat/v0.0.94`, two of them published from release tags. The move also repairs them: the site's policy blocked MkDocs search and the Pumkin Raid game, and each page may now run the scripts of its own build. `generator-avionic` and `mini-functions` stay on GitHub Pages: both repositories are archived, so they cannot build; scores unchanged |
 | 12 | 2026-12-29 | 96 of 98 project sites live on Cloudflare (P0.1), in `v0.0.94` to `v0.0.96`. The first pass moved only 10 of 93: a new Cloudflare address answers 404 in places for a minute or two, so the check now retries. `libmake` and `nalufx` needed the Worker to accept `%21` for `!`; Pumkin Raid's 45 MiB file is sent compressed. A dead search button was removed from 38 config sites; scores unchanged |
+| 13 | 2026-12-29 | The owner decided that `mini-functions` and `generator-avionic` stay archived on GitHub Pages (D31), which closes P0.1 with 96 of 98 sites moved; 52 of 68 items closed; scores unchanged |
