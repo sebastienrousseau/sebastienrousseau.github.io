@@ -12,20 +12,47 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.97] - 2026-12-30
+
+### Changed
+
+- **The implementation plan covers the move off GitHub Pages** (`docs/IMPLEMENTATION-PLAN.md`): 96 of the 98 project sites are served by Cloudflare. `generator-avionic` and `mini-functions` stay on Pages.
+
+### Fixed
+
+- **Versions 0.0.93 to 0.0.96 have their own changelog sections** (`CHANGELOG.md`): they were merged under one "Unreleased" heading, so none was tagged or released and the daily release check failed on 30 December.
+
+## [0.0.96] - 2026-12-29
+
+### Fixed
+
+- **A project page is found however its address is spelled** (`workers/project-site.js`): Cloudflare redirects a path that is not in its own spelling, such as `%21` for the `!` in a Rust macro's page, where GitHub Pages served the page. The Worker now asks for its spelling itself. This held back `libmake` and `nalufx`.
+
+## [0.0.95] - 2026-12-29
+
+### Fixed
+
+- **A project's first move to Cloudflare no longer fails on a slow start** (`scripts/build/project_sites.py`): a new address takes a minute or two to exist at every Cloudflare location, and the comparison took its 404s for missing files, so none of the first 93 previews passed. A file that does not match is now asked for again for up to two minutes.
+
+## [0.0.94] - 2026-12-29
+
+### Changed
+
+- **93 more project sites move from GitHub Pages to Cloudflare** (`workers/project-sites.json`, `scripts/build/project_sites.py`): after the first three went live with every file matching, every project that can still build its site is listed. Builds from a project's own version tags now count as well as those from its default branch, because two projects publish their manual that way; a pull request or a fork still never does. No address changes, and each site moves only after its build matches what is live. `generator-avionic` and `mini-functions` stay on Pages, because an archived repository cannot build.
+
+### Fixed
+
+- **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing. The game's 45 MiB WebAssembly file is over Cloudflare's limit for one file, so it is stored and sent compressed.
+
+## [0.0.93] - 2026-12-29
+
 ### Added
 
 - **Project sites can leave GitHub Pages** (`.github/workflows/project-sites.yml`, `workers/project-site.js`, `scripts/build/project_sites.py`): 98 project documentation sites under this domain are still served by GitHub Pages, which keeps it from being switched off. Each now gets its own Cloudflare Worker, fed from the build its repository already makes, starting with `acmt001-mcp`, `agtmls` and `bankstatementparser-loader-bacs`. A site moves only after every file matches what is live, no address changes, and a failed switch gives the address back to Pages. Decision and trade-offs: ADR-0018.
 
 ### Changed
 
-- **93 more project sites move from GitHub Pages to Cloudflare** (`workers/project-sites.json`, `scripts/build/project_sites.py`): after the first three went live with every file matching, every project that can still build its site is listed. Builds from a project's own version tags now count as well as those from its default branch, because two projects publish their manual that way; a pull request or a fork still never does. No address changes, and each site moves only after its build matches what is live. `generator-avionic` and `mini-functions` stay on Pages, because an archived repository cannot build.
 - **Lighthouse and the visual checks run in parallel parts** (`.github/workflows/ci.yml`): each took about 8 minutes side by side after the build, which set the pace of every deploy. Each is now three jobs of about three minutes. Every page, run, script and threshold is kept: `scripts/seo_and_audit/lighthouse_shard.py` only divides the URLs of `lighthouserc.json`, and `tests/unit/test_ci_shards.py` fails if a page or tool is left out. The two required check names are unchanged and fail, not skip, when a part does not pass.
-
-### Fixed
-
-- **A project page is found however its address is spelled** (`workers/project-site.js`): Cloudflare redirects a path that is not in its own spelling, such as `%21` for the `!` in a Rust macro's page, where GitHub Pages served the page. The Worker now asks for its spelling itself. This held back `libmake` and `nalufx`.
-- **A project's first move to Cloudflare no longer fails on a slow start** (`scripts/build/project_sites.py`): a new address takes a minute or two to exist at every Cloudflare location, and the comparison took its 404s for missing files, so none of the first 93 previews passed. A file that does not match is now asked for again for up to two minutes.
-- **Search, menus and the Pumkin Raid game work again on project sites** (`workers/project-site.js`, `scripts/build/project_sites.py`): the site's security policy also covered project sites, so it refused the inline scripts their documentation tools write and the game's WebAssembly. Each page may now run exactly the scripts in its own build, listed by SHA-256, and WebAssembly runs only for a project that ships some. The policy of every other page is unchanged, and so is a project page's when its list is missing. The game's 45 MiB WebAssembly file is over Cloudflare's limit for one file, so it is stored and sent compressed.
 
 ## [0.0.92] - 2026-12-28
 
