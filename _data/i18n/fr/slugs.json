@@ -179,6 +179,7 @@
     "2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand": "2026-12-24-exposition-post-quantique-monnaie-numerique-trois",
     "2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility": "2026-12-24-banque-post-quantique-migration-latence-crypto",
     "2026-12-27-payment-consent-can-go-stale-before-a-payment-commits": "2026-12-27-consentement-au-paiement-peut-expirer-avant",
-    "2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes": "2026-12-28-reprise-post-quantique-ce-que-regle"
+    "2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes": "2026-12-28-reprise-post-quantique-ce-que-regle",
+    "2026-12-31-mcp-security-protocol-design-raises-attack-success-rates": "2026-12-31-securite-mcp-protocole-accroit-succes-attaques"
   }
 }

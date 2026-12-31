@@ -12,6 +12,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.98] - 2026-12-31
+
+### Added
+
+- **A new article in all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: *MCP Security: Protocol Design Raises Attack Success Rates*, on Maloyan and Namiot (`arXiv:2601.17549`) measuring protocol-level attack amplification across 847 scenarios with PROTOAMP and evaluating the ATTESTMCP extension.
+
+### Fixed
+
+- **CI tool locks pin `ws` and `js-yaml` past high-severity DoS advisories** (`.github/ci-tools/{visual,pa11y,lighthouse}`): updated overrides to `ws` `^8.23.4` / `^7.5.16` (GHSA-rx28-c24h-x234, GHSA-w7p6-25gg-jppr, GHSA-8862-65x6-997w, GHSA-25qv-j4h4-x525) and `js-yaml` `^4.3.3` / `^3.15.3` (GHSA-2xrw-5p2q-h55j) with zero added packages.
+
 ## [0.0.97] - 2026-12-30
 
 ### Changed

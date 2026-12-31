@@ -1,5 +1,5 @@
 {
-  "$generated_at": "2026-12-28T11:24:36+00:00",
+  "$generated_at": "2026-12-31T21:27:59+00:00",
   "stats": [
     {
       "key": "years_payments",
@@ -11,22 +11,22 @@
     {
       "key": "articles_signed",
       "label": "Signed, dated articles published",
-      "value": 144,
+      "value": 145,
       "format": "plain",
       "source": "_posts/: every article Sigstore-signed"
     },
     {
       "key": "downloads_total",
       "label": "All-time open-source package downloads (crates.io + PyPI + npm)",
-      "value": 57359209,
+      "value": 57588933,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "57.4M"
+      "display": "57.6M"
     },
     {
       "key": "downloads_30d",
       "label": "Downloads in the last 30 days (crates.io + PyPI + npm)",
-      "value": 2336409,
+      "value": 2324421,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
       "display": "2.3M"
@@ -34,10 +34,10 @@
     {
       "key": "github_stars",
       "label": "GitHub stars across owned repositories",
-      "value": 776,
+      "value": 761,
       "format": "compact",
       "source": "github.com/sebastienrousseau/sebastienrousseau (profile.json)",
-      "display": "776"
+      "display": "761"
     },
     {
       "key": "packages_published",

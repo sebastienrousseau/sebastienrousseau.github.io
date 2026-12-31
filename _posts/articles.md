@@ -104,15 +104,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">
-<img alt="A glowing blue mesh of interconnected network nodes and triangular links against a dark navy background" src="https://cloudcdn.pro/stocks/images/conny-schneider-xuTJZ7uD7PI-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
+<a class="newsroom-featured-media" href="/2026-12-31-mcp-security-protocol-design-raises-attack-success-rates/index.html" title="MCP Security: Protocol Design Raises Attack Success Rates">
+<img alt="Interconnected dark wireframe cubes linked by thin white lines in a distributed network against a dark charcoal background" src="https://cloudcdn.pro/stocks/images/shubham-dhage-T9rKvI3N0NM-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
-<span class="newsroom-eyebrow">Post-Quantum Cryptography · Ml-Kem · Crypto-Agility</span>
-<h3><a href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">Post-Quantum Handshake Recovery: What a 20-Line Check Fixes</a></h3>
-<p class="newsroom-meta"><time datetime="2026-12-28">December 28, 2026</time> · Sebastien Rousseau</p>
-<p>A server recovering from a mass reconnection shouldn't spend its time on clients that have already gone.</p>
-<p><a class="pill ghost" href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">Read the full story</a></p>
+<span class="newsroom-eyebrow">Agentic Ai · Ai · Llm</span>
+<h3><a href="/2026-12-31-mcp-security-protocol-design-raises-attack-success-rates/index.html" title="MCP Security: Protocol Design Raises Attack Success Rates">MCP Security: Protocol Design Raises Attack Success Rates</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-31">December 31, 2026</time> · Sebastien Rousseau</p>
+<p>The security problem in the Model Context Protocol (MCP) sits in its design: across 847 attack scenarios, MCP's architectural choices amplified attack success rates by 23–41% compared with equivalent non-MCP integrations.</p>
+<p><a class="pill ghost" href="/2026-12-31-mcp-security-protocol-design-raises-attack-success-rates/index.html" title="MCP Security: Protocol Design Raises Attack Success Rates">Read the full story</a></p>
 </div>
 </article>
 
@@ -161,6 +161,18 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">ARCHIVE</p><h2>All news stories and articles</h2></header>
 
 <div class="newsroom-grid">
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes" aria-label="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">
+<img alt="A glowing blue mesh of interconnected network nodes and triangular links against a dark navy background" src="https://cloudcdn.pro/stocks/images/conny-schneider-xuTJZ7uD7PI-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Post-Quantum Cryptography · Ml-Kem · Crypto-Agility</span>
+<h3><a href="/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/index.html" title="Post-Quantum Handshake Recovery: What a 20-Line Check Fixes">Post-Quantum Handshake Recovery: What a 20-Line Check Fixes</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-28">December 28, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">A server recovering from a mass reconnection shouldn't spend its time on clients that have already gone.</p>
+</div>
+</article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-12-27-payment-consent-can-go-stale-before-a-payment-commits/index.html" title="Payment Consent Can Go Stale Before a Payment Commits" aria-label="Payment Consent Can Go Stale Before a Payment Commits">
