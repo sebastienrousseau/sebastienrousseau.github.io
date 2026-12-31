@@ -12,6 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.98] - 2026-12-31
+
+### Added
+
+- **A new article in all 5 active locales (`en`, `fr`, `de`, `es`, `ja`)**: *MCP Security: Protocol Design Raises Attack Success Rates*, on Maloyan and Namiot (`arXiv:2601.17549`) measuring protocol-level attack amplification across 847 scenarios with PROTOAMP and evaluating the ATTESTMCP extension.
+
 ## [0.0.97] - 2026-12-30
 
 ### Changed

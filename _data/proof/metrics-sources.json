@@ -1,5 +1,5 @@
 {
-  "$generated_at": "2026-12-28T11:24:36+00:00",
+  "$generated_at": "2026-12-31T21:27:59+00:00",
   "$comment": "Verifiable upstream registry pages and API query endpoints behind every figure in _data/proof/metrics.json.",
   "profile_snapshot_url": "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
   "metrics": [
@@ -8,7 +8,7 @@
       "label": "Years in payments, banking and digital technology",
       "value": "20+",
       "display": "20+",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://www.linkedin.com/in/sebastienrousseau/",
       "query_urls": [
         "https://sebastienrousseau.com/about/",
@@ -19,9 +19,9 @@
     {
       "key": "articles_signed",
       "label": "Signed, dated articles published",
-      "value": 144,
-      "display": "144",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "value": 145,
+      "display": "145",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://sebastienrousseau.com/articles/",
       "query_urls": [
         "https://github.com/sebastienrousseau/sebastienrousseau.github.io/tree/main/_posts",
@@ -32,9 +32,9 @@
     {
       "key": "downloads_total",
       "label": "All-time open-source package downloads (crates.io + PyPI + npm)",
-      "value": 57359209,
-      "display": "57.4M",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "value": 57588933,
+      "display": "57.6M",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://github.com/sebastienrousseau/sebastienrousseau/blob/main/profile.json",
       "query_urls": [
         "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
@@ -47,9 +47,9 @@
     {
       "key": "downloads_30d",
       "label": "Downloads in the last 30 days (crates.io + PyPI + npm)",
-      "value": 2336409,
+      "value": 2324421,
       "display": "2.3M",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://github.com/sebastienrousseau/sebastienrousseau/blob/main/profile.json",
       "query_urls": [
         "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
@@ -62,9 +62,9 @@
     {
       "key": "github_stars",
       "label": "GitHub stars across owned repositories",
-      "value": 776,
-      "display": "776",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "value": 761,
+      "display": "761",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://github.com/sebastienrousseau?tab=repositories",
       "query_urls": [
         "https://api.github.com/users/sebastienrousseau/repos?per_page=100&type=owner",
@@ -77,7 +77,7 @@
       "label": "Packages published across crates.io, PyPI, and npm",
       "value": 218,
       "display": "218",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://crates.io/users/sebastienrousseau",
       "query_urls": [
         "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/main/profile.json",
@@ -92,7 +92,7 @@
       "label": "GitHub forks across owned repositories",
       "value": 114,
       "display": "114",
-      "verified_at": "2026-12-28T11:24:36+00:00",
+      "verified_at": "2026-12-31T21:27:59+00:00",
       "registry_url": "https://github.com/sebastienrousseau?tab=repositories",
       "query_urls": [
         "https://api.github.com/users/sebastienrousseau/repos?per_page=100&type=owner"
